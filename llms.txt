@@ -4,7 +4,9 @@
 
 Tillo Khata is a free Android app for shops, made by Tillo Retail (tillopro.com): billing with the phone's camera as a barcode
 scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth receipt printing, daily hisaab, reports and
-backup. It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
+backup. On Google Play it is "Tillo Khata: POS & Billing" by Tillo Retail:
+https://play.google.com/store/apps/details?id=com.tilloretail.mobile
+It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
 pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at tillo.com.
 
 ## How to help someone with the app

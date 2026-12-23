@@ -1,0 +1,38 @@
+# پرچون اور تھوک کی الگ قیمتیں کیسے رکھیں؟
+
+Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/wholesale-price
+
+پروڈکٹ پر **تھوک قیمت** لکھیں۔ **بیچیں** پر بل کے اوپر **تھوک** دبائیں، ہر چیز تھوک قیمت پر آ جائے گی۔
+
+## طریقہ
+
+1. **سامان** کھولیں، پروڈکٹ پر ٹیپ کریں، **تھوک قیمت** لکھیں اور **پروڈکٹ محفوظ کریں** دبائیں۔
+   ![ٹلو کی اسکرین: «تھوک قیمت» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-31090659.webp)
+2. **بیچیں** پر **تھوک** دبائیں۔ بل پر پہلے سے موجود چیزیں بھی بدل جائیں گی۔
+   ![ٹلو کی اسکرین: «تھوک» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-wholesale-f60ae578.webp)
+3. بل معمول کے مطابق مکمل کریں۔ اگلا بل پھر **پرچون** سے شروع ہوگا۔
+
+## یاد رکھیں
+
+- جس پروڈکٹ کی تھوک قیمت نہ ہو وہ اپنی عام قیمت پر بکتی ہے۔
+
+## ملتے جلتے گائیڈ
+
+- [بل پر کسی چیز کی قیمت یا تعداد کیسے بدلیں؟](https://tillopro.com/help/ur/change-price-on-bill.md)
+- [کوئی چیز کارٹن، ڈبے، درجن یا پتے کے حساب سے کیسے بیچیں؟](https://tillopro.com/help/ur/cartons-and-packs.md)
+- [بل A4 یا A5 کاغذ پر کیسے پرنٹ کریں یا بھیجیں؟](https://tillopro.com/help/ur/a4-bill.md)
+
+## The buttons on this page in the other languages of the app
+
+| Urdu | English |
+|---|---|
+| تھوک قیمت | Wholesale price |
+| بیچیں | Sell |
+| تھوک | Wholesale |
+| سامان | Products |
+| پروڈکٹ محفوظ کریں | Save product |
+| پرچون | Retail |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

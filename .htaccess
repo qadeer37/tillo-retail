@@ -1,0 +1,6 @@
+# The help pages' plain-text twins, for AI assistants and people who like them.
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+AddCharset utf-8 .md .txt
+# The folder comes from GitHub (qadeer37/tillo-retail, branch help): its own files are never served.
+RedirectMatch 404 "/\.git"

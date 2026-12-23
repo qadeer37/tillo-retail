@@ -1,0 +1,50 @@
+# Gahak udhaar ki raqam de to kaise likhen?
+
+Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/receive-payment
+
+**Khata** kholen, gahak par tap karen, **Wasool hue** dabayen, raqam likhen aur **Save karen** dabayen. Baqaya kam ho jata hai, aur receipt WhatsApp kar sakte hain.
+
+## Tareeqa
+
+1. **Khata** dabayen aur gahak par tap karen.
+   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-b4b60a9d.webp)
+2. Neeche hara button **Wasool hue** dabayen.
+   ![Tillo ki screen: “Wasool hue” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-33197828.webp)
+3. Raqam likhen, ya poore baqaya par tap karen. Naqad ya QR chunen, phir **Save karen** dabayen.
+   ![Tillo ki screen: “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-received-0d67a438.webp)
+
+## Yaad rakhen
+
+- Jo naqad wusool ho wo **Hisaab** mein aaj ke galle mein jama ho jata hai.
+- Udhaar se ziada de to baqi raqam advance mein rehti hai.
+
+## Mazeed sawal
+
+### Purane udhaar par riayat kaise dun?
+
+Usi page par **Riayat** mein likhen. Baqaya kam ho jayega, galle mein naqad nahi barhega.
+
+### Bill ke baghair udhaar, ya naqad diya hua qarz kaise likhun?
+
+Laal button **Diye** dabayen, raqam likhen, aur batayen ke naqad diya ya nahi.
+
+## Milte julte guide
+
+- [Gahak ko WhatsApp par udhaar kaise yaad dilayen?](https://tillopro.com/help/roman/udhaar-reminder.md)
+- [Gahak ko us ka poora khata ya ledger kaise bhejen?](https://tillopro.com/help/roman/full-khata-pdf.md)
+- [Khate mein ghalat entry kaise durust ya delete karen?](https://tillopro.com/help/roman/fix-khata-entry.md)
+
+## The buttons on this page in the other languages of the app
+
+| Roman Urdu | English |
+|---|---|
+| Khata | Khata |
+| Wasool hue | Received |
+| Save karen | Save |
+| Hisaab | Hisaab |
+| Riayat | Discount |
+| Diye | Given |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

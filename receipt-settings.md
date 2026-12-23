@@ -1,0 +1,55 @@
+# How do I change the size, direction or text of receipts?
+
+Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/receipt-settings
+
+Open **More**, **Print settings**. Choose the paper width, the text size, left to right or right to left for Urdu, and what QR to print. The picture on the screen shows how the receipt will look.
+
+## Steps
+
+1. Tap **More**, then **Print settings**.
+   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-dd3f103d.webp)
+2. Choose **Paper width** and **Receipt text size**. For receipts in Urdu choose **Right to left (Urdu)**.
+   ![Tillo screen: “58 mm (small)” (in the middle on the left), “Small” (in the middle) marked](https://tillopro.com/help/img/en/printer-receipt-e56c2d8c.webp)
+3. Under **QR on the receipt** choose payment, your shop's place on Google Maps, or no QR. First add **My payment QR** in **More**, or your Google Maps link in **Extras**.
+   ![Tillo screen: “No QR” (at the bottom) marked](https://tillopro.com/help/img/en/printer-below-a45f6e7a.webp)
+
+## Good to know
+
+- Your shop's name, phone, logo and last line come from **More** and the card with your shop's name.
+- In the UAE some of these buttons have other names: “Right to left (Urdu)” is “Right to left (Arabic)”.
+
+## More questions
+
+### Can I hide the price of each item?
+
+Yes. Switch off **Show price on receipt**.
+
+### Can I write a note on one bill?
+
+Yes. On **Sell** tap **Note** under the items. It prints on that bill.
+
+## Related guides
+
+- [How do I put my shop's name, phone number and logo on bills?](https://tillopro.com/help/shop-details.md)
+- [How do I print or send a bill on A4 or A5 paper?](https://tillopro.com/help/a4-bill.md)
+- [How do I connect a Bluetooth receipt printer to Tillo Khata?](https://tillopro.com/help/connect-printer.md)
+
+## The buttons on this page in the other languages of the app
+
+| English | English in the UAE | Urdu | Roman Urdu | Sindhi | Pashto | Arabic |
+|---|---|---|---|---|---|---|
+| More | More | مزید | Aur | وڌيڪ | نور | المزيد |
+| Print settings | Print settings | پرنٹ کی ترتیبات | Print settings | پرنٽ سيٽنگون | د چاپ ترتیبات | إعدادات الطباعة |
+| Paper width | Paper width | کاغذ کی چوڑائی | Kaghaz ki chaurai | ڪاغذ جي ويڪر | د کاغذ پلنوالی | عرض الورق |
+| Receipt text size | Receipt text size | رسید کا فونٹ سائز | Raseed ka font size | رسيد جي اکرن جي سائيز | د رسید د لیکنې اندازه | حجم خط الإيصال |
+| Right to left (Urdu) | Right to left (Arabic) | دائیں سے بائیں (اردو) | Daen se baen (Urdu) | ساڄي کان کاٻي (اردو) | له ښي څخه کیڼ ته (اردو) | من اليمين إلى اليسار (العربية) |
+| QR on the receipt | QR on the receipt | رسید پر QR | Raseed par QR | رسيد تي QR | په رسید QR | رمز QR على الإيصال |
+| My payment QR | My payment QR | میرا ادائیگی QR | Mera payment QR | منهنجو ادائگي QR | زما د تادیې QR | رمز QR للدفع |
+| Extras | Extras | ایکسٹرا | Extras | اضافي | اضافي | إضافات |
+| Show price on receipt | Show price on receipt | رسید پر قیمت دکھائیں | Raseed par qeemat dikhayen | رسيد تي قيمت ڏيکاريو | په رسید بیه وښایاست | اعرض السعر على الإيصال |
+| Sell | Sell | بیچیں | Becho | وڪڻو | پلورل | بيع |
+| Note | Note | نوٹ | Note | نوٽ | یادښت | ملاحظة |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

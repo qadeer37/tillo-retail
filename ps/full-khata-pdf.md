@@ -1,0 +1,46 @@
+# پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟
+
+Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
+
+په **کاته** کې پېرودونکی خلاص کړئ، **بشپړ کاته** ووهئ، ورځې وټاکئ او **PDF په واټس اپ ولېږئ** ووهئ. په PDF کې هر بل او هره تادیه، له هغې وروسته له پاتې حساب سره، وي.
+
+## ګامونه
+
+1. **کاته** ووهئ، پېرودونکی خلاص کړئ او **بشپړ کاته** ووهئ.
+   ![د Tillo سکرین: پر «بشپړ کاته» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-1ece5262.webp)
+2. دا میاشت، تېره میاشت، 3 میاشتې یا ټول وټاکئ.
+   ![د Tillo سکرین: پېرودونکي ته بشپړ کاته ولېږئ](https://tillopro.com/help/img/ps/full-khata-42bf0d21.webp)
+3. **PDF په واټس اپ ولېږئ** ووهئ.
+   ![د Tillo سکرین: پر «PDF په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/full-khata-82564381.webp)
+
+## په یاد ولرئ
+
+- د ټولو پاتې حساب پر یوه پاڼه د کتلو لپاره په **کاته** کې **راکړه ورکړه** ووهئ. هغه هم د PDF په بڼه لېږلی شئ.
+
+## نورې پوښتنې
+
+### په PDF کې د هر بل توکي څنګه وښیم؟
+
+په **نور**، **د چاپ ترتیبات** کې **د کاته په PDF کې د بل توکي** چالان کړئ.
+
+## اړوند لارښودونه
+
+- [پېرودونکي ته په واټس اپ د پور یادونه څنګه وکړو؟](https://tillopro.com/help/ps/udhaar-reminder.md)
+- [پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟](https://tillopro.com/help/ps/receive-payment.md)
+- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+
+## The buttons on this page in the other languages of the app
+
+| Pashto | English |
+|---|---|
+| کاته | Khata |
+| بشپړ کاته | Full khata |
+| PDF په واټس اپ ولېږئ | Send PDF on WhatsApp |
+| راکړه ورکړه | Lena Dena |
+| نور | More |
+| د چاپ ترتیبات | Print settings |
+| د کاته په PDF کې د بل توکي | Bill items on the khata PDF |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

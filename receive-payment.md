@@ -1,0 +1,51 @@
+# How do I enter money a customer paid on their udhaar?
+
+Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/receive-payment
+
+Open **Khata**, tap the customer, tap **Received**, type the amount and tap **Save**. The balance goes down, and you can send the receipt on WhatsApp.
+
+## Steps
+
+1. Tap **Khata** and tap the customer.
+   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-00898210.webp)
+2. Tap the green **Received** button at the bottom.
+   ![Tillo screen: “Received” (at the bottom on the left) marked](https://tillopro.com/help/img/en/customer-a89e4269.webp)
+3. Type the amount, or tap the full balance. Choose cash or QR, then tap **Save**.
+   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-received-f5b6f372.webp)
+
+## Good to know
+
+- Cash you receive is added to today's galla in **Hisaab**.
+- If they pay more than they owe, the rest is kept as an advance.
+- In the UAE some of these buttons have other names: “Khata” is “Accounts”, “Hisaab” is “Summary”.
+
+## More questions
+
+### How do I give a discount on old udhaar?
+
+On the same sheet type it under **Discount**. It comes off the balance without adding cash.
+
+### How do I add udhaar without a bill, or cash I lent?
+
+Tap the red **Given** button, type the amount, and say if cash was given.
+
+## Related guides
+
+- [How do I remind a customer to pay on WhatsApp?](https://tillopro.com/help/udhaar-reminder.md)
+- [How do I send a customer their full khata or ledger?](https://tillopro.com/help/full-khata-pdf.md)
+- [How do I correct or delete a wrong entry in a khata?](https://tillopro.com/help/fix-khata-entry.md)
+
+## The buttons on this page in the other languages of the app
+
+| English | English in the UAE | Urdu | Roman Urdu | Sindhi | Pashto | Arabic |
+|---|---|---|---|---|---|---|
+| Khata | Accounts | کھاتہ | Khata | کاتو | کاته | الدفتر |
+| Received | Received | وصول ہوئے | Wasool hue | وصول ٿيا | ترلاسه شول | استُلم |
+| Save | Save | محفوظ کریں | Save karen | محفوظ ڪريو | خوندي کړئ | حفظ |
+| Hisaab | Summary | حساب | Hisaab | حساب | حساب | الحساب |
+| Discount | Discount | رعایت | Riayat | رعايت | تخفیف | خصم |
+| Given | Given | دیے | Diye | ڏنا | ورکړل | مدفوع |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

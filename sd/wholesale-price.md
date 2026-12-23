@@ -1,0 +1,38 @@
+# پرچون ۽ هول سيل جون الڳ قيمتون ڪيئن رکون؟
+
+Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
+
+شيءِ تي **هول سيل قيمت** لکو. **وڪڻو** تي بل جي مٿان **هول سيل** دٻايو، هر شيءِ هول سيل قيمت تي اچي ويندي.
+
+## طريقو
+
+1. **شيون** کوليو، شيءِ دٻايو، **هول سيل قيمت** لکو ۽ **شيءِ محفوظ ڪريو** دٻايو.
+   ![Tillo جي اسڪرين: «هول سيل قيمت» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-92cbc98e.webp)
+2. **وڪڻو** تي **هول سيل** دٻايو. بل تي اڳي ئي موجود شيون به بدلجي وينديون.
+   ![Tillo جي اسڪرين: «هول سيل» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-wholesale-2c5b53b6.webp)
+3. بل معمول موجب مڪمل ڪريو. ايندڙ بل ٻيهر **پرچون** سان شروع ٿيندو.
+
+## ياد رکو
+
+- جنهن شيءِ جي هول سيل قيمت نه هجي اها پنهنجي عام قيمت تي وڪامي ٿي.
+
+## لاڳاپيل گائيڊ
+
+- [بل تي ڪنهن شيءِ جي قيمت يا تعداد ڪيئن بدلايون؟](https://tillopro.com/help/sd/change-price-on-bill.md)
+- [ڪا شيءِ ڪارٽن، دٻي، درجن يا پتي جي حساب سان ڪيئن وڪڻون؟](https://tillopro.com/help/sd/cartons-and-packs.md)
+- [بل A4 يا A5 پني تي ڪيئن پرنٽ ڪريون يا موڪليون؟](https://tillopro.com/help/sd/a4-bill.md)
+
+## The buttons on this page in the other languages of the app
+
+| Sindhi | English |
+|---|---|
+| هول سيل قيمت | Wholesale price |
+| وڪڻو | Sell |
+| هول سيل | Wholesale |
+| شيون | Products |
+| شيءِ محفوظ ڪريو | Save product |
+| پرچون | Retail |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

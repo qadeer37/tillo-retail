@@ -1,0 +1,39 @@
+# "له Tillo وپوښتئ" څه شی دی او څنګه یې وکاروم؟
+
+Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/ask-tillo
+
+دا ستاسو د خپل دوکان په اړه پوښتنو ته ځواب ورکوي، لکه "په دې اونۍ کې تر ټولو ډېر څه وپلورل شول؟" یا "پر آصف څومره پور دی؟". **حساب** خلاص کړئ، پاس د خبرو تڼۍ ووهئ، او خپله پوښتنه ولیکئ یا ووایئ.
+
+## ګامونه
+
+1. **حساب**، بیا پاس د خبرو تڼۍ ووهئ.
+   ![د Tillo سکرین: پر «له Tillo وپوښتئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-dcb4b3fd.webp)
+2. پوښتنه ولیکئ، یا مایک ووهئ او په اردو، رومن اردو یا انګلیسي یې ووایئ.
+   ![د Tillo سکرین: له Tillo پوښتنه وکړئ](https://tillopro.com/help/img/ps/ask-3ba8fa45.webp)
+
+## په یاد ولرئ
+
+- انټرنېټ ورته پکار دی، او د هرې ورځې پوښتنې یو حد لري. ځوابونه اوس په اردو راځي.
+- ستاسو پلور، کاته، پېرودونکي او توکي پر تلیفون پاتې کېږي، ځواب هم هماغلته جوړېږي. یوازې د پوښتنې الفاظ د Tillo سرور او د ګوګل AI ته تللی شي چې پوه شي تاسو څه وپوښتل.
+
+## نورې پوښتنې
+
+### ایا زما بلونه یا بیې بدلولی شي؟
+
+نه. یوازې پوښتنو ته ځواب ورکوي.
+
+## اړوند لارښودونه
+
+- [د نن ورځې پلور او ګټه څنګه وګورم؟ ګټه ولې نه ښکاري یا غلطه ده؟](https://tillopro.com/help/ps/todays-sales-and-profit.md)
+- [په خبرو کولو بل څنګه جوړ کړو؟](https://tillopro.com/help/ps/voice-billing.md)
+- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+
+## The buttons on this page in the other languages of the app
+
+| Pashto | English |
+|---|---|
+| حساب | Hisaab |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

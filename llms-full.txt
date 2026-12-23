@@ -1,0 +1,1660 @@
+# Tillo Khata help
+
+Tillo Khata is a free Android app for shops, made by Tillo Retail (tillopro.com): billing with the phone's camera as a barcode
+scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth receipt printing, daily hisaab, reports and
+backup. It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
+pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at tillo.com.
+
+## How to help someone with the app
+
+- Answer in the person's language. The app itself is in English, Urdu, Roman Urdu, Sindhi, Pashto or Arabic. Give each button's
+  name as it is written in the language their app is in: every guide exists in all six languages with that language's own button
+  names, and https://tillopro.com/help/button-names.md lists them side by side.
+- The five tabs at the bottom of the app are Sell, Products, Khata, Hisaab and More. In the UAE the English names are Sell,
+  Products, Accounts, Summary and More. Most settings are under More.
+- Give short, numbered steps. Link the guide's page (its address without .md), because it has pictures with the button marked.
+- The shop's data is on the phone and in the shop's own Google backup; Tillo has no copy of it. Never tell someone to uninstall
+  the app or clear its data to fix a problem before you know that their backup works: they could lose the shop.
+- To use a second phone in the same shop, the way is Add a phone and Join a shop. Restoring the backup on the second phone makes
+  a separate copy that never joins the first.
+- Selling, printing, khata, stock and reports work without internet. Backup, sharing the shop with other phones, online reports,
+  the online store, voice billing and Ask Tillo need it.
+- There is no iPhone app. Tillo Khata does not send sales to FBR (Tillo Retail for Windows, a separate licensed program, does).
+  Payment QR, the online store, online reports and using Tillo Khata on a computer are only for shops in Pakistan for now.
+- Do not guess a feature or a button. If no guide covers the question, say so and give Tillo's support on WhatsApp:
+  +92 312 3245056 (0312-3245056 inside Pakistan). Useful to send them: the phone's model, Tillo's version (at the end of More)
+  and a screenshot.
+- Never ask for a PIN, a password, an SMS code or a customer's private details. Tillo's support never asks for them.
+
+## How do I set up Tillo Khata for my shop?
+
+Install Tillo Khata from Google Play, pick your language, say what you sell, and make your first bill. It takes about two minutes, it is free, and it works without internet.
+
+### Steps
+
+1. Install Tillo Khata from Google Play and open it. Tap your language, then tap **Start**.
+2. Type your shop's name and mobile number and tap what you sell. You can leave them empty and fill them in later. Tap **Next**.
+3. If you have a Bluetooth receipt printer, switch it on and tap it in the list. If not, tap **No printer yet? Connect it later**.
+4. Watch the short videos if you like, then tap **Start selling**.
+5. Your first bill opens. Tap a sample product, or scan or search for any item, then tap **Pay** and **Complete sale**.
+
+### Good to know
+
+- Tillo starts with three sample products to practise with. Change or delete them any time in **Products**.
+- Turn on the free Google backup on the first day, so a lost phone does not lose your shop.
+
+### More questions
+
+#### Which phones does Tillo Khata work on?
+
+Android phones and tablets with Android 8 or newer. There is no iPhone app.
+
+#### I already use Tillo on another phone. What do I do on this one?
+
+To work in the same shop from both phones, tap **Join a shop (second phone)** on the first screen. To move the shop to this phone, tap **Restore my shop from Google**.
+
+https://tillopro.com/help/get-started
+
+## How do I change the language in Tillo Khata?
+
+Tap **More**, tap **Language**, and tap the language you want. Every screen changes at once and nothing in your shop is lost.
+
+### Steps
+
+1. Tap **More** at the bottom, scroll down and tap **Language**.
+2. Tap your language: English, Urdu, Roman Urdu, Sindhi, Pashto or Arabic.
+
+### Good to know
+
+- The names of your products and customers stay as you typed them.
+
+### More questions
+
+#### Tillo is in a language I cannot read. How do I get back?
+
+Tap the last tab at the bottom (three lines). Scroll down to the row that has the name of a language at its end and tap it. On the next screen every language is written in its own letters.
+
+#### Can each phone have its own language?
+
+Yes. Each phone of the shop keeps the language chosen on it.
+
+https://tillopro.com/help/change-language
+
+## How do I put my shop's name, phone number and logo on bills?
+
+Tap **More**, tap your shop's name at the top, fill in the details and tap **Save**. They are on every bill from then on.
+
+### Steps
+
+1. Tap **More**, then tap the card with your shop's name at the top.
+2. Fill in the shop's name, its name in Urdu, address, city and **Phone on receipts**. Under **Logo (optional)** take or choose a picture of your logo.
+3. Write your own last line under **Line at the bottom of receipts**, for example "No returns without receipt". Then tap **Save**.
+
+### Good to know
+
+- The shop's details are kept on the main phone. The shop's other phones print the same details.
+
+### More questions
+
+#### My logo looks bad on the receipt.
+
+Receipt printers print only black. Use a simple black logo on a white background.
+
+https://tillopro.com/help/shop-details
+
+## How do I change the country or the currency?
+
+Tap **More**, tap your shop's name, and under **Country** choose Pakistan (Rs) or UAE (AED). Tillo picks it by itself the first time you open it.
+
+### Steps
+
+1. Tap **More**, then the card with your shop's name at the top.
+2. Under **Country** tap Pakistan · Rs or UAE · AED.
+3. Check the other details and tap **Save**.
+
+### Good to know
+
+- Amounts already saved are not converted: Rs 500 on an old bill becomes AED 500. Choose the country before you start selling.
+- In the UAE, prices include VAT 5% once you type your TRN, and bills carry your TRN, trade licence number and address in Arabic and English.
+
+### More questions
+
+#### Can I use dollars, riyals or another currency?
+
+Not yet. Tillo Khata works with Pakistani rupees and UAE dirhams.
+
+https://tillopro.com/help/country-and-currency
+
+## How do I use Tillo Khata on a second phone?
+
+On the shop's phone tap **More**, **Phones & computers**, **Add a phone**. On the new phone tap **Join a shop (second phone)** and scan the code. Up to 5 phones share the same products, bills, khata and stock, free.
+
+### Steps
+
+1. On the phone that has your shop, tap **More**, then **Phones & computers**.
+2. Tap **Add a phone**. The first time, type the shop's mobile number and choose a password. The phone needs internet for this.
+3. A square code shows. It works for 10 minutes and for one phone.
+4. On the new phone install Tillo Khata, open it, tap **Join a shop (second phone)** and point the camera at the code.
+5. On the main phone choose what the new phone may do, for example **Salesman**, and tap **Save**.
+
+### Good to know
+
+- Every phone sells without internet. When it is online again, it sends its bills and gets the others by itself.
+- The phone that showed the code is the main phone. Backup, shop details and settings stay on it.
+
+### More questions
+
+#### The code does not scan, or it says the code is old.
+
+Codes last 10 minutes and work once. Tap **Add a phone** again for a new one, turn up the screen's brightness, and check that both phones have internet.
+
+#### Can I sign in to the same Google account on both phones instead?
+
+No. That makes a separate copy of the shop, and the two copies never meet. Use **Add a phone**.
+
+#### How do I remove a phone?
+
+On the main phone open **Phones & computers**, and tap **Remove** under that phone. It stops sharing at once.
+
+https://tillopro.com/help/second-phone
+
+## How do I choose what my staff can see and do in Tillo?
+
+On the main phone tap **More**, **Phones & computers**, then **Rights** under the staff member's phone. Pick a ready-made set such as **Salesman**, or switch each right on or off.
+
+### Steps
+
+1. On the main phone tap **More**, then **Phones & computers**.
+2. Under the staff member's phone tap **Rights**.
+3. Pick a set, such as **Manager** or **Salesman**, or switch rights one by one. To hide your profit, switch off **See sales, cost and profit**.
+4. Tap **Save**. The other phone changes the next time it is online.
+
+### Good to know
+
+- Selling and printing are always allowed. Backup, shop settings and online reports stay on the main phone.
+
+### More questions
+
+#### My staff use the same phone as me. Can I still hide things?
+
+Yes. In **Phones & computers** tap **Set owner PIN** and choose 4 digits. The phone then does only what you switched on, and your PIN opens everything.
+
+#### I forgot the owner PIN.
+
+On the main phone tap **Forgot PIN?** and type the shop's Tillo Cloud password, the one chosen when you first added a phone.
+
+https://tillopro.com/help/staff-rights
+
+## Can I keep two or more shops in Tillo on one phone?
+
+Yes, up to 9. Tap **More**, tap the small button beside your shop's name, then **Add another shop**. Each shop has its own products, bills, khata, stock and backup.
+
+### Steps
+
+1. Tap **More**, then the small button at the end of the card with your shop's name.
+2. Tap **Add another shop**.
+3. Type the new shop's name. For a branch, start with this shop's products. For a different business, start with 3 samples. Then tap **Create shop**.
+
+### Good to know
+
+- To change shops, tap the round badge at the top of **Sell** and pick the other shop.
+
+### More questions
+
+#### Can I see the sales of all my shops together?
+
+Yes. Open **Your shops** and tap **All shops together**.
+
+#### How do I delete a second shop?
+
+Open the shop you want to keep, open **Your shops**, and tap the bin beside the other shop. Its Google backup stays, so you can bring it back.
+
+https://tillopro.com/help/more-shops
+
+## Can I use Tillo Khata on a computer or laptop?
+
+Yes, free. On the computer open my.tillopro.com/app in Chrome or Edge. On your phone tap **More**, **Phones & computers**, **Connect a computer** and point the camera at the code on the computer's screen.
+
+### Steps
+
+1. On the computer open Chrome or Edge and type my.tillopro.com/app. A square code shows.
+2. On the main phone tap **More**, **Phones & computers**, then **Connect a computer**.
+3. Point the phone's camera at the code on the computer's screen. Give the computer a name, choose what it can do, and tap **Connect**.
+4. Your shop opens on the computer with the same products, bills and khata.
+
+### Good to know
+
+- The computer needs internet the first time, and to send its bills to the phones.
+- This is for shops in Pakistan for now.
+
+### More questions
+
+#### Is this the same as Tillo Retail for Windows?
+
+No. Tillo Retail for Windows is separate software for a shop's counter computer, with its own licence. Tillo Khata on a computer shows the shop that is on your phone.
+
+https://tillopro.com/help/computer
+
+## How do I make a bill in Tillo Khata?
+
+On **Sell**, scan each item or find it by name, tap **Pay**, choose cash, udhaar or QR, and tap **Complete sale**. The bill, the stock and the day's hisaab are saved together.
+
+### Steps
+
+1. Tap **Sell**. Tap **Scan barcode** and hold the camera over the item's barcode. It beeps and the item is on the bill.
+2. No barcode? Tap **Search product** and type a few letters of the name, or tap **List** to pick from all your products.
+3. Use + and − to change how many. The total is on the **Pay** button. Tap it when the bill is ready.
+4. **Cash** is already chosen. Tap the note the customer gave you, and Tillo shows the change to give back.
+5. Tap **Complete sale**. You are back on **Sell**, where you can print the bill or send it on WhatsApp.
+
+### Good to know
+
+- Added something by mistake? Tap **Clear** under the items to empty the bill. **Undo** brings it back for a few seconds.
+
+### More questions
+
+#### The item is not in my products yet.
+
+Scan it or search for it, type its name and price, and tap **Save & add to bill**. It is on the bill and saved for next time.
+
+#### Is there a calculator?
+
+Yes. Tap **Calculator** at the top of **Sell**. The bill stays as it is.
+
+#### Does billing work without internet?
+
+Yes. Selling, printing, khata and reports all work without internet.
+
+https://tillopro.com/help/make-a-bill
+
+## The camera does not scan the barcode. What should I do?
+
+Hold the phone 10 to 15 cm away so that one whole barcode is inside the gold frame, tap the picture to focus, and switch on the torch if it is dark. If the camera does not open at all, allow Tillo to use it in the phone's settings.
+
+### Steps
+
+1. On **Sell** tap **Scan barcode**. If the phone asks, allow the camera.
+2. Keep one packet in the frame, not two. Move the phone slowly nearer or farther until it beeps. Tap the picture to focus.
+3. In the dark, tap the torch button on the camera picture.
+4. To add the same item again, take it out of the frame and scan it again, or tap + on its line.
+
+### More questions
+
+#### The camera is black or does not open.
+
+Open the phone's Settings, Apps, Tillo Khata, Permissions, Camera, and choose Allow. Close any other app that is using the camera, then open Tillo again.
+
+#### I do not hear a beep.
+
+Turn up the phone's media volume. The phone also shakes a little on each scan.
+
+#### The barcode is torn or will not read.
+
+Tap **Search product** and type the name, or type the barcode's number.
+
+#### Can I use a barcode scanner instead of the camera?
+
+Yes. Plug a USB scanner into the phone with an OTG cable, or pair a Bluetooth scanner that works like a keyboard. It works on **Sell** and on **Count stock**.
+
+https://tillopro.com/help/scan-barcode
+
+## How do I sell an item that has no barcode?
+
+On **Sell** tap **Search product** and type part of its name, or tap **List** and pick it. Give the items you sell all day a star, and they stay on the Sell screen for one tap.
+
+### Steps
+
+1. Tap **Search product** and type a few letters, in English, Urdu or Roman Urdu: "cheeni" finds sugar. Tap the item.
+2. Or tap **List** at the top to see all your products with their pictures, by category.
+3. In **Search product** tap the star beside an item you sell often. It then stays in a row on **Sell**, and one tap puts it on the bill.
+
+### Good to know
+
+- You can keep up to 30 items on the Sell screen. Tap the star again to take one off.
+- You can also print your own barcode labels for items that have none.
+
+https://tillopro.com/help/sell-without-barcode
+
+## How do I change the price or quantity of an item on the bill?
+
+Tap the pencil on the item's line. Type the new price or how many, and the bill changes at once. The product's own price stays the same for the next bill.
+
+### Steps
+
+1. On the bill, tap the pencil on the item's line.
+2. Type how many, or type another price. You can also give a discount on this item or take it off the bill.
+3. Tap **Done**.
+
+### Good to know
+
+- To change only the quantity, tap + or − on the line, or tap the number between them.
+
+### More questions
+
+#### Can Tillo remember a special price for one customer?
+
+Yes. Turn on **Remember each customer's price** in **More**, **Settings**. Change a price on a customer's bill once, and their next bills start at that price.
+
+#### How do I change the price for good?
+
+Change it on the product: open **Products**, tap the product, change **Sell price** and save.
+
+https://tillopro.com/help/change-price-on-bill
+
+## How do I sell sugar, rice or daal by weight or by rupees?
+
+Tap the loose item on **Sell**. Type the weight, or type the rupees the customer wants, and Tillo works out the other. Then tap **Add to bill**.
+
+### Steps
+
+1. Tap the item in the row on **Sell**, or find it with **Search product**.
+2. Choose **By weight** and type for example 1.25, or choose **By rupees** and type for example 100.
+3. Tap **Add to bill**.
+
+### Good to know
+
+- If today's rate is different for this customer, tap **Change rate**. The product keeps its own rate.
+
+### More questions
+
+#### How do I make a product a loose item?
+
+Open the product in **Products** and choose Kg or Litre under **Sold by**. Its price is then the price of one kg or one litre.
+
+#### Can I type grams?
+
+Yes. Under the box tap gram, then type 250. For oil and milk tap ml.
+
+https://tillopro.com/help/loose-items
+
+## How do I sell a product by the carton, box, dozen or strip?
+
+Open the product, and under **Packing** add a pack with its name, how many are inside and its price. On the bill you can then switch the item between single pieces and that pack with one tap.
+
+### Steps
+
+1. Open **Products** and tap the product.
+2. Scroll down to **Packing** and tap **Carton**, or **Other** for any other pack. Type how many pieces are inside, such as 24, and the carton's price.
+3. If the carton has its own barcode, scan it into the pack. Then tap **Save product**.
+4. On **Sell**, add the item and tap the pack's name on its line. If you scan the carton's own barcode, the carton goes on the bill by itself.
+
+### Good to know
+
+- Stock is counted in pieces. Selling 1 carton of 24 takes 24 pieces off the stock.
+- In a medical store, a medicine has tablets in a strip and in a box ready to fill in.
+
+https://tillopro.com/help/cartons-and-packs
+
+## How do I give a discount on a bill?
+
+On **Sell** tap **Discount** under the items, type the rupees or the percent, and tap **Done**. The discount is printed on the bill and taken off your profit.
+
+### Steps
+
+1. Put the items on the bill, then tap **Discount** under them.
+2. Type the rupees off, or tap a percent such as 5% or 10%. Tillo shows what the customer pays.
+3. Tap **Done**, then **Pay**.
+
+### Good to know
+
+- For a discount on one item only, tap the pencil on its line and use the discount box there.
+
+### More questions
+
+#### How do I remove a discount?
+
+Tap **Discount** again and tap **No discount**.
+
+#### Can a product always have a discount?
+
+Yes. Open the product, tap **More details: Urdu name, item code, discount**, and type its discount. It comes off on every bill.
+
+https://tillopro.com/help/discount
+
+## How do I sell on udhaar, or take part of the money now?
+
+Tap **Pay**, then **Udhaar**, choose or add the customer, and tap **Complete sale**. If they pay some of it now, type that under **Paid now (rest goes to khata)** and the rest goes on their khata.
+
+### Steps
+
+1. Put the items on the bill and tap **Pay**. Then tap **Udhaar**.
+2. Tap the customer, or type a new name. A mobile number is optional but lets you send reminders.
+3. If they pay some now, type it under **Paid now (rest goes to khata)**.
+4. Tap **Complete sale**. The bill is on the customer's page in **Khata**.
+
+### More questions
+
+#### The customer gave less cash than the bill.
+
+In **Cash**, type what they gave. Tillo shows how much is short and offers to put it on udhaar with one tap.
+
+#### Can I leave part of a bill unpaid without a customer's name?
+
+Yes, if you turn on **Bills paid in part** in **More**, **Settings**. The rest stays on that bill until you receive it from **All bills**.
+
+https://tillopro.com/help/sell-on-udhaar
+
+## How do I take payment by QR (Raast, JazzCash, Easypaisa or bank)?
+
+Tap **Pay**, then **QR / Wallet**. The first time, choose your bank or wallet and type your account number once. After that Tillo shows a QR with the bill's amount in it, and the customer pays from any bank or wallet app.
+
+### Steps
+
+1. Put the items on the bill, tap **Pay**, then **QR / Wallet**.
+2. The first time, choose your bank or wallet, type the account number or IBAN and tap **Make QR**.
+3. Show the QR to the customer. The amount is already in it.
+4. When the money has come to your bank or wallet app, tap **Complete sale**.
+
+### Good to know
+
+- To set it up before your first sale, open **More**, **My payment QR**.
+- Money goes straight to your own account. Tillo never holds it and takes no fee.
+
+### More questions
+
+#### The customer's app does not read the QR.
+
+Tap **QR without amount**. The customer scans it and types the amount.
+
+#### How do I know the money has come?
+
+Check your bank or wallet app or its SMS. Tillo cannot see your account.
+
+#### Which countries does this work in?
+
+Pakistan only. In the UAE this button is Card, for payments on your card machine.
+
+https://tillopro.com/help/payment-qr
+
+## How do I hold a bill and serve the next customer?
+
+Tap **Hold** on the bill's line. The bill waits and the screen is free. Tap the bills on hold under the camera to bring it back.
+
+### Steps
+
+1. With items on the bill, tap **Hold**.
+2. Serve the next customer as usual. The waiting bill and its total show under the camera.
+3. Tap it, then tap the bill you want. It is back on the screen.
+
+### Good to know
+
+- Up to 9 bills can wait at once. They are still there after Tillo is closed.
+
+https://tillopro.com/help/hold-bill
+
+## How do I change, cancel or delete a bill I already saved?
+
+Tap **All bills** on **Sell** or in **Hisaab**, open the bill, and tap **Change** or **Delete**. Stock, khata and the day's hisaab are put right by themselves.
+
+### Steps
+
+1. Tap **All bills** at the top of **Sell** and tap the bill. You can search by bill number or customer.
+2. To correct it, tap **Change**. The bill opens on **Sell**: add, remove or change items, then tap **Save changes**.
+3. To cancel it, tap **Delete** and say why if you like.
+
+### Good to know
+
+- A deleted bill moves to **More**, **Deleted**. It is counted nowhere, but you can still see it.
+- A changed bill keeps its number, day and time.
+
+### More questions
+
+#### Tillo says to delete the returns first.
+
+Goods came back from this bill. Open the return from the bill's page, delete it, then change or delete the bill.
+
+#### How do I see bills of an old date?
+
+In **Hisaab** tap the calendar button, pick the day, then tap **All bills**.
+
+https://tillopro.com/help/change-or-delete-bill
+
+## How do I take back goods a customer returns?
+
+Open the bill, tap **Return**, tap + on the items that came back and save. The money comes off the galla or the customer's khata, and the goods go back in stock.
+
+### Steps
+
+1. Tap **All bills** and open the customer's bill. Tap **Return**.
+2. Tap + on each item that came back, or **All** if everything did.
+3. Tap **Give back**, choose cash or off khata, and save.
+
+### More questions
+
+#### The customer has no bill.
+
+On **Sell** put the returned items on the bill, then tap **Return** on the bill's line. Tap **Give back** to finish.
+
+#### How do I return goods to my supplier?
+
+Open **Products**, **Purchase**, **Past purchases**, open the purchase and tap **Return to supplier**.
+
+https://tillopro.com/help/return-goods
+
+## How do I use retail and wholesale prices?
+
+Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above the bill, and every item moves to its wholesale price.
+
+### Steps
+
+1. Open **Products**, tap the product, type its **Wholesale price** and tap **Save product**.
+2. On **Sell** tap **Wholesale**. Items already on the bill change too.
+3. Finish the bill as usual. The next bill starts on **Retail** again.
+
+### Good to know
+
+- A product with no wholesale price sells at its normal price.
+
+https://tillopro.com/help/wholesale-price
+
+## How do I make a bill by speaking?
+
+On **Sell** tap **Speak** and say the items and how many, for example "do kilo cheeni, ek Tapal". Tillo puts them on the bill for you to check. It needs internet.
+
+### Steps
+
+1. Tap **Speak** at the top of **Sell**. Allow the microphone the first time.
+2. Say the items in Urdu, Punjabi or English, with how many of each. Say a price if you want to change it.
+3. Check the bill, then tap **Pay**.
+
+### More questions
+
+#### It heard the wrong item.
+
+Tap **Undo** and say it again, a little closer to the phone. Product names that sound like what you say are found best.
+
+#### It says this phone cannot take my voice.
+
+Install or update the Google app, which phones use to hear speech, then try again.
+
+https://tillopro.com/help/voice-billing
+
+## How do I give a customer a quotation?
+
+Put the items on the bill and tap **Quote** instead of **Pay**. Choose the customer, then send the quotation on WhatsApp or print it. Stock and khata do not change until you sell.
+
+### Steps
+
+1. On **Sell** add the items with the prices you want to offer, then tap **Quote**.
+2. Choose the customer. The quotation opens as a page with your shop's name.
+3. Send it on WhatsApp as a picture or PDF, or print it.
+4. When the customer buys, open the quotation on their page in **Khata** and tap **Make sale**.
+
+### Good to know
+
+- To change the items or prices, tap **Edit quote**.
+
+https://tillopro.com/help/quotation
+
+## How do I connect a Bluetooth receipt printer to Tillo Khata?
+
+Switch the printer on, open **More**, **Print settings**, and tap your printer in the list. Choose 58 or 80 mm paper and tap **Print a test**. Any 58 or 80 mm Bluetooth thermal printer works.
+
+### Steps
+
+1. Put a paper roll in the printer and switch it on. In Tillo tap **More**, then **Print settings**.
+2. Allow Tillo to find the printer if the phone asks. Tap your printer under **Printers**. If Android asks for a pairing code, type 0000 or 1234.
+3. Under **Paper width** choose 58 mm for a small printer or 80 mm for a wide one.
+4. Tap **Print a test**. If it prints well, tap **Yes, looks good**.
+
+### Good to know
+
+- You do not need the printer's own app. Tillo prints Urdu, Sindhi, Pashto and Arabic clearly on any printer, because it sends the bill as a picture.
+
+### More questions
+
+#### My printer is not in the list.
+
+Tap **Printer not in the list? Show all Bluetooth devices**, or **Search nearby**. Check that it is switched on, charged, and not connected to another phone.
+
+#### My printer has a USB cable and no Bluetooth.
+
+Plug it into the phone with an OTG cable and switch it on. It shows under **USB printer**.
+
+#### Which printer should I buy?
+
+Any 58 mm Bluetooth thermal receipt printer is enough for most shops. In Pakistan you can also order one from Tillo: tap **Order printer** in **Print settings**.
+
+https://tillopro.com/help/connect-printer
+
+## My printer does not print. How do I fix it?
+
+Check that the printer is on, charged and has paper the right way round, and that the phone's Bluetooth is on. Then open **More**, **Print settings**, tap the printer again and tap **Print a test**.
+
+### Steps
+
+1. Switch the printer off and on again. Charge it if its light is weak or blinking.
+2. Check that Bluetooth is on in the phone, and that no other phone is connected to the printer.
+3. In Tillo open **More**, **Print settings** and tap your printer in the list.
+4. Tap **Print a test**.
+
+### More questions
+
+#### The paper comes out blank.
+
+The roll is upside down. Thermal paper prints on one side only: turn the roll over.
+
+#### The bill is cut off at the side, or too small.
+
+The paper width is wrong. In **Print settings** choose 58 mm or 80 mm under **Paper width** to match your printer.
+
+#### It prints strange letters.
+
+In **Print settings** switch off **Print in the printer's letters**. The bill is then sent as a picture and prints as you see it.
+
+#### Tillo says to allow Nearby devices.
+
+Open the phone's Settings, Apps, Tillo Khata, Permissions, Nearby devices, and choose Allow.
+
+#### It prints very slowly or stops half-way.
+
+The battery is low or the phone is too far away. Charge the printer and keep it within a few steps. Switching on **Print in the printer's letters** is faster for bills in English.
+
+#### The sale was saved but nothing printed.
+
+The bill is safe. Tap **Print** on **Sell**, or open the bill from **All bills** and print it again.
+
+https://tillopro.com/help/printer-not-printing
+
+## How do I change the size, direction or text of receipts?
+
+Open **More**, **Print settings**. Choose the paper width, the text size, left to right or right to left for Urdu, and what QR to print. The picture on the screen shows how the receipt will look.
+
+### Steps
+
+1. Tap **More**, then **Print settings**.
+2. Choose **Paper width** and **Receipt text size**. For receipts in Urdu choose **Right to left (Urdu)**.
+3. Under **QR on the receipt** choose payment, your shop's place on Google Maps, or no QR. First add **My payment QR** in **More**, or your Google Maps link in **Extras**.
+
+### Good to know
+
+- Your shop's name, phone, logo and last line come from **More** and the card with your shop's name.
+
+### More questions
+
+#### Can I hide the price of each item?
+
+Yes. Switch off **Show price on receipt**.
+
+#### Can I write a note on one bill?
+
+Yes. On **Sell** tap **Note** under the items. It prints on that bill.
+
+https://tillopro.com/help/receipt-settings
+
+## How do I print or send a bill on A4 or A5 paper?
+
+Open **More**, **Print settings**, and under **Bill size** choose an A4 or A5 page for retail or wholesale bills. You can print on any printer the phone can reach, or save and send the bill as a PDF.
+
+### Steps
+
+1. Tap **More**, then **Print settings**, and scroll to **Bill size**.
+2. Choose the receipt, an A4 page or an A5 page. Retail and wholesale bills can have different sizes.
+3. Under **Terms on A4 and A5 bills** type your terms if you want them printed under the total.
+4. Open a bill and tap **Print**. The phone's print screen opens: choose the printer, or save as PDF.
+
+### Good to know
+
+- To print one bill on A4 without changing the setting, open the bill and tap **Print on A4 instead**.
+
+https://tillopro.com/help/a4-bill
+
+## How do I send a bill to a customer on WhatsApp or SMS?
+
+After the sale tap WhatsApp on the bill's card, or open any bill from **All bills** and tap the WhatsApp button. Choose a picture or a PDF, and WhatsApp opens with the bill ready to send.
+
+### Steps
+
+1. Tap **All bills** and open the bill, or tap **Receipt** just after a sale.
+2. Tap the WhatsApp button and choose a picture or a PDF.
+3. WhatsApp opens the customer's chat with the bill. Tap Send there.
+
+### Good to know
+
+- To send every bill, switch on **Send on WhatsApp** on the **Payment** screen. It stays on for the next bills.
+- SMS works the same way and needs no internet, but the phone company may charge for it.
+
+### More questions
+
+#### WhatsApp opens but the customer is not there.
+
+Add the customer's mobile number in **Khata**, on their page. The number must be on WhatsApp.
+
+#### It sends from the wrong WhatsApp.
+
+If your phone has both WhatsApp and WhatsApp Business, choose one in **More**, **Send WhatsApp from**.
+
+#### Nothing happens when I tap WhatsApp.
+
+Check that WhatsApp is installed, open it once, then try again.
+
+https://tillopro.com/help/send-bill-on-whatsapp
+
+## How do I print barcode or price labels for my products?
+
+Open **Products** and tap the label button beside **Count stock**. Pick the products and how many labels of each, then print. Items without a barcode get one of your shop's own.
+
+### Steps
+
+1. Open **Products** and tap the label button beside **Count stock**.
+2. The first time, tap **Set up** and choose your printer, the label size, and what to print: barcode or QR, shop name and price.
+3. Tap the products to label and set how many of each.
+4. Tap the print button at the bottom.
+
+### Good to know
+
+- A label printer (XPrinter, TSC, Gprinter, Datamax and most sticker printers) or a receipt printer with a sticker roll both work.
+
+### More questions
+
+#### The labels come out blank, black or in the wrong place.
+
+In **Label printer** tap **Label came out blank? Fix it** or **Label came out black? Fix it**, check the label's size in mm, then tap **Measure the labels**.
+
+https://tillopro.com/help/barcode-labels
+
+## How do I add a product to Tillo Khata?
+
+Open **Products** and tap **Product**. Scan or type the barcode, type the name and the **Sell price**, and tap **Save**. Only the name is needed.
+
+### Steps
+
+1. Tap **Products**, then **Product** at the bottom.
+2. Tap **Scan** and scan the barcode. Tillo fills in the name of many common products by itself. If there is no barcode, leave it empty.
+3. Type the name and the **Sell price**. Add the **Cost price** to see your profit, and **In stock now** if you want Tillo to count the stock.
+4. Tap **Save**, or **Save & next** to add another.
+
+### Good to know
+
+- Under **More details: Urdu name, item code, discount** you can type a second name in Urdu for receipts.
+- You can also add a product while selling: scan it, type its name and price, and it is saved.
+
+### More questions
+
+#### How do I add a photo or a category?
+
+On the product's page tap **Photo** to take or choose a picture, and pick or make one under **Category**.
+
+#### How many products can I add?
+
+As many as you need. Shops use Tillo with thousands of products.
+
+https://tillopro.com/help/add-product
+
+## How do I bring my products into Tillo from Excel or CSV?
+
+Open **More**, **Import products**, and choose your Excel (.xlsx) or CSV file. Tillo finds the columns for name, price, cost, barcode and stock, and shows you the list to check before it adds anything.
+
+### Steps
+
+1. In your file keep one product a row with a heading over each column, for example Name, Price, Cost, Barcode, Stock. Only Name is needed.
+
+   | Name | Price | Cost | Barcode | Stock |
+   |---|---|---|---|---|
+   | Milk pack 1 L | 350 | 322 | 8960001000022 | 12 |
+   | Sugar (kg) | 165 | 148 |  | 50 |
+   | Bath soap | 120 | 104 | 8960001000169 | 25 |
+
+2. Send the file to your phone, on WhatsApp or by email, and save it.
+3. In Tillo tap **More**, **Import products**, then **Choose Excel or CSV file**.
+4. Check the products and columns Tillo found. Tap a column to change it, then add the products.
+
+### Good to know
+
+- Tap **Get a sample file** for a ready file to fill in.
+- Products already in Tillo with the same barcode or name are updated, not added twice.
+
+### More questions
+
+#### It says this is an old Excel file.
+
+Open it in Excel, choose Save As, and pick Excel Workbook (.xlsx) or CSV. Then choose the new file.
+
+#### Can I bring in pictures too?
+
+Yes. Put each picture on its product's row in Excel, or a link to it in a Picture column.
+
+https://tillopro.com/help/import-products
+
+## How do I change the price or cost of a product?
+
+Open **Products**, tap the product, type the new **Sell price** or **Cost price**, and tap **Save product**. Old bills keep the old price.
+
+### Steps
+
+1. Tap **Products** and search for the product, or scan it. Tap it.
+2. Type the new **Sell price**. Tillo shows the profit on each one.
+3. Tap **Save product**.
+
+### Good to know
+
+- When you buy at a new rate, type it in **Purchase** and the cost price changes by itself.
+
+### More questions
+
+#### Where do I see products with no cost price?
+
+In **Products** tap the **No cost price** button at the top. It shows while there are any.
+
+#### How do I delete a product?
+
+Open it, scroll down and tap **Delete product**. Old bills keep it.
+
+https://tillopro.com/help/change-product-price
+
+## How do I enter goods I bought from a supplier (purchase)?
+
+Open **Products** and tap **Purchase**. Scan each product, type how many and the rate, tap **Add to stock**, choose the supplier and what you paid. Stock goes up, and what you did not pay goes on the supplier's khata.
+
+### Steps
+
+1. Tap **Products**, then **Purchase** at the bottom.
+2. Scan each product that came, or find it with **Search product**. Tap its line to type how many came and the rate you paid.
+3. Tap **Add to stock**.
+4. Choose the supplier, type what you paid now, and tap **Save**.
+
+### Good to know
+
+- If you type a line's total, Tillo works out the rate. In a pharmacy, type the medicines that came free under **Free**.
+
+### More questions
+
+#### How do I correct or delete a purchase?
+
+On the **Purchase** screen tap **Past purchases**, open it, and tap **Change** or **Delete**. Stock and the supplier's khata are put right.
+
+#### How do I add only stock, without a supplier?
+
+Do the same and leave the supplier empty, or open the product and use **Adjust stock**.
+
+https://tillopro.com/help/add-purchase
+
+## The stock of a product is wrong. How do I correct it?
+
+Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type how many and why, and save. To see why it was wrong, tap **Product ledger**.
+
+### Steps
+
+1. Tap **Products** and open the product. Tap **Adjust stock**.
+2. Choose **Add** if you have more than Tillo shows, or **Reduce** if you have less.
+3. Type how many, choose why, such as counted, expired or damaged, and save.
+
+### More questions
+
+#### Why is my stock wrong or below zero?
+
+Usually goods were sold before their purchase was entered, or were entered twice. **Product ledger** lists every sale, purchase and change of that product with the stock after it.
+
+#### How do I take out expired or damaged goods?
+
+Use **Reduce** and choose expired or damaged. Their cost shows as a loss in **Hisaab**.
+
+#### Stock does not go down when I sell.
+
+Tillo counts stock only for products that have a number under **In stock now**. Type what you have now, and it counts from there.
+
+https://tillopro.com/help/fix-stock
+
+## How do I count my stock and match it with Tillo?
+
+Open **Products**, tap **Count stock**, and scan or tap each product as you count it. At the end Tillo shows what is missing or extra and corrects the stock with one tap.
+
+### Steps
+
+1. Tap **Products**, then **Count stock**.
+2. Scan a product again and again to count one more each time, or tap it and type how many you have.
+3. Tap **Review** to see which products are different and what the difference costs.
+4. Tap the green button at the bottom. Tillo changes the stock of the products that were different.
+
+### Good to know
+
+- Count one category at a time. You can stop, sell, and go on counting later.
+- Two phones of the shop can count at the same time.
+
+### More questions
+
+#### What happens if I sell something after counting it?
+
+The sale stays. Tillo changes the stock by what was missing or extra, not back to the number you typed.
+
+https://tillopro.com/help/count-stock
+
+## How do I see what is running low and how much my stock is worth?
+
+Open **Products**. Tap **Low stock** or **Out of stock** at the top to see what to buy. Tap **Stock value** to see the money in your stock.
+
+### Steps
+
+1. Tap **Products**, then **Low stock** or **Out of stock** at the top.
+2. To choose when a product counts as low, open it and type a number under **Warn when stock is**.
+3. Tap **Stock value** for the total at cost and at sale price, by category.
+
+### More questions
+
+#### The Low stock button is not there.
+
+It shows only when something is low, and only for products whose stock Tillo counts.
+
+#### Can Tillo tell me what to order from each supplier?
+
+Yes. On the supplier's page in **Khata** tap **What to order**.
+
+https://tillopro.com/help/low-stock-and-value
+
+## How do I keep track of expiry dates?
+
+Type the expiry on each item when you enter a purchase. Then tap **Near expiry** in **Products** to see what expires soon or has expired.
+
+### Steps
+
+1. In **Products** tap **Purchase** and add the item. Tap its line and type the expiry under **Expiry (if any)**, like 08/28. For medicines type the batch too.
+2. In **Products** tap **Near expiry** at the top. The first to expire is on top.
+3. Take expired goods out of stock: open the product, tap **Adjust stock**, **Reduce**, and choose expired.
+
+### Good to know
+
+- Tillo looks 30 days ahead. To change that, open **More**, **Settings**, and type the days beside **Near expiry**.
+
+### More questions
+
+#### Which batch does Tillo sell first?
+
+The one that expires first, and it prints the batch and expiry on a medicine's bill.
+
+https://tillopro.com/help/expiry-dates
+
+## How do I add a customer with their old balance?
+
+Open **Khata** and tap **Customer**. Type the name, the mobile number, and what they already owe under **Old udhaar (optional)**, then tap **Save**.
+
+### Steps
+
+1. Tap **Khata**, then **Customer** beside the search box.
+2. Type the name, or tap **Contacts** to pick the person from your phone. A mobile number lets you send bills and reminders.
+3. If they owe you from your old book, type the amount under **Old udhaar (optional)**. Then tap **Save**.
+
+### Good to know
+
+- A new customer can also be added while selling: choose **Udhaar** and type the name.
+
+### More questions
+
+#### How do I change a name or number, or delete a customer?
+
+Open the customer and tap the pencil at the top. **Delete customer** is at the bottom of that page. Their bills stay in **Hisaab**.
+
+#### Can I bring in all my customers at once?
+
+Not from a file. Add them one by one, or let them come in by themselves as you sell on udhaar.
+
+https://tillopro.com/help/add-customer
+
+## How do I enter money a customer paid on their udhaar?
+
+Open **Khata**, tap the customer, tap **Received**, type the amount and tap **Save**. The balance goes down, and you can send the receipt on WhatsApp.
+
+### Steps
+
+1. Tap **Khata** and tap the customer.
+2. Tap the green **Received** button at the bottom.
+3. Type the amount, or tap the full balance. Choose cash or QR, then tap **Save**.
+
+### Good to know
+
+- Cash you receive is added to today's galla in **Hisaab**.
+- If they pay more than they owe, the rest is kept as an advance.
+
+### More questions
+
+#### How do I give a discount on old udhaar?
+
+On the same sheet type it under **Discount**. It comes off the balance without adding cash.
+
+#### How do I add udhaar without a bill, or cash I lent?
+
+Tap the red **Given** button, type the amount, and say if cash was given.
+
+https://tillopro.com/help/receive-payment
+
+## How do I remind a customer to pay on WhatsApp?
+
+In **Khata** tap the WhatsApp button beside the customer. Tillo makes a picture with your shop's name and the amount, and opens WhatsApp with the message ready. You tap Send.
+
+### Steps
+
+1. Tap **Khata**. Tap the WhatsApp button beside a customer who owes you.
+2. Check the picture and tap **Send on WhatsApp**, or **Send SMS**.
+3. WhatsApp opens the customer's chat. Tap Send there.
+
+### Good to know
+
+- If you set up your payment QR, the reminder has it too, so the customer can pay by scanning.
+
+### More questions
+
+#### Can Tillo remind me on the day a customer promised to pay?
+
+Yes. On the customer's page tap **Day they will pay** and pick a day. Tillo shows you a notification that morning and lists them under **To collect today**.
+
+#### Does Tillo send reminders by itself?
+
+No. Every message goes from your own WhatsApp or SMS after you tap Send.
+
+#### Who should I remind first?
+
+Tap **No payment for 30 days** at the top of **Khata**. The longest wait is on top.
+
+https://tillopro.com/help/udhaar-reminder
+
+## How do I send a customer their full khata or ledger?
+
+Open the customer in **Khata**, tap **Full khata**, choose the days, and tap **Send PDF on WhatsApp**. The PDF lists every bill and payment with the balance after each.
+
+### Steps
+
+1. Tap **Khata**, open the customer and tap **Full khata**.
+2. Choose this month, last month, 3 months or all.
+3. Tap **Send PDF on WhatsApp**.
+
+### Good to know
+
+- To see everyone's balance on one page, tap **Lena Dena** in **Khata**. You can send that as a PDF too.
+
+### More questions
+
+#### How do I show the items of each bill in the PDF?
+
+Turn on **Bill items on the khata PDF** in **More**, **Print settings**.
+
+https://tillopro.com/help/full-khata-pdf
+
+## How do I correct or delete a wrong entry in a khata?
+
+Open the customer or supplier and tap the wrong line. Tap **Change**, type the right amount and tap **Save**. To remove it, tap **Delete**. The balance is put right by itself.
+
+### Steps
+
+1. Tap **Khata** and open the customer or supplier.
+2. Tap the line with the pencil.
+3. Tap **Change**, type the right amount and tap **Save**. Or tap **Delete**.
+
+### Good to know
+
+- A line that is a bill opens the bill. Change or delete it there.
+- Deleted entries can be seen in **More**, **Deleted**.
+
+### More questions
+
+#### I entered the payment on the wrong customer.
+
+Delete it from that customer, then enter it on the right one. You can pick the day it was paid.
+
+https://tillopro.com/help/fix-khata-entry
+
+## How do I keep my suppliers' khata and pay them?
+
+Open **Khata** and tap **Suppliers**. Each purchase you enter goes on that supplier's khata. Tap the supplier and **Paid** when you pay.
+
+### Steps
+
+1. Tap **Khata**, then **Suppliers** at the top. Add one with **Supplier**.
+2. Tap the supplier to see every purchase and payment with the balance after it.
+3. Tap **Paid**, type the amount, choose cash or bank, and save. Cash comes off the galla.
+4. To enter goods from them, tap **Make purchase**.
+
+### More questions
+
+#### How do I know what to order?
+
+Tap **What to order**. Tillo looks at how fast each item sells and what is left, and makes an order you can send on WhatsApp.
+
+#### Can Tillo remind me when the supplier comes?
+
+Yes. On the supplier's page tap **Delivery day** and pick the days. Tillo reminds you the day before.
+
+https://tillopro.com/help/supplier-khata
+
+## How do I keep staff attendance, advances and salary?
+
+Open **Khata**, **Wallet**, **Staff**. Add each person with their pay. Mark who is absent, give advances, and Tillo works out what to pay on pay day.
+
+### Steps
+
+1. Tap **Khata**, **Wallet**, then **Staff**. Tap **Add staff** and type the name and pay for a day, week or month.
+2. Tap **Attendance**. Everyone counts as at work, so mark only who was absent or came for half a day.
+3. Tap a person to see their page. Tap **Advance** when they take money early.
+4. On pay day tap **Pay**. Tillo has already taken off absent days and advances. Check it and save.
+
+### Good to know
+
+- Pay and advances given in cash come off the galla and show in the expenses.
+
+### More questions
+
+#### How do I send a pay slip?
+
+Switch on **Send pay slip on WhatsApp** when you pay, or tap the payment later and send it.
+
+https://tillopro.com/help/staff-salary-attendance
+
+## How do I keep loans, a committee, bank accounts or money taken home?
+
+Open **Khata**, **Wallet** and tap **New**. Choose a person, a committee, a bank or mobile account, home or a partner, or other. Write each time money goes in or out.
+
+### Steps
+
+1. Tap **Khata**, then **Wallet** at the top.
+2. Tap **New** and choose what kind of account it is. Type its name and any money already in it.
+3. Open the account and tap the green or the red button to write money received or given. Say if it came from the galla.
+
+### Good to know
+
+- Money you take from the galla for home is not an expense, so your profit stays right.
+- To move money between the galla and a bank account, tap **Transfer money**.
+
+### More questions
+
+#### How does the committee account work?
+
+Type each month's amount, how many months, and the day it is due. Tillo shows how many months you have paid, and you mark the month you get the committee.
+
+https://tillopro.com/help/wallet-committee-bank
+
+## How does Tillo work out my zakat?
+
+Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you owe, and works out 2.5% if it is above the nisab. You can change any line.
+
+### Steps
+
+1. Tap **More**, then **Zakat**. Pick the day your zakat year starts, for example 1 Ramadan.
+2. Tap **Hisaab** to see each line. Tap a line to change it, or leave it out.
+3. When you give zakat tap **Pay zakat**, type how much and to whom. Tillo shows what is left to pay.
+
+### Good to know
+
+- Zakat you pay is not counted as a shop expense, so your profit stays the same.
+
+### More questions
+
+#### Should stock be counted at cost or sale price?
+
+You choose. Most scholars count what it would sell for today. Ask your mufti if you are not sure.
+
+https://tillopro.com/help/zakat
+
+## How do I see today's sales and profit? Why is the profit missing or wrong?
+
+Tap **Hisaab**. It shows sales, cash, udhaar and profit for today, the week or the month. Profit needs the cost price of what you sold, so add cost prices to your products.
+
+### Steps
+
+1. Tap **Hisaab**. Tap **Today**, **Week** or **Month**, or the calendar for other days.
+2. Scroll down to **Profit (approx.)**. If some items have no cost price, tap **Cost prices** and type them.
+3. To send the day's hisaab to yourself or your partner, tap **Send summary on WhatsApp**.
+
+### More questions
+
+#### Profit shows "Not known yet".
+
+Nothing you sold had a cost price. Type cost prices on your products. Profit then shows from the next sale, because each bill keeps the cost of its own day.
+
+#### Profit is too high or too low.
+
+Check the cost price of the items sold: a carton's cost typed for one piece is the usual mistake. In **Reports**, **Profit** shows which products and bills made or lost money.
+
+#### Where do I see old dates?
+
+Tap the calendar button beside **Month** and pick a day or days.
+
+https://tillopro.com/help/todays-sales-and-profit
+
+## How do I count the galla (cash) at the end of the day?
+
+Tap **Hisaab**, then **Count galla**. Type the cash you counted. Tillo says if it is right, extra or short. Tap **Close day**.
+
+### Steps
+
+1. In the morning tap **Cash at start of day** in **Hisaab** and type the change you put in the galla.
+2. At closing tap **Count galla**. Type the total, or tap **Count notes** and type how many of each note.
+3. See the difference and tap **Close day**.
+
+### Good to know
+
+- Tillo expects the morning's cash, plus cash sales and khata money received, less expenses, payments and cash given out.
+
+### More questions
+
+#### The galla is short every day.
+
+Usually a cash expense or money taken home was not written down. Add it in **Expenses** or **Wallet** when it happens.
+
+https://tillopro.com/help/count-galla
+
+## How do I write down shop expenses?
+
+Tap **Hisaab**, open **Expenses** and tap **Expense**. Choose what it was for, type the amount, say if it was paid from the galla or the bank, and save.
+
+### Steps
+
+1. Tap **Hisaab**, scroll down and tap **Expenses**. Then tap **Expense**.
+2. Tap what it was for, such as **Rent** or **Electricity**, or type your own. Type the amount.
+3. Choose **Galla (cash)** or **Bank / wallet** under **Paid from**, and tap **Save**.
+
+### Good to know
+
+- Have a printed receipt? Tap **Scan receipt** and Tillo reads the total for you to check.
+- The profit after expenses shows in **Hisaab**.
+
+### More questions
+
+#### How do I correct or delete an expense?
+
+Tap it in the list, change it and save, or tap **Delete expense**.
+
+https://tillopro.com/help/expenses
+
+## How do I see reports, and get them as PDF or Excel?
+
+Tap **More**, **Reports** for sales, profit, products, stock, purchases, khata and expenses. Print a report or send it as a PDF on WhatsApp. For Excel use **More**, **Export data**.
+
+### Steps
+
+1. Tap **More**, then **Reports**. Tap the report you want.
+2. Choose the days at the top. Tap a bar to see that day.
+3. To print it or send it as a PDF, tap the WhatsApp or print button at the top of the report.
+4. For Excel, tap **More**, **Export data**, choose the days, then **Save to a file** or **Send the file**.
+
+### Good to know
+
+- The Excel file has a sheet each for sales, items sold, purchases, products, customers, khata, suppliers and expenses.
+- Reports are worked out on your phone and need no internet.
+
+https://tillopro.com/help/reports-and-excel
+
+## How do I see my shop's sales when I am not in the shop?
+
+Turn on online reports, free: **More**, **Reports**, **Online reports**. Then sign in at my.tillopro.com from any phone or computer with the shop's mobile number and the password you chose.
+
+### Steps
+
+1. Tap **More**, **Reports**, then **Online reports**.
+2. Type the shop's mobile number, choose a password and tap **Turn on online reports**.
+3. On another phone or computer open my.tillopro.com and sign in with that number and password.
+
+### Good to know
+
+- Sales show there when the shop's phone has internet. Bills made without internet are sent later by themselves.
+- This is for shops in Pakistan for now.
+
+### More questions
+
+#### I forgot the password.
+
+Message Tillo on WhatsApp from the shop's number: +92 312 3245056.
+
+#### How do I delete my online account?
+
+On the same screen tap **Delete my online account**. The shop on your phone stays as it is.
+
+https://tillopro.com/help/online-reports
+
+## What is Ask Tillo and how do I use it?
+
+Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif owe?". Open **Hisaab**, tap the chat button at the top, and type or speak your question.
+
+### Steps
+
+1. Tap **Hisaab**, then the chat button at the top.
+2. Type your question or tap the microphone and say it, in Urdu, Roman Urdu or English.
+
+### Good to know
+
+- It needs internet, and there is a limit on questions for each day.
+- Your sales, khata, customers and products stay on your phone: the answer is worked out there. Only the words of your question may go to Tillo's server and Google's AI, to understand what you asked.
+
+### More questions
+
+#### Can it change my bills or prices?
+
+No. It only answers questions.
+
+https://tillopro.com/help/ask-tillo
+
+## How do I back up my shop so I do not lose it?
+
+Open **More**, tap **Turn on backup** and choose your Google account. It is free. From then on Tillo backs up by itself every hour when something changed and there is internet.
+
+### Steps
+
+1. Tap **More**. Under **Backup** tap **Turn on backup**.
+2. Choose your Google account and allow Tillo to keep its backup there.
+3. Tap **Back up now** once and wait for **Backed up.**
+
+### Good to know
+
+- The backup is in a hidden folder of your own Google Drive. Products, bills, khata, stock, settings and photos are in it.
+- Remember which Google account you chose. You need the same one to bring the shop back.
+
+### More questions
+
+#### How do I know that backup is working?
+
+The **Backup** card in **More** says On and shows the time of the last one.
+
+#### Can I keep a copy without Google?
+
+Yes. On the backup screen tap **Save to a file** and keep the file on a computer or send it to yourself on WhatsApp.
+
+https://tillopro.com/help/google-backup
+
+## How do I move my shop to a new phone, or get it back after losing my phone?
+
+Install Tillo Khata on the new phone, tap **Restore my shop from Google** on the first screen, and choose the Google account your backup is in. Products, bills, khata and stock come back.
+
+### Steps
+
+1. If you still have the old phone, open **More**, **Backup settings** on it and tap **Back up now**.
+2. On the new phone install Tillo Khata, open it and tap **Restore my shop from Google**.
+3. Tap **Choose Google account** and pick the account that has the backup.
+4. Tap the newest backup, then **Bring it back**.
+5. Connect your printer again in **More**, **Print settings**.
+
+### Good to know
+
+- Stop using the old phone for billing after this. To use both phones in one shop, add the second one from **Phones & computers** instead.
+
+### More questions
+
+#### It says there is no Tillo backup in this account.
+
+Tap **Try another account**. The backup is in the Google account that was chosen in Tillo, which may not be the phone's main one.
+
+#### I never turned on backup and my phone is lost. Can I get my data back?
+
+Tillo has no copy of your shop. Try **Restore my shop from Google** with each of your Google accounts, because Android sometimes keeps one by itself. If your shop also ran on a second phone, the shop is still there.
+
+#### Can I move without Google?
+
+Yes. On the old phone use **Save to a file** on the backup screen, send the file to the new phone, and there tap **Bring back from a file**.
+
+https://tillopro.com/help/new-phone
+
+## How do I lock Tillo with a PIN or fingerprint, and what if I forget the PIN?
+
+Open **More**, **App lock** and tap **Turn on app lock**. Choose a 4-digit PIN. You can also open it with your fingerprint or face.
+
+### Steps
+
+1. Tap **More**, then **App lock**.
+2. Tap **Turn on app lock** and type a PIN twice.
+3. Switch on **Open with fingerprint or face**, and choose how soon Tillo asks again.
+
+### More questions
+
+#### I forgot the PIN.
+
+On the lock screen tap **Forgot PIN?**, then open Tillo with your phone's own lock and choose a new PIN.
+
+#### I want staff to sell but not see my profit.
+
+Use the owner PIN for that: **More**, **Phones & computers**, **Set owner PIN**.
+
+https://tillopro.com/help/app-lock
+
+## How do I delete everything and start fresh, or delete my account?
+
+Open **More**, **Reset Tillo**. If backup is on, Tillo backs the shop up first, then deletes it from the phone. Online accounts are deleted on their own screens.
+
+### Steps
+
+1. Tap **More** and scroll to the end. Tap **Reset Tillo**.
+2. Read what will be deleted and what stays, then tap **Back up and reset**.
+
+### Good to know
+
+- The app lock, language, printer and Google account stay as they are.
+- This cannot be undone if backup is off. Turn it on first.
+
+### More questions
+
+#### Can I delete only some bills?
+
+Yes. In **All bills** tap **Select**, tap the bills, then delete them. Stock and khata are put right.
+
+#### How do I delete my online account?
+
+Open **More**, **Reports**, **Online reports** and tap **Delete my online account**, or go to my.tillopro.com/delete.
+
+#### Does uninstalling the app delete my shop?
+
+From this phone, yes, unless Android kept a copy. Your Google backup stays until you delete it in Google Drive.
+
+https://tillopro.com/help/reset-or-delete
+
+## How do I set up an online store for my shop?
+
+Open **More**, **Extras**, **Set up my online store**. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
+
+### Steps
+
+1. Tap **More**, **Extras**, then **Set up my online store**.
+2. Type the shop's name and WhatsApp number, agree to the store terms, and tap **Verify on WhatsApp**.
+3. WhatsApp opens with a message to Tillo. Tap Send there, then come back to Tillo and choose your Google account. It is free and shows customers that the number is yours.
+4. Share your store's link or QR with customers. Orders come to your phone with a notification.
+5. Open an order and tap **Make bill** to sell it.
+
+### Good to know
+
+- Every product with a price shows on the store. Prices and stock change there by themselves. Your cost, khata and sales never show.
+- This is for shops in Pakistan. It is free.
+
+### More questions
+
+#### How do I set delivery charges?
+
+On the store's page open **Delivery charges** and choose the same for all, or by distance.
+
+#### How do I hide one product from the store?
+
+Open the product and switch off **On your online store**.
+
+https://tillopro.com/help/online-store
+
+## How do I give customers loyalty points?
+
+Open **More**, **Loyalty points** and switch on **Give loyalty points**. Customers then earn points on what they pay and use them for money off a later bill.
+
+### Steps
+
+1. Tap **More**, then **Loyalty points**.
+2. Switch on **Give loyalty points** and set how many points Rs 100 gives and what 100 points are worth.
+3. On a bill choose the customer. On **Payment** tap **Use points** when they want to use their points.
+
+### Good to know
+
+- Points need a customer on the bill.
+
+https://tillopro.com/help/loyalty-points
+
+## How do I add GST, sales tax or VAT to my bills?
+
+Open **More**, **Settings**, **Tax** and switch on **Add tax to bills**. Add your tax with its name and rate. It is then worked out and printed on every bill.
+
+### Steps
+
+1. Tap **More**, **Settings**, then **Tax**.
+2. Switch on **Add tax to bills** and tap **Add a tax**.
+3. Type the name, such as GST, and the rate, such as 18. Choose the whole bill or only chosen products, and save.
+4. Type your NTN or STRN if you want it printed on bills.
+
+### Good to know
+
+- In the UAE, VAT 5% is switched on by itself when you type your TRN, and it is inside your prices.
+
+### More questions
+
+#### Does Tillo Khata send my sales to FBR?
+
+No. It only works out and prints the tax. Tillo Retail for Windows, our software for counter computers, reports to FBR.
+
+#### How do I see how much tax I collected?
+
+In **More**, **Reports**, **Sales** look at **Tax on bills**.
+
+https://tillopro.com/help/tax-on-bills
+
+## How do I keep each salesman's sales and commission?
+
+Open **More**, **Settings**, switch on **Salesmen** and add each one with a commission. Pick the salesman when you take payment. **Reports** then shows each one's sales and commission.
+
+### Steps
+
+1. Tap **More**, **Settings** and switch on **Salesmen**.
+2. Tap **Manage salesmen**, then **Add salesman**. Type the name and the commission: a percent of sales, rupees for each item, or a percent of profit.
+3. On **Payment** pick the salesman, or give a salesman their own phone so every bill on it is theirs.
+4. See and pay commission in **More**, **Reports**, **Salesmen**.
+
+https://tillopro.com/help/salesmen-commission
+
+## How do I make a shop card, get on Google Maps, or send offers to customers?
+
+Open **More**, **Extras**. There you can make a picture card of your shop, put the shop on Google Maps step by step, send offers on WhatsApp, and be reminded of electricity, gas and rent bills.
+
+### Steps
+
+1. Tap **More**, then **Extras** near the end.
+2. **Shop card** makes a picture with your shop's name, phone, address and QR. Send it on WhatsApp or print it.
+3. **Put your shop on Google Maps** shows each step, with your details ready to copy.
+4. **WhatsApp offers** makes an offer card for your WhatsApp Status, or to send to customers one by one.
+5. **Bill reminders** tells you two days before each bill is due, and opens the bill for you.
+
+https://tillopro.com/help/shop-card-maps-and-offers
+
+## Tillo Khata closes by itself or does not open. What should I do?
+
+Update Tillo Khata from Google Play and restart your phone. Do not uninstall it or clear its data, because a shop that is not backed up would be lost. If it still closes, message Tillo on WhatsApp.
+
+### Steps
+
+1. Open Google Play, search for Tillo Khata, and tap Update if you see it.
+2. Restart the phone and open Tillo again.
+3. Check the phone's free space in Settings, Storage. Keep at least 500 MB free.
+4. If it still closes, send Tillo a WhatsApp message with your phone's model and what you tapped before it closed: +92 312 3245056.
+
+### Good to know
+
+- Your shop is kept on the phone, so closing does not lose bills. A bill you were making is there when you open Tillo again.
+
+### More questions
+
+#### The camera makes it close.
+
+Update to version 1.0.18 or newer. Older versions could close on some phones when the camera opened.
+
+#### Should I clear the app's data to fix it?
+
+No. That deletes the shop from the phone. Message Tillo first.
+
+https://tillopro.com/help/tillo-not-opening
+
+## Bills from one phone do not show on the other. What should I do?
+
+Connect both phones to the internet and open Tillo on both. In **More**, **Phones & computers** each phone should say **Synced**. Bills made without internet are sent when the phone is online again.
+
+### Steps
+
+1. On both phones turn on mobile data or Wi-Fi and open Tillo Khata.
+2. On the main phone tap **More**, then **Phones & computers**, and look at the line under each phone.
+3. If it says something is waiting to send, keep that phone online with Tillo open for a minute.
+4. If it says the phone was not seen for 30 days, tap **Add a phone** and scan the new code with it.
+
+### Good to know
+
+- Update Tillo on both phones, so that both have the same version.
+
+### More questions
+
+#### The second phone has a different shop or old products.
+
+It was probably set up by restoring a backup, which makes a separate copy. On that phone open **Phones & computers**, tap **Join a shop** and scan the main phone's code. The shop on that phone is replaced, so write down any new bills first.
+
+#### Can both phones sell the same item at the same time?
+
+Yes. When both are online the stock is put right on both.
+
+https://tillopro.com/help/phones-not-syncing
+
+## Backup does not work or has stopped. How do I fix it?
+
+Open **More**, **Backup settings** and read the message there. Most often the phone has no internet, Google wants you to sign in again, or the Google account's storage is full.
+
+### Steps
+
+1. Check that the phone has internet, then open **More**, **Backup settings**.
+2. If you see **Google needs you to sign in again**, tap **Sign in** and choose the same account.
+3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Use another account**.
+4. Tap **Back up now** and wait for **Backed up.**
+
+### Good to know
+
+- Until it works again, use **Save to a file** to keep a copy.
+
+### More questions
+
+#### Backup is slow or uses a lot of data.
+
+The first one sends all product photos. After that only what changed goes, and it is small.
+
+https://tillopro.com/help/backup-not-working
+
+## Is Tillo Khata free, does it work without internet, and is my data safe?
+
+Tillo Khata is free for every shop, with no trial, licence or monthly fee. Selling, printing, khata, stock and reports work without internet. Your shop's data is on your own phone, and the backup is in your own Google account.
+
+### Good to know
+
+- Internet is needed for backup, sharing the shop with other phones, online reports, the online store, voice billing and Ask Tillo.
+- Tillo Khata is on Google Play in Pakistan and the UAE, for Android 8 or newer. It was called Tillo Retail before.
+
+### More questions
+
+#### Is there an iPhone app?
+
+No, only Android. A shop on an Android phone can also be opened on a computer.
+
+#### Is there a limit on bills, products or customers?
+
+No.
+
+#### Who can see my khata and sales?
+
+Only the people who use your phones. If you add another phone, a computer or online reports, the shop's data passes through Tillo's server so they can share it. The privacy policy at my.tillopro.com/privacy lists everything.
+
+#### What is the difference between Tillo Khata and Tillo Retail for Windows?
+
+Tillo Khata is the free Android app. Tillo Retail for Windows is separate software for a shop's counter computer, sold with a licence.
+
+https://tillopro.com/help/free-and-internet
+
+## How do I contact Tillo Khata support?
+
+In the app tap **More**, **Help on WhatsApp**. Or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
+
+### Steps
+
+1. Tap **More**, scroll down and tap **Help on WhatsApp**. WhatsApp opens a chat with Tillo.
+2. Say what you were doing and what happened, and send a screenshot of the screen.
+3. Send Tillo's version too. It is at the very end of **More**.
+
+### Good to know
+
+- Tillo support never asks for your PIN, password or a code from an SMS. Do not send them to anyone.
+- To hear about updates and ask other shopkeepers, join the group: **More**, **Tillo users group**.
+
+### More questions
+
+#### Can ChatGPT or Claude help me with Tillo?
+
+Yes. Say that you use Tillo Khata and ask in your own language. They can read these pages at tillopro.com/help. A screenshot helps them too. Never give them your PIN, a password or an SMS code.
+
+https://tillopro.com/help/contact-support

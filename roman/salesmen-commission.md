@@ -1,0 +1,36 @@
+# Har salesman ki sale aur commission ka hisaab kaise rakhen?
+
+Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/salesmen-commission
+
+**Aur**, **Settings** mein **Salesman** on karen aur har aik ko commission ke sath shamil karen. Raqam lete waqt salesman chunen. Phir **Reports** mein har aik ki sale aur commission dikhti hai.
+
+## Tareeqa
+
+1. **Aur**, **Settings** mein **Salesman** on karen.
+   ![Tillo ki screen: “Salesman” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/settings-below-f20a9466.webp)
+2. **Salesman sambhalen**, phir **Salesman shamil karen** dabayen. Naam aur commission likhen: sale ka feesad, har cheez par rupay, ya munafa ka feesad.
+   ![Tillo ki screen: “Salesman shamil karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/salesmen-5188851e.webp)
+3. **Payment** par salesman chunen, ya use apna alag phone de den taake us phone ka har bill usi ka ho.
+4. Commission **Aur**, **Reports**, **Salesman** mein dekhen aur ada karen.
+
+## Milte julte guide
+
+- [Mulazimon ki hazri, advance aur tankhwah ka hisaab kaise rakhen?](https://tillopro.com/help/roman/staff-salary-attendance.md)
+- [Tillo Khata doosre phone par kaise chalayen?](https://tillopro.com/help/roman/second-phone.md)
+- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+
+## The buttons on this page in the other languages of the app
+
+| Roman Urdu | English |
+|---|---|
+| Aur | More |
+| Settings | Settings |
+| Salesman | Salesmen |
+| Reports | Reports |
+| Salesman sambhalen | Manage salesmen |
+| Salesman shamil karen | Add salesman |
+| Payment | Payment |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

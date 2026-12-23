@@ -1,0 +1,52 @@
+# كيف أسجّل مصروفات المحل؟
+
+Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/expenses
+
+اضغط **الحساب**، وافتح **المصروفات** واضغط **مصروف**. اختر نوع المصروف، واكتب المبلغ، وحدّد إن دُفع من الصندوق أو من البنك، ثم احفظ.
+
+## الخطوات
+
+1. اضغط **الحساب**، وانزل واضغط **المصروفات**. ثم اضغط **مصروف**.
+   ![شاشة Tillo: علامة على «المصروفات» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/hisaab-expenses-22f109a5.webp)
+   ![شاشة Tillo: علامة على «+ مصروف» (في الأسفل)](https://tillopro.com/help/img/ar/expenses-5080374a.webp)
+2. اضغط على النوع، مثل **إيجار** أو **كهرباء**، أو اكتب نوعًا آخر. اكتب المبلغ.
+   ![شاشة Tillo: علامة على «إيجار» (في الأعلى على اليمين)، «كهرباء» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/expense-new-6870d489.webp)
+3. تحت **دُفع من** اختر **الصندوق (نقدًا)** أو **بنك / محفظة**، ثم اضغط **حفظ**.
+   ![شاشة Tillo: علامة على «الصندوق (نقدًا)» (في الوسط على اليمين)، «بنك / محفظة» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/expense-new-3cebc0fe.webp)
+
+## معلومات مفيدة
+
+- لديك إيصال مطبوع؟ اضغط **امسح الإيصال** فيقرأ Tillo المجموع لتراجعه.
+- يظهر الربح بعد المصروفات في **الحساب**.
+
+## أسئلة أخرى
+
+### كيف أصحّح مصروفًا أو أحذفه؟
+
+اضغط عليه في القائمة، وعدّله واحفظ، أو اضغط **حذف المصروف**.
+
+## أدلة ذات صلة
+
+- [كيف أعدّ نقد الصندوق في نهاية اليوم؟](https://tillopro.com/help/ar/count-galla.md)
+- [كيف أسجّل حضور الموظفين والسلف والرواتب؟](https://tillopro.com/help/ar/staff-salary-attendance.md)
+- [كيف أرى مبيعات اليوم وربحه؟ ولماذا لا يظهر الربح أو يظهر خطأ؟](https://tillopro.com/help/ar/todays-sales-and-profit.md)
+
+## The buttons on this page in the other languages of the app
+
+| Arabic | English |
+|---|---|
+| الحساب | Hisaab |
+| المصروفات | Expenses |
+| مصروف | Expense |
+| إيجار | Rent |
+| كهرباء | Electricity |
+| دُفع من | Paid from |
+| الصندوق (نقدًا) | Galla (cash) |
+| بنك / محفظة | Bank / wallet |
+| حفظ | Save |
+| امسح الإيصال | Scan receipt |
+| حذف المصروف | Delete expense |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

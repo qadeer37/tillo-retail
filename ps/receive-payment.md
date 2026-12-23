@@ -1,0 +1,50 @@
+# پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟
+
+Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/receive-payment
+
+**کاته** خلاص کړئ، پر پېرودونکي ټک وکړئ، **ترلاسه شول** ووهئ، پیسې ولیکئ او **خوندي کړئ** ووهئ. پاتې حساب کمېږي او رسید یې په واټس اپ لېږلی شئ.
+
+## ګامونه
+
+1. **کاته** ووهئ او پر پېرودونکي ټک وکړئ.
+   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-97fc260c.webp)
+2. لاندې شنه تڼۍ **ترلاسه شول** ووهئ.
+   ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-8cb4e8cf.webp)
+3. پیسې ولیکئ، یا پر ټول پاتې حساب ټک وکړئ. نغدې یا QR وټاکئ، بیا **خوندي کړئ** ووهئ.
+   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-received-ff695969.webp)
+
+## په یاد ولرئ
+
+- ترلاسه شوې نغدې په **حساب** کې د نن ورځې صندوق ته ور زیاتېږي.
+- که له پور څخه زیاتې پیسې درکړي، پاتې یې د مخکینۍ ورکړې په توګه ساتل کېږي.
+
+## نورې پوښتنې
+
+### پر زوړ پور تخفیف څنګه ورکړم؟
+
+پر هماغه پاڼه یې د **تخفیف** لاندې ولیکئ. له پاتې حسابه کمېږي او نغدې نه زیاتېږي.
+
+### بې بله پور، یا ورکړې نغدې پیسې څنګه ولیکم؟
+
+سره تڼۍ **ورکړل** ووهئ، پیسې ولیکئ، او ووایئ چې نغدې ورکړل شوې که نه.
+
+## اړوند لارښودونه
+
+- [پېرودونکي ته په واټس اپ د پور یادونه څنګه وکړو؟](https://tillopro.com/help/ps/udhaar-reminder.md)
+- [پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟](https://tillopro.com/help/ps/full-khata-pdf.md)
+- [په کاته کې غلط ثبت څنګه سم یا ړنګ کړو؟](https://tillopro.com/help/ps/fix-khata-entry.md)
+
+## The buttons on this page in the other languages of the app
+
+| Pashto | English |
+|---|---|
+| کاته | Khata |
+| ترلاسه شول | Received |
+| خوندي کړئ | Save |
+| حساب | Hisaab |
+| تخفیف | Discount |
+| ورکړل | Given |
+
+## Support
+
+WhatsApp or phone: +92 312 3245056 (0312-3245056 inside Pakistan). All guides: https://tillopro.com/help/llms.txt

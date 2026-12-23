@@ -1,0 +1,249 @@
+# Tillo Khata button names in six languages
+
+What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, Roman Urdu, Sindhi, Pashto and Arabic. Use it to tell someone where to tap in the language their app is in. Where the English is different in the UAE, that name is in the last column.
+
+| English | Urdu | Roman Urdu | Sindhi | Pashto | Arabic | English in the UAE |
+|---|---|---|---|---|---|---|
+| Add | ڈالیں | Dalen | وجهي | ور زیاتول | إضافة |  |
+| Add a phone | فون جوڑیں | Phone joren | فون ڳنڍيو | تلیفون ور زیات کړئ | أضف هاتفًا |  |
+| Add a tax | ٹیکس شامل کریں | Tax shamil karen | ٽيڪس شامل ڪريو | مالیه ور زیاته کړئ | أضف ضريبة |  |
+| Add another shop | ایک اور دکان شامل کریں | Aik aur dukan shamil karen | ٻيو دڪان شامل ڪريو | بل دوکان ور زیات کړئ | أضف محلًا آخر |  |
+| Add salesman | سیلز مین شامل کریں | Salesman shamil karen | سيلز مين شامل ڪريو | پلورونکی ور زیات کړئ | أضف مندوبًا |  |
+| Add staff | عملہ شامل کریں | Staff add karen | عملو شامل ڪريو | کارکوونکی ور زیات کړئ | أضف موظفًا |  |
+| Add tax to bills | بلوں میں ٹیکس لگائیں | Bills mein tax lagayen | بلن ۾ ٽيڪس لڳايو | په بلونو مالیه ور زیاته کړئ | أضف الضريبة إلى الفواتير |  |
+| Add to bill | بل میں ڈالیں | Bill mein dalen | بل ۾ وجهو | بل ته ور زیات کړئ | أضف إلى الفاتورة |  |
+| Add to stock | اسٹاک میں ڈالیں | Stock mein dalen | اسٽاڪ ۾ وجهو | سټاک ته ور زیات کړئ | أضف إلى المخزون |  |
+| Adjust stock | اسٹاک ٹھیک کریں | Stock theek karen | اسٽاڪ ٺيڪ ڪريو | سټاک سم کړئ | تعديل المخزون |  |
+| Advance | پیشگی | Advance | پيشگي | مخکینۍ ورکړه | مقدَّم |  |
+| All | سب | Sab | سڀ | ټول | الكل |  |
+| All bills | تمام بل | Tamam bill | سڀ بل | ټول بلونه | كل الفواتير |  |
+| All shops together | سب دکانیں ایک ساتھ | Sab dukanen aik saath | سڀ دڪان گڏ | ټول دوکانونه یوځای | كل المحلات معًا |  |
+| App lock | ایپ لاک | App lock | ايپ لاڪ | د اپ قفل | قفل التطبيق |  |
+| Arabic | عربی | Arabic | عربي | عربي | العربية |  |
+| Attendance | حاضری | Haziri | حاضري | حاضري | الحضور |  |
+| Back up and reset | بیک اپ بنا کر ری سیٹ کریں | Backup bana kar reset karen | بيڪ اپ ٺاهي ري سيٽ ڪريو | بیک اپ او بیا تنظیم | انسخ احتياطيًا ثم أعد الضبط |  |
+| Back up now | ابھی بیک اپ کریں | Abhi backup karen | هاڻي بيڪ اپ ڪريو | اوس بیک اپ وکړئ | انسخ احتياطيًا الآن |  |
+| Backed up. | بیک اپ ہو گیا۔ | Backup ho gaya. | بيڪ اپ ٿي ويو. | بیک اپ وشو. | تم النسخ الاحتياطي. |  |
+| Backup | بیک اپ | Backup | بيڪ اپ | بیک اپ | النسخ الاحتياطي |  |
+| Backup settings | بیک اپ سیٹنگز | Backup settings | بيڪ اپ سيٽنگون | د بیک اپ ترتیبات | إعدادات النسخ الاحتياطي |  |
+| Bank / wallet | بینک / والیٹ | Bank / wallet | بئنڪ / والٽ | بانک / بټوه | بنك / محفظة |  |
+| Bill items on the khata PDF | کھاتے کی PDF پر بل کی چیزیں | Khate ki PDF par bill ki cheezen | کاتي جي PDF تي بل جون شيون | د کاته په PDF کې د بل توکي | أصناف الفاتورة في PDF الدفتر | Bill items on the account PDF |
+| Bill reminders | بلوں کی یاد دہانی | Bills ki yaad dihani | بلن جي ياد ڏياريندڙ | د بلونو یادونه | تذكير بالفواتير |  |
+| Bill size | بل کا سائز | Bill ka size | بل جي سائيز | د بل اندازه | حجم الفاتورة |  |
+| Bills paid in part | کچھ ابھی، باقی بعد میں | Kuch abhi, baqi baad mein | ڪجهه هاڻي، باقي بعد ۾ | یو څه اوس، پاتې وروسته | فواتير مدفوعة جزئيًا |  |
+| Bring back from a file | فائل سے واپس لائیں | File se wapas layen | فائل مان واپس آڻيو | له فایل څخه بېرته راوړئ | استعادة من ملف |  |
+| Bring it back | واپس لائیں | Wapas layen | واپس آڻيو | بېرته یې راوړئ | استعادة |  |
+| By rupees | روپے سے | Rupay se | روپين سان | په روپیو | بالدرهم | By dirhams |
+| By weight | وزن سے | Wazan se | وزن سان | په وزن | بالوزن |  |
+| Calculator | کیلکولیٹر | Calculator | ڪيلڪيوليٽر | حسابګر | الآلة الحاسبة |  |
+| Carton | کارٹن | Carton | ڪارٽن | کارټن | كرتونة |  |
+| Cash | نقد | Naqd | نقد | نغدې | نقدًا |  |
+| Cash at start of day | دن کے شروع کا کیش | Din ke shuru ka cash | ڏينهن جي شروع جي نقدي | د ورځې د پیل نغدې | النقد في بداية اليوم |  |
+| Category | کیٹیگری | Category | ڪيٽيگري | کټګوري | الفئة |  |
+| Change | تبدیل کریں | Badlen | بدلايو | بدل یې کړئ | تغيير |  |
+| Change rate | ریٹ بدلیں | Rate badlen | ريٽ بدلايو | نرخ بدل کړئ | تغيير السعر |  |
+| Choose Excel or CSV file | ایکسل یا CSV فائل چنیں | Excel ya CSV file chunen | ايڪسل يا CSV فائل چونڊيو | Excel یا CSV فایل وټاکئ | اختر ملف Excel أو CSV |  |
+| Choose Google account | گوگل اکاؤنٹ چنیں | Google account chunen | گوگل اڪائونٽ چونڊيو | ګوګل حساب وټاکئ | اختر حساب Google |  |
+| Clear | صاف کریں | Saaf karen | صاف ڪريو | پاک یې کړئ | إفراغ |  |
+| Close day | دن بند کریں | Din band karen | ڏينهن بند ڪريو | ورځ وتړئ | إغلاق اليوم |  |
+| Complete sale | سیل مکمل کریں | Sale mukammal karen | وڪرو مڪمل ڪريو | پلور بشپړ کړئ | إتمام البيع |  |
+| Connect | جوڑیں | Joren | ڳنڍيو | وصل کړئ | توصيل |  |
+| Connect a computer | کمپیوٹر جوڑیں | Computer joren | ڪمپيوٽر ڳنڍيو | کمپیوټر وصل کړئ | وصّل حاسوبًا |  |
+| Contacts | فون بک | Contacts | فون بڪ | د تلیفون کتاب | جهات الاتصال |  |
+| Cost price | قیمت خرید | Khareed qeemat | خريد قيمت | د پېر بیه | سعر التكلفة |  |
+| Cost prices | قیمت خرید | Khareed qeemat | خريد قيمتون | د پېر بیې | أسعار التكلفة |  |
+| Count galla | گلہ گنیں | Galla ginen | گلو ڳڻيو | صندوق وشمېرئ | عدّ الصندوق | Count till |
+| Count notes | نوٹ گنیں | Note ginen | نوٽ ڳڻيو | نوټونه وشمېرئ | عدّ النقود |  |
+| Count stock | اسٹاک گنیں | Stock ginen | اسٽاڪ ڳڻيو | سټاک وشمېرئ | جرد المخزون |  |
+| Country | ملک | Mulk | ملڪ | هېواد | الدولة |  |
+| Create shop | دکان بنائیں | Dukan banayen | دڪان ٺاهيو | دوکان جوړ کړئ | أنشئ المحل |  |
+| Customer | گاہک | Gahak | گراهڪ | پېرودونکی | عميل |  |
+| Day they will pay | ادائیگی کا دن | Adaigi ka din | ادائگي جو ڏينهن | د تادیې ورځ | يوم الدفع |  |
+| Delete | ڈیلیٹ کریں | Delete karen | ڊليٽ ڪريو | ړنګ یې کړئ | حذف |  |
+| Delete customer | گاہک ڈیلیٹ کریں | Gahak delete karen | گراهڪ ڊليٽ ڪريو | پېرودونکی ړنګ کړئ | حذف العميل |  |
+| Delete expense | خرچ ڈیلیٹ کریں | Kharch delete karen | خرچ ڊليٽ ڪريو | لګښت ړنګ کړئ | حذف المصروف |  |
+| Delete my online account | میرا آن لائن اکاؤنٹ ختم کریں | Mera online account khatam karen | منهنجو آن لائن اڪائونٽ ختم ڪريو | زما آنلاین حساب ړنګ کړئ | احذف حسابي على الإنترنت |  |
+| Delete product | پروڈکٹ ڈیلیٹ کریں | Product delete karen | شيءِ ڊليٽ ڪريو | توکی ړنګ کړئ | حذف المنتج |  |
+| Deleted | ڈیلیٹ شدہ | Delete shuda | ڊليٽ ٿيل | ړنګ شوي | المحذوفات |  |
+| Delivery charges | ڈیلیوری چارجز | Delivery charges | ڊليوري چارجز | د رسولو لګښت | رسوم التوصيل |  |
+| Delivery day | ڈلیوری کا دن | Delivery ka din | ڊليوري جو ڏينهن | د رسولو ورځ | يوم التوريد |  |
+| Discount | رعایت | Riayat | رعايت | تخفیف | خصم |  |
+| Done | ٹھیک ہے | Theek hai | ٺيڪ آهي | سمه ده | تم |  |
+| Edit quote | کوٹیشن بدلیں | Quotation badlen | ڪوٽيشن بدلايو | نرخنامه بدله کړئ | تعديل عرض السعر |  |
+| Electricity | بجلی | Bijli | بجلي | برېښنا | كهرباء |  |
+| English and Arabic | انگریزی اور عربی | English aur Arabic | انگريزي ۽ عربي | انګلیسي او عربي | الإنجليزية والعربية |  |
+| Expense | خرچ | Kharch | خرچ | لګښت | مصروف |  |
+| Expenses | اخراجات | Akhrajaat | خرچ | لګښتونه | المصروفات |  |
+| Expiry (if any) | میعاد (اگر ہو) | Expiry (agar ho) | ميعاد (جيڪڏهن هجي) | د تېرېدو نېټه (که وي) | الصلاحية (إن وجدت) |  |
+| Export data | ڈیٹا ایکسپورٹ کریں | Data export karen | ڊيٽا ايڪسپورٽ ڪريو | معلومات وباسئ | تصدير البيانات |  |
+| Extras | ایکسٹرا | Extras | اضافي | اضافي | إضافات |  |
+| Forgot PIN? | پن بھول گئے؟ | PIN bhool gaye? | پن وسري ويو؟ | پن مو هېر شو؟ | نسيت الرمز؟ |  |
+| Free | مفت | Muft | مفت | وړیا | مجاني |  |
+| Full khata | پورا کھاتہ | Poora khata | پورو کاتو | بشپړ کاته | الدفتر كاملًا | Full account |
+| Galla (cash) | گلہ (نقد) | Galla (naqd) | گلو (نقد) | صندوق (نغدې) | الصندوق (نقدًا) | Till (cash) |
+| Get a sample file | نمونے کی فائل لیں | Namoone ki file len | نموني جي فائل وٺو | بېلګه فایل واخلئ | احصل على ملف نموذجي |  |
+| Give back | واپس کریں | Wapas karen | واپس ڪريو | بېرته ورکړئ | أعِد |  |
+| Give loyalty points | لائلٹی پوائنٹس دیں | Loyalty points den | لائلٽي پوائنٽس ڏيو | د وفادارۍ نمرې ورکړئ | امنح نقاط الولاء |  |
+| Given | دیے | Diye | ڏنا | ورکړل | مدفوع |  |
+| Google needs you to sign in again | گوگل دوبارہ سائن ان مانگ رہا ہے | Google dobara sign in maang raha hai | گوگل ٻيهر سائن ان گهري رهيو آهي | ګوګل غواړي بیا ننوځئ | يطلب Google تسجيل الدخول مجددًا |  |
+| Help on WhatsApp | واٹس ایپ پر مدد | WhatsApp par madad | واٽس ايپ تي مدد | په واټس اپ مرسته | المساعدة عبر واتساب |  |
+| Hisaab | حساب | Hisaab | حساب | حساب | الحساب | Summary |
+| Hold | ہولڈ | Hold | هولڊ | تمه | تعليق |  |
+| Import products | پروڈکٹس امپورٹ کریں | Products import karen | شيون امپورٽ ڪريو | توکي راوړئ | استيراد المنتجات |  |
+| In stock now | ابھی اسٹاک | Abhi stock | هاڻي اسٽاڪ | اوس په سټاک کې | في المخزون الآن |  |
+| Join a shop | دکان سے جڑیں | Dukan se juren | دڪان سان ڳنڍيو | له دوکان سره یوځای شئ | انضم إلى محل |  |
+| Join a shop (second phone) | دکان سے جڑیں (دوسرا فون) | Dukan se juren (doosra phone) | دڪان سان ڳنڍيو (ٻيو فون) | له دوکان سره یوځای شئ (دویم تلیفون) | انضم إلى محل (هاتف ثانٍ) |  |
+| Khata | کھاتہ | Khata | کاتو | کاته | الدفتر | Accounts |
+| Label came out black? Fix it | لیبل کالا نکلا؟ ٹھیک کریں | Label kala nikla? Theek karen | ليبل ڪارو نڪتو؟ ٺيڪ ڪريو | لیبل تور راووت؟ سم یې کړئ | خرج الملصق أسود؟ أصلحه |  |
+| Label came out blank? Fix it | لیبل خالی نکلا؟ ٹھیک کریں | Label khali nikla? Theek karen | ليبل خالي نڪتو؟ ٺيڪ ڪريو | لیبل سپین راووت؟ سم یې کړئ | خرج الملصق فارغًا؟ أصلحه |  |
+| Label printer | لیبل پرنٹر | Label printer | ليبل پرنٽر | د لیبل پرنټر | طابعة الملصقات |  |
+| Language | زبان | Zaban | ٻولي | ژبه | اللغة |  |
+| Lena Dena | لینا دینا | Lena Dena | لين ڏين | راکړه ورکړه | أخذ وعطاء | Get & pay |
+| Line at the bottom of receipts | رسید کے نیچے کی سطر | Raseed ke neeche ki line | رسيد جي هيٺان واري سٽ | د رسید لاندې کرښه | سطر أسفل الإيصال |  |
+| List | فہرست | List | لسٽ | لېست | القائمة |  |
+| Logo (optional) | لوگو (اختیاری) | Logo (ikhtiyari) | لوگو (اختياري) | لوګو (اختیاري) | الشعار (اختياري) |  |
+| Low stock | کم اسٹاک | Kam stock | گهٽ اسٽاڪ | لږ سټاک | مخزون منخفض |  |
+| Loyalty points | لائلٹی پوائنٹس | Loyalty points | لائلٽي پوائنٽس | د وفادارۍ نمرې | نقاط الولاء |  |
+| Make bill | بل بنائیں | Bill banayen | بل ٺاهيو | بل جوړ کړئ | أصدر فاتورة |  |
+| Make purchase | خریداری کریں | Khareedari karen | خريداري ڪريو | پېرود وکړئ | سجّل شراء |  |
+| Make QR | QR بنائیں | QR banayen | QR ٺاهيو | QR جوړ کړئ | أنشئ رمز QR |  |
+| Make sale | سیل بنائیں | Sale banayen | وڪرو ٺاهيو | پلور جوړ کړئ | حوّل إلى بيع |  |
+| Manage salesmen | سیلز مین سنبھالیں | Salesman sambhalen | سيلز مين سنڀاليو | پلورونکي اداره کړئ | إدارة المندوبين |  |
+| Manager | مینیجر | Manager | مئنيجر | مدیر | مدير |  |
+| Measure the labels | لیبل ناپیں | Label napen | ليبل ماپيو | لیبلونه اندازه کړئ | قِس الملصقات |  |
+| Month | مہینہ | Mahina | مهينو | میاشت | شهر |  |
+| More | مزید | Aur | وڌيڪ | نور | المزيد |  |
+| More details: Urdu name, item code, discount | مزید تفصیل: اردو نام، آئٹم کوڈ، رعایت | Mazeed tafseel: Urdu naam, item code, riayat | وڌيڪ تفصيل: سنڌي نالو، آئٽم ڪوڊ، رعايت | نور معلومات: پښتو نوم، د توکي کوډ، تخفیف | تفاصيل أكثر: الاسم بالعربية، رمز الصنف، الخصم | More details: Arabic name, item code, discount |
+| My payment QR | میرا ادائیگی QR | Mera payment QR | منهنجو ادائگي QR | زما د تادیې QR | رمز QR للدفع |  |
+| Near expiry | میعاد قریب | Expiry qareeb | ميعاد ويجهي | د تېرېدو نېټه نږدې | قرب انتهاء الصلاحية |  |
+| New | نیا | Naya | نئون | نوی | جديد |  |
+| Next | اگلا | Agla | ايندڙ | بل | التالي |  |
+| No cost price | قیمت خرید نہیں | Khareed qeemat nahi | خريد قيمت ناهي | د پېر بیه نشته | بلا سعر تكلفة |  |
+| No discount | کوئی رعایت نہیں | Koi riayat nahi | ڪا رعايت ناهي | تخفیف نشته | بلا خصم |  |
+| No payment for 30 days | 30 دن سے ادائیگی نہیں | 30 din se adaigi nahi | 30 ڏينهن کان ادائگي ناهي | 30 ورځې تادیه نه ده شوې | لا دفع منذ 30 يومًا |  |
+| No printer yet? Connect it later | ابھی پرنٹر نہیں؟ بعد میں جوڑ لیں | Abhi printer nahi? Baad mein jor len | اڃا پرنٽر ناهي؟ بعد ۾ ڳنڍيو | لا پرنټر نشته؟ وروسته یې وصل کړئ | لا طابعة بعد؟ وصّلها لاحقًا |  |
+| Note | نوٹ | Note | نوٽ | یادښت | ملاحظة |  |
+| Old udhaar (optional) | پرانا ادھار (اختیاری) | Purana udhaar (ikhtiyari) | پراڻو اڌار (اختياري) | زوړ پور (اختیاري) | دين قديم (اختياري) | Old balance (optional) |
+| On your online store | آپ کے آن لائن سٹور پر | Aap ke online store par | توهان جي آن لائن اسٽور تي | ستاسو په آنلاین پلورنځي کې | في متجرك الإلكتروني |  |
+| Online reports | آن لائن رپورٹس | Online reports | آن لائن رپورٽون | آنلاین راپورونه | التقارير عبر الإنترنت |  |
+| Open with fingerprint or face | فنگر پرنٹ یا چہرے سے کھولیں | Fingerprint ya chehre se kholen | فنگر پرنٽ يا چهري سان کوليو | د ګوتې نښې یا مخ په مرسته پرانیزئ | افتح ببصمة الإصبع أو الوجه |  |
+| Order printer | پرنٹر آرڈر کریں | Printer order karen | پرنٽر آرڊر ڪريو | پرنټر آرډر کړئ | اطلب طابعة |  |
+| Other | کوئی اور | Koi aur | ٻيو ڪجهه | بل څه | آخر |  |
+| Out of stock | اسٹاک ختم | Stock khatam | اسٽاڪ ختم | سټاک پای ته رسېدلی | نفد المخزون |  |
+| Packing | پیکنگ | Packing | پيڪنگ | بسته بندي | التعبئة |  |
+| Paid | ادا کیے | Ada kiye | ادا ڪيا | ورکړل شوي | المدفوع |  |
+| Paid from | کہاں سے دیے | Kahan se diye | ڪٿان ڏنا | له کومه ورکړل شول | دُفع من |  |
+| Paid now (rest goes to khata) | ابھی دیے (باقی کھاتے میں) | Abhi diye (baqi khate mein) | هاڻي ڏنا (باقي کاتي ۾) | اوس ورکړل شوي (پاتې کاته ته) | المدفوع الآن (الباقي إلى الدفتر) | Paid now (rest goes to account) |
+| Paper width | کاغذ کی چوڑائی | Kaghaz ki chaurai | ڪاغذ جي ويڪر | د کاغذ پلنوالی | عرض الورق |  |
+| Past purchases | پچھلی خریداریاں | Pichhli khareedariyan | پوئين خريداري | پخواني پېرودونه | المشتريات السابقة |  |
+| Pay | پیسے لیں | Paise len | پئسا وٺو | پیسې واخلئ | الدفع |  |
+| Pay | تنخواہ دیں | Tankhwah den | پگهار ڏيو | معاش ورکړئ | ادفع الأجر |  |
+| Pay zakat | زکوٰۃ ادا کریں | Zakat ada karen | زڪوات ادا ڪريو | زکات ورکړئ | ادفع الزكاة |  |
+| Payment | ادائیگی | Payment | ادائگي | تادیه | الدفع |  |
+| Phone on receipts | رسید پر فون | Raseed par phone | رسيد تي فون | په رسید تلیفون | الهاتف على الإيصالات |  |
+| Phones | فونز | Phones | فون | تلیفونونه | الهواتف |  |
+| Phones & computers | فونز اور کمپیوٹر | Phones aur computer | فون ۽ ڪمپيوٽر | تلیفونونه او کمپیوټرونه | الهواتف والحواسيب |  |
+| Photo | تصویر | Tasveer | تصوير | عکس | صورة |  |
+| Print | پرنٹ | Print | پرنٽ | چاپ | طباعة |  |
+| Print a test | ٹیسٹ پرنٹ | Test print | ٽيسٽ پرنٽ | ازمایښتي چاپ | طباعة تجريبية |  |
+| Print in the printer's letters | پرنٹر کے اپنے حروف میں پرنٹ | Printer ke apne huroof mein print | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | د پرنټر په خپلو تورو چاپ | اطبع بحروف الطابعة |  |
+| Print on A4 instead | اس کے بجائے A4 پر پرنٹ کریں | Is ke bajaye A4 par print karen | ان جي بدران A4 تي پرنٽ ڪريو | پر ځای یې په A4 چاپ کړئ | اطبع على A4 بدلًا من ذلك |  |
+| Print settings | پرنٹ کی ترتیبات | Print settings | پرنٽ سيٽنگون | د چاپ ترتیبات | إعدادات الطباعة |  |
+| Printer not in the list? Show all Bluetooth devices | پرنٹر نظر نہیں آ رہا؟ سب بلوٹوتھ ڈیوائسز دکھائیں | Printer nazar nahi aa raha? Sab Bluetooth devices dikhayen | پرنٽر نظر نٿو اچي؟ سڀ بلوٽوٿ ڊوائيسز ڏيکاريو | پرنټر په لېست کې نشته؟ ټول بلوتوث وسایل وښایاست | الطابعة ليست في القائمة؟ اعرض كل أجهزة البلوتوث |  |
+| Printers | پرنٹر | Printer | پرنٽر | پرنټرونه | الطابعات |  |
+| Product | پروڈکٹ | Product | شيءِ | توکی | منتج |  |
+| Product ledger | پروڈکٹ کھاتہ | Product khata | شيءِ جو کاتو | د توکي کاته | دفتر المنتج |  |
+| Products | سامان | Saman | شيون | توکي | المنتجات |  |
+| Profit | منافع | Munafa | نفعو | ګټه | الربح |  |
+| Profit (approx.) | منافع (اندازاً) | Munafa (andazan) | نفعو (اندازي سان) | ګټه (اټکلي) | الربح (تقريبًا) |  |
+| Purchase | خریداری | Khareedari | خريداري | پېرود | الشراء |  |
+| Put your shop on Google Maps | دکان گوگل میپس پر لائیں | Dukan Google Maps par layen | دڪان گوگل ميپس تي آڻيو | خپل دوکان ګوګل نقشې ته ور زیات کړئ | ضع محلك على خرائط Google |  |
+| QR / Wallet | QR / والیٹ | QR / Wallet | QR / والٽ | QR / بټوه | بطاقة | Card |
+| QR on the receipt | رسید پر QR | Raseed par QR | رسيد تي QR | په رسید QR | رمز QR على الإيصال |  |
+| QR without amount | رقم کے بغیر QR | Raqam ke baghair QR | رقم کان سواءِ QR | QR بې له رقم | رمز QR بلا مبلغ |  |
+| Quote | کوٹیشن | Quotation | ڪوٽيشن | نرخنامه | عرض سعر |  |
+| Receipt | رسید | Raseed | رسيد | رسید | إيصال |  |
+| Receipt text size | رسید کا فونٹ سائز | Raseed ka font size | رسيد جي اکرن جي سائيز | د رسید د لیکنې اندازه | حجم خط الإيصال |  |
+| Received | وصول ہوئے | Wasool hue | وصول ٿيا | ترلاسه شول | استُلم |  |
+| Reduce | نکالیں | Nikalen | ڪڍو | کم کړئ | إنقاص |  |
+| Remember each customer's price | ہر گاہک کی قیمت یاد رکھیں | Har gahak ki qeemat yaad rakhen | هر گراهڪ جي قيمت ياد رکو | د هر پېرودونکي بیه په یاد ولرئ | تذكّر سعر كل عميل |  |
+| Remove | ہٹائیں | Hatayen | هٽايو | لرې یې کړئ | إزالة |  |
+| Rent | کرایہ | Kiraya | ڪرايو | کرایه | إيجار |  |
+| Reports | رپورٹس | Reports | رپورٽون | راپورونه | التقارير |  |
+| Reset Tillo | Tillo ری سیٹ کریں | Tillo reset karen | Tillo ري سيٽ ڪريو | Tillo بیا تنظیم کړئ | إعادة ضبط Tillo |  |
+| Restore my shop from Google | گوگل سے اپنی دکان واپس لائیں | Google se apni dukan wapas layen | گوگل مان پنهنجو دڪان واپس آڻيو | خپل دوکان له ګوګل څخه بېرته راوړئ | استعد محلي من Google |  |
+| Retail | پرچون | Parchoon | پرچون | پرچون | تجزئة |  |
+| Return | واپسی | Wapsi | واپسي | بېرته | مرتجع |  |
+| Return to supplier | سپلائر کو واپسی | Supplier ko wapsi | سپلائر کي واپسي | سپلایر ته ستنول | إرجاع للمورّد |  |
+| Review | چیک کریں | Check karen | چيڪ ڪريو | وکتئ | مراجعة |  |
+| Right to left (Urdu) | دائیں سے بائیں (اردو) | Daen se baen (Urdu) | ساڄي کان کاٻي (اردو) | له ښي څخه کیڼ ته (اردو) | من اليمين إلى اليسار (العربية) | Right to left (Arabic) |
+| Rights | اجازتیں | Ijazaten | اجازتون | اجازې | الصلاحيات |  |
+| Sales | سیل | Sale | وڪرو | پلور | المبيعات |  |
+| Salesman | سیلز مین | Salesman | سيلز مين | پلورونکی | مندوب |  |
+| Salesmen | سیلز مین | Salesman | سيلز مين | پلورونکي | المندوبون |  |
+| Save | محفوظ کریں | Save karen | محفوظ ڪريو | خوندي کړئ | حفظ |  |
+| Save & add to bill | محفوظ کریں اور بل میں ڈالیں | Save karen aur bill mein dalen | محفوظ ڪريو ۽ بل ۾ وجهو | خوندي او بل ته ور زیات کړئ | حفظ وإضافة إلى الفاتورة |  |
+| Save & next | محفوظ، اگلی | Save, agli | محفوظ، ايندڙ | خوندي او بل | حفظ والتالي |  |
+| Save changes | تبدیلیاں محفوظ کریں | Tabdeeliyan save karen | تبديليون محفوظ ڪريو | بدلونونه خوندي کړئ | حفظ التغييرات |  |
+| Save product | پروڈکٹ محفوظ کریں | Product save karen | شيءِ محفوظ ڪريو | توکی خوندي کړئ | حفظ المنتج |  |
+| Save to a file | فائل میں محفوظ کریں | File mein save karen | فائل ۾ محفوظ ڪريو | په فایل کې یې خوندي کړئ | احفظ في ملف |  |
+| Scan | اسکین | Scan | اسڪين | سکین | مسح |  |
+| Scan barcode | بارکوڈ اسکین | Barcode scan | بارڪوڊ اسڪين | بارکوډ سکین | مسح الباركود |  |
+| Scan receipt | رسید اسکین کریں | Raseed scan karen | رسيد اسڪين ڪريو | رسید سکین کړئ | امسح الإيصال |  |
+| Search nearby | قریب ڈھونڈیں | Qareeb dhoonden | ويجهو ڳوليو | نږدې ولټوئ | ابحث في الجوار |  |
+| Search product | پروڈکٹ تلاش کریں | Product talash karen | شيءِ ڳوليو | توکی ولټوئ | البحث عن منتج |  |
+| See sales, cost and profit | سیل، قیمت خرید اور منافع دیکھے | Sale, khareed qeemat aur munafa dekhe | وڪرو، خريد قيمت ۽ نفعو ڏسي | پلور، لګښت او ګټه ولیدلی شي | رؤية المبيعات والتكلفة والربح |  |
+| Select | منتخب کریں | Select karen | چونڊيو | وټاکئ | تحديد |  |
+| Sell | بیچیں | Becho | وڪڻو | پلورل | بيع |  |
+| Sell price | قیمت فروخت | Bechne ki qeemat | وڪري جي قيمت | د پلور بیه | سعر البيع |  |
+| Send on WhatsApp | واٹس ایپ پر بھیجیں | WhatsApp par bhejen | واٽس ايپ تي موڪليو | په واټس اپ یې ولېږئ | أرسل على واتساب |  |
+| Send pay slip on WhatsApp | تنخواہ کی پرچی واٹس ایپ پر بھیجیں | Tankhwah ki parchi WhatsApp par bhejen | پگهار جي پرچي واٽس ايپ تي موڪليو | د معاش پرچه په واټس اپ ولېږئ | أرسل قسيمة الأجر على واتساب |  |
+| Send PDF on WhatsApp | واٹس ایپ پر PDF بھیجیں | WhatsApp par PDF bhejen | واٽس ايپ تي PDF موڪليو | PDF په واټس اپ ولېږئ | أرسل PDF على واتساب |  |
+| Send SMS | SMS بھیجیں | SMS bhejen | SMS موڪليو | SMS ولېږئ | أرسل SMS |  |
+| Send summary on WhatsApp | خلاصہ واٹس ایپ پر بھیجیں | Khulasa WhatsApp par bhejen | خلاصو واٽس ايپ تي موڪليو | لنډیز په واټس اپ ولېږئ | أرسل الملخص على واتساب |  |
+| Send the file | فائل بھیجیں | File bhejen | فائل موڪليو | فایل ولېږئ | أرسل الملف |  |
+| Send WhatsApp from | واٹس ایپ کس سے بھیجیں | WhatsApp kis se bhejen | واٽس ايپ ڪنهن مان موڪليو | واټس اپ له کوم څخه ولېږئ | إرسال واتساب من |  |
+| Set owner PIN | مالک کا پن لگائیں | Malik ka PIN lagayen | مالڪ جو پن لڳايو | د مالک پن وټاکئ | عيّن رمز المالك |  |
+| Set up | سیٹ اپ کریں | Set up karen | سيٽ اپ ڪريو | تنظیم کړئ | إعداد |  |
+| Set up my online store | میرا آن لائن سٹور بنائیں | Mera online store banayen | منهنجو آن لائن اسٽور ٺاهيو | زما آنلاین پلورنځی جوړ کړئ | أنشئ متجري الإلكتروني |  |
+| Settings | سیٹنگز | Settings | سيٽنگون | ترتیبات | الإعدادات |  |
+| Shop card | دکان کا کارڈ | Dukan ka card | دڪان جو ڪارڊ | د دوکان کارت | بطاقة المحل |  |
+| Show price on receipt | رسید پر قیمت دکھائیں | Raseed par qeemat dikhayen | رسيد تي قيمت ڏيکاريو | په رسید بیه وښایاست | اعرض السعر على الإيصال |  |
+| Sign in | سائن ان | Sign in | سائن ان | ننوتل | تسجيل الدخول |  |
+| Sold by | کس حساب سے | Kis hisaab se | ڪهڙي حساب سان | په څه پلورل کېږي | يُباع بـ |  |
+| Speak | بولیں | Bolen | ڳالهايو | وغږېږئ | تحدث |  |
+| Staff | عملہ | Staff | عملو | کارکوونکي | الموظفون |  |
+| Start | شروع کریں | Shuru karen | شروع ڪريو | پیل کړئ | ابدأ |  |
+| Start selling | بیچنا شروع کریں | Bechna shuru karen | وڪڻڻ شروع ڪريو | پلور پیل کړئ | ابدأ البيع |  |
+| Stock value | اسٹاک کی مالیت | Stock ki maliyat | اسٽاڪ جي قيمت | د سټاک ارزښت | قيمة المخزون |  |
+| Supplier | سپلائر | Supplier | سپلائر | سپلایر | مورّد |  |
+| Suppliers | سپلائر | Supplier | سپلائر | سپلایران | الموردون |  |
+| Synced | سنک ہوا | Sync hua | سنڪ ٿيو | همغږی شو | تمت المزامنة |  |
+| Tax | ٹیکس | Tax | ٽيڪس | مالیه | الضريبة |  |
+| Tax on bills | بلوں پر ٹیکس | Bills par tax | بلن تي ٽيڪس | په بلونو مالیه | الضريبة على الفواتير |  |
+| Terms on A4 and A5 bills | A4 اور A5 بل پر شرائط | A4 aur A5 bill par sharait | A4 ۽ A5 بل تي شرطون | په A4 او A5 بلونو شرطونه | الشروط على فواتير A4 وA5 |  |
+| Tillo users group | Tillo صارفین کا گروپ | Tillo users group | Tillo استعمال ڪندڙن جو گروپ | د Tillo کاروونکو ګروپ | مجموعة مستخدمي Tillo |  |
+| To collect today | آج لینے ہیں | Aaj lene hain | اڄ وٺڻا آهن | نن اخیستل دي | للتحصيل اليوم |  |
+| Today | آج | Aaj | اڄ | نن | اليوم |  |
+| Transfer money | رقم منتقل کریں | Raqam muntaqil karen | رقم منتقل ڪريو | پیسې انتقال کړئ | تحويل المال |  |
+| Try another account | دوسرا اکاؤنٹ آزمائیں | Doosra account azmayen | ٻيو اڪائونٽ آزمايو | بل حساب وازمویئ | جرّب حسابًا آخر |  |
+| Turn on app lock | ایپ لاک چالو کریں | App lock on karen | ايپ لاڪ هلايو | د اپ قفل چالان کړئ | شغّل قفل التطبيق |  |
+| Turn on backup | بیک اپ چالو کریں | Backup on karen | بيڪ اپ هلايو | بیک اپ چالان کړئ | فعّل النسخ الاحتياطي |  |
+| Turn on online reports | آن لائن رپورٹس چالو کریں | Online reports on karen | آن لائن رپورٽون هلايو | آنلاین راپورونه چالان کړئ | فعّل التقارير عبر الإنترنت |  |
+| Udhaar | ادھار | Udhaar | اڌار | پور | آجل | On credit |
+| Undo | واپس کریں | Wapas karen | واپس ڪريو | بېرته یې کړئ | تراجع |  |
+| Undo | واپس لیں | Wapas len | واپس وٺو | بېرته یې واخلئ | تراجع |  |
+| USB printer | USB پرنٹر | USB printer | USB پرنٽر | USB پرنټر | طابعة USB |  |
+| Use another account | دوسرا اکاؤنٹ | Doosra account | ٻيو اڪائونٽ | بل حساب | حساب آخر |  |
+| Use points | پوائنٹس استعمال کریں | Points istemal karen | پوائنٽس استعمال ڪريو | نمرې وکاروئ | استخدم النقاط |  |
+| Verify on WhatsApp | واٹس ایپ پر تصدیق کریں | WhatsApp par tasdeeq karen | واٽس ايپ تي تصديق ڪريو | په واټس اپ تایید کړئ | تحقق عبر واتساب |  |
+| Wallet | والیٹ | Wallet | والٽ | بټوه | المحفظة |  |
+| Warn when stock is | کم ہونے پر بتائیں | Kam hone par batayen | گهٽ ٿيڻ تي ٻڌايو | خبر راکړئ کله چې سټاک وي | نبّه عندما يكون المخزون |  |
+| Week | ہفتہ | Hafta | هفتو | اونۍ | أسبوع |  |
+| What to order | کیا منگوانا ہے | Kya mangwana hai | ڇا گهرائڻو آهي | څه راوغواړئ | ماذا تطلب |  |
+| WhatsApp offers | واٹس ایپ آفرز | WhatsApp offers | واٽس ايپ آفرون | د واټس اپ وړاندیزونه | عروض واتساب |  |
+| Wholesale | تھوک | Thok | هول سيل | عمده | جملة |  |
+| Wholesale price | تھوک قیمت | Thok qeemat | هول سيل قيمت | د عمده بیه | سعر الجملة |  |
+| Yes, looks good | جی ہاں، ٹھیک ہے | Ji haan, theek hai | ها، ٺيڪ آهي | هو، ښه دی | نعم، يبدو جيدًا |  |
+| Your shops | آپ کی دکانیں | Aap ki dukanen | توهان جا دڪان | ستاسو دوکانونه | محلاتك |  |
+| Zakat | زکوٰۃ | Zakat | زڪوات | زکات | الزكاة |  |

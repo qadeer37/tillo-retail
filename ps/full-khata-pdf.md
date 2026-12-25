@@ -1,17 +1,19 @@
 # پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **کاته** کې پېرودونکی خلاص کړئ، **بشپړ کاته** ووهئ، ورځې وټاکئ او **PDF په واټس اپ ولېږئ** ووهئ. په PDF کې هر بل او هره تادیه، له هغې وروسته له پاتې حساب سره، وي.
 
 ## ګامونه
 
 1. **کاته** ووهئ، پېرودونکی خلاص کړئ او **بشپړ کاته** ووهئ.
-   ![د Tillo سکرین: پر «بشپړ کاته» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-1ece5262.webp)
+   ![د Tillo سکرین: پر «بشپړ کاته» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-48c7c44f.webp)
 2. دا میاشت، تېره میاشت، 3 میاشتې یا ټول وټاکئ.
-   ![د Tillo سکرین: پېرودونکي ته بشپړ کاته ولېږئ](https://tillopro.com/help/img/ps/full-khata-42bf0d21.webp)
+   ![د Tillo سکرین: پېرودونکي ته بشپړ کاته ولېږئ](https://tillopro.com/help/img/ps/full-khata-935c7bab.webp)
 3. **PDF په واټس اپ ولېږئ** ووهئ.
-   ![د Tillo سکرین: پر «PDF په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/full-khata-82564381.webp)
+   ![د Tillo سکرین: پر «PDF په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/full-khata-b9324533.webp)
 
 ## په یاد ولرئ
 

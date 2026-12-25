@@ -1,16 +1,21 @@
 # ٹلو کھاتہ کی مدد (سپورٹ) سے کیسے بات کریں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/contact-support
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/contact-support
 
-ایپ میں **مزید**، **واٹس ایپ پر مدد** دبائیں۔ یا ٹلو کو واٹس ایپ کریں: 0312-3245056 (پاکستان سے باہر +92 312 3245056)۔
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+
+پہلے ایپ سے پوچھیں: **مزید**، **مدد** دبائیں اور اپنا سوال لکھیں یا بولیں۔ ہماری ٹیم سے بات کے لیے **واٹس ایپ پر مدد** دبائیں، یا ٹلو کو واٹس ایپ کریں: 0312-3245056 (پاکستان سے باہر +92 312 3245056)۔
 
 ## طریقہ
 
-1. **مزید** دبائیں، نیچے جا کر **واٹس ایپ پر مدد** دبائیں۔ واٹس ایپ میں ٹلو کی چیٹ کھل جائے گی۔
-   ![ٹلو کی اسکرین: «واٹس ایپ پر مدد» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-a62d5aae.webp)
-2. لکھیں آپ کیا کر رہے تھے اور کیا ہوا، اور اسکرین کی تصویر (اسکرین شاٹ) بھیجیں۔
-3. ٹلو کا ورژن بھی بھیجیں۔ وہ **مزید** میں سب سے نیچے لکھا ہے۔
-   ![ٹلو کی اسکرین: «Tillo Mobile» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-end-06a1a88e.webp)
+1. **مزید** دبائیں، پھر اوپر **مدد** دبائیں۔ اپنا سوال لکھیں، یا مائیک دبا کر بولیں۔ طریقہ تصویروں کے ساتھ کھل جائے گا۔
+   ![ٹلو کی اسکرین: «مدد» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/more-7419f124.webp)
+   ![ٹلو کی اسکرین: «بولیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/help-57df5883.webp)
+2. پھر بھی مسئلہ ہے؟ **مزید** میں نیچے جا کر **واٹس ایپ پر مدد** دبائیں۔ واٹس ایپ میں ٹلو کی چیٹ کھل جائے گی۔
+   ![ٹلو کی اسکرین: «واٹس ایپ پر مدد» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-0b24a4b9.webp)
+3. لکھیں آپ کیا کر رہے تھے اور کیا ہوا، اور اسکرین کی تصویر (اسکرین شاٹ) بھیجیں۔
+4. ٹلو کا ورژن بھی بھیجیں۔ وہ **مزید** میں سب سے نیچے لکھا ہے۔
+   ![ٹلو کی اسکرین: «Tillo Khata» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-end-31873846.webp)
 
 ## یاد رکھیں
 
@@ -34,6 +39,7 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 | Urdu | English |
 |---|---|
 | مزید | More |
+| مدد | Help |
 | واٹس ایپ پر مدد | Help on WhatsApp |
 | Tillo صارفین کا گروپ | Tillo users group |
 

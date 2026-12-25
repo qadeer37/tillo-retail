@@ -1,17 +1,19 @@
 # د یوه توکي سټاک غلط دی. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/fix-stock
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکی خلاص کړئ او **سټاک سم کړئ** ووهئ. **ور زیاتول** یا **کم کړئ** وټاکئ، ولیکئ چې څومره او ولې، او خوندي یې کړئ. د دې لپاره چې پوه شئ ولې غلط شوی، **د توکي کاته** ووهئ.
 
 ## ګامونه
 
 1. **توکي** ووهئ او توکی خلاص کړئ. **سټاک سم کړئ** ووهئ.
-   ![د Tillo سکرین: پر «سټاک سم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-below-73b48167.webp)
+   ![د Tillo سکرین: پر «سټاک سم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-below-8ea4e99c.webp)
 2. که د Tillo له شمېرې زیات لرئ، **ور زیاتول**، او که لږ لرئ، **کم کړئ** وټاکئ.
-   ![د Tillo سکرین: پر «ور زیاتول» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-adjust-af40719a.webp)
+   ![د Tillo سکرین: پر «ور زیاتول» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-adjust-883cd32f.webp)
 3. ولیکئ چې څومره، لامل وټاکئ لکه شمېرنه، نېټه تېره شوې یا خراب، او خوندي یې کړئ.
-   ![د Tillo سکرین: پر (لاندې)، «له سټاک څخه لرې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-reduce-7eae9488.webp)
+   ![د Tillo سکرین: پر (لاندې)، «له سټاک څخه لرې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-reduce-4635fbad.webp)
 
 ## نورې پوښتنې
 

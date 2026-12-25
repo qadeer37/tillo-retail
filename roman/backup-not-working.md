@@ -1,18 +1,20 @@
 # Backup nahi ho raha ya ruk gaya hai. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/backup-not-working
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/backup-not-working
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Backup settings** kholen aur wahan likha message parhen. Ziada tar internet nahi hota, Google dobara sign in maangta hai, ya Google account ki jagah bhar chuki hoti hai.
 
 ## Tareeqa
 
 1. Dekhen phone par internet hai, phir **Aur**, **Backup settings** kholen.
-   ![Tillo ki screen: “Backup settings” (upar) par nishan hai](https://tillopro.com/help/img/ro/more-354991c6.webp)
+   ![Tillo ki screen: “Backup settings” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-5b28409c.webp)
 2. **Google dobara sign in maang raha hai** likha ho to **Sign in** dabayen aur wohi account chunen.
 3. Google ki jagah bhar gayi ho to Google Drive, Gmail ya Google Photos se purani files ya tasveeren delete karen, ya **Doosra account** se doosra account chunen.
-   ![Tillo ki screen: “Doosra account” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-5399086d.webp)
+   ![Tillo ki screen: “Doosra account” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-0dba5b4b.webp)
 4. **Abhi backup karen** dabayen aur **Backup ho gaya.** aane ka intezar karen.
-   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-db8b3921.webp)
+   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-c1e9f3f7.webp)
 
 ## Yaad rakhen
 

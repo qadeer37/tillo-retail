@@ -1,17 +1,19 @@
 # Aaj ki sale aur munafa kaise dekhen? Munafa nahi dikh raha ya ghalat kyun hai?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/todays-sales-and-profit
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Hisaab** dabayen. Aaj, hafte ya mahine ki sale, naqad, udhaar aur munafa sab yahin hai. Munafa ke liye biki hui cheezon ki khareed qeemat chahiye, is liye apni products par khareed qeemat likhen.
 
 ## Tareeqa
 
 1. **Hisaab** dabayen. **Aaj**, **Hafta** ya **Mahina** chunen, ya doosre dinon ke liye calendar dabayen.
-   ![Tillo ki screen: “Aaj” (upar baen taraf), “Tareekhen chunen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-72857111.webp)
+   ![Tillo ki screen: “Aaj” (upar baen taraf), “Tareekhen chunen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-466d36e1.webp)
 2. Neeche **Munafa (andazan)** tak jayen. Kuch cheezon ki khareed qeemat na ho to **Khareed qeemat** daba kar likh den.
-   ![Tillo ki screen: “Munafa (andazan)” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-profit-af9826ce.webp)
+   ![Tillo ki screen: “Munafa (andazan)” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-profit-56fdfb88.webp)
 3. Din ka hisaab khud ko ya partner ko bhejna ho to **Khulasa WhatsApp par bhejen** dabayen.
-   ![Tillo ki screen: “Khulasa WhatsApp par bhejen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/hisaab-below-163fd8be.webp)
+   ![Tillo ki screen: “Khulasa WhatsApp par bhejen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/hisaab-below-943a8819.webp)
 
 ## Mazeed sawal
 

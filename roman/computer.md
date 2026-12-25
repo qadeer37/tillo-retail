@@ -1,6 +1,8 @@
 # Kya Tillo Khata computer ya laptop par chal sakta hai?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/computer
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/computer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ji haan, muft. Computer par Chrome ya Edge mein my.tillopro.com/app kholen. Phone par **Aur**, **Phones aur computer**, **Computer joren** dabayen aur camera computer ki screen wale code par rakhen.
 
@@ -10,7 +12,7 @@ Ji haan, muft. Computer par Chrome ya Edge mein my.tillopro.com/app kholen. Phon
 2. Main phone par **Aur**, **Phones aur computer**, phir **Computer joren** dabayen.
    ![Tillo ki screen: “Computer joren” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/phones-7265b28a.webp)
 3. Phone ka camera computer ki screen wale code par rakhen. Computer ka naam likhen, chunen ke wo kya kar sakta hai, aur **Joren** dabayen.
-   ![Tillo ki screen: Computer par Tillo chalayen](https://tillopro.com/help/img/ro/computer-23e222a3.webp)
+   ![Tillo ki screen: Computer par Tillo chalayen](https://tillopro.com/help/img/ro/computer-418f72f2.webp)
 4. Aap ki dukan computer par khul jayegi, wohi saman, bill aur khata liye hue.
 
 ## Yaad rakhen

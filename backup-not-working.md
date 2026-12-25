@@ -1,18 +1,20 @@
 # Backup does not work or has stopped. How do I fix it?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/backup-not-working
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/backup-not-working
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Backup settings** and read the message there. Most often the phone has no internet, Google wants you to sign in again, or the Google account's storage is full.
 
 ## Steps
 
 1. Check that the phone has internet, then open **More**, **Backup settings**.
-   ![Tillo screen: “Backup settings” (at the top) marked](https://tillopro.com/help/img/en/more-b2f8cd18.webp)
+   ![Tillo screen: “Backup settings” (in the middle) marked](https://tillopro.com/help/img/en/more-cdaaa33f.webp)
 2. If you see **Google needs you to sign in again**, tap **Sign in** and choose the same account.
 3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Use another account**.
-   ![Tillo screen: “Use another account” (in the middle) marked](https://tillopro.com/help/img/en/backup-84ea1202.webp)
+   ![Tillo screen: “Use another account” (in the middle) marked](https://tillopro.com/help/img/en/backup-1dc8dfa2.webp)
 4. Tap **Back up now** and wait for **Backed up.**
-   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-04e292ac.webp)
+   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-3be4abe9.webp)
 
 ## Good to know
 

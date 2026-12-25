@@ -1,18 +1,20 @@
 # قرض، ڪميٽي، بينڪ اڪائونٽ يا گهر کنيل پئسن جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/wallet-committee-bank
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو**، **والٽ** کوليو ۽ **نئون** دٻايو. ماڻهو، ڪميٽي، بينڪ يا موبائل اڪائونٽ، گهر يا پارٽنر، يا ڪو ٻيو چونڊيو. جڏهن به پئسو اچي يا وڃي، لکو.
 
 ## طريقو
 
 1. **کاتو** دٻايو، پوءِ مٿي **والٽ**.
-   ![Tillo جي اسڪرين: «والٽ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-fb196fec.webp)
+   ![Tillo جي اسڪرين: «والٽ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-0c9f1d0b.webp)
 2. **نئون** دٻايو ۽ چونڊيو ته ڪهڙي قسم جو اڪائونٽ آهي. نالو لکو ۽ ان ۾ اڳي ئي ڪجهه رقم هجي ته اها به.
-   ![Tillo جي اسڪرين: «نئون» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-e29f8f4c.webp)
-   ![Tillo جي اسڪرين: قرض، ڪميٽي ۽ بينڪ اڪائونٽ](https://tillopro.com/help/img/sd/wallet-new-6decd4b4.webp)
+   ![Tillo جي اسڪرين: «نئون» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-ed17b251.webp)
+   ![Tillo جي اسڪرين: قرض، ڪميٽي ۽ بينڪ اڪائونٽ](https://tillopro.com/help/img/sd/wallet-new-ca7c9832.webp)
 3. اڪائونٽ کوليو ۽ مليل يا ڏنل رقم لکڻ لاءِ سائو يا ڳاڙهو بٽڻ دٻايو. ٻڌايو ته رقم گلي مان وئي يا نه.
-   ![Tillo جي اسڪرين: «وصول ٿيا» (وچ ۾ ساڄي پاسي)، «ڏنا» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-account-a4d4d05d.webp)
+   ![Tillo جي اسڪرين: «وصول ٿيا» (وچ ۾ ساڄي پاسي)، «ڏنا» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/wallet-account-8605c8b4.webp)
 
 ## ياد رکو
 

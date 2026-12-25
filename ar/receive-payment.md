@@ -1,17 +1,19 @@
 # كيف أسجّل مبلغًا دفعه العميل من دينه؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/receive-payment
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/receive-payment
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **الدفتر**، واضغط على العميل، ثم **استُلم**، واكتب المبلغ واضغط **حفظ**. ينقص الرصيد، ويمكنك إرسال الإيصال على واتساب.
 
 ## الخطوات
 
 1. اضغط **الدفتر** ثم اضغط على العميل.
-   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/khata-4aaa79d1.webp)
+   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/khata-3e9da2fd.webp)
 2. اضغط الزر الأخضر **استُلم** في الأسفل.
-   ![شاشة Tillo: علامة على «استُلم» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/customer-387e32f6.webp)
+   ![شاشة Tillo: علامة على «استُلم» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/customer-7fdac9ed.webp)
 3. اكتب المبلغ، أو اضغط على الرصيد كاملًا. اختر نقدًا أو بطاقة، ثم اضغط **حفظ**.
-   ![شاشة Tillo: علامة على «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/customer-received-82a237c7.webp)
+   ![شاشة Tillo: علامة على «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/customer-received-cfca40be.webp)
 
 ## معلومات مفيدة
 

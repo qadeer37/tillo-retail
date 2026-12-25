@@ -1,20 +1,22 @@
 # كيف أطبع ملصقات باركود أو أسعار لمنتجاتي؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/barcode-labels
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/barcode-labels
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات** واضغط زر الملصقات بجانب **جرد المخزون**. اختر المنتجات وعدد الملصقات لكل منها، ثم اطبع. والصنف الذي ليس عليه باركود يحصل على باركود خاص بمحلك.
 
 ## الخطوات
 
 1. افتح **المنتجات** واضغط زر الملصقات بجانب **جرد المخزون**.
-   ![شاشة Tillo: علامة على «طباعة الملصقات» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/products-1fd9d031.webp)
+   ![شاشة Tillo: علامة على «طباعة الملصقات» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/products-055cad21.webp)
 2. في المرة الأولى اضغط **إعداد** واختر طابعتك، وحجم الملصق، وما يُطبع عليه: باركود أو QR، واسم المحل، والسعر.
-   ![شاشة Tillo: علامة على «إعداد» (في الأعلى)](https://tillopro.com/help/img/ar/labels-ecd98a5d.webp)
-   ![شاشة Tillo: اطبع ملصقات الباركود والسعر](https://tillopro.com/help/img/ar/label-printer-c2cf32a0.webp)
+   ![شاشة Tillo: علامة على «إعداد» (في الأعلى)](https://tillopro.com/help/img/ar/labels-110550af.webp)
+   ![شاشة Tillo: اطبع ملصقات الباركود والسعر](https://tillopro.com/help/img/ar/label-printer-a6e285aa.webp)
 3. اضغط على المنتجات التي تريد ملصقات لها وحدّد العدد لكل منها.
-   ![شاشة Tillo: علامة على «أرز بسمتي» (في الوسط)](https://tillopro.com/help/img/ar/labels-be89116c.webp)
+   ![شاشة Tillo: علامة على «أرز بسمتي» (في الوسط)](https://tillopro.com/help/img/ar/labels-4fe9260e.webp)
 4. اضغط زر الطباعة في الأسفل.
-   ![شاشة Tillo: علامة على «أعدّ طابعة الملصقات» (في الأسفل)](https://tillopro.com/help/img/ar/labels-568a1cec.webp)
+   ![شاشة Tillo: علامة على «أعدّ طابعة الملصقات» (في الأسفل)](https://tillopro.com/help/img/ar/labels-815a4001.webp)
 
 ## معلومات مفيدة
 

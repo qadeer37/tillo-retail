@@ -1,17 +1,19 @@
 # پرانے ادھار کے ساتھ نیا گاہک کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/add-customer
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/add-customer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** کھولیں اور **گاہک** دبائیں۔ نام اور موبائل نمبر لکھیں، پہلے سے جو ادھار ہے وہ **پرانا ادھار (اختیاری)** میں لکھیں، پھر **محفوظ کریں** دبائیں۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، پھر تلاش کے خانے کے ساتھ **گاہک**۔
-   ![ٹلو کی اسکرین: «گاہک» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/khata-72e7c7f0.webp)
+   ![ٹلو کی اسکرین: «گاہک» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/khata-18c38153.webp)
 2. نام لکھیں، یا **فون بک** دبا کر فون سے بندہ چن لیں۔ موبائل نمبر ہو تو بل اور یاد دہانی بھیج سکتے ہیں۔
-   ![ٹلو کی اسکرین: «فون بک» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-106703a4.webp)
+   ![ٹلو کی اسکرین: «فون بک» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-0ab48ea2.webp)
 3. پرانی کاپی کا ادھار باقی ہو تو رقم **پرانا ادھار (اختیاری)** میں لکھیں۔ پھر **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «پرانا ادھار (اختیاری)» (نیچے دائیں طرف)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-6f28407e.webp)
+   ![ٹلو کی اسکرین: «پرانا ادھار (اختیاری)» (نیچے دائیں طرف)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-b6b6b974.webp)
 
 ## یاد رکھیں
 

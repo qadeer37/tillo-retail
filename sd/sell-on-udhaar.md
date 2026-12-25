@@ -1,19 +1,21 @@
 # اڌار تي ڪيئن وڪڻون، يا ڪجهه رقم هاڻي ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پئسا وٺو** دٻايو، پوءِ **اڌار**، گراهڪ چونڊيو يا نئون لکو، ۽ **وڪرو مڪمل ڪريو** دٻايو. ڪجهه رقم هاڻي ملي ته **هاڻي ڏنا (باقي کاتي ۾)** ۾ لکو، باقي ان جي کاتي ۾ هلي ويندي.
 
 ## طريقو
 
 1. شيون بل تي وجهو ۽ **پئسا وٺو** دٻايو. پوءِ **اڌار** دٻايو.
-   ![Tillo جي اسڪرين: «اڌار» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-82d6210f.webp)
+   ![Tillo جي اسڪرين: «اڌار» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-e1c73d2c.webp)
 2. گراهڪ دٻايو، يا نئون نالو لکو. موبائل نمبر ضروري ناهي، پر ان سان ياد ڏياريندڙ موڪلي سگهو ٿا.
-   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-20c0c2fa.webp)
+   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-8005f344.webp)
 3. ڪجهه رقم هاڻي ڏئي ته **هاڻي ڏنا (باقي کاتي ۾)** ۾ لکو.
-   ![Tillo جي اسڪرين: «هاڻي ڏنا (باقي کاتي ۾)» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-customer-e1711ec7.webp)
+   ![Tillo جي اسڪرين: «هاڻي ڏنا (باقي کاتي ۾)» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-customer-4d9ebf7c.webp)
 4. **وڪرو مڪمل ڪريو** دٻايو. بل **کاتو** ۾ گراهڪ جي صفحي تي اچي ويندو.
-   ![Tillo جي اسڪرين: «وڪرو مڪمل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-customer-61d7ca76.webp)
+   ![Tillo جي اسڪرين: «وڪرو مڪمل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/pay-udhaar-customer-a9f68577.webp)
 
 ## وڌيڪ سوال
 

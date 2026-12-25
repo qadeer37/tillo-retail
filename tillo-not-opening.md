@@ -1,6 +1,8 @@
 # Tillo Khata closes by itself or does not open. What should I do?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/tillo-not-opening
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/tillo-not-opening
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Update Tillo Khata from Google Play and restart your phone. Do not uninstall it or clear its data, because a shop that is not backed up would be lost. If it still closes, message Tillo on WhatsApp.
 

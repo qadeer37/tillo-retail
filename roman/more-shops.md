@@ -1,17 +1,19 @@
 # Kya aik hi phone par Tillo mein do ya ziada dukanen rakh sakte hain?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ji haan, 9 tak. **Aur** mein dukan ke naam ke sath wala chhota button dabayen, phir **Aik aur dukan shamil karen**. Har dukan ka saman, bill, khata, stock aur backup alag rehta hai.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir dukan ke naam wale card ke aakhir mein chhota button dabayen.
-   ![Tillo ki screen: “Dukan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-5c1fffe0.webp)
+   ![Tillo ki screen: “Dukan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-426a66a3.webp)
 2. **Aik aur dukan shamil karen** dabayen.
-   ![Tillo ki screen: “Aik aur dukan shamil karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/your-shops-8ade5629.webp)
+   ![Tillo ki screen: “Aik aur dukan shamil karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/your-shops-fa9a05ff.webp)
 3. Nayi dukan ka naam likhen. Branch ho to isi dukan ka saman le kar shuru karen. Alag karobar ho to 3 namoonon se shuru karen. Phir **Dukan banayen** dabayen.
-   ![Tillo ki screen: “Dukan banayen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/add-shop-9c24404d.webp)
+   ![Tillo ki screen: “Dukan banayen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/add-shop-efd62947.webp)
 
 ## Yaad rakhen
 

@@ -1,18 +1,20 @@
 # محفوظ ڪيل بل ڪيئن بدلايون، منسوخ ڪريون يا ڊليٽ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/change-or-delete-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** يا **حساب** ۾ **سڀ بل** دٻايو، بل کوليو، ۽ **بدلايو** يا **ڊليٽ ڪريو** دٻايو. اسٽاڪ، کاتو ۽ ڏينهن جو حساب پاڻ ٺيڪ ٿي وڃي ٿو.
 
 ## طريقو
 
 1. **وڪڻو** جي مٿان **سڀ بل** دٻايو ۽ بل دٻايو. بل نمبر يا گراهڪ جي نالي سان به ڳولي سگهو ٿا.
-   ![Tillo جي اسڪرين: «سڀ بل» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-15a64c02.webp)
-   ![Tillo جي اسڪرين: محفوظ بل بدلايو يا ڊليٽ ڪريو](https://tillopro.com/help/img/sd/all-bills-94279fc3.webp)
+   ![Tillo جي اسڪرين: «سڀ بل» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-83607520.webp)
+   ![Tillo جي اسڪرين: محفوظ بل بدلايو يا ڊليٽ ڪريو](https://tillopro.com/help/img/sd/all-bills-1f88fd31.webp)
 2. درست ڪرڻ لاءِ **بدلايو** دٻايو. بل **وڪڻو** تي کلي ويندو: شيون وجهو، ڪڍو يا بدلايو، پوءِ **تبديليون محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «بدلايو» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-90b7d4d6.webp)
+   ![Tillo جي اسڪرين: «بدلايو» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-7bb62ffd.webp)
 3. منسوخ ڪرڻ لاءِ **ڊليٽ ڪريو** دٻايو ۽ چاهيو ته سبب لکو.
-   ![Tillo جي اسڪرين: «ڊليٽ ڪريو» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-48d67b85.webp)
+   ![Tillo جي اسڪرين: «ڊليٽ ڪريو» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-96a593f7.webp)
 
 ## ياد رکو
 

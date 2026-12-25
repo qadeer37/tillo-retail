@@ -1,15 +1,17 @@
 # پېرودونکي ته په واټس اپ د پور یادونه څنګه وکړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/udhaar-reminder
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/udhaar-reminder
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **کاته** کې د پېرودونکي تر څنګ د واټس اپ تڼۍ ووهئ. Tillo ستاسو د دوکان د نوم او پیسو انځور جوړوي او واټس اپ له چمتو پیغام سره خلاصوي. لېږل یې ستاسو کار دی.
 
 ## ګامونه
 
 1. **کاته** ووهئ. د هغه پېرودونکي تر څنګ چې پور پرې دی، د واټس اپ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «د واټس اپ یادونه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/khata-10daadff.webp)
+   ![د Tillo سکرین: پر «د واټس اپ یادونه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/khata-c69c8408.webp)
 2. انځور وګورئ او **په واټس اپ یې ولېږئ** یا **SMS ولېږئ** ووهئ.
-   ![د Tillo سکرین: پر «په واټس اپ یې ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/reminder-2c18c344.webp)
+   ![د Tillo سکرین: پر «په واټس اپ یې ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/reminder-785c5e4b.webp)
 3. په واټس اپ کې د پېرودونکي خبرې خلاصېږي. هلته یې ولېږئ.
 
 ## په یاد ولرئ

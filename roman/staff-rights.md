@@ -1,15 +1,17 @@
 # Mulazim Tillo mein kya dekhe aur kya kare, ye kaise tay karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/staff-rights
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Main phone par **Aur**, **Phones aur computer**, phir mulazim ke phone ke neeche **Ijazaten** dabayen. **Salesman** jaisa tayyar set chunen, ya har ijazat alag alag on ya band karen.
 
 ## Tareeqa
 
 1. Main phone par **Aur** aur phir **Phones aur computer** dabayen.
-   ![Tillo ki screen: “Phones aur computer” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-511f3767.webp)
+   ![Tillo ki screen: “Phones aur computer” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-d3df47aa.webp)
 2. Mulazim ke phone ke neeche **Ijazaten** dabayen.
-   ![Tillo ki screen: “Ijazaten” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/phones-joined-abf8f063.webp)
+   ![Tillo ki screen: “Ijazaten” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/phones-joined-9edeb9c1.webp)
 3. Koi set chunen, jaise **Manager** ya **Salesman**, ya ijazaten aik aik kar ke badlen. Munafa chhupane ke liye **Sale, khareed qeemat aur munafa dekhe** band kar den.
    ![Tillo ki screen: “Manager” (upar), “Salesman” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/phones-rights-0bb3186b.webp)
 4. **Save karen** dabayen. Doosra phone jaise hi internet par aayega, badal jayega.

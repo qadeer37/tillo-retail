@@ -1,15 +1,17 @@
 # كيف أغيّر حجم الإيصال أو اتجاهه أو نصه؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعدادات الطباعة**. اختر عرض الورق، وحجم الخط، ولغة الإيصال، ورمز QR الذي يُطبع. وتعرض الصورة على الشاشة كيف سيبدو الإيصال.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم **إعدادات الطباعة**.
-   ![شاشة Tillo: علامة على «إعدادات الطباعة» (في الأسفل)](https://tillopro.com/help/img/ar/more-5178a1f2.webp)
+   ![شاشة Tillo: علامة على «إعدادات الطباعة» (في الأسفل)](https://tillopro.com/help/img/ar/more-398cb08e.webp)
 2. اختر **عرض الورق** و**حجم خط الإيصال**. واختر للإيصال **الإنجليزية والعربية** أو **العربية** وحدها.
-   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «صغير» (في الوسط)](https://tillopro.com/help/img/ar/printer-receipt-614e61a7.webp)
+   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «صغير» (في الوسط)](https://tillopro.com/help/img/ar/printer-receipt-780f4d83.webp)
 3. تحت **رمز QR على الإيصال** اختر موقع محلك على خرائط Google أو بلا رمز QR. أضف أولًا رابط خرائط Google في **إضافات**.
    ![شاشة Tillo: علامة على «رمز QR على الإيصال» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/printer-below-30b17f1a.webp)
 

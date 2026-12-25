@@ -1,19 +1,21 @@
 # كيف أستخدم Tillo Khata على هاتف ثانٍ؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/second-phone
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/second-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 على هاتف المحل اضغط **المزيد**، ثم **الهواتف**، ثم **أضف هاتفًا**. وعلى الهاتف الجديد اضغط **انضم إلى محل (هاتف ثانٍ)** وامسح الرمز. يعمل ما يصل إلى 5 هواتف معًا مجانًا بالمنتجات والفواتير والدفتر والمخزون نفسها.
 
 ## الخطوات
 
 1. على الهاتف الذي فيه المحل اضغط **المزيد**، ثم **الهواتف**.
-   ![شاشة Tillo: علامة على «الهواتف» (في الوسط)](https://tillopro.com/help/img/ar/more-7640a503.webp)
+   ![شاشة Tillo: علامة على «الهواتف» (في الوسط)](https://tillopro.com/help/img/ar/more-a59ce2f0.webp)
 2. اضغط **أضف هاتفًا**. في المرة الأولى اكتب رقم هاتف المحل واختر كلمة مرور. تحتاج هذه الخطوة إلى الإنترنت.
    ![شاشة Tillo: علامة على «أضف هاتفًا» (في الأعلى)](https://tillopro.com/help/img/ar/phones-ecbb8d19.webp)
 3. يظهر رمز QR. يعمل 10 دقائق ولهاتف واحد فقط.
    ![شاشة Tillo: علامة على (في الأعلى)](https://tillopro.com/help/img/ar/phones-qr-3ed8ab9a.webp)
 4. على الهاتف الجديد ثبّت Tillo Khata وافتحه، واضغط **انضم إلى محل (هاتف ثانٍ)**، ووجّه الكاميرا إلى الرمز.
-   ![شاشة Tillo: علامة على «انضم إلى محل (هاتف ثانٍ)» (في الأسفل)](https://tillopro.com/help/img/ar/welcome-end-fe7f42e0.webp)
+   ![شاشة Tillo: علامة على «انضم إلى محل (هاتف ثانٍ)» (في الأسفل)](https://tillopro.com/help/img/ar/welcome-end-880673b1.webp)
 5. على الهاتف الرئيسي اختر ما يمكن للهاتف الجديد أن يفعله، مثل **مندوب**، واضغط **حفظ**.
    ![شاشة Tillo: علامة على «مندوب» (في الأعلى)، «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/phones-rights-a881f33e.webp)
 

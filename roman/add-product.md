@@ -1,19 +1,21 @@
 # Tillo Khata mein nayi product kaise shamil karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/add-product
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/add-product
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Product** dabayen. Barcode scan karen ya likhen, naam aur **Bechne ki qeemat** likhen, aur **Save karen** dabayen. Sirf naam zaroori hai.
 
 ## Tareeqa
 
 1. **Saman** dabayen, phir neeche **Product**.
-   ![Tillo ki screen: “Product” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-94f9e009.webp)
+   ![Tillo ki screen: “Product” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-6942a479.webp)
 2. **Scan** daba kar barcode scan karen. Bohat si aam cheezon ka naam Tillo khud likh deta hai. Barcode na ho to khali chhor den.
-   ![Tillo ki screen: “Scan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-3cfa4ac3.webp)
-3. Naam aur **Bechne ki qeemat** likhen. Munafa dekhne ke liye **Khareed qeemat** likhen, aur stock ginna ho to **Abhi stock**.
-   ![Tillo ki screen: “Bechne ki qeemat” (darmiyan mein baen taraf), “Khareed qeemat” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-895fef45.webp)
+   ![Tillo ki screen: “Scan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-155a46e0.webp)
+3. Naam aur **Bechne ki qeemat** likhen. Munafa dekhne ke liye **Khareed qeemat** likhen, aur stock ginna ho to **Abhi stock**. Stock likhte hi us ki expiry ka khana bhi khul jata hai.
+   ![Tillo ki screen: “Bechne ki qeemat” (darmiyan mein baen taraf), “Khareed qeemat” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-dd8cf287.webp)
 4. **Save karen** dabayen, ya aik aur shamil karne ke liye **Save, agli**.
-   ![Tillo ki screen: “Save karen” (neeche daen taraf), “Save, agli” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-ac066738.webp)
+   ![Tillo ki screen: “Save karen” (neeche daen taraf), “Save, agli” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-new-0a33a011.webp)
 
 ## Yaad rakhen
 
@@ -36,6 +38,7 @@ Jitni chahen. Dukanen Tillo ko hazaron products ke sath chalati hain.
 - [Koi cheez carton, dabbe, darjan ya patte ke hisaab se kaise bechen?](https://tillopro.com/help/roman/cartons-and-packs.md)
 - [Supplier se aaya hua maal (khareedari) kaise likhen?](https://tillopro.com/help/roman/add-purchase.md)
 - [Product ki qeemat ya khareed qeemat kaise badlen?](https://tillopro.com/help/roman/change-product-price.md)
+- [Maal ki expiry ka hisaab kaise rakhen?](https://tillopro.com/help/roman/expiry-dates.md)
 
 ## The buttons on this page in the other languages of the app
 

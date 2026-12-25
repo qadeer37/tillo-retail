@@ -1,6 +1,8 @@
 # د یوه تلیفون بلونه پر بل نه ښکاري. څه وکړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/phones-not-syncing
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/phones-not-syncing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دواړه تلیفونونه له انټرنېټ سره ونښلوئ او پر دواړو Tillo خلاص کړئ. په **نور**، **تلیفونونه او کمپیوټرونه** کې باید د هر تلیفون لاندې **همغږی شو** لیکلي وي. بې انټرنېټه جوړ شوي بلونه هغه وخت ځي چې انټرنېټ راشي.
 
@@ -8,10 +10,10 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 
 1. پر دواړو تلیفونونو موبایل ډېټا یا وای فای چالان کړئ او Tillo Khata خلاص کړئ.
 2. پر اصلي تلیفون **نور**، بیا **تلیفونونه او کمپیوټرونه** ووهئ، او د هر تلیفون لاندې کرښه وګورئ.
-   ![د Tillo سکرین: پر «همغږی شو» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-f39ebef7.webp)
+   ![د Tillo سکرین: پر «همغږی شو» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-fefc6c84.webp)
 3. که لیکي چې څه د لېږلو په تمه دي، هغه تلیفون یوه دقیقه له انټرنېټ او خلاص Tillo سره وساتئ.
 4. که لیکي چې تلیفون 30 ورځې نه دی لیدل شوی، **تلیفون ور زیات کړئ** ووهئ او پر هغه تلیفون نوی کوډ سکین کړئ.
-   ![د Tillo سکرین: پر «تلیفون ور زیات کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-cd123628.webp)
+   ![د Tillo سکرین: پر «تلیفون ور زیات کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-c7c9049b.webp)
 
 ## په یاد ولرئ
 

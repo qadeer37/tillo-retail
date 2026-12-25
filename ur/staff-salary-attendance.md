@@ -1,19 +1,21 @@
 # ملازموں کی حاضری، ایڈوانس اور تنخواہ کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ**، **والیٹ**، **عملہ** کھولیں۔ ہر ملازم اس کی تنخواہ کے ساتھ شامل کریں۔ جو نہ آئے اسے غیر حاضر لگائیں، ایڈوانس لکھیں، اور تنخواہ کے دن ٹلو بتا دے گا کتنی دینی ہے۔
 
 ## طریقہ
 
 1. **کھاتہ**، **والیٹ**، پھر **عملہ** دبائیں۔ **عملہ شامل کریں** دبا کر نام اور دن، ہفتے یا مہینے کی تنخواہ لکھیں۔
-   ![ٹلو کی اسکرین: «عملہ · 1» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-b7c782d9.webp)
+   ![ٹلو کی اسکرین: «عملہ · 1» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-f592b6a0.webp)
 2. **حاضری** دبائیں۔ سب پہلے سے حاضر ہوتے ہیں، اس لیے صرف وہی لگائیں جو نہیں آیا یا آدھا دن آیا۔
-   ![ٹلو کی اسکرین: «کام پر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/attendance-236b95bb.webp)
+   ![ٹلو کی اسکرین: «کام پر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/attendance-5e0dc938.webp)
 3. ملازم پر ٹیپ کر کے اس کا صفحہ کھولیں۔ وہ پہلے پیسے لے تو **پیشگی** دبائیں۔
-   ![ٹلو کی اسکرین: «پیشگی» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-page-15010aab.webp)
+   ![ٹلو کی اسکرین: «پیشگی» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-page-526d291e.webp)
 4. تنخواہ کے دن **تنخواہ دیں** دبائیں۔ غیر حاضری اور ایڈوانس ٹلو پہلے ہی کاٹ چکا ہوتا ہے۔ دیکھ کر محفوظ کریں۔
-   ![ٹلو کی اسکرین: «دیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/staff-pay-6d1b2e5d.webp)
+   ![ٹلو کی اسکرین: «دیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/staff-pay-3f716f5f.webp)
 
 ## یاد رکھیں
 

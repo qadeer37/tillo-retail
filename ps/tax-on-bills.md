@@ -1,15 +1,17 @@
 # پر خپلو بلونو GST، د پلور مالیه یا VAT څنګه ولګوم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/tax-on-bills
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/tax-on-bills
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **ترتیبات**، **مالیه** خلاص کړئ او **په بلونو مالیه ور زیاته کړئ** چالان کړئ. د مالیې نوم او سلنه زیاته کړئ. بیا پر هر بل حساب او چاپېږي.
 
 ## ګامونه
 
 1. **نور**، **ترتیبات**، بیا **مالیه** ووهئ.
-   ![د Tillo سکرین: پر «مالیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/settings-f7f491c1.webp)
+   ![د Tillo سکرین: پر «مالیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/settings-fab5e2f1.webp)
 2. **په بلونو مالیه ور زیاته کړئ** چالان کړئ او **مالیه ور زیاته کړئ** ووهئ.
-   ![د Tillo سکرین: پر «په بلونو مالیه ور زیاته کړئ» (پاس)، «مالیه ور زیاته کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/tax-8548c0f7.webp)
+   ![د Tillo سکرین: پر «په بلونو مالیه ور زیاته کړئ» (پاس)، «مالیه ور زیاته کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/tax-639276a2.webp)
 3. نوم ولیکئ، لکه GST، او سلنه، لکه 18. وټاکئ چې پر ټول بل وي که یوازې پر ټاکلو توکو، او خوندي یې کړئ.
 4. که غواړئ NTN یا STRN پر بلونو چاپ شي، ویې لیکئ.
 

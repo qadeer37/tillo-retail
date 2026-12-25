@@ -1,15 +1,17 @@
 # How do I sell a product by the carton, box, dozen or strip?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/cartons-and-packs
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/cartons-and-packs
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the product, and under **Packing** add a pack with its name, how many are inside and its price. On the bill you can then switch the item between single pieces and that pack with one tap.
 
 ## Steps
 
 1. Open **Products** and tap the product.
-   ![Tillo screen: “73.5 kg” (in the middle on the left) marked](https://tillopro.com/help/img/en/products-25d3a9c9.webp)
+   ![Tillo screen: “73.5 kg” (in the middle on the left) marked](https://tillopro.com/help/img/en/products-a3f1e2fb.webp)
 2. Scroll down to **Packing** and tap **Carton**, or **Other** for any other pack. Type how many pieces are inside, such as 24, and the carton's price.
-   ![Tillo screen: “Packing” (in the middle on the left), “Inside” (in the middle) marked](https://tillopro.com/help/img/en/product-packs-dff1e89c.webp)
+   ![Tillo screen: “Packing” (in the middle on the left), “Inside” (in the middle) marked](https://tillopro.com/help/img/en/product-packs-9586c2a4.webp)
 3. If the carton has its own barcode, scan it into the pack. Then tap **Save product**.
 4. On **Sell**, add the item and tap the pack's name on its line. If you scan the carton's own barcode, the carton goes on the bill by itself.
 

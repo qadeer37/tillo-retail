@@ -1,6 +1,8 @@
 # له Excel یا CSV څخه خپل توکي Tillo ته څنګه راوړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/import-products
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/import-products
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **توکي راوړئ** خلاص کړئ او خپل Excel (.xlsx) یا CSV فایل وټاکئ. Tillo د نوم، بیې، د پېر د بیې، بارکوډ او سټاک ستنې پخپله پیدا کوي، او د زیاتولو نه مخکې یې درښیي چې وګورئ.
 
@@ -16,8 +18,8 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 
 2. فایل په واټس اپ یا ایمیل خپل تلیفون ته ولېږئ او خوندي یې کړئ.
 3. په Tillo کې **نور**، **توکي راوړئ**، بیا **Excel یا CSV فایل وټاکئ** ووهئ.
-   ![د Tillo سکرین: پر «توکي راوړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-a836c3d3.webp)
-   ![د Tillo سکرین: پر «Excel یا CSV فایل وټاکئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/import-367d3b9e.webp)
+   ![د Tillo سکرین: پر «توکي راوړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/more-below-ee163330.webp)
+   ![د Tillo سکرین: پر «Excel یا CSV فایل وټاکئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/import-09f67a65.webp)
 4. هغه توکي او ستنې وګورئ چې Tillo پیدا کړي دي. د ستنې د بدلولو لپاره پرې ټک وکړئ، بیا توکي زیات کړئ.
 
 ## په یاد ولرئ

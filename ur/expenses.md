@@ -1,18 +1,20 @@
 # دکان کے خرچے کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/expenses
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/expenses
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں، **اخراجات** کھولیں اور **خرچ** دبائیں۔ کس چیز کا خرچہ ہے چنیں، رقم لکھیں، بتائیں گلے سے دیا یا بینک سے، اور محفوظ کریں۔
 
 ## طریقہ
 
 1. **حساب** دبائیں، نیچے جا کر **اخراجات** دبائیں۔ پھر **خرچ** دبائیں۔
-   ![ٹلو کی اسکرین: «اخراجات» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-expenses-620ec2ab.webp)
-   ![ٹلو کی اسکرین: «+ خرچ» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/expenses-c020cd4b.webp)
+   ![ٹلو کی اسکرین: «اخراجات» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-expenses-2e282686.webp)
+   ![ٹلو کی اسکرین: «خرچ» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/expenses-8d8d5ef8.webp)
 2. خرچے کی قسم پر ٹیپ کریں، جیسے **کرایہ** یا **بجلی**، یا اپنی لکھیں۔ رقم لکھیں۔
-   ![ٹلو کی اسکرین: «کرایہ» (اوپر دائیں طرف)، «بجلی» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/expense-new-bf23e1f2.webp)
+   ![ٹلو کی اسکرین: «کرایہ» (اوپر دائیں طرف)، «بجلی» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/expense-new-589b18c3.webp)
 3. **کہاں سے دیے** میں **گلہ (نقد)** یا **بینک / والیٹ** چنیں، اور **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «گلہ (نقد)» (درمیان میں دائیں طرف)، «بینک / والیٹ» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/expense-new-9cf8f6a5.webp)
+   ![ٹلو کی اسکرین: «گلہ (نقد)» (درمیان میں دائیں طرف)، «بینک / والیٹ» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/expense-new-86afcb57.webp)
 
 ## یاد رکھیں
 

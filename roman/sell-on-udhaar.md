@@ -1,19 +1,21 @@
 # Udhaar par kaise bechen, ya kuch raqam abhi kaise len?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Paise len** dabayen, phir **Udhaar**, gahak chunen ya naya likhen, aur **Sale mukammal karen** dabayen. Kuch raqam abhi mile to **Abhi diye (baqi khate mein)** mein likhen, baqi us ke khate mein chali jayegi.
 
 ## Tareeqa
 
 1. Saman bill par dalen aur **Paise len** dabayen. Phir **Udhaar** dabayen.
-   ![Tillo ki screen: “Udhaar” (upar) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-d83ddadf.webp)
+   ![Tillo ki screen: “Udhaar” (upar) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-7b299fbf.webp)
 2. Gahak par tap karen, ya naya naam likhen. Mobile number zaroori nahi, magar us se yaad dihani bhej sakte hain.
-   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-512d0650.webp)
+   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-631ccf76.webp)
 3. Kuch raqam abhi de to **Abhi diye (baqi khate mein)** mein likhen.
-   ![Tillo ki screen: “Abhi diye (baqi khate mein)” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-80cba3ea.webp)
+   ![Tillo ki screen: “Abhi diye (baqi khate mein)” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-be7c84ef.webp)
 4. **Sale mukammal karen** dabayen. Bill **Khata** mein gahak ke page par aa jayega.
-   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-88280b9d.webp)
+   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-45aaa683.webp)
 
 ## Mazeed sawal
 

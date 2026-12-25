@@ -1,17 +1,19 @@
 # رسيد جو سائيز، رخ يا لکت ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **پرنٽ سيٽنگون** کوليو. پني جي ويڪر، لکت جو سائيز، کاٻي کان ساڄي يا اردو لاءِ ساڄي کان کاٻي، ۽ ڪهڙو QR ڇپجي، اهو سڀ هتي ئي چونڊيو. اسڪرين تي تصوير ڏيکاري ٿي ته رسيد ڪيئن لڳندي.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ **پرنٽ سيٽنگون**.
-   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-f8a875ff.webp)
+   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-b3ab07b3.webp)
 2. **ڪاغذ جي ويڪر** ۽ **رسيد جي اکرن جي سائيز** چونڊيو. اردو رسيد لاءِ **ساڄي کان کاٻي (اردو)** چونڊيو.
-   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «ننڍو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-211d8a65.webp)
+   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «ننڍو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-89c9a9bd.webp)
 3. **رسيد تي QR** ۾ ادائگي جو QR، گوگل ميپس تي دڪان جي جاءِ، يا ڪو QR نه، چونڊيو. پهريان **وڌيڪ** ۾ **منهنجو ادائگي QR** لڳايو، يا **اضافي** ۾ گوگل ميپس جو لنڪ.
-   ![Tillo جي اسڪرين: «QR ناهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/printer-below-4f1145e6.webp)
+   ![Tillo جي اسڪرين: «QR ناهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/printer-below-32c77712.webp)
 
 ## ياد رکو
 

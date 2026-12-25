@@ -1,19 +1,21 @@
 # د خپلو سپلایرانو کاته څنګه وساتو او پیسې څنګه ورکړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/supplier-khata
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/supplier-khata
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ او **سپلایران** ووهئ. هر پېرود چې تاسو یې لیکئ، د هماغه سپلایر کاتې ته ځي. چې پیسې ورکوئ، پر سپلایر ټک وکړئ او **ورکړل شوي** ووهئ.
 
 ## ګامونه
 
 1. **کاته**، بیا پاس **سپلایران** ووهئ. نوی په **سپلایر** زیات کړئ.
-   ![د Tillo سکرین: پر «سپلایران» (پاس)، «سپلایر» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/suppliers-34db91cf.webp)
+   ![د Tillo سکرین: پر «سپلایران» (پاس)، «سپلایر» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/suppliers-aec33f57.webp)
 2. پر سپلایر ټک وکړئ، هر پېرود او تادیه له هغې وروسته له پاتې حساب سره راځي.
-   ![د Tillo سکرین: د سپلایر کاته](https://tillopro.com/help/img/ps/supplier-d40ff8a9.webp)
+   ![د Tillo سکرین: د سپلایر کاته](https://tillopro.com/help/img/ps/supplier-60969aea.webp)
 3. **ورکړل شوي** ووهئ، پیسې ولیکئ، نغدې یا بانک وټاکئ او خوندي یې کړئ. نغدې له صندوق کمېږي.
-   ![د Tillo سکرین: پر «ورکړل شوي» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-09bd4431.webp)
+   ![د Tillo سکرین: پر «ورکړل شوي» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-0a0897f2.webp)
 4. د هغوی د مال د لیکلو لپاره **پېرود وکړئ** ووهئ.
-   ![د Tillo سکرین: پر «پېرود وکړئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-e078b298.webp)
+   ![د Tillo سکرین: پر «پېرود وکړئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-a4a1042b.webp)
 
 ## نورې پوښتنې
 

@@ -1,22 +1,24 @@
 # Tillo Khata ۾ بل ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/make-a-bill
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/make-a-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي هر شيءِ اسڪين ڪريو يا نالي سان ڳوليو، **پئسا وٺو** دٻايو، نقد، اڌار يا QR چونڊيو، ۽ **وڪرو مڪمل ڪريو** دٻايو. بل، اسٽاڪ ۽ ڏينهن جو حساب گڏ محفوظ ٿي وڃن ٿا.
 
 ## طريقو
 
 1. **وڪڻو** دٻايو. **بارڪوڊ اسڪين** دٻائي ڪئميرا شيءِ جي بارڪوڊ تي رکو. بيپ ٿيندي ۽ شيءِ بل تي اچي ويندي.
-   ![Tillo جي اسڪرين: بل ٺاهيو](https://tillopro.com/help/img/sd/sell-scan-669b9af5.webp)
+   ![Tillo جي اسڪرين: بل ٺاهيو](https://tillopro.com/help/img/sd/sell-scan-38c7876c.webp)
 2. بارڪوڊ ناهي؟ **شيءِ ڳوليو** دٻائي نالي جا ڪجهه اکر لکو، يا **لسٽ** دٻائي پنهنجين سڀني شين مان چونڊيو.
-   ![Tillo جي اسڪرين: «شيءِ ڳوليو» (مٿي ساڄي پاسي)، «لسٽ» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-16f2bd31.webp)
+   ![Tillo جي اسڪرين: «شيءِ ڳوليو» (مٿي ساڄي پاسي)، «لسٽ» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-5dc4bb3a.webp)
 3. تعداد + ۽ − سان بدلايو. ڪل رقم **پئسا وٺو** جي بٽڻ تي لکيل آهي. بل تيار ٿئي ته ان کي دٻايو.
-   ![Tillo جي اسڪرين: «1» (وچ ۾ کاٻي پاسي)، «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-1f7e889a.webp)
+   ![Tillo جي اسڪرين: «1» (وچ ۾ کاٻي پاسي)، «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-0330641c.webp)
 4. **نقد** اڳي ئي چونڊيل آهي. گراهڪ جيڪو نوٽ ڏنو ان کي دٻايو، Tillo ٻڌائيندو ته ڪيترا واپس ڪرڻا آهن.
-   ![Tillo جي اسڪرين: «پورا» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-be6442d3.webp)
+   ![Tillo جي اسڪرين: «پورا» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-94e955cb.webp)
 5. **وڪرو مڪمل ڪريو** دٻايو. توهان واپس **وڪڻو** تي اچي ويندؤ، جتان بل پرنٽ يا واٽس ايپ ڪري سگهو ٿا.
-   ![Tillo جي اسڪرين: «وڪرو مڪمل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-ca52e790.webp)
-   ![Tillo جي اسڪرين: «پرنٽ» (وچ ۾ ساڄي پاسي)، «WhatsApp» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-saved-705fbcf5.webp)
+   ![Tillo جي اسڪرين: «وڪرو مڪمل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-526d9452.webp)
+   ![Tillo جي اسڪرين: «پرنٽ» (وچ ۾ ساڄي پاسي)، «WhatsApp» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-saved-081888f5.webp)
 
 ## ياد رکو
 

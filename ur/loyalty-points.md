@@ -1,15 +1,17 @@
 # گاہکوں کو لائلٹی پوائنٹس کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/loyalty-points
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/loyalty-points
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **لائلٹی پوائنٹس** کھولیں اور **لائلٹی پوائنٹس دیں** چالو کریں۔ گاہک جو رقم دیتے ہیں اس پر پوائنٹس کماتے ہیں اور بعد کے بل میں ان سے رقم کم کرواتے ہیں۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر **لائلٹی پوائنٹس**۔
-   ![ٹلو کی اسکرین: «لائلٹی پوائنٹس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-c1282ab4.webp)
+   ![ٹلو کی اسکرین: «لائلٹی پوائنٹس» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-99fd54ab.webp)
 2. **لائلٹی پوائنٹس دیں** چالو کریں اور طے کریں Rs 100 پر کتنے پوائنٹس ملیں اور 100 پوائنٹس کتنے روپے کے ہوں۔
-   ![ٹلو کی اسکرین: «لائلٹی پوائنٹس دیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/loyalty-2a0259f9.webp)
+   ![ٹلو کی اسکرین: «لائلٹی پوائنٹس دیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/loyalty-dbb9c76c.webp)
 3. بل پر گاہک چنیں۔ وہ پوائنٹس استعمال کرنا چاہے تو **ادائیگی** پر **پوائنٹس استعمال کریں** دبائیں۔
 
 ## یاد رکھیں

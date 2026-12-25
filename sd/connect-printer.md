@@ -1,17 +1,19 @@
 # Tillo Khata سان بلوٽوٿ رسيد پرنٽر ڪيئن ڳنڍيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/connect-printer
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/connect-printer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پرنٽر آن ڪريو، **وڌيڪ**، **پرنٽ سيٽنگون** کوليو ۽ لسٽ ۾ پنهنجو پرنٽر دٻايو. 58 يا 80 ملي ميٽر پنو چونڊيو ۽ **ٽيسٽ پرنٽ** دٻايو. 58 يا 80 ملي ميٽر جو ڪو به بلوٽوٿ ٿرمل پرنٽر هلي ٿو.
 
 ## طريقو
 
 1. پرنٽر ۾ پني جو رول وجهي ان کي آن ڪريو. Tillo ۾ **وڌيڪ**، پوءِ **پرنٽ سيٽنگون** دٻايو.
-   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-f8a875ff.webp)
+   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-b3ab07b3.webp)
 2. فون پڇي ته Tillo کي پرنٽر ڳولڻ جي اجازت ڏيو. **پرنٽر** ۾ پنهنجو پرنٽر دٻايو. اينڊرائيڊ ڪوڊ گهري ته 0000 يا 1234 لکو.
-   ![Tillo جي اسڪرين: «MPT-II» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-ba93afab.webp)
+   ![Tillo جي اسڪرين: «MPT-II» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-fa453112.webp)
 3. **ڪاغذ جي ويڪر** ۾ ننڍي پرنٽر لاءِ 58 ملي ميٽر يا وڏي لاءِ 80 ملي ميٽر چونڊيو.
-   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «80 ملي ميٽر (ويڪرو)» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-2a136c44.webp)
+   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «80 ملي ميٽر (ويڪرو)» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-82b698a4.webp)
 4. **ٽيسٽ پرنٽ** دٻايو. ٺيڪ ڇپجي ته **ها، ٺيڪ آهي** دٻايو.
 
 ## ياد رکو

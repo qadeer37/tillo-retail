@@ -1,19 +1,21 @@
 # كيف أضيف منتجًا إلى Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/add-product
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/add-product
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات** واضغط **منتج**. امسح الباركود أو اكتبه، واكتب الاسم و**سعر البيع**، ثم اضغط **حفظ**. الاسم وحده مطلوب.
 
 ## الخطوات
 
 1. اضغط **المنتجات**، ثم **منتج** في الأسفل.
-   ![شاشة Tillo: علامة على «منتج» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/products-0d28f8ba.webp)
+   ![شاشة Tillo: علامة على «منتج» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/products-726fd62a.webp)
 2. اضغط **مسح** وامسح الباركود. يملأ Tillo أسماء كثير من المنتجات المعروفة بنفسه. وإن لم يوجد باركود فاتركه فارغًا.
-   ![شاشة Tillo: علامة على «مسح» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/product-new-cbd24900.webp)
-3. اكتب الاسم و**سعر البيع**. وأضف **سعر التكلفة** لترى ربحك، و**في المخزون الآن** إن أردت أن يعدّ Tillo المخزون.
-   ![شاشة Tillo: علامة على «سعر البيع» (في الوسط على اليمين)، «سعر التكلفة» (في الوسط)](https://tillopro.com/help/img/ar/product-new-a0f44cc8.webp)
+   ![شاشة Tillo: علامة على «مسح» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/product-new-b4ad919d.webp)
+3. اكتب الاسم و**سعر البيع**. وأضف **سعر التكلفة** لترى ربحك، و**في المخزون الآن** إن أردت أن يعدّ Tillo المخزون. وعند كتابة المخزون تظهر خانة لتاريخ صلاحيته أيضًا.
+   ![شاشة Tillo: علامة على «سعر البيع» (في الوسط على اليمين)، «سعر التكلفة» (في الوسط)](https://tillopro.com/help/img/ar/product-new-941c9c4a.webp)
 4. اضغط **حفظ**، أو **حفظ والتالي** لإضافة منتج آخر.
-   ![شاشة Tillo: علامة على «حفظ» (في الأسفل على اليسار)، «حفظ والتالي» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/product-new-4bd20547.webp)
+   ![شاشة Tillo: علامة على «حفظ» (في الأسفل على اليسار)، «حفظ والتالي» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/product-new-b37e030d.webp)
 
 ## معلومات مفيدة
 
@@ -36,6 +38,7 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 - [كيف أبيع منتجًا بالكرتون أو العلبة أو الدرزن أو الشريط؟](https://tillopro.com/help/ar/cartons-and-packs.md)
 - [كيف أسجّل بضاعة اشتريتها من مورّد؟](https://tillopro.com/help/ar/add-purchase.md)
 - [كيف أغيّر سعر بيع منتج أو تكلفته؟](https://tillopro.com/help/ar/change-product-price.md)
+- [كيف أتابع تواريخ انتهاء الصلاحية؟](https://tillopro.com/help/ar/expiry-dates.md)
 
 ## The buttons on this page in the other languages of the app
 

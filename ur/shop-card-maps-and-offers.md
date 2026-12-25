@@ -1,21 +1,23 @@
 # دکان کا کارڈ کیسے بنائیں، گوگل میپس پر کیسے آئیں، یا گاہکوں کو آفر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/shop-card-maps-and-offers
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایکسٹرا** کھولیں۔ یہاں دکان کا تصویری کارڈ بنتا ہے، دکان قدم بہ قدم گوگل میپس پر آتی ہے، واٹس ایپ پر آفرز جاتی ہیں، اور بجلی، گیس اور کرائے کے بل یاد دلائے جاتے ہیں۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر تقریباً آخر میں **ایکسٹرا**۔
-   ![ٹلو کی اسکرین: «ایکسٹرا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-ec4eb5d9.webp)
+   ![ٹلو کی اسکرین: «ایکسٹرا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-62b4674b.webp)
 2. **دکان کا کارڈ** دکان کے نام، فون، پتے اور QR والی تصویر بناتا ہے۔ اسے واٹس ایپ کریں یا پرنٹ کریں۔
-   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/shop-card-cda91c8d.webp)
+   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/shop-card-0587d3bc.webp)
 3. **دکان گوگل میپس پر لائیں** ہر قدم بتاتا ہے، آپ کی تفصیل کاپی کرنے کے لیے تیار ہوتی ہے۔
-   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/google-maps-2883192b.webp)
+   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/google-maps-4dbe08b6.webp)
 4. **واٹس ایپ آفرز** واٹس ایپ اسٹیٹس کے لیے آفر کارڈ بناتا ہے، یا گاہکوں کو ایک ایک کر کے بھیجتا ہے۔
-   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/offers-05f7292d.webp)
+   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/offers-9bac122b.webp)
 5. **بلوں کی یاد دہانی** ہر بل کی آخری تاریخ سے دو دن پہلے بتاتا ہے، اور بل کھول دیتا ہے۔
-   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/bill-reminders-a8e1c07a.webp)
+   ![ٹلو کی اسکرین: دکان کا کارڈ، گوگل میپس، آفرز اور بل یاد دہانی](https://tillopro.com/help/img/ur/bill-reminders-ca2b5670.webp)
 
 ## ملتے جلتے گائیڈ
 

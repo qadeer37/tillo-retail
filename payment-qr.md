@@ -1,18 +1,20 @@
 # How do I take payment by QR (Raast, JazzCash, Easypaisa or bank)?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/payment-qr
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/payment-qr
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Pay**, then **QR / Wallet**. The first time, choose your bank or wallet and type your account number once. After that Tillo shows a QR with the bill's amount in it, and the customer pays from any bank or wallet app.
 
 ## Steps
 
 1. Put the items on the bill, tap **Pay**, then **QR / Wallet**.
-   ![Tillo screen: “QR / Wallet” (at the top on the right) marked](https://tillopro.com/help/img/en/pay-cash-6ca32432.webp)
+   ![Tillo screen: “QR / Wallet” (at the top on the right) marked](https://tillopro.com/help/img/en/pay-cash-737178f1.webp)
 2. The first time, choose your bank or wallet, type the account number or IBAN and tap **Make QR**.
 3. Show the QR to the customer. The amount is already in it.
-   ![Tillo screen: Take payment by QR](https://tillopro.com/help/img/en/pay-qr-c9af8c1e.webp)
+   ![Tillo screen: Take payment by QR](https://tillopro.com/help/img/en/pay-qr-d94a9f9d.webp)
 4. When the money has come to your bank or wallet app, tap **Complete sale**.
-   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-qr-84b7ab8e.webp)
+   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-qr-7e5f8bdc.webp)
 
 ## Good to know
 

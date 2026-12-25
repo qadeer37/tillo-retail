@@ -1,18 +1,20 @@
 # النسخ الاحتياطي لا يعمل أو توقف. كيف أصلحه؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/backup-not-working
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/backup-not-working
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعدادات النسخ الاحتياطي** واقرأ الرسالة هناك. غالبًا لا يوجد إنترنت، أو يطلب Google تسجيل الدخول مجددًا، أو امتلأت مساحة حساب Google.
 
 ## الخطوات
 
 1. تأكد من أن الهاتف متصل بالإنترنت، ثم افتح **المزيد**، **إعدادات النسخ الاحتياطي**.
-   ![شاشة Tillo: علامة على «إعدادات النسخ الاحتياطي» (في الأعلى)](https://tillopro.com/help/img/ar/more-695aceeb.webp)
+   ![شاشة Tillo: علامة على «إعدادات النسخ الاحتياطي» (في الوسط)](https://tillopro.com/help/img/ar/more-87759420.webp)
 2. إن ظهرت **يطلب Google تسجيل الدخول مجددًا** فاضغط **تسجيل الدخول** واختر الحساب نفسه.
 3. إن امتلأت مساحة Google فاحذف ملفات أو صورًا قديمة من Google Drive أو Gmail أو صور Google، أو اختر حسابًا آخر بـ **حساب آخر**.
-   ![شاشة Tillo: علامة على «حساب آخر» (في الوسط)](https://tillopro.com/help/img/ar/backup-394f8890.webp)
+   ![شاشة Tillo: علامة على «حساب آخر» (في الوسط)](https://tillopro.com/help/img/ar/backup-f975e050.webp)
 4. اضغط **انسخ احتياطيًا الآن** وانتظر حتى تظهر **تم النسخ الاحتياطي.**
-   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-145f49be.webp)
+   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-d83f2546.webp)
 
 ## معلومات مفيدة
 

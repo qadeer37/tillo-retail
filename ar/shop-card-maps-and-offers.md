@@ -1,21 +1,23 @@
 # كيف أصنع بطاقة للمحل، أو أضعه على خرائط Google، أو أرسل عروضًا للعملاء؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/shop-card-maps-and-offers
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إضافات**. هناك تصنع بطاقة مصوّرة لمحلك، وتضع المحل على خرائط Google خطوة بخطوة، وترسل العروض على واتساب، وتُذكَّر بفواتير الكهرباء والإيجار.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم **إضافات** قرب النهاية.
-   ![شاشة Tillo: علامة على «إضافات» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-830600e5.webp)
+   ![شاشة Tillo: علامة على «إضافات» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-98dcbe83.webp)
 2. تصنع **بطاقة المحل** صورة عليها اسم محلك وهاتفه وعنوانه ورمز QR. أرسلها على واتساب أو اطبعها.
-   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/shop-card-183dda05.webp)
+   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/shop-card-71c760f4.webp)
 3. يعرض **ضع محلك على خرائط Google** كل خطوة، وبياناتك جاهزة للنسخ.
-   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/google-maps-7c5308f9.webp)
+   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/google-maps-b5cfd185.webp)
 4. تصنع **عروض واتساب** بطاقة عرض لحالة واتساب، أو لإرسالها إلى العملاء واحدًا واحدًا.
-   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/offers-aed39f51.webp)
+   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/offers-6c3b0118.webp)
 5. يخبرك **تذكير بالفواتير** قبل يومين من موعد كل فاتورة، ويفتح لك الفاتورة.
-   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/bill-reminders-83a2bdc9.webp)
+   ![شاشة Tillo: بطاقة المحل وخرائط Google والعروض وتذكير الفواتير](https://tillopro.com/help/img/ar/bill-reminders-669e88cf.webp)
 
 ## أدلة ذات صلة
 

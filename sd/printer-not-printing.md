@@ -1,6 +1,8 @@
 # منهنجو پرنٽر پرنٽ نٿو ڪري. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ڏسو ته پرنٽر آن آهي، چارج آهي، پنو سڌي پاسي آهي، ۽ فون جو بلوٽوٿ آن آهي. پوءِ **وڌيڪ**، **پرنٽ سيٽنگون** کوليو، پرنٽر ٻيهر دٻايو ۽ **ٽيسٽ پرنٽ** دٻايو.
 
@@ -9,7 +11,7 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 1. پرنٽر بند ڪري ٻيهر آن ڪريو. ان جي بتي جهڪي هجي يا ٻرندي وسامندي هجي ته چارج ڪريو.
 2. ڏسو ته فون جو بلوٽوٿ آن آهي ۽ پرنٽر ڪنهن ٻئي فون سان ڳنڍيل ناهي.
 3. Tillo ۾ **وڌيڪ**، **پرنٽ سيٽنگون** کوليو ۽ لسٽ ۾ پنهنجو پرنٽر دٻايو.
-   ![Tillo جي اسڪرين: «MPT-II» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-38259684.webp)
+   ![Tillo جي اسڪرين: «MPT-II» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/printer-a1c6f2f2.webp)
 4. **ٽيسٽ پرنٽ** دٻايو.
 
 ## وڌيڪ سوال
@@ -17,6 +19,10 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 ### پنو خالي نڪري ٿو.
 
 رول ابتو لڳل آهي. ٿرمل پنو رڳو هڪ پاسي ڇپجي ٿو: رول اٿلائي لڳايو.
+
+### اکر هلڪا يا سنها ڇپجن ٿا.
+
+پرنٽر چارج ڪريو ۽ ان جو پرنٽ هيڊ سڪل ڪپڙي سان صاف ڪريو. نئون رول لڳائي ڏسو. **پرنٽ سيٽنگون** ۾ **رسيد جي اکرن جي سائيز** هيٺ **وڏو** چونڊيو. ورزن 1.0.22 کان اردو گهري ۽ وڏي ڇپجي ٿي.
 
 ### بل هڪ پاسي کان ڪٽجي وڃي ٿو، يا تمام ننڍو اچي ٿو.
 
@@ -51,6 +57,8 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 | وڌيڪ | More |
 | پرنٽ سيٽنگون | Print settings |
 | ٽيسٽ پرنٽ | Print a test |
+| رسيد جي اکرن جي سائيز | Receipt text size |
+| وڏو | Large |
 | ڪاغذ جي ويڪر | Paper width |
 | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | Print in the printer's letters |
 | وڪڻو | Sell |

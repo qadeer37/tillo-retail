@@ -1,18 +1,20 @@
 # كيف أسجّل القروض أو جمعية أو الحسابات البنكية أو ما أخذته للبيت؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/wallet-committee-bank
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **الدفتر**، **المحفظة** واضغط **جديد**. اختر شخصًا أو جمعية أو حسابًا بنكيًا أو البيت أو شريكًا أو غير ذلك. وسجّل كل مبلغ يدخل أو يخرج.
 
 ## الخطوات
 
 1. اضغط **الدفتر**، ثم **المحفظة** في الأعلى.
-   ![شاشة Tillo: علامة على «المحفظة» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/wallet-fcf1e39a.webp)
+   ![شاشة Tillo: علامة على «المحفظة» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/wallet-5381dbd8.webp)
 2. اضغط **جديد** واختر نوع الحساب. اكتب اسمه وما فيه من مال الآن.
-   ![شاشة Tillo: علامة على «جديد» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/wallet-6bd696e5.webp)
-   ![شاشة Tillo: القروض والجمعية والحسابات البنكية](https://tillopro.com/help/img/ar/wallet-new-c8e994cc.webp)
+   ![شاشة Tillo: علامة على «جديد» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/wallet-daa22a43.webp)
+   ![شاشة Tillo: القروض والجمعية والحسابات البنكية](https://tillopro.com/help/img/ar/wallet-new-c82f3f39.webp)
 3. افتح الحساب واضغط الزر الأخضر أو الأحمر لتسجيل ما استلمته أو دفعته. وحدّد إن كان من الصندوق.
-   ![شاشة Tillo: علامة على «استُلم» (في الوسط على اليمين)، «مدفوع» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/wallet-account-61292860.webp)
+   ![شاشة Tillo: علامة على «استُلم» (في الوسط على اليمين)، «مدفوع» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/wallet-account-2abb4d03.webp)
 
 ## معلومات مفيدة
 

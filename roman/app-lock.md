@@ -1,13 +1,15 @@
 # Tillo par PIN ya fingerprint ka lock kaise lagayen, aur PIN bhool jayen to?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/app-lock
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/app-lock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **App lock** kholen aur **App lock on karen** dabayen. 4 hindson ka PIN chunen. Fingerprint ya chehre se bhi khol sakte hain.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir **App lock**.
-   ![Tillo ki screen: “App lock” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-below-5a66992e.webp)
+   ![Tillo ki screen: “App lock” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-below-fe25c218.webp)
 2. **App lock on karen** dabayen aur PIN do baar likhen.
    ![Tillo ki screen: “App lock on karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/app-lock-ca26058e.webp)
 3. **Fingerprint ya chehre se kholen** on karen, aur chunen ke Tillo kitni der baad dobara pooche.

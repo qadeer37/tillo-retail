@@ -1,17 +1,19 @@
 # د رسید اندازه، لوری یا لیکنه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د چاپ ترتیبات** خلاص کړئ. د کاغذ پلنوالی، د لیکنې اندازه، د اردو لپاره له ښي کیڼ ته، او دا چې کوم QR چاپ شي، وټاکئ. پر سکرین انځور ښیي چې رسید به څنګه وي.
 
 ## ګامونه
 
 1. **نور**، بیا **د چاپ ترتیبات** ووهئ.
-   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-6c5ed8a3.webp)
+   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-f616b6f2.webp)
 2. **د کاغذ پلنوالی** او **د رسید د لیکنې اندازه** وټاکئ. د اردو رسید لپاره **له ښي څخه کیڼ ته (اردو)** وټاکئ.
-   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «کوچنی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-93f7d469.webp)
+   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «کوچنی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-53435230.webp)
 3. په **په رسید QR** کې د پیسو QR، پر ګوګل نقشه د دوکان ځای، یا بې QR وټاکئ. لومړی په **نور** کې **زما د تادیې QR** ولګوئ، یا په **اضافي** کې د ګوګل نقشې لینک.
-   ![د Tillo سکرین: پر «QR نشته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/printer-below-e00e5cc2.webp)
+   ![د Tillo سکرین: پر «QR نشته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/printer-below-578c4b86.webp)
 
 ## په یاد ولرئ
 

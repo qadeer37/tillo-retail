@@ -1,20 +1,22 @@
 # دکان نئے فون پر کیسے لائیں، یا فون گم ہونے پر واپس کیسے لائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/new-phone
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/new-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نئے فون پر ٹلو کھاتہ انسٹال کریں، پہلی اسکرین پر **گوگل سے اپنی دکان واپس لائیں** دبائیں، اور وہی گوگل اکاؤنٹ چنیں جس میں بیک اپ ہے۔ پروڈکٹس، بل، کھاتہ اور اسٹاک سب واپس آ جاتے ہیں۔
 
 ## طریقہ
 
 1. پرانا فون پاس ہو تو اس پر **مزید**، **بیک اپ سیٹنگز** کھول کر **ابھی بیک اپ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-ae9f6a00.webp)
+   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-49554c52.webp)
 2. نئے فون پر ٹلو کھاتہ انسٹال کر کے کھولیں اور **گوگل سے اپنی دکان واپس لائیں** دبائیں۔
-   ![ٹلو کی اسکرین: «گوگل سے اپنی دکان واپس لائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-b56ed23e.webp)
+   ![ٹلو کی اسکرین: «گوگل سے اپنی دکان واپس لائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-d69f6308.webp)
 3. **گوگل اکاؤنٹ چنیں** دبائیں اور بیک اپ والا اکاؤنٹ چنیں۔
-   ![ٹلو کی اسکرین: «گوگل اکاؤنٹ چنیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/restore-788d0d19.webp)
+   ![ٹلو کی اسکرین: «گوگل اکاؤنٹ چنیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/restore-1de09742.webp)
 4. سب سے نئے بیک اپ پر ٹیپ کریں، پھر **واپس لائیں** دبائیں۔
 5. **مزید**، **پرنٹ کی ترتیبات** میں پرنٹر دوبارہ جوڑ لیں۔
-   ![ٹلو کی اسکرین: «پرنٹ کی ترتیبات» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-15835c24.webp)
+   ![ٹلو کی اسکرین: «پرنٹ کی ترتیبات» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-10831095.webp)
 
 ## یاد رکھیں
 

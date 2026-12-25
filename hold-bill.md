@@ -1,17 +1,19 @@
 # How do I hold a bill and serve the next customer?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/hold-bill
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/hold-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hold** on the bill's line. The bill waits and the screen is free. Tap the bills on hold under the camera to bring it back.
 
 ## Steps
 
 1. With items on the bill, tap **Hold**.
-   ![Tillo screen: “Hold” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-358c46ee.webp)
+   ![Tillo screen: “Hold” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-670ea1b0.webp)
 2. Serve the next customer as usual. The waiting bill and its total show under the camera.
-   ![Tillo screen: “1 bill on hold” (in the middle) marked](https://tillopro.com/help/img/en/sell-hold-ce36cc75.webp)
+   ![Tillo screen: “1 bill on hold” (in the middle) marked](https://tillopro.com/help/img/en/sell-hold-d5069b3f.webp)
 3. Tap it, then tap the bill you want. It is back on the screen.
-   ![Tillo screen: Hold a bill](https://tillopro.com/help/img/en/sell-hold-list-ffbb0a7f.webp)
+   ![Tillo screen: Hold a bill](https://tillopro.com/help/img/en/sell-hold-list-bd8b50e5.webp)
 
 ## Good to know
 

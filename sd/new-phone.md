@@ -1,20 +1,22 @@
 # دڪان نئين فون تي ڪيئن آڻيون، يا فون گم ٿيڻ تي واپس ڪيئن آڻيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/new-phone
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/new-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نئين فون تي Tillo Khata انسٽال ڪريو، پهرين اسڪرين تي **گوگل مان پنهنجو دڪان واپس آڻيو** دٻايو، ۽ اهو ئي گوگل اڪائونٽ چونڊيو جنهن ۾ بيڪ اپ آهي. شيون، بل، کاتو ۽ اسٽاڪ سڀ واپس اچي وڃن ٿا.
 
 ## طريقو
 
 1. پراڻو فون وٽ هجي ته ان تي **وڌيڪ**، **بيڪ اپ سيٽنگون** کولي **هاڻي بيڪ اپ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-e968930d.webp)
+   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-f6f322ad.webp)
 2. نئين فون تي Tillo Khata انسٽال ڪري کوليو ۽ **گوگل مان پنهنجو دڪان واپس آڻيو** دٻايو.
-   ![Tillo جي اسڪرين: «گوگل مان پنهنجو دڪان واپس آڻيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-3a5cff69.webp)
+   ![Tillo جي اسڪرين: «گوگل مان پنهنجو دڪان واپس آڻيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-6d728308.webp)
 3. **گوگل اڪائونٽ چونڊيو** دٻايو ۽ بيڪ اپ وارو اڪائونٽ چونڊيو.
    ![Tillo جي اسڪرين: «گوگل اڪائونٽ چونڊيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/restore-7cc334a3.webp)
 4. سڀ کان نئون بيڪ اپ دٻايو، پوءِ **واپس آڻيو** دٻايو.
 5. **وڌيڪ**، **پرنٽ سيٽنگون** ۾ پرنٽر ٻيهر ڳنڍيو.
-   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-42b4f665.webp)
+   ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-e8fa8d46.webp)
 
 ## ياد رکو
 

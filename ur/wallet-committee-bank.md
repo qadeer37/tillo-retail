@@ -1,18 +1,20 @@
 # قرض، کمیٹی، بینک اکاؤنٹ یا گھر لے جائے گئے پیسوں کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/wallet-committee-bank
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ**، **والیٹ** کھولیں اور **نیا** دبائیں۔ بندہ، کمیٹی، بینک یا موبائل اکاؤنٹ، گھر یا پارٹنر، یا کوئی اور چنیں۔ جب بھی پیسہ آئے یا جائے، لکھ دیں۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، پھر اوپر **والیٹ**۔
-   ![ٹلو کی اسکرین: «والیٹ» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-373bf992.webp)
+   ![ٹلو کی اسکرین: «والیٹ» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-1cfb5159.webp)
 2. **نیا** دبائیں اور چنیں کہ کس قسم کا اکاؤنٹ ہے۔ نام لکھیں اور اس میں پہلے سے کچھ رقم ہو تو وہ بھی۔
-   ![ٹلو کی اسکرین: «نیا» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-49ab49dd.webp)
-   ![ٹلو کی اسکرین: قرض، کمیٹی اور بینک اکاؤنٹ](https://tillopro.com/help/img/ur/wallet-new-85b84717.webp)
+   ![ٹلو کی اسکرین: «نیا» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-4163c5cd.webp)
+   ![ٹلو کی اسکرین: قرض، کمیٹی اور بینک اکاؤنٹ](https://tillopro.com/help/img/ur/wallet-new-ff1d17e0.webp)
 3. اکاؤنٹ کھولیں اور ملی یا دی ہوئی رقم لکھنے کے لیے ہرا یا لال بٹن دبائیں۔ بتائیں کہ رقم گلے سے گئی یا نہیں۔
-   ![ٹلو کی اسکرین: «وصول ہوئے» (درمیان میں دائیں طرف)، «دیے» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-account-2c753564.webp)
+   ![ٹلو کی اسکرین: «وصول ہوئے» (درمیان میں دائیں طرف)، «دیے» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/wallet-account-38d1b852.webp)
 
 ## یاد رکھیں
 

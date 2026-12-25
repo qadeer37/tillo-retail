@@ -1,20 +1,22 @@
 # Supplier se aaya hua maal (khareedari) kaise likhen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/add-purchase
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/add-purchase
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Khareedari** dabayen. Har cheez scan karen, tadad aur rate likhen, **Stock mein dalen** dabayen, phir supplier aur ada ki hui raqam chunen. Stock barh jata hai aur jo raqam baqi ho wo supplier ke khate mein chali jati hai.
 
 ## Tareeqa
 
 1. **Saman** dabayen, phir neeche **Khareedari**.
-   ![Tillo ki screen: “Khareedari” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-3d466814.webp)
+   ![Tillo ki screen: “Khareedari” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-498dc4f6.webp)
 2. Jo cheez aayi use scan karen ya **Product talash karen** se dhoonden. Us ki line par tap kar ke likhen kitni aayi aur kis rate par.
-   ![Tillo ki screen: “Product talash karen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/purchase-a9a165f1.webp)
-   ![Tillo ki screen: Khareeda hua maal likhen](https://tillopro.com/help/img/ro/purchase-line-c4f06b8c.webp)
+   ![Tillo ki screen: “Product talash karen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/purchase-d61c96fb.webp)
+   ![Tillo ki screen: Khareeda hua maal likhen](https://tillopro.com/help/img/ro/purchase-line-f8ae050f.webp)
 3. **Stock mein dalen** dabayen.
-   ![Tillo ki screen: “Stock mein dalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/purchase-a0bd8511.webp)
+   ![Tillo ki screen: “Stock mein dalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/purchase-fb9ccea7.webp)
 4. Supplier chunen, abhi jitna diya wo likhen, aur **Save karen** dabayen.
-   ![Tillo ki screen: “Supplier (ikhtiyari)” (neeche), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/purchase-pay-e6402b78.webp)
+   ![Tillo ki screen: “Supplier (ikhtiyari)” (neeche), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/purchase-pay-e230f462.webp)
 
 ## Yaad rakhen
 

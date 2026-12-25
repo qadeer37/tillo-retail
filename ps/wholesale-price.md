@@ -1,15 +1,17 @@
 # پرچون او عمده جلا بیې څنګه وساتو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر توکي **د عمده بیه** ولیکئ. په **پلورل** کې د بل پر سر **عمده** ووهئ، هر توکی خپلې عمده بیې ته ځي.
 
 ## ګامونه
 
 1. **توکي** خلاص کړئ، پر توکي ټک وکړئ، **د عمده بیه** ولیکئ او **توکی خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «د عمده بیه» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-ed1292f3.webp)
+   ![د Tillo سکرین: پر «د عمده بیه» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-09ec1350.webp)
 2. په **پلورل** کې **عمده** ووهئ. پر بل پراته توکي هم بدلېږي.
-   ![د Tillo سکرین: پر «عمده» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-wholesale-61b79f3e.webp)
+   ![د Tillo سکرین: پر «عمده» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-wholesale-d876554f.webp)
 3. بل د معمول په څېر بشپړ کړئ. راتلونکی بل بیا له **پرچون** پیلېږي.
 
 ## په یاد ولرئ

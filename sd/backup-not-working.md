@@ -1,18 +1,20 @@
 # بيڪ اپ نٿو ٿئي يا بيهي ويو آهي. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/backup-not-working
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/backup-not-working
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **بيڪ اپ سيٽنگون** کوليو ۽ اتي لکيل پيغام پڙهو. گهڻو ڪري انٽرنيٽ نه هوندو آهي، گوگل ٻيهر سائن ان گهري ٿو، يا گوگل اڪائونٽ جي جاءِ ڀرجي چڪي هوندي آهي.
 
 ## طريقو
 
 1. ڏسو ته فون تي انٽرنيٽ آهي، پوءِ **وڌيڪ**، **بيڪ اپ سيٽنگون** کوليو.
-   ![Tillo جي اسڪرين: «بيڪ اپ سيٽنگون» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-32923354.webp)
+   ![Tillo جي اسڪرين: «بيڪ اپ سيٽنگون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-d50a38dc.webp)
 2. **گوگل ٻيهر سائن ان گهري رهيو آهي** لکيل هجي ته **سائن ان** دٻايو ۽ اهو ئي اڪائونٽ چونڊيو.
 3. گوگل جي جاءِ ڀرجي وئي هجي ته گوگل ڊرائيو، Gmail يا Google Photos مان پراڻيون فائلون يا تصويرون ڊليٽ ڪريو، يا **ٻيو اڪائونٽ** سان ٻيو اڪائونٽ چونڊيو.
-   ![Tillo جي اسڪرين: «ٻيو اڪائونٽ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-5e21b1d8.webp)
+   ![Tillo جي اسڪرين: «ٻيو اڪائونٽ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-dfbb69d8.webp)
 4. **هاڻي بيڪ اپ ڪريو** دٻايو ۽ **بيڪ اپ ٿي ويو.** اچڻ جو انتظار ڪريو.
-   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-a986d232.webp)
+   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-dfe5a547.webp)
 
 ## ياد رکو
 

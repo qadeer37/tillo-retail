@@ -1,17 +1,19 @@
 # که پېرودونکی توکي بېرته راوړي، څنګه یې واخلو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/return-goods
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/return-goods
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل خلاص کړئ، **بېرته** ووهئ، پر هغو توکو + ووهئ چې بېرته راغلي او خوندي یې کړئ. پیسې له صندوق یا د پېرودونکي له کاتې کمېږي، او توکي بېرته سټاک ته ځي.
 
 ## ګامونه
 
 1. **ټول بلونه** ووهئ او د پېرودونکي بل خلاص کړئ. **بېرته** ووهئ.
-   ![د Tillo سکرین: پر «بېرته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-d2a035f7.webp)
+   ![د Tillo سکرین: پر «بېرته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-cfe11ee3.webp)
 2. پر هغه توکي + ووهئ چې بېرته راغلی، یا که هر څه راغلي وي **ټول**.
-   ![د Tillo سکرین: پر «+» (پاس کیڼ خوا ته)، «ټول» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/bill-return-fdc6e4d0.webp)
+   ![د Tillo سکرین: پر «+» (پاس کیڼ خوا ته)، «ټول» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/bill-return-2414bc0a.webp)
 3. **بېرته ورکړئ** ووهئ، نغدې یا له کاتې کمول وټاکئ، او خوندي یې کړئ.
-   ![د Tillo سکرین: پر «بېرته ورکړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-return-e1c216bd.webp)
+   ![د Tillo سکرین: پر «بېرته ورکړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-return-f152e8ef.webp)
 
 ## نورې پوښتنې
 

@@ -1,17 +1,19 @@
 # Tillo Khata ke sath Bluetooth receipt printer kaise joren?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/connect-printer
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/connect-printer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Printer on karen, **Aur**, **Print settings** kholen aur list mein apne printer par tap karen. 58 ya 80 mm kaghaz chunen aur **Test print** dabayen. 58 ya 80 mm ka koi bhi Bluetooth thermal printer chalta hai.
 
 ## Tareeqa
 
 1. Printer mein kaghaz ka roll daal kar use on karen. Tillo mein **Aur**, phir **Print settings** dabayen.
-   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-be3c75b0.webp)
+   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-4dc527c1.webp)
 2. Phone pooche to Tillo ko printer dhoondne ki ijazat den. **Printer** mein apne printer par tap karen. Android code maange to 0000 ya 1234 likhen.
-   ![Tillo ki screen: “MPT-II” (upar) par nishan hai](https://tillopro.com/help/img/ro/printer-77b53d35.webp)
+   ![Tillo ki screen: “MPT-II” (upar) par nishan hai](https://tillopro.com/help/img/ro/printer-96bd1d9f.webp)
 3. **Kaghaz ki chaurai** mein chhote printer ke liye 58 mm ya bare ke liye 80 mm chunen.
-   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “80 mm (chaura)” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-1b70717e.webp)
+   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “80 mm (chaura)” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-72be975a.webp)
 4. **Test print** dabayen. Theek chhape to **Ji haan, theek hai** dabayen.
 
 ## Yaad rakhen

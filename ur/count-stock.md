@@ -1,19 +1,21 @@
 # اپنا اسٹاک گن کر ٹلو سے کیسے ملائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/count-stock
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/count-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں، **اسٹاک گنیں** دبائیں، اور ہر پروڈکٹ گنتے ہوئے اسکین کریں یا اس پر ٹیپ کریں۔ آخر میں ٹلو بتاتا ہے کیا کم یا زیادہ ہے اور ایک ٹیپ سے اسٹاک ٹھیک کر دیتا ہے۔
 
 ## طریقہ
 
 1. **سامان** دبائیں، پھر **اسٹاک گنیں**۔
-   ![ٹلو کی اسکرین: «اسٹاک گنیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-f262d963.webp)
+   ![ٹلو کی اسکرین: «اسٹاک گنیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-645980c1.webp)
 2. ایک چیز بار بار اسکین کریں تو ہر بار ایک گنتی بڑھتی ہے، یا اس پر ٹیپ کر کے تعداد لکھ دیں۔
-   ![ٹلو کی اسکرین: پورے اسٹاک کی گنتی](https://tillopro.com/help/img/ur/count-one-285f55e1.webp)
+   ![ٹلو کی اسکرین: پورے اسٹاک کی گنتی](https://tillopro.com/help/img/ur/count-one-9c34c596.webp)
 3. **چیک کریں** دبائیں، دیکھیں کن چیزوں میں فرق ہے اور فرق کتنے کا ہے۔
-   ![ٹلو کی اسکرین: پورے اسٹاک کی گنتی](https://tillopro.com/help/img/ur/count-review-be18ab0f.webp)
+   ![ٹلو کی اسکرین: پورے اسٹاک کی گنتی](https://tillopro.com/help/img/ur/count-review-03e0d14c.webp)
 4. نیچے سبز بٹن دبائیں۔ ٹلو فرق والی پروڈکٹس کا اسٹاک بدل دے گا۔
-   ![ٹلو کی اسکرین: «اسٹاک ٹھیک کریں · 2 پروڈکٹس» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/count-review-a8811e6a.webp)
+   ![ٹلو کی اسکرین: «اسٹاک ٹھیک کریں · 2 پروڈکٹس» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/count-review-30ed2066.webp)
 
 ## یاد رکھیں
 

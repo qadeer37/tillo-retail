@@ -1,17 +1,19 @@
 # آج کی سیل اور منافع کیسے دیکھیں؟ منافع نہیں دکھ رہا یا غلط کیوں ہے؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/todays-sales-and-profit
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں۔ آج، ہفتے یا مہینے کی سیل، نقد، ادھار اور منافع سب یہیں ہے۔ منافع کے لیے بکی ہوئی چیزوں کی خریداری قیمت چاہیے، اس لیے اپنی پروڈکٹس پر خریداری قیمت لکھیں۔
 
 ## طریقہ
 
 1. **حساب** دبائیں۔ **آج**، **ہفتہ** یا **مہینہ** چنیں، یا دوسرے دنوں کے لیے کیلنڈر دبائیں۔
-   ![ٹلو کی اسکرین: «آج» (اوپر دائیں طرف)، «تاریخیں چنیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-871df086.webp)
+   ![ٹلو کی اسکرین: «آج» (اوپر دائیں طرف)، «تاریخیں چنیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-9b5c8496.webp)
 2. نیچے **منافع (اندازاً)** تک جائیں۔ کچھ چیزوں کی خریداری قیمت نہ ہو تو **قیمت خرید** دبا کر لکھ دیں۔
-   ![ٹلو کی اسکرین: «منافع (اندازاً)» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-profit-9b9730d5.webp)
+   ![ٹلو کی اسکرین: «منافع (اندازاً)» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-profit-4681b28e.webp)
 3. دن کا حساب خود کو یا پارٹنر کو بھیجنا ہو تو **خلاصہ واٹس ایپ پر بھیجیں** دبائیں۔
-   ![ٹلو کی اسکرین: «خلاصہ واٹس ایپ پر بھیجیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-below-e9fe339d.webp)
+   ![ٹلو کی اسکرین: «خلاصہ واٹس ایپ پر بھیجیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-below-0f6c775f.webp)
 
 ## مزید سوال
 

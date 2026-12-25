@@ -1,19 +1,21 @@
 # پنهنجو اسٽاڪ ڳڻي Tillo سان ڪيئن ملايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/count-stock
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/count-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو، **اسٽاڪ ڳڻيو** دٻايو، ۽ هر شيءِ ڳڻيندي اسڪين ڪريو يا ان کي دٻايو. آخر ۾ Tillo ٻڌائي ٿو ته ڇا گهٽ يا وڌيڪ آهي ۽ هڪ دٻاءَ سان اسٽاڪ ٺيڪ ڪري ٿو.
 
 ## طريقو
 
 1. **شيون** دٻايو، پوءِ **اسٽاڪ ڳڻيو**.
-   ![Tillo جي اسڪرين: «اسٽاڪ ڳڻيو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-44049a97.webp)
+   ![Tillo جي اسڪرين: «اسٽاڪ ڳڻيو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-817a14fd.webp)
 2. هڪ شيءِ بار بار اسڪين ڪريو ته هر ڀيري هڪ ڳڻپ وڌي ٿي، يا ان کي دٻائي تعداد لکو.
-   ![Tillo جي اسڪرين: سڄي اسٽاڪ جي ڳڻپ](https://tillopro.com/help/img/sd/count-one-ce53ee44.webp)
+   ![Tillo جي اسڪرين: سڄي اسٽاڪ جي ڳڻپ](https://tillopro.com/help/img/sd/count-one-77872f07.webp)
 3. **چيڪ ڪريو** دٻايو، ڏسو ڪهڙين شين ۾ فرق آهي ۽ فرق ڪيتري جو آهي.
-   ![Tillo جي اسڪرين: سڄي اسٽاڪ جي ڳڻپ](https://tillopro.com/help/img/sd/count-review-e6744554.webp)
+   ![Tillo جي اسڪرين: سڄي اسٽاڪ جي ڳڻپ](https://tillopro.com/help/img/sd/count-review-66c1c267.webp)
 4. هيٺ سائو بٽڻ دٻايو. Tillo فرق وارين شين جو اسٽاڪ بدلائيندو.
-   ![Tillo جي اسڪرين: «اسٽاڪ ٺيڪ ڪريو · 2 شيون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/count-review-bf9ac2b7.webp)
+   ![Tillo جي اسڪرين: «اسٽاڪ ٺيڪ ڪريو · 2 شيون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/count-review-1ef77c49.webp)
 
 ## ياد رکو
 

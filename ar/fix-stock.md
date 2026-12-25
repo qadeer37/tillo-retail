@@ -1,17 +1,19 @@
 # مخزون أحد المنتجات غير صحيح. كيف أصحّحه؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/fix-stock
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح المنتج واضغط **تعديل المخزون**. اختر **إضافة** أو **إنقاص**، واكتب العدد والسبب، ثم احفظ. ولمعرفة سبب الخطأ اضغط **دفتر المنتج**.
 
 ## الخطوات
 
 1. اضغط **المنتجات** وافتح المنتج. اضغط **تعديل المخزون**.
-   ![شاشة Tillo: علامة على «تعديل المخزون» (في الأسفل)](https://tillopro.com/help/img/ar/product-below-c681eb19.webp)
+   ![شاشة Tillo: علامة على «تعديل المخزون» (في الأسفل)](https://tillopro.com/help/img/ar/product-below-05d290c1.webp)
 2. اختر **إضافة** إن كان لديك أكثر مما يعرضه Tillo، أو **إنقاص** إن كان لديك أقل.
-   ![شاشة Tillo: علامة على «إضافة» (في الوسط)](https://tillopro.com/help/img/ar/product-adjust-8ff58b10.webp)
+   ![شاشة Tillo: علامة على «إضافة» (في الوسط)](https://tillopro.com/help/img/ar/product-adjust-1d3315ee.webp)
 3. اكتب العدد، واختر السبب مثل الجرد أو انتهاء الصلاحية أو التلف، ثم احفظ.
-   ![شاشة Tillo: علامة على (في الأسفل)، «أخرج من المخزون» (في الأسفل)](https://tillopro.com/help/img/ar/product-reduce-751852f1.webp)
+   ![شاشة Tillo: علامة على (في الأسفل)، «أخرج من المخزون» (في الأسفل)](https://tillopro.com/help/img/ar/product-reduce-fc8adaf0.webp)
 
 ## أسئلة أخرى
 

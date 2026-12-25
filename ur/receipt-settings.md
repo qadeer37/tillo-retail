@@ -1,17 +1,19 @@
 # رسید کا سائز، سمت یا لکھائی کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **پرنٹ کی ترتیبات** کھولیں۔ کاغذ کی چوڑائی، لکھائی کا سائز، بائیں سے دائیں یا اردو کے لیے دائیں سے بائیں، اور کون سا QR چھپے، یہ سب یہیں چنیں۔ اسکرین پر تصویر دکھاتی ہے کہ رسید کیسی لگے گی۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر **پرنٹ کی ترتیبات**۔
-   ![ٹلو کی اسکرین: «پرنٹ کی ترتیبات» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-eb8f586e.webp)
+   ![ٹلو کی اسکرین: «پرنٹ کی ترتیبات» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-eafe5a4c.webp)
 2. **کاغذ کی چوڑائی** اور **رسید کا فونٹ سائز** چنیں۔ اردو رسید کے لیے **دائیں سے بائیں (اردو)** چنیں۔
-   ![ٹلو کی اسکرین: «58 ملی میٹر (چھوٹا)» (درمیان میں دائیں طرف)، «چھوٹا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-receipt-437240c9.webp)
+   ![ٹلو کی اسکرین: «58 ملی میٹر (چھوٹا)» (درمیان میں دائیں طرف)، «چھوٹا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-receipt-33f4def0.webp)
 3. **رسید پر QR** میں ادائیگی کا QR، گوگل میپس پر دکان کا مقام، یا کوئی QR نہیں، چنیں۔ پہلے **مزید** میں **میرا ادائیگی QR** لگائیں، یا **ایکسٹرا** میں گوگل میپس کا لنک۔
-   ![ٹلو کی اسکرین: «QR نہیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-below-2f6fce6c.webp)
+   ![ٹلو کی اسکرین: «QR نہیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-below-7cc84fd4.webp)
 
 ## یاد رکھیں
 

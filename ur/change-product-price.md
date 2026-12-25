@@ -1,17 +1,19 @@
 # پروڈکٹ کی قیمت یا خریداری قیمت کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/change-product-price
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں، پروڈکٹ پر ٹیپ کریں، نئی **قیمت فروخت** یا **قیمت خرید** لکھیں اور **پروڈکٹ محفوظ کریں** دبائیں۔ پرانے بلوں میں پرانی قیمت ہی رہتی ہے۔
 
 ## طریقہ
 
 1. **سامان** دبائیں اور پروڈکٹ تلاش یا اسکین کریں۔ اس پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «نام سے تلاش کریں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/products-94d40071.webp)
+   ![ٹلو کی اسکرین: «نام سے تلاش کریں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/products-51aff7d8.webp)
 2. نئی **قیمت فروخت** لکھیں۔ ٹلو ہر ایک پر منافع بتا دیتا ہے۔
-   ![ٹلو کی اسکرین: «قیمت فروخت» (درمیان میں دائیں طرف)، «قیمت خرید» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-be9bdfc5.webp)
+   ![ٹلو کی اسکرین: «قیمت فروخت» (درمیان میں دائیں طرف)، «قیمت خرید» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-d1b903d3.webp)
 3. **پروڈکٹ محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «پروڈکٹ محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-69709a13.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹ محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-1e635d4d.webp)
 
 ## یاد رکھیں
 

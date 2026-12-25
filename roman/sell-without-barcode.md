@@ -1,18 +1,20 @@
 # Jis cheez par barcode nahi, use kaise bechen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/sell-without-barcode
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/sell-without-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par **Product talash karen** daba kar naam ka kuch hissa likhen, ya **List** mein se chunen. Jo cheezen sara din bikti hain unhen star laga den, phir wo Sell screen par hi rahengi aur aik tap mein bill par aayengi.
 
 ## Tareeqa
 
 1. **Product talash karen** dabayen aur chand huroof likhen, English, Urdu ya Roman Urdu mein: "cheeni" likhne se cheeni mil jati hai. Cheez par tap karen.
-   ![Tillo ki screen: “12” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-search-5ab50a6f.webp)
+   ![Tillo ki screen: “12” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-search-bfbdaaca.webp)
 2. Ya upar **List** dabayen, sara saman tasveeron aur category ke sath aa jayega.
-   ![Tillo ki screen: “List” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-list-37188e0d.webp)
+   ![Tillo ki screen: “List” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-list-c26c6bd3.webp)
 3. **Product talash karen** mein jo cheez ziada bikti hai us ke sath star dabayen. Phir wo **Becho** par aik qatar mein rahegi aur aik tap se bill par aa jayegi.
-   ![Tillo ki screen: “Sell screen par rakhen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-search-9bad9f9b.webp)
-   ![Tillo ki screen: “Sugar” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-59c77c41.webp)
+   ![Tillo ki screen: “Sell screen par rakhen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-search-8cab4636.webp)
+   ![Tillo ki screen: “Sugar” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-41005d34.webp)
 
 ## Yaad rakhen
 

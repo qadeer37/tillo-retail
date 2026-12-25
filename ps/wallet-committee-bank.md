@@ -1,18 +1,20 @@
 # پور، کمېټي، بانکي حسابونه یا کور ته وړل شوې پیسې څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/wallet-committee-bank
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته**، **بټوه** خلاص کړئ او **نوی** ووهئ. کس، کمېټي، بانکي یا موبایل حساب، کور یا شریک، یا نور وټاکئ. هر ځل چې پیسې راځي یا ځي، ویې لیکئ.
 
 ## ګامونه
 
 1. **کاته**، بیا پاس **بټوه** ووهئ.
-   ![د Tillo سکرین: پر «بټوه» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-5aa59235.webp)
+   ![د Tillo سکرین: پر «بټوه» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-ef5a45cc.webp)
 2. **نوی** ووهئ او د حساب ډول وټاکئ. نوم یې ولیکئ، او که له مخکې پیسې پکې وي، هغه هم.
-   ![د Tillo سکرین: پر «نوی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-ca91a872.webp)
-   ![د Tillo سکرین: پور، کمېټي او بانکي حسابونه](https://tillopro.com/help/img/ps/wallet-new-befe2b5b.webp)
+   ![د Tillo سکرین: پر «نوی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-07c72312.webp)
+   ![د Tillo سکرین: پور، کمېټي او بانکي حسابونه](https://tillopro.com/help/img/ps/wallet-new-b760ae37.webp)
 3. حساب خلاص کړئ او د راغلو یا ورکړل شوو پیسو د لیکلو لپاره شنه یا سره تڼۍ ووهئ. ووایئ چې پیسې له صندوق وې که نه.
-   ![د Tillo سکرین: پر «ترلاسه شول» (په منځ کې ښي خوا ته)، «ورکړل» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-account-e829dc6f.webp)
+   ![د Tillo سکرین: پر «ترلاسه شول» (په منځ کې ښي خوا ته)، «ورکړل» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/wallet-account-67d5a63a.webp)
 
 ## په یاد ولرئ
 

@@ -1,13 +1,15 @@
 # How do I lock Tillo with a PIN or fingerprint, and what if I forget the PIN?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/app-lock
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/app-lock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **App lock** and tap **Turn on app lock**. Choose a 4-digit PIN. You can also open it with your fingerprint or face.
 
 ## Steps
 
 1. Tap **More**, then **App lock**.
-   ![Tillo screen: “App lock” (in the middle) marked](https://tillopro.com/help/img/en/more-below-1761c434.webp)
+   ![Tillo screen: “App lock” (in the middle) marked](https://tillopro.com/help/img/en/more-below-83ceb1bc.webp)
 2. Tap **Turn on app lock** and type a PIN twice.
    ![Tillo screen: “Turn on app lock” (in the middle) marked](https://tillopro.com/help/img/en/app-lock-45b5f759.webp)
 3. Switch on **Open with fingerprint or face**, and choose how soon Tillo asks again.

@@ -1,16 +1,21 @@
 # كيف أتواصل مع دعم Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/contact-support
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/contact-support
 
-في التطبيق اضغط **المزيد**، **المساعدة عبر واتساب**. أو راسل Tillo على واتساب على الرقم +92 312 3245056.
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+
+اسأل التطبيق أولًا: اضغط **المزيد**، **المساعدة** واكتب سؤالك أو قله. وللحديث مع فريقنا اضغط **المساعدة عبر واتساب**، أو راسل Tillo على واتساب على الرقم +92 312 3245056.
 
 ## الخطوات
 
-1. اضغط **المزيد**، وانزل واضغط **المساعدة عبر واتساب**. يُفتح واتساب على محادثة مع Tillo.
-   ![شاشة Tillo: علامة على «المساعدة عبر واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-119eed66.webp)
-2. اكتب ماذا كنت تفعل وماذا حدث، وأرسل صورة للشاشة.
-3. أرسل إصدار Tillo أيضًا. تجده في آخر **المزيد**.
-   ![شاشة Tillo: علامة على «Tillo Mobile» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/more-end-1548c68d.webp)
+1. اضغط **المزيد**، ثم **المساعدة** في الأعلى. اكتب سؤالك، أو اضغط الميكروفون وقله. تُفتح لك الخطوات مع الصور.
+   ![شاشة Tillo: علامة على «المساعدة» (في الأعلى)](https://tillopro.com/help/img/ar/more-3544ebc9.webp)
+   ![شاشة Tillo: علامة على «تحدث» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/help-ff5fabc4.webp)
+2. ما زالت المشكلة قائمة؟ في **المزيد** انزل واضغط **المساعدة عبر واتساب**. يُفتح واتساب على محادثة مع Tillo.
+   ![شاشة Tillo: علامة على «المساعدة عبر واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-904abfd1.webp)
+3. اكتب ماذا كنت تفعل وماذا حدث، وأرسل صورة للشاشة.
+4. أرسل إصدار Tillo أيضًا. تجده في آخر **المزيد**.
+   ![شاشة Tillo: علامة على «Tillo Khata» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/more-end-3ca5f2d4.webp)
 
 ## معلومات مفيدة
 
@@ -34,6 +39,7 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 | Arabic | English |
 |---|---|
 | المزيد | More |
+| المساعدة | Help |
 | المساعدة عبر واتساب | Help on WhatsApp |
 | مجموعة مستخدمي Tillo | Tillo users group |
 

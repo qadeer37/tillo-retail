@@ -1,19 +1,21 @@
 # How do I keep my suppliers' khata and pay them?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/supplier-khata
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/supplier-khata
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata** and tap **Suppliers**. Each purchase you enter goes on that supplier's khata. Tap the supplier and **Paid** when you pay.
 
 ## Steps
 
 1. Tap **Khata**, then **Suppliers** at the top. Add one with **Supplier**.
-   ![Tillo screen: “Suppliers” (at the top), “Supplier” (at the top on the right) marked](https://tillopro.com/help/img/en/suppliers-91ee4d73.webp)
+   ![Tillo screen: “Suppliers” (at the top), “Supplier” (at the top on the right) marked](https://tillopro.com/help/img/en/suppliers-ba850f45.webp)
 2. Tap the supplier to see every purchase and payment with the balance after it.
-   ![Tillo screen: Supplier khata](https://tillopro.com/help/img/en/supplier-cb96ce34.webp)
+   ![Tillo screen: Supplier khata](https://tillopro.com/help/img/en/supplier-1c719988.webp)
 3. Tap **Paid**, type the amount, choose cash or bank, and save. Cash comes off the galla.
-   ![Tillo screen: “Paid” (at the bottom on the left) marked](https://tillopro.com/help/img/en/supplier-60a9fe5f.webp)
+   ![Tillo screen: “Paid” (at the bottom on the left) marked](https://tillopro.com/help/img/en/supplier-f8a86c7d.webp)
 4. To enter goods from them, tap **Make purchase**.
-   ![Tillo screen: “Make purchase” (at the top on the left) marked](https://tillopro.com/help/img/en/supplier-1fbddd2a.webp)
+   ![Tillo screen: “Make purchase” (at the top on the left) marked](https://tillopro.com/help/img/en/supplier-46232194.webp)
 
 ## Good to know
 

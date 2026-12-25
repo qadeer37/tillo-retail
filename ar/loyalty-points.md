@@ -1,15 +1,17 @@
 # كيف أعطي العملاء نقاط ولاء؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/loyalty-points
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/loyalty-points
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **نقاط الولاء** وشغّل **امنح نقاط الولاء**. يكسب العملاء نقاطًا على ما يدفعونه ويستخدمونها خصمًا على فاتورة لاحقة.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم **نقاط الولاء**.
-   ![شاشة Tillo: علامة على «نقاط الولاء» (في الوسط)](https://tillopro.com/help/img/ar/more-ef0cdfe4.webp)
+   ![شاشة Tillo: علامة على «نقاط الولاء» (في الأسفل)](https://tillopro.com/help/img/ar/more-69b2aa0e.webp)
 2. شغّل **امنح نقاط الولاء** وحدّد كم نقطة يعطي كل 100 درهم وكم تساوي 100 نقطة.
-   ![شاشة Tillo: علامة على «امنح نقاط الولاء» (في الأعلى)](https://tillopro.com/help/img/ar/loyalty-fa079e8c.webp)
+   ![شاشة Tillo: علامة على «امنح نقاط الولاء» (في الأعلى)](https://tillopro.com/help/img/ar/loyalty-6373a32c.webp)
 3. اختر العميل على الفاتورة. وفي **الدفع** اضغط **استخدم النقاط** عندما يريد استخدام نقاطه.
 
 ## معلومات مفيدة

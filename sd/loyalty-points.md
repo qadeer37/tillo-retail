@@ -1,15 +1,17 @@
 # گراهڪن کي لائلٽي پوائنٽس ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/loyalty-points
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/loyalty-points
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **لائلٽي پوائنٽس** کوليو ۽ **لائلٽي پوائنٽس ڏيو** آن ڪريو. گراهڪ جيڪا رقم ڏين ٿا ان تي پوائنٽس ڪمائين ٿا ۽ پوءِ جي بل ۾ انهن سان رقم گهٽ ڪرائين ٿا.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ **لائلٽي پوائنٽس**.
-   ![Tillo جي اسڪرين: «لائلٽي پوائنٽس» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-7bbf3b4f.webp)
+   ![Tillo جي اسڪرين: «لائلٽي پوائنٽس» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-740f9d08.webp)
 2. **لائلٽي پوائنٽس ڏيو** آن ڪريو ۽ طئي ڪريو ته Rs 100 تي ڪيترا پوائنٽس ملن ۽ 100 پوائنٽس ڪيترن رپين جا هجن.
-   ![Tillo جي اسڪرين: «لائلٽي پوائنٽس ڏيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/loyalty-e60c3a8e.webp)
+   ![Tillo جي اسڪرين: «لائلٽي پوائنٽس ڏيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/loyalty-4fb6400c.webp)
 3. بل تي گراهڪ چونڊيو. اهو پوائنٽس استعمال ڪرڻ چاهي ته **ادائگي** تي **پوائنٽس استعمال ڪريو** دٻايو.
 
 ## ياد رکو

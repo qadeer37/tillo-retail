@@ -1,20 +1,22 @@
 # Dukan naye phone par kaise layen, ya phone gum hone par wapas kaise layen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/new-phone
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/new-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Naye phone par Tillo Khata install karen, pehli screen par **Google se apni dukan wapas layen** dabayen, aur wohi Google account chunen jis mein backup hai. Products, bill, khata aur stock sab wapas aa jate hain.
 
 ## Tareeqa
 
 1. Purana phone paas ho to us par **Aur**, **Backup settings** khol kar **Abhi backup karen** dabayen.
-   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-b8e1ed26.webp)
+   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-f4c515d8.webp)
 2. Naye phone par Tillo Khata install kar ke kholen aur **Google se apni dukan wapas layen** dabayen.
-   ![Tillo ki screen: “Google se apni dukan wapas layen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/welcome-f864960f.webp)
+   ![Tillo ki screen: “Google se apni dukan wapas layen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/welcome-227b6c5d.webp)
 3. **Google account chunen** dabayen aur backup wala account chunen.
    ![Tillo ki screen: “Google account chunen” (upar) par nishan hai](https://tillopro.com/help/img/ro/restore-51120469.webp)
 4. Sab se naye backup par tap karen, phir **Wapas layen** dabayen.
 5. **Aur**, **Print settings** mein printer dobara jor len.
-   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-df286a24.webp)
+   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-e1a12a97.webp)
 
 ## Yaad rakhen
 

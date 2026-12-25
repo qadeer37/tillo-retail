@@ -1,6 +1,8 @@
 # ٹلو کھاتہ خود بند ہو جاتا ہے یا نہیں کھلتا۔ کیا کروں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/tillo-not-opening
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/tillo-not-opening
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلے سے ٹلو کھاتہ اپ ڈیٹ کریں اور فون دوبارہ چلائیں۔ اسے ہٹائیں نہیں اور اس کا ڈیٹا صاف نہ کریں، کیونکہ جس دکان کا بیک اپ نہ ہو وہ ضائع ہو جائے گی۔ پھر بھی بند ہو تو ٹلو کو واٹس ایپ کریں۔
 

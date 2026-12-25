@@ -1,18 +1,20 @@
 # څنګه وګورم چې څه کمېږي او زما سټاک څومره ارزښت لري؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/low-stock-and-value
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/low-stock-and-value
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ. پاس **لږ سټاک** یا **سټاک پای ته رسېدلی** ووهئ چې وګورئ څه باید واخلئ. په **د سټاک ارزښت** کې په سټاک کې ایښودل شوې پیسې وګورئ.
 
 ## ګامونه
 
 1. **توکي**، بیا پاس **لږ سټاک** یا **سټاک پای ته رسېدلی** ووهئ.
-   ![د Tillo سکرین: پر «لږ سټاک · 4» (پاس کیڼ خوا ته)، «سټاک پای ته رسېدلی · 1» (پاس) نښه ده](https://tillopro.com/help/img/ps/products-bcec8417.webp)
+   ![د Tillo سکرین: پر «لږ سټاک · 4» (پاس کیڼ خوا ته)، «سټاک پای ته رسېدلی · 1» (پاس) نښه ده](https://tillopro.com/help/img/ps/products-8b4600cc.webp)
 2. د دې ټاکلو لپاره چې توکی کله لږ وګڼل شي، خلاص یې کړئ او په **خبر راکړئ کله چې سټاک وي** کې شمېره ولیکئ.
-   ![د Tillo سکرین: پر «خبر راکړئ کله چې سټاک وي» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-below-f4860fc0.webp)
+   ![د Tillo سکرین: پر «خبر راکړئ کله چې سټاک وي» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-below-56dd2a20.webp)
 3. **د سټاک ارزښت** ووهئ: د کټګوریو له مخې ټولې پیسې د پېر او د پلور په بیه راځي.
-   ![د Tillo سکرین: پر «د سټاک ارزښت» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-584db71c.webp)
-   ![د Tillo سکرین: لږ سټاک او د سټاک ارزښت](https://tillopro.com/help/img/ps/stock-value-febe63c9.webp)
+   ![د Tillo سکرین: پر «د سټاک ارزښت» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-402bee74.webp)
+   ![د Tillo سکرین: لږ سټاک او د سټاک ارزښت](https://tillopro.com/help/img/ps/stock-value-527baa37.webp)
 
 ## نورې پوښتنې
 
@@ -23,6 +25,10 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 ### ایا Tillo ویلی شي چې له هر سپلایر څخه څه وغواړم؟
 
 هو. په **کاته** کې د سپلایر پر پاڼه **څه راوغواړئ** ووهئ.
+
+### کوم مال نه پلورل کېږي؟
+
+**د سټاک ارزښت** ووهئ او ښکته تر **30 ورځې نه دی پلورل شوی** ولاړ شئ. هلته داسې توکي او پکې ولاړې پیسې لیکل شوې وي.
 
 ## اړوند لارښودونه
 
@@ -41,6 +47,7 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 | خبر راکړئ کله چې سټاک وي | Warn when stock is |
 | کاته | Khata |
 | څه راوغواړئ | What to order |
+| 30 ورځې نه دی پلورل شوی | Not sold in 30 days |
 
 ## Support
 

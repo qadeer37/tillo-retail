@@ -1,19 +1,21 @@
 # كيف أجرد مخزوني وأطابقه مع Tillo؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/count-stock
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/count-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات**، واضغط **جرد المخزون**، وامسح كل منتج أو اضغط عليه وأنت تعدّه. في النهاية يعرض Tillo الناقص والزائد ويصحّح المخزون بضغطة واحدة.
 
 ## الخطوات
 
 1. اضغط **المنتجات**، ثم **جرد المخزون**.
-   ![شاشة Tillo: علامة على «جرد المخزون» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/products-93f549b0.webp)
+   ![شاشة Tillo: علامة على «جرد المخزون» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/products-87d29a67.webp)
 2. امسح المنتج مرة بعد مرة فيزيد العدد واحدًا كل مرة، أو اضغط عليه واكتب كم لديك.
-   ![شاشة Tillo: اجرد كل المخزون](https://tillopro.com/help/img/ar/count-one-84f27c23.webp)
+   ![شاشة Tillo: اجرد كل المخزون](https://tillopro.com/help/img/ar/count-one-7ca2770b.webp)
 3. اضغط **مراجعة** لترى أي المنتجات مختلفة وكم تكلفة الفرق.
-   ![شاشة Tillo: اجرد كل المخزون](https://tillopro.com/help/img/ar/count-review-686cc65f.webp)
+   ![شاشة Tillo: اجرد كل المخزون](https://tillopro.com/help/img/ar/count-review-0579df46.webp)
 4. اضغط الزر الأخضر في الأسفل. يغيّر Tillo مخزون المنتجات التي كان فيها فرق.
-   ![شاشة Tillo: علامة على «تعديل المخزون · 3 منتجات» (في الأسفل)](https://tillopro.com/help/img/ar/count-review-3be59d19.webp)
+   ![شاشة Tillo: علامة على «تعديل المخزون · 3 منتجات» (في الأسفل)](https://tillopro.com/help/img/ar/count-review-a3ad4f7d.webp)
 
 ## معلومات مفيدة
 

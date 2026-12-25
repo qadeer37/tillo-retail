@@ -1,16 +1,21 @@
 # د Tillo Khata له مرستې سره څنګه اړیکه ونیسم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/contact-support
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/contact-support
 
-په اپ کې **نور**، **په واټس اپ مرسته** ووهئ. یا Tillo ته په واټس اپ پیغام ولېږئ: +92 312 3245056 (په پاکستان کې 0312-3245056).
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+
+لومړی له اپ څخه وپوښتئ: **نور**، **مرسته** ووهئ او خپله پوښتنه ولیکئ یا ووایئ. زموږ له ټیم سره د خبرو لپاره **په واټس اپ مرسته** ووهئ، یا Tillo ته په واټس اپ پیغام ولېږئ: +92 312 3245056 (په پاکستان کې 0312-3245056).
 
 ## ګامونه
 
-1. **نور** ووهئ، ښکته ولاړ شئ او **په واټس اپ مرسته** ووهئ. په واټس اپ کې له Tillo سره خبرې خلاصېږي.
-   ![د Tillo سکرین: پر «په واټس اپ مرسته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-5c025c9d.webp)
-2. ولیکئ چې څه مو کول او څه وشول، او د سکرین انځور هم ولېږئ.
-3. د Tillo نسخه هم ولیکئ. د **نور** په ډېر پای کې لیکلې ده.
-   ![د Tillo سکرین: پر «Tillo Mobile» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-end-439a8918.webp)
+1. **نور** ووهئ، بیا پورته **مرسته** ووهئ. خپله پوښتنه ولیکئ، یا مایک ووهئ او ووایئ. ګامونه له انځورونو سره خلاصېږي.
+   ![د Tillo سکرین: پر «مرسته» (پاس) نښه ده](https://tillopro.com/help/img/ps/more-edb2013d.webp)
+   ![د Tillo سکرین: پر «وغږېږئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/help-98f6bdd2.webp)
+2. لا هم ستونزه لرئ؟ په **نور** کې ښکته ولاړ شئ او **په واټس اپ مرسته** ووهئ. په واټس اپ کې له Tillo سره خبرې خلاصېږي.
+   ![د Tillo سکرین: پر «په واټس اپ مرسته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-a380fd16.webp)
+3. ولیکئ چې څه مو کول او څه وشول، او د سکرین انځور هم ولېږئ.
+4. د Tillo نسخه هم ولیکئ. د **نور** په ډېر پای کې لیکلې ده.
+   ![د Tillo سکرین: پر «Tillo Khata» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-end-870ca09f.webp)
 
 ## په یاد ولرئ
 
@@ -34,6 +39,7 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 | Pashto | English |
 |---|---|
 | نور | More |
+| مرسته | Help |
 | په واټس اپ مرسته | Help on WhatsApp |
 | د Tillo کاروونکو ګروپ | Tillo users group |
 

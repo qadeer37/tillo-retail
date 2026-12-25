@@ -1,19 +1,21 @@
 # ادھار پر کیسے بیچیں، یا کچھ رقم ابھی کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسے لیں** دبائیں، پھر **ادھار**، گاہک چنیں یا نیا لکھیں، اور **سیل مکمل کریں** دبائیں۔ کچھ رقم ابھی ملے تو **ابھی دیے (باقی کھاتے میں)** میں لکھیں، باقی اس کے کھاتے میں چلی جائے گی۔
 
 ## طریقہ
 
 1. سامان بل پر ڈالیں اور **پیسے لیں** دبائیں۔ پھر **ادھار** دبائیں۔
-   ![ٹلو کی اسکرین: «ادھار» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-79010b9b.webp)
+   ![ٹلو کی اسکرین: «ادھار» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-7287c561.webp)
 2. گاہک پر ٹیپ کریں، یا نیا نام لکھیں۔ موبائل نمبر ضروری نہیں، مگر اس سے یاد دہانی بھیج سکتے ہیں۔
-   ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-ea12f1a6.webp)
+   ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-72f3536d.webp)
 3. کچھ رقم ابھی دے تو **ابھی دیے (باقی کھاتے میں)** میں لکھیں۔
-   ![ٹلو کی اسکرین: «ابھی دیے (باقی کھاتے میں)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-14ee193d.webp)
+   ![ٹلو کی اسکرین: «ابھی دیے (باقی کھاتے میں)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-4990e60b.webp)
 4. **سیل مکمل کریں** دبائیں۔ بل **کھاتہ** میں گاہک کے صفحے پر آ جائے گا۔
-   ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-aedb721a.webp)
+   ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-3e662ed1.webp)
 
 ## مزید سوال
 

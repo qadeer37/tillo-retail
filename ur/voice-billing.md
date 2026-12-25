@@ -1,13 +1,15 @@
 # بول کر بل کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/voice-billing
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/voice-billing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر **بولیں** دبائیں اور چیزیں اور تعداد بولیں، مثلاً "دو کلو چینی، ایک ٹپال"۔ ٹلو انہیں بل پر ڈال دیتا ہے، آپ دیکھ لیں۔ اس کے لیے انٹرنیٹ چاہیے۔
 
 ## طریقہ
 
 1. **بیچیں** کے اوپر **بولیں** دبائیں۔ پہلی بار مائیک کی اجازت دیں۔
-   ![ٹلو کی اسکرین: «بولیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-8a8b2fc2.webp)
+   ![ٹلو کی اسکرین: «بولیں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-9077bef2.webp)
 2. چیزیں اردو، پنجابی یا انگریزی میں بولیں، ہر ایک کی تعداد کے ساتھ۔ قیمت بدلنی ہو تو وہ بھی بول دیں۔
 3. بل دیکھ لیں، پھر **پیسے لیں** دبائیں۔
 

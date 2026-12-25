@@ -1,19 +1,21 @@
 # خپل سټاک څنګه وشمېرم او له Tillo سره یې برابر کړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/count-stock
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/count-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ، **سټاک وشمېرئ** ووهئ، او د شمېرلو پر وخت هر توکی سکین کړئ یا پرې ټک وکړئ. په پای کې Tillo ښیي چې څه کم یا زیات دي او په یوه ټک سټاک سموي.
 
 ## ګامونه
 
 1. **توکي**، بیا **سټاک وشمېرئ** ووهئ.
-   ![د Tillo سکرین: پر «سټاک وشمېرئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-0fb8b92b.webp)
+   ![د Tillo سکرین: پر «سټاک وشمېرئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-5fce33c4.webp)
 2. هماغه توکی بیا بیا سکین کړئ، هر ځل یو زیاتېږي، یا پرې ټک وکړئ او ولیکئ چې څومره یې لرئ.
-   ![د Tillo سکرین: ټول سټاک وشمېرئ](https://tillopro.com/help/img/ps/count-one-0c6d591d.webp)
+   ![د Tillo سکرین: ټول سټاک وشمېرئ](https://tillopro.com/help/img/ps/count-one-6a232f43.webp)
 3. **وکتئ** ووهئ چې وګورئ په کومو توکو کې توپیر دی او د توپیر بیه څومره ده.
-   ![د Tillo سکرین: ټول سټاک وشمېرئ](https://tillopro.com/help/img/ps/count-review-c290307e.webp)
+   ![د Tillo سکرین: ټول سټاک وشمېرئ](https://tillopro.com/help/img/ps/count-review-2079d846.webp)
 4. لاندې شنه تڼۍ ووهئ. Tillo د هغو توکو سټاک سموي چې توپیر یې درلود.
-   ![د Tillo سکرین: پر «سټاک سم کړئ · 2 توکي» (لاندې) نښه ده](https://tillopro.com/help/img/ps/count-review-ce1a1639.webp)
+   ![د Tillo سکرین: پر «سټاک سم کړئ · 2 توکي» (لاندې) نښه ده](https://tillopro.com/help/img/ps/count-review-884786e0.webp)
 
 ## په یاد ولرئ
 

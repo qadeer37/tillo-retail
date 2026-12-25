@@ -1,15 +1,17 @@
 # پېرودونکي ته بل په واټس اپ یا SMS څنګه ولېږو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/send-bill-on-whatsapp
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 له پلور وروسته د بل پر کارت واټس اپ ووهئ، یا له **ټول بلونه** هر بل خلاص کړئ او د واټس اپ تڼۍ ووهئ. انځور یا PDF وټاکئ، واټس اپ له چمتو بل سره خلاصېږي.
 
 ## ګامونه
 
 1. **ټول بلونه** ووهئ او بل خلاص کړئ، یا سمدستي له پلور وروسته **رسید** ووهئ.
-   ![د Tillo سکرین: پر «ټول بلونه» (پاس کیڼ خوا ته)، «رسید» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-saved-78d789b3.webp)
+   ![د Tillo سکرین: پر «ټول بلونه» (پاس کیڼ خوا ته)، «رسید» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-saved-e526655b.webp)
 2. د واټس اپ تڼۍ ووهئ او انځور یا PDF وټاکئ.
-   ![د Tillo سکرین: پر «WhatsApp» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-921d01f7.webp)
+   ![د Tillo سکرین: پر «WhatsApp» (لاندې) نښه ده](https://tillopro.com/help/img/ps/bill-58203ba2.webp)
 3. په واټس اپ کې د پېرودونکي خبرې له بل سره خلاصېږي. هلته یې ولېږئ.
 
 ## په یاد ولرئ

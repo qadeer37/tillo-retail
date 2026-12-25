@@ -1,18 +1,20 @@
 # QR (Raast, JazzCash, Easypaisa ya bank) se raqam kaise len?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/payment-qr
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/payment-qr
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Paise len** dabayen, phir **QR / Wallet**. Pehli baar apna bank ya wallet chunen aur account number aik baar likhen. Is ke baad Tillo bill ki raqam wala QR dikhata hai aur gahak kisi bhi bank ya wallet app se ada kar deta hai.
 
 ## Tareeqa
 
 1. Saman bill par dalen, **Paise len** dabayen, phir **QR / Wallet**.
-   ![Tillo ki screen: “QR / Wallet” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-32b0ced2.webp)
+   ![Tillo ki screen: “QR / Wallet” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-db283dc8.webp)
 2. Pehli baar bank ya wallet chunen, account number ya IBAN likhen aur **QR banayen** dabayen.
 3. Gahak ko QR dikhayen. Raqam us mein pehle se likhi hai.
-   ![Tillo ki screen: QR se raqam len](https://tillopro.com/help/img/ro/pay-qr-44aeb989.webp)
+   ![Tillo ki screen: QR se raqam len](https://tillopro.com/help/img/ro/pay-qr-8c52aa67.webp)
 4. Raqam aap ki bank ya wallet app mein aa jaye to **Sale mukammal karen** dabayen.
-   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-qr-b5197ac0.webp)
+   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-qr-2bfb421b.webp)
 
 ## Yaad rakhen
 

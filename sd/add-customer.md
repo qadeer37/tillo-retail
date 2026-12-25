@@ -1,17 +1,19 @@
 # پراڻي اڌار سان نئون گراهڪ ڪيئن شامل ڪريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/add-customer
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/add-customer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو ۽ **گراهڪ** دٻايو. نالو ۽ موبائل نمبر لکو، اڳ جو جيڪو اڌار آهي اهو **پراڻو اڌار (اختياري)** ۾ لکو، پوءِ **محفوظ ڪريو** دٻايو.
 
 ## طريقو
 
 1. **کاتو** دٻايو، پوءِ ڳولا جي خاني سان گڏ **گراهڪ**.
-   ![Tillo جي اسڪرين: «گراهڪ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-22c44060.webp)
+   ![Tillo جي اسڪرين: «گراهڪ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-2f7c390d.webp)
 2. نالو لکو، يا **فون بڪ** دٻائي فون مان ماڻهو چونڊيو. موبائل نمبر هجي ته بل ۽ ياد ڏياريندڙ موڪلي سگهو ٿا.
-   ![Tillo جي اسڪرين: «فون بڪ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-b06c35b9.webp)
+   ![Tillo جي اسڪرين: «فون بڪ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-7aab4fcb.webp)
 3. پراڻي ڪاپي جو اڌار باقي هجي ته رقم **پراڻو اڌار (اختياري)** ۾ لکو. پوءِ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «پراڻو اڌار (اختياري)» (هيٺ ساڄي پاسي)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-c464b799.webp)
+   ![Tillo جي اسڪرين: «پراڻو اڌار (اختياري)» (هيٺ ساڄي پاسي)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-3bf4388a.webp)
 
 ## ياد رکو
 

@@ -1,18 +1,20 @@
 # كيف أعرف ما أوشك على النفاد وكم تساوي بضاعتي؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/low-stock-and-value
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/low-stock-and-value
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات**. اضغط **مخزون منخفض** أو **نفد المخزون** في الأعلى لترى ما تحتاج إلى شرائه. واضغط **قيمة المخزون** لترى قيمة بضاعتك.
 
 ## الخطوات
 
 1. اضغط **المنتجات**، ثم **مخزون منخفض** أو **نفد المخزون** في الأعلى.
-   ![شاشة Tillo: علامة على «مخزون منخفض · 4» (في الأعلى على اليسار)، «نفد المخزون · 1» (في الأعلى)](https://tillopro.com/help/img/ar/products-d99d0417.webp)
+   ![شاشة Tillo: علامة على «مخزون منخفض · 4» (في الأعلى على اليسار)، «نفد المخزون · 1» (في الأعلى)](https://tillopro.com/help/img/ar/products-836a3a0e.webp)
 2. لتحديد متى يُعدّ المنتج منخفضًا افتحه واكتب رقمًا تحت **نبّه عندما يكون المخزون**.
-   ![شاشة Tillo: علامة على «نبّه عندما يكون المخزون» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/product-below-5833977f.webp)
+   ![شاشة Tillo: علامة على «نبّه عندما يكون المخزون» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/product-below-200ec96d.webp)
 3. اضغط **قيمة المخزون** لترى المجموع بسعر التكلفة وبسعر البيع حسب الفئة.
-   ![شاشة Tillo: علامة على «قيمة المخزون» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/products-49163df4.webp)
-   ![شاشة Tillo: المخزون المنخفض وقيمة المخزون](https://tillopro.com/help/img/ar/stock-value-444a8157.webp)
+   ![شاشة Tillo: علامة على «قيمة المخزون» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/products-9b6604f5.webp)
+   ![شاشة Tillo: المخزون المنخفض وقيمة المخزون](https://tillopro.com/help/img/ar/stock-value-8c695b9b.webp)
 
 ## أسئلة أخرى
 
@@ -23,6 +25,10 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 ### هل يخبرني Tillo ماذا أطلب من كل مورّد؟
 
 نعم. في صفحة المورّد في **الدفتر** اضغط **ماذا تطلب**.
+
+### ما البضاعة التي لا تُباع؟
+
+اضغط **قيمة المخزون** وانزل إلى **لم يُبع منذ 30 يومًا**. تجد هناك هذه المنتجات والمبلغ المتوقف في كل منها.
 
 ## أدلة ذات صلة
 
@@ -41,6 +47,7 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 | نبّه عندما يكون المخزون | Warn when stock is |
 | الدفتر | Khata |
 | ماذا تطلب | What to order |
+| لم يُبع منذ 30 يومًا | Not sold in 30 days |
 
 ## Support
 

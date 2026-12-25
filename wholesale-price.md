@@ -1,15 +1,17 @@
 # How do I use retail and wholesale prices?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/wholesale-price
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/wholesale-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above the bill, and every item moves to its wholesale price.
 
 ## Steps
 
 1. Open **Products**, tap the product, type its **Wholesale price** and tap **Save product**.
-   ![Tillo screen: “Wholesale price” (in the middle on the left) marked](https://tillopro.com/help/img/en/product-e25bb5a6.webp)
+   ![Tillo screen: “Wholesale price” (in the middle on the left) marked](https://tillopro.com/help/img/en/product-69b10313.webp)
 2. On **Sell** tap **Wholesale**. Items already on the bill change too.
-   ![Tillo screen: “Wholesale” (in the middle on the left) marked](https://tillopro.com/help/img/en/sell-wholesale-e0309c45.webp)
+   ![Tillo screen: “Wholesale” (in the middle on the left) marked](https://tillopro.com/help/img/en/sell-wholesale-14ba21ab.webp)
 3. Finish the bill as usual. The next bill starts on **Retail** again.
 
 ## Good to know

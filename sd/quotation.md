@@ -1,17 +1,19 @@
 # گراهڪ کي ڪوٽيشن ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/quotation
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/quotation
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيون بل تي وجهو ۽ **پئسا وٺو** جي بدران **ڪوٽيشن** دٻايو. گراهڪ چونڊيو، پوءِ ڪوٽيشن واٽس ايپ ڪريو يا پرنٽ ڪريو. جيستائين توهان نه وڪڻو، اسٽاڪ ۽ کاتو نٿو بدلجي.
 
 ## طريقو
 
 1. **وڪڻو** تي شيون پنهنجين ڏنل قيمتن سان وجهو، پوءِ **ڪوٽيشن** دٻايو.
-   ![Tillo جي اسڪرين: «ڪوٽيشن» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-c129341d.webp)
+   ![Tillo جي اسڪرين: «ڪوٽيشن» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-acf4e1fa.webp)
 2. گراهڪ چونڊيو. ڪوٽيشن توهان جي دڪان جي نالي سان هڪ صفحي تي کلي ويندي.
-   ![Tillo جي اسڪرين: ڪوٽيشن ٺاهيو](https://tillopro.com/help/img/sd/quote-e95bdb52.webp)
+   ![Tillo جي اسڪرين: ڪوٽيشن ٺاهيو](https://tillopro.com/help/img/sd/quote-c8fec156.webp)
 3. ان کي تصوير يا PDF ڪري واٽس ايپ ڪريو، يا پرنٽ ڪريو.
-   ![Tillo جي اسڪرين: «WhatsApp» (هيٺ کاٻي پاسي)، «پرنٽ» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/quote-0139c6fc.webp)
+   ![Tillo جي اسڪرين: «WhatsApp» (هيٺ کاٻي پاسي)، «پرنٽ» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/quote-103f09c0.webp)
 4. گراهڪ خريد ڪري ته **کاتو** ۾ ان جي صفحي مان ڪوٽيشن کوليو ۽ **وڪرو ٺاهيو** دٻايو.
 
 ## ياد رکو

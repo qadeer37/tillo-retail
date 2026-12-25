@@ -1,17 +1,19 @@
 # Receipt ka size, simt ya likhai kaise badlen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Print settings** kholen. Kaghaz ki chaurai, likhai ka size, left se right ya Urdu ke liye right se left, aur kaun sa QR chhape, ye sab yahin chunen. Screen par tasveer dikhati hai ke receipt kaisi lagegi.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir **Print settings**.
-   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-be3c75b0.webp)
+   ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-4dc527c1.webp)
 2. **Kaghaz ki chaurai** aur **Raseed ka font size** chunen. Urdu receipt ke liye **Daen se baen (Urdu)** chunen.
-   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “Chhota” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-cd71a0e6.webp)
+   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “Chhota” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-04e25fef.webp)
 3. **Raseed par QR** mein payment ka QR, Google Maps par dukan ki jagah, ya koi QR nahi, chunen. Pehle **Aur** mein **Mera payment QR** lagayen, ya **Extras** mein Google Maps ka link.
-   ![Tillo ki screen: “QR nahi” (neeche) par nishan hai](https://tillopro.com/help/img/ro/printer-below-67fce7ce.webp)
+   ![Tillo ki screen: “QR nahi” (neeche) par nishan hai](https://tillopro.com/help/img/ro/printer-below-ccfe9ef3.webp)
 
 ## Yaad rakhen
 

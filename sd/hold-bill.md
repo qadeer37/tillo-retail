@@ -1,17 +1,19 @@
 # بل هولڊ ڪري ايندڙ گراهڪ کي ڪيئن ڏسون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/hold-bill
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/hold-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل جي لائين تي **هولڊ** دٻايو. بل انتظار ۾ هليو وڃي ٿو ۽ اسڪرين خالي ٿي وڃي ٿي. واپس آڻڻ لاءِ ڪئميرا جي هيٺان هولڊ وارو بل دٻايو.
 
 ## طريقو
 
 1. بل تي شيون هجن ته **هولڊ** دٻايو.
-   ![Tillo جي اسڪرين: «هولڊ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-19008c39.webp)
+   ![Tillo جي اسڪرين: «هولڊ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-545ca86c.webp)
 2. ايندڙ گراهڪ جو بل معمول موجب ٺاهيو. روڪيل بل ۽ ان جي رقم ڪئميرا جي هيٺان ڏسڻ ۾ ايندي رهي ٿي.
-   ![Tillo جي اسڪرين: «1 بل هولڊ تي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-hold-2f147509.webp)
+   ![Tillo جي اسڪرين: «1 بل هولڊ تي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-hold-b1549c89.webp)
 3. ان کي دٻايو، پوءِ جيڪو بل گهرجي ان کي دٻايو. اهو اسڪرين تي واپس اچي ويندو.
-   ![Tillo جي اسڪرين: بل هولڊ ڪريو](https://tillopro.com/help/img/sd/sell-hold-list-82bd1dea.webp)
+   ![Tillo جي اسڪرين: بل هولڊ ڪريو](https://tillopro.com/help/img/sd/sell-hold-list-9ddfe66b.webp)
 
 ## ياد رکو
 

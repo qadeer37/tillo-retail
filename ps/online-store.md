@@ -1,16 +1,18 @@
 # د خپل دوکان لپاره آنلاین پلورنځی څنګه جوړ کړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/online-store
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/online-store
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **اضافي**، **زما آنلاین پلورنځی جوړ کړئ** خلاص کړئ. د دوکان نوم او د واټس اپ شمېره ولیکئ او شمېره تایید کړئ. دوکان ته خپله وېب پاڼه جوړېږي چې پېرودونکي پکې توکي او بیې ګوري او فرمایش ورکوي.
 
 ## ګامونه
 
 1. **نور**، **اضافي**، بیا **زما آنلاین پلورنځی جوړ کړئ** ووهئ.
-   ![د Tillo سکرین: پر «اضافي» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-ccaf6f82.webp)
+   ![د Tillo سکرین: پر «اضافي» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-83fffda8.webp)
    ![د Tillo سکرین: پر «زما آنلاین پلورنځی جوړ کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/extras-a8394269.webp)
 2. د دوکان نوم او د واټس اپ شمېره ولیکئ، د پلورنځي شرطونه ومنئ او **په واټس اپ تایید کړئ** ووهئ.
-   ![د Tillo سکرین: پر «په واټس اپ تایید کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/online-store-7b582090.webp)
+   ![د Tillo سکرین: پر «په واټس اپ تایید کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/online-store-83f1e40b.webp)
 3. واټس اپ Tillo ته له یوه پیغام سره خلاصېږي. هلته یې ولېږئ، بیا بېرته Tillo ته راشئ او خپل ګوګل حساب وټاکئ. وړیا دی او پېرودونکو ته ښیي چې شمېره ستاسو ده.
 4. د پلورنځي لینک یا QR پېرودونکو ته ورکړئ. فرمایشونه ستاسو تلیفون ته له خبرتیا سره راځي.
 5. فرمایش خلاص کړئ او د پلورلو لپاره **بل جوړ کړئ** ووهئ.
@@ -30,6 +32,10 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 
 توکی خلاص کړئ او **ستاسو په آنلاین پلورنځي کې** بند کړئ.
 
+### ایا په پلورنځي کې د عمده بیې ښودلای شم؟
+
+هو. د پلورنځي پر پاڼه په **پېرودونکي کومه بیه وویني** کې **عمده** وټاکئ. هغه توکی چې د عمده بیه نه لري، په پرچون بیه ښکاري.
+
 ## اړوند لارښودونه
 
 - [پېرودونکي ته بل په واټس اپ یا SMS څنګه ولېږو؟](https://tillopro.com/help/ps/send-bill-on-whatsapp.md)
@@ -47,6 +53,8 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 | بل جوړ کړئ | Make bill |
 | د رسولو لګښت | Delivery charges |
 | ستاسو په آنلاین پلورنځي کې | On your online store |
+| پېرودونکي کومه بیه وویني | Price customers see |
+| عمده | Wholesale |
 
 ## Support
 

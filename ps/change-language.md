@@ -1,13 +1,15 @@
 # د Tillo Khata ژبه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/change-language
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/change-language
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور** ته ولاړ شئ، **ژبه** ووهئ او خپله ژبه وټاکئ. ټول اپ سمدستي بدلېږي او د دوکان هېڅ شی نه ورکېږي.
 
 ## ګامونه
 
 1. لاندې **نور** ووهئ، لږ ښکته ولاړ شئ او **ژبه** ووهئ.
-   ![د Tillo سکرین: پر «ژبه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-below-c797de22.webp)
+   ![د Tillo سکرین: پر «ژبه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-below-b9a39380.webp)
 2. خپله ژبه وټاکئ: انګلیسي، اردو، رومن اردو، سندي، پښتو یا عربي.
    ![د Tillo سکرین: ژبه بدله کړئ](https://tillopro.com/help/img/ps/language-35d22318.webp)
 

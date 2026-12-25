@@ -1,17 +1,19 @@
 # Khate mein ghalat entry kaise durust ya delete karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/fix-khata-entry
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/fix-khata-entry
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Gahak ya supplier kholen aur ghalat line par tap karen. **Badlen** dabayen, sahi raqam likhen aur **Save karen** dabayen. Hatane ke liye **Delete karen** dabayen. Baqaya khud theek ho jata hai.
 
 ## Tareeqa
 
 1. **Khata** se gahak ya supplier kholen.
-   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-b4b60a9d.webp)
+   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-111b92ca.webp)
 2. Jis line par pencil bani hai us par tap karen.
-   ![Tillo ki screen: “Badlen ya delete karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/customer-e4920e82.webp)
+   ![Tillo ki screen: “Badlen ya delete karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/customer-fbf1152d.webp)
 3. **Badlen** dabayen, sahi raqam likh kar **Save karen** dabayen. Ya **Delete karen** dabayen.
-   ![Tillo ki screen: “Badlen” (neeche baen taraf), “Delete karen” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-entry-eab34269.webp)
+   ![Tillo ki screen: “Badlen” (neeche baen taraf), “Delete karen” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-entry-a5cf7ea0.webp)
 
 ## Yaad rakhen
 

@@ -1,18 +1,20 @@
 # کوم توکی چې بارکوډ نه لري، څنګه یې وپلورو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/sell-without-barcode
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/sell-without-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې **توکی ولټوئ** ووهئ او د نوم یوه برخه ولیکئ، یا یې له **لېست** وټاکئ. کوم توکي چې ټوله ورځ پلورل کېږي، ستوری ورته ولګوئ، بیا به د پلور پر سکرین پاتې وي او په یوه ټک به پر بل راځي.
 
 ## ګامونه
 
 1. **توکی ولټوئ** ووهئ او څو توري ولیکئ، په انګلیسي، اردو یا رومن اردو: د "cheeni" په لیکلو بوره پیدا کېږي. پر توکي ټک وکړئ.
-   ![د Tillo سکرین: پر «12» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-search-b045bd36.webp)
+   ![د Tillo سکرین: پر «12» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-search-2487d6a9.webp)
 2. یا پاس **لېست** ووهئ، ټول توکي له انځورونو او کټګوریو سره راځي.
-   ![د Tillo سکرین: پر «لېست» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-list-88ba7699.webp)
+   ![د Tillo سکرین: پر «لېست» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-list-134386b3.webp)
 3. په **توکی ولټوئ** کې د هغه توکي تر څنګ ستوری ووهئ چې ډېر پلورل کېږي. بیا به په **پلورل** کې په یوه کتار کې وي او په یوه ټک به پر بل راځي.
-   ![د Tillo سکرین: پر «د پلور په سکرین یې وساتئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-search-630ccda8.webp)
-   ![د Tillo سکرین: پر «چینی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-scan-b04a65aa.webp)
+   ![د Tillo سکرین: پر «د پلور په سکرین یې وساتئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-search-b0ccabe0.webp)
+   ![د Tillo سکرین: پر «چینی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-scan-2ad58d82.webp)
 
 ## په یاد ولرئ
 

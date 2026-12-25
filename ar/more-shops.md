@@ -1,17 +1,19 @@
 # هل يمكنني إدارة محلين أو أكثر في Tillo على هاتف واحد؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/more-shops
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/more-shops
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نعم، حتى 9 محلات. اضغط الزر الصغير بجانب اسم المحل في **المزيد**، ثم **أضف محلًا آخر**. لكل محل منتجاته وفواتيره ودفتره ومخزونه ونسخته الاحتياطية.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم الزر الصغير في آخر البطاقة التي عليها اسم محلك.
-   ![شاشة Tillo: علامة على «محل» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/more-52bf8cfd.webp)
+   ![شاشة Tillo: علامة على «محل» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/more-975cdeb4.webp)
 2. اضغط **أضف محلًا آخر**.
-   ![شاشة Tillo: علامة على «أضف محلًا آخر» (في الأسفل)](https://tillopro.com/help/img/ar/your-shops-de482f52.webp)
+   ![شاشة Tillo: علامة على «أضف محلًا آخر» (في الأسفل)](https://tillopro.com/help/img/ar/your-shops-a4d1764e.webp)
 3. اكتب اسم المحل الجديد. ابدأه بمنتجات هذا المحل إن كان فرعًا، أو بثلاثة أمثلة إن كان عملًا آخر. ثم اضغط **أنشئ المحل**.
-   ![شاشة Tillo: علامة على «أنشئ المحل» (في الأسفل)](https://tillopro.com/help/img/ar/add-shop-dc4f567f.webp)
+   ![شاشة Tillo: علامة على «أنشئ المحل» (في الأسفل)](https://tillopro.com/help/img/ar/add-shop-b7277947.webp)
 
 ## معلومات مفيدة
 

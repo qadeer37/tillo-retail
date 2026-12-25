@@ -1,17 +1,19 @@
 # How do I correct or delete a wrong entry in a khata?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/fix-khata-entry
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/fix-khata-entry
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the customer or supplier and tap the wrong line. Tap **Change**, type the right amount and tap **Save**. To remove it, tap **Delete**. The balance is put right by itself.
 
 ## Steps
 
 1. Tap **Khata** and open the customer or supplier.
-   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-00898210.webp)
+   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-b9fb0ffe.webp)
 2. Tap the line with the pencil.
-   ![Tillo screen: “Change or delete” (in the middle) marked](https://tillopro.com/help/img/en/customer-74622aab.webp)
+   ![Tillo screen: “Change or delete” (in the middle) marked](https://tillopro.com/help/img/en/customer-aaf01008.webp)
 3. Tap **Change**, type the right amount and tap **Save**. Or tap **Delete**.
-   ![Tillo screen: “Change” (at the bottom on the left), “Delete” (at the bottom on the right) marked](https://tillopro.com/help/img/en/customer-entry-2c0210bc.webp)
+   ![Tillo screen: “Change” (at the bottom on the left), “Delete” (at the bottom on the right) marked](https://tillopro.com/help/img/en/customer-entry-6e9c65b7.webp)
 
 ## Good to know
 

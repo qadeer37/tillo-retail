@@ -1,19 +1,21 @@
 # Tillo Khata ٻئي فون تي ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/second-phone
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/second-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دڪان واري فون تي **وڌيڪ**، پوءِ **فون ۽ ڪمپيوٽر**، پوءِ **فون ڳنڍيو** دٻايو. نئين فون تي **دڪان سان ڳنڍيو (ٻيو فون)** دٻائي ڪوڊ اسڪين ڪريو. 5 فونن تائين هڪ ئي شين، بلن، کاتي ۽ اسٽاڪ تي مفت هلن ٿا.
 
 ## طريقو
 
 1. جنهن فون تي دڪان آهي ان تي **وڌيڪ** ۽ پوءِ **فون ۽ ڪمپيوٽر** دٻايو.
-   ![Tillo جي اسڪرين: «فون ۽ ڪمپيوٽر» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-c345f1d8.webp)
+   ![Tillo جي اسڪرين: «فون ۽ ڪمپيوٽر» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-1605d751.webp)
 2. **فون ڳنڍيو** دٻايو. پهريون ڀيرو دڪان جو موبائل نمبر لکو ۽ هڪ پاسورڊ چونڊيو. ان لاءِ انٽرنيٽ گهرجي.
    ![Tillo جي اسڪرين: «فون ڳنڍيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/phones-3b534043.webp)
 3. هڪ چورس ڪوڊ ايندو. اهو 10 منٽ ۽ هڪ ئي فون لاءِ هلي ٿو.
    ![Tillo جي اسڪرين: (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/phones-qr-bb5c9330.webp)
 4. نئين فون تي Tillo Khata انسٽال ڪري کوليو، **دڪان سان ڳنڍيو (ٻيو فون)** دٻايو ۽ ڪئميرا ڪوڊ تي رکو.
-   ![Tillo جي اسڪرين: «دڪان سان ڳنڍيو (ٻيو فون)» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-end-a2cb95a7.webp)
+   ![Tillo جي اسڪرين: «دڪان سان ڳنڍيو (ٻيو فون)» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-end-cf11d3ef.webp)
 5. مکيه فون تي چونڊيو ته نئون فون ڇا ڇا ڪري سگهي ٿو، مثال طور **سيلز مين**، ۽ **محفوظ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «سيلز مين» (مٿي)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/phones-rights-c8d06b49.webp)
 

@@ -1,20 +1,22 @@
 # خپل دوکان نوي تلیفون ته څنګه یوسم، یا د تلیفون له ورکېدو وروسته یې څنګه بېرته راوړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/new-phone
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/new-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر نوي تلیفون Tillo Khata نصب کړئ، په لومړي سکرین کې **خپل دوکان له ګوګل څخه بېرته راوړئ** ووهئ، او هغه ګوګل حساب وټاکئ چې بیک اپ پکې دی. توکي، بلونه، کاته او سټاک بېرته راځي.
 
 ## ګامونه
 
 1. که زوړ تلیفون درسره وي، پر هغه **نور**، **د بیک اپ ترتیبات** خلاص کړئ او **اوس بیک اپ وکړئ** ووهئ.
-   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-d977e220.webp)
+   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-c6f336d8.webp)
 2. پر نوي تلیفون Tillo Khata نصب او خلاص کړئ، او **خپل دوکان له ګوګل څخه بېرته راوړئ** ووهئ.
-   ![د Tillo سکرین: پر «خپل دوکان له ګوګل څخه بېرته راوړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-c3ba30ff.webp)
+   ![د Tillo سکرین: پر «خپل دوکان له ګوګل څخه بېرته راوړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-383e19a6.webp)
 3. **ګوګل حساب وټاکئ** ووهئ او هغه حساب وټاکئ چې بیک اپ پکې دی.
    ![د Tillo سکرین: پر «ګوګل حساب وټاکئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/restore-039d0bcb.webp)
 4. پر تر ټولو نوي بیک اپ ټک وکړئ، بیا **بېرته یې راوړئ** ووهئ.
 5. خپل پرنټر په **نور**، **د چاپ ترتیبات** کې بیا ونښلوئ.
-   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-e968aba2.webp)
+   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-9b486c8b.webp)
 
 ## په یاد ولرئ
 

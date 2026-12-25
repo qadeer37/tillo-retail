@@ -1,16 +1,18 @@
 # اپنی دکان کا آن لائن سٹور کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/online-store
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/online-store
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایکسٹرا**، **میرا آن لائن سٹور بنائیں** کھولیں۔ دکان کا نام اور واٹس ایپ نمبر لکھیں اور نمبر کی تصدیق کریں۔ دکان کا اپنا ویب پیج بن جاتا ہے جہاں گاہک سامان اور قیمتیں دیکھ کر آرڈر کرتے ہیں۔
 
 ## طریقہ
 
 1. **مزید**، **ایکسٹرا**، پھر **میرا آن لائن سٹور بنائیں** دبائیں۔
-   ![ٹلو کی اسکرین: «ایکسٹرا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-ec4eb5d9.webp)
-   ![ٹلو کی اسکرین: «میرا آن لائن سٹور بنائیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/extras-469a19ca.webp)
+   ![ٹلو کی اسکرین: «ایکسٹرا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-62b4674b.webp)
+   ![ٹلو کی اسکرین: «میرا آن لائن سٹور بنائیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/extras-3b5ce991.webp)
 2. دکان کا نام اور واٹس ایپ نمبر لکھیں، سٹور کی شرائط مانیں، اور **واٹس ایپ پر تصدیق کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «واٹس ایپ پر تصدیق کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/online-store-b6dd8c85.webp)
+   ![ٹلو کی اسکرین: «واٹس ایپ پر تصدیق کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/online-store-21997278.webp)
 3. واٹس ایپ ٹلو کے نام پیغام کے ساتھ کھلے گا۔ وہاں بھیجنے کا بٹن دبائیں، پھر ٹلو میں واپس آ کر اپنا گوگل اکاؤنٹ چنیں۔ یہ مفت ہے اور گاہکوں کو بتاتا ہے کہ نمبر آپ کا ہی ہے۔
 4. سٹور کا لنک یا QR گاہکوں کو بھیجیں۔ آرڈر آپ کے فون پر نوٹیفکیشن کے ساتھ آتے ہیں۔
 5. آرڈر کھولیں اور **بل بنائیں** دبا کر بیچ دیں۔
@@ -30,6 +32,10 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 
 پروڈکٹ کھولیں اور **آپ کے آن لائن سٹور پر** بند کر دیں۔
 
+### کیا سٹور پر تھوک قیمتیں دکھا سکتے ہیں؟
+
+جی ہاں۔ سٹور کے صفحے پر **گاہک کون سی قیمت دیکھیں** میں **تھوک** چنیں۔ جس پروڈکٹ کی تھوک قیمت نہ ہو وہ پرچون قیمت پر دکھتی ہے۔
+
 ## ملتے جلتے گائیڈ
 
 - [گاہک کو بل واٹس ایپ یا SMS پر کیسے بھیجیں؟](https://tillopro.com/help/ur/send-bill-on-whatsapp.md)
@@ -47,6 +53,8 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 | بل بنائیں | Make bill |
 | ڈیلیوری چارجز | Delivery charges |
 | آپ کے آن لائن سٹور پر | On your online store |
+| گاہک کون سی قیمت دیکھیں | Price customers see |
+| تھوک | Wholesale |
 
 ## Support
 

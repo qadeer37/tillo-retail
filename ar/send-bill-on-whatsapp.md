@@ -1,15 +1,17 @@
 # كيف أرسل الفاتورة إلى العميل على واتساب أو برسالة SMS؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/send-bill-on-whatsapp
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بعد البيع اضغط واتساب على بطاقة الفاتورة، أو افتح أي فاتورة من **كل الفواتير** واضغط زر واتساب. اختر صورة أو PDF، فيُفتح واتساب والفاتورة جاهزة للإرسال.
 
 ## الخطوات
 
 1. اضغط **كل الفواتير** وافتح الفاتورة، أو اضغط **إيصال** بعد البيع مباشرة.
-   ![شاشة Tillo: علامة على «كل الفواتير» (في الأعلى على اليسار)، «إيصال» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-saved-b53988f1.webp)
+   ![شاشة Tillo: علامة على «كل الفواتير» (في الأعلى على اليسار)، «إيصال» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-saved-2c63b2f3.webp)
 2. اضغط زر واتساب واختر صورة أو PDF.
-   ![شاشة Tillo: علامة على «WhatsApp» (في الأسفل)](https://tillopro.com/help/img/ar/bill-d602ecd8.webp)
+   ![شاشة Tillo: علامة على «WhatsApp» (في الأسفل)](https://tillopro.com/help/img/ar/bill-a82a2acb.webp)
 3. يُفتح واتساب على محادثة العميل ومعها الفاتورة. اضغط إرسال هناك.
 
 ## معلومات مفيدة

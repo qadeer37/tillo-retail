@@ -1,17 +1,19 @@
 # How do I change the price or quantity of an item on the bill?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/change-price-on-bill
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/change-price-on-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap the pencil on the item's line. Type the new price or how many, and the bill changes at once. The product's own price stays the same for the next bill.
 
 ## Steps
 
 1. On the bill, tap the pencil on the item's line.
-   ![Tillo screen: “Change Tea 190 g” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-3b84ebbb.webp)
+   ![Tillo screen: “Change Tea 190 g” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-08a7b8ad.webp)
 2. Type how many, or type another price. You can also give a discount on this item or take it off the bill.
-   ![Tillo screen: “Price” (in the middle) marked](https://tillopro.com/help/img/en/sell-line-9ac40c3d.webp)
+   ![Tillo screen: “Price” (in the middle) marked](https://tillopro.com/help/img/en/sell-line-a2496faa.webp)
 3. Tap **Done**.
-   ![Tillo screen: “Done” (at the bottom) marked](https://tillopro.com/help/img/en/sell-line-587787b1.webp)
+   ![Tillo screen: “Done” (at the bottom) marked](https://tillopro.com/help/img/en/sell-line-35a6c3a2.webp)
 
 ## Good to know
 

@@ -1,6 +1,8 @@
 # طابعتي لا تطبع. كيف أصلح ذلك؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 تأكد من أن الطابعة تعمل ومشحونة وفيها ورق على الوجه الصحيح، وأن بلوتوث الهاتف يعمل. ثم افتح **المزيد**، **إعدادات الطباعة**، واضغط على الطابعة من جديد، ثم **طباعة تجريبية**.
 
@@ -9,7 +11,7 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 1. أطفئ الطابعة وشغّلها من جديد. واشحنها إن كان ضوؤها ضعيفًا أو يومض.
 2. تأكد من أن البلوتوث يعمل في الهاتف، وأن الطابعة غير متصلة بهاتف آخر.
 3. في Tillo افتح **المزيد**، **إعدادات الطباعة** واضغط على طابعتك في القائمة.
-   ![شاشة Tillo: علامة على «MPT-II» (في الأعلى)](https://tillopro.com/help/img/ar/printer-88e22edd.webp)
+   ![شاشة Tillo: علامة على «MPT-II» (في الأعلى)](https://tillopro.com/help/img/ar/printer-8b3aad74.webp)
 4. اضغط **طباعة تجريبية**.
 
 ## أسئلة أخرى
@@ -17,6 +19,10 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 ### يخرج الورق فارغًا.
 
 اللفة مقلوبة. الورق الحراري يطبع على وجه واحد فقط: اقلب اللفة.
+
+### الحروف باهتة أو رفيعة.
+
+اشحن الطابعة وامسح رأس الطباعة بقطعة قماش جافة. جرّب لفة جديدة. وفي **إعدادات الطباعة** اختر **كبير** تحت **حجم خط الإيصال**.
 
 ### الفاتورة مقطوعة من الجانب أو صغيرة جدًا.
 
@@ -47,8 +53,9 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 | المزيد | More |
 | إعدادات الطباعة | Print settings |
 | طباعة تجريبية | Print a test |
-| عرض الورق | Paper width |
+| كبير | Large |
 | حجم خط الإيصال | Receipt text size |
+| عرض الورق | Paper width |
 | طباعة | Print |
 | بيع | Sell |
 | كل الفواتير | All bills |

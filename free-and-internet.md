@@ -1,6 +1,8 @@
 # Is Tillo Khata free, does it work without internet, and is my data safe?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/free-and-internet
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/free-and-internet
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tillo Khata is free for every shop, with no trial, licence or monthly fee. Selling, printing, khata, stock and reports work without internet. Your shop's data is on your own phone, and the backup is in your own Google account.
 
@@ -26,6 +28,10 @@ Only the people who use your phones. If you add another phone, a computer or onl
 ### What is the difference between Tillo Khata and Tillo Retail for Windows?
 
 Tillo Khata is the free Android app. Tillo Retail for Windows is separate software for a shop's counter computer, sold with a licence.
+
+### Does it work when the electricity is off?
+
+Yes, as long as the phone has charge. If the phone switches off, the bills you saved are not lost.
 
 ## Related guides
 

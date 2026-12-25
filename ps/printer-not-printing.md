@@ -1,6 +1,8 @@
 # زما پرنټر چاپ نه کوي. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 وګورئ چې پرنټر چالان او چارج دی، کاغذ یې پر سمه خوا دی، او د تلیفون بلوتوث چالان دی. بیا **نور**، **د چاپ ترتیبات** خلاص کړئ، پر پرنټر بیا ټک وکړئ او **ازمایښتي چاپ** ووهئ.
 
@@ -9,7 +11,7 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 1. پرنټر بند او بیا چالان کړئ. که رڼا یې کمزورې وي یا بلېږي او مړه کېږي، چارج یې کړئ.
 2. وګورئ چې د تلیفون بلوتوث چالان دی او پرنټر له بل تلیفون سره نه دی نښتی.
 3. په Tillo کې **نور**، **د چاپ ترتیبات** خلاص کړئ او په لړلیک کې پر خپل پرنټر ټک وکړئ.
-   ![د Tillo سکرین: پر «MPT-II» (پاس) نښه ده](https://tillopro.com/help/img/ps/printer-bd6b3b9b.webp)
+   ![د Tillo سکرین: پر «MPT-II» (پاس) نښه ده](https://tillopro.com/help/img/ps/printer-235ecdb5.webp)
 4. **ازمایښتي چاپ** ووهئ.
 
 ## نورې پوښتنې
@@ -17,6 +19,10 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 ### کاغذ سپین راوځي.
 
 رول سرچپه ایښودل شوی دی. حرارتي کاغذ یوازې پر یوه خوا چاپېږي: رول واړوئ.
+
+### توري تت یا نري چاپېږي.
+
+پرنټر چارج کړئ او د چاپ سر یې په وچ ټوکر پاک کړئ. نوی رول وازمویئ. په **د چاپ ترتیبات** کې د **د رسید د لیکنې اندازه** لاندې **لوی** وټاکئ. له 1.0.22 نسخې وروسته اردو تیاره او لویه چاپېږي.
 
 ### بل له یوې خوا پرې کېږي، یا ډېر کوچنی راځي.
 
@@ -51,6 +57,8 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 | نور | More |
 | د چاپ ترتیبات | Print settings |
 | ازمایښتي چاپ | Print a test |
+| د رسید د لیکنې اندازه | Receipt text size |
+| لوی | Large |
 | د کاغذ پلنوالی | Paper width |
 | د پرنټر په خپلو تورو چاپ | Print in the printer's letters |
 | پلورل | Sell |

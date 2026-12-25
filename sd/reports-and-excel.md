@@ -1,25 +1,37 @@
 # رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/reports-and-excel
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/reports-and-excel
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **رپورٽون** ۾ وڪري، نفعي، شين، اسٽاڪ، خريداري، کاتي ۽ خرچن جون رپورٽون آهن. رپورٽ پرنٽ ڪريو يا PDF ڪري واٽس ايپ ڪريو. ايڪسل لاءِ **وڌيڪ**، **ڊيٽا ايڪسپورٽ ڪريو** تي وڃو.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ **رپورٽون**. جيڪا رپورٽ گهرجي ان کي دٻايو.
-   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-24bdb8af.webp)
-   ![Tillo جي اسڪرين: رپورٽون، PDF ۽ ايڪسل](https://tillopro.com/help/img/sd/reports-116378f3.webp)
+   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-e1ec83ea.webp)
+   ![Tillo جي اسڪرين: رپورٽون، PDF ۽ ايڪسل](https://tillopro.com/help/img/sd/reports-377f3331.webp)
 2. مٿي ڏينهن چونڊيو. ڪنهن ڏينهن جي ليڪ دٻايو ته ان ئي ڏينهن جو تفصيل اچي ٿو.
-   ![Tillo جي اسڪرين: (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-bc989f4d.webp)
+   ![Tillo جي اسڪرين: (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-26221d6a.webp)
 3. پرنٽ ڪرڻ يا PDF موڪلڻ لاءِ رپورٽ جي مٿان واٽس ايپ يا پرنٽ جو بٽڻ دٻايو.
-   ![Tillo جي اسڪرين: «WhatsApp» (مٿي کاٻي پاسي)، «پرنٽ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-2e2aacd0.webp)
-4. ايڪسل لاءِ **وڌيڪ**، **ڊيٽا ايڪسپورٽ ڪريو** دٻايو، ڏينهن چونڊيو، پوءِ **فائل ۾ محفوظ ڪريو** يا **فائل موڪليو** دٻايو.
-   ![Tillo جي اسڪرين: «فائل ۾ محفوظ ڪريو» (وچ ۾)، «فائل موڪليو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/export-c56d0f19.webp)
+   ![Tillo جي اسڪرين: «WhatsApp» (مٿي کاٻي پاسي)، «پرنٽ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-32671aec.webp)
+4. ايڪسل لاءِ **وڌيڪ**، پوءِ **ڊيٽا ايڪسپورٽ ڪريو** دٻايو. فائل ۾ جيڪو گهرجي ان تي ٽڪ ڪريو: وڪرو، شيون، کاتو وغيره.
+   ![Tillo جي اسڪرين: «شيون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/export-b26174bb.webp)
+5. ڪو ڪالم ڪڍڻو هجي ته ان سان گڏ **سڀ ڪالم** دٻايو. سائي رنگ جا ڪالم فائل ۾ وڃن ٿا.
+   ![Tillo جي اسڪرين: «لاڳت» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/export-columns-85c66c45.webp)
+6. ڏينهن چونڊيو، پوءِ **فائل ۾ محفوظ ڪريو** يا **فائل موڪليو** دٻايو.
+   ![Tillo جي اسڪرين: «فائل ۾ محفوظ ڪريو» (هيٺ)، «فائل موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/export-d1decd09.webp)
 
 ## ياد رکو
 
-- ايڪسل فائل ۾ وڪري، وڪاميل شين، خريداري، شين، گراهڪن، کاتي، سپلائرن ۽ خرچن جي الڳ الڳ شيٽ هوندي آهي.
+- جنهن جنهن تي ٽڪ هجي، فائل ۾ ان جي الڳ شيٽ ٺهي ٿي. Tillo توهان جي چونڊ ياد رکي ٿو.
 - رپورٽون توهان جي فون تي ئي ٺهن ٿيون، انٽرنيٽ نٿو گهرجي.
+
+## وڌيڪ سوال
+
+### ڇا رڳو شيون ايڪسپورٽ ٿي سگهن ٿيون؟
+
+ها. **ڊيٽا ايڪسپورٽ ڪريو** تي **سڀ هٽايو** دٻايو، پوءِ **شيون** تي ٽڪ ڪريو.
 
 ## لاڳاپيل گائيڊ
 
@@ -34,8 +46,11 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 | وڌيڪ | More |
 | رپورٽون | Reports |
 | ڊيٽا ايڪسپورٽ ڪريو | Export data |
+| سڀ ڪالم | All columns |
 | فائل ۾ محفوظ ڪريو | Save to a file |
 | فائل موڪليو | Send the file |
+| سڀ هٽايو | Clear all |
+| شيون | Products |
 
 ## Support
 

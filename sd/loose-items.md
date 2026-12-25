@@ -1,17 +1,19 @@
 # کنڊ، چانور يا دال وزن سان يا رپين سان ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/loose-items
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/loose-items
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي کليل شيءِ دٻايو. وزن لکو، يا گراهڪ جيترن رپين جي گهري اهي لکو، ٻيو حساب Tillo پاڻ لڳائيندو. پوءِ **بل ۾ وجهو** دٻايو.
 
 ## طريقو
 
 1. **وڪڻو** جي قطار ۾ شيءِ دٻايو، يا **شيءِ ڳوليو** سان ڳوليو.
-   ![Tillo جي اسڪرين: «چینی» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-5368a75e.webp)
+   ![Tillo جي اسڪرين: «چینی» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-e8ee1e6c.webp)
 2. **وزن سان** چونڊي مثال طور 1.25 لکو، يا **روپين سان** چونڊي مثال طور 100 لکو.
-   ![Tillo جي اسڪرين: «وزن سان» (وچ ۾ ساڄي پاسي)، «روپين سان» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-loose-fd03e0c5.webp)
+   ![Tillo جي اسڪرين: «وزن سان» (وچ ۾ ساڄي پاسي)، «روپين سان» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-loose-c11f00eb.webp)
 3. **بل ۾ وجهو** دٻايو.
-   ![Tillo جي اسڪرين: «بل ۾ وجهو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-loose-505859bf.webp)
+   ![Tillo جي اسڪرين: «بل ۾ وجهو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-loose-02e58d2b.webp)
 
 ## ياد رکو
 

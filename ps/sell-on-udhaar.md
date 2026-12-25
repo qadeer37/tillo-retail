@@ -1,19 +1,21 @@
 # په پور څنګه وپلورو، یا یوه برخه پیسې اوس څنګه واخلو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسې واخلئ** ووهئ، بیا **پور**، پېرودونکی وټاکئ یا نوی ولیکئ، او **پلور بشپړ کړئ** ووهئ. که اوس څه پیسې درکړي، په **اوس ورکړل شوي (پاتې کاته ته)** کې یې ولیکئ، پاتې یې کاتې ته ځي.
 
 ## ګامونه
 
 1. توکي پر بل واچوئ او **پیسې واخلئ** ووهئ. بیا **پور** ووهئ.
-   ![د Tillo سکرین: پر «پور» (پاس) نښه ده](https://tillopro.com/help/img/ps/pay-cash-0995e3d3.webp)
+   ![د Tillo سکرین: پر «پور» (پاس) نښه ده](https://tillopro.com/help/img/ps/pay-cash-a203ff75.webp)
 2. پر پېرودونکي ټک وکړئ، یا نوی نوم ولیکئ. د موبایل شمېره ضروري نه ده، خو یادونه پرې لېږلی شئ.
-   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-ed76fd43.webp)
+   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-962aff40.webp)
 3. که اوس څه پیسې درکړي، په **اوس ورکړل شوي (پاتې کاته ته)** کې یې ولیکئ.
-   ![د Tillo سکرین: پر «اوس ورکړل شوي (پاتې کاته ته)» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-customer-3cbc68d8.webp)
+   ![د Tillo سکرین: پر «اوس ورکړل شوي (پاتې کاته ته)» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-customer-42739a9f.webp)
 4. **پلور بشپړ کړئ** ووهئ. بل په **کاته** کې د پېرودونکي پاڼې ته ځي.
-   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-customer-f7988cc9.webp)
+   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-udhaar-customer-56538e97.webp)
 
 ## نورې پوښتنې
 

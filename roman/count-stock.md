@@ -1,19 +1,21 @@
 # Apna stock gin kar Tillo se kaise milayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/count-stock
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/count-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen, **Stock ginen** dabayen, aur har product ginte hue scan karen ya us par tap karen. Aakhir mein Tillo batata hai kya kam ya ziada hai aur aik tap se stock theek kar deta hai.
 
 ## Tareeqa
 
 1. **Saman** dabayen, phir **Stock ginen**.
-   ![Tillo ki screen: “Stock ginen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-91edc4da.webp)
+   ![Tillo ki screen: “Stock ginen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-c8352267.webp)
 2. Aik cheez baar baar scan karen to har baar aik ginti barhti hai, ya us par tap kar ke tadad likh den.
-   ![Tillo ki screen: Poore stock ki ginti](https://tillopro.com/help/img/ro/count-one-b2dd6e71.webp)
+   ![Tillo ki screen: Poore stock ki ginti](https://tillopro.com/help/img/ro/count-one-e1e4fb2b.webp)
 3. **Check karen** dabayen, dekhen kin cheezon mein farq hai aur farq kitne ka hai.
-   ![Tillo ki screen: Poore stock ki ginti](https://tillopro.com/help/img/ro/count-review-a51071bf.webp)
+   ![Tillo ki screen: Poore stock ki ginti](https://tillopro.com/help/img/ro/count-review-2b1bc331.webp)
 4. Neeche sabz button dabayen. Tillo farq wali products ka stock badal dega.
-   ![Tillo ki screen: “Stock theek karen · 2 products” (neeche) par nishan hai](https://tillopro.com/help/img/ro/count-review-537539bb.webp)
+   ![Tillo ki screen: “Stock theek karen · 2 products” (neeche) par nishan hai](https://tillopro.com/help/img/ro/count-review-4dd79d5b.webp)
 
 ## Yaad rakhen
 

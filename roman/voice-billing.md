@@ -1,13 +1,15 @@
 # Bol kar bill kaise banayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/voice-billing
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/voice-billing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par **Bolen** dabayen aur cheezen aur tadad bolen, maslan "do kilo cheeni, aik Tapal". Tillo unhen bill par daal deta hai, aap dekh len. Is ke liye internet chahiye.
 
 ## Tareeqa
 
 1. **Becho** ke upar **Bolen** dabayen. Pehli baar mic ki ijazat den.
-   ![Tillo ki screen: “Bolen” (upar) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-118010bf.webp)
+   ![Tillo ki screen: “Bolen” (upar) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-521b26d2.webp)
 2. Cheezen Urdu, Punjabi ya English mein bolen, har aik ki tadad ke sath. Qeemat badalni ho to wo bhi bol den.
 3. Bill dekh len, phir **Paise len** dabayen.
 

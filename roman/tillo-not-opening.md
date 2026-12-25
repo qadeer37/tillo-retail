@@ -1,6 +1,8 @@
 # Tillo Khata khud band ho jata hai ya nahi khulta. Kya karun?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/tillo-not-opening
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/tillo-not-opening
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Google Play se Tillo Khata update karen aur phone dobara chalayen. Use uninstall na karen aur us ka data clear na karen, kyunke jis dukan ka backup na ho wo zaya ho jayegi. Phir bhi band ho to Tillo ko WhatsApp karen.
 

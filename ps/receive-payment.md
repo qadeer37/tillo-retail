@@ -1,17 +1,19 @@
 # پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/receive-payment
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/receive-payment
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ، پر پېرودونکي ټک وکړئ، **ترلاسه شول** ووهئ، پیسې ولیکئ او **خوندي کړئ** ووهئ. پاتې حساب کمېږي او رسید یې په واټس اپ لېږلی شئ.
 
 ## ګامونه
 
 1. **کاته** ووهئ او پر پېرودونکي ټک وکړئ.
-   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-97fc260c.webp)
+   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-a0533fae.webp)
 2. لاندې شنه تڼۍ **ترلاسه شول** ووهئ.
-   ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-8cb4e8cf.webp)
+   ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-f138824d.webp)
 3. پیسې ولیکئ، یا پر ټول پاتې حساب ټک وکړئ. نغدې یا QR وټاکئ، بیا **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-received-ff695969.webp)
+   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-received-fc625f9f.webp)
 
 ## په یاد ولرئ
 

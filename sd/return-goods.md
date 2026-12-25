@@ -1,17 +1,19 @@
 # گراهڪ مال واپس آڻي ته ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/return-goods
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/return-goods
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل کوليو، **واپسي** دٻايو، جيڪي شيون واپس آيون انهن تي + دٻايو ۽ محفوظ ڪريو. رقم گلي مان يا گراهڪ جي کاتي مان گهٽجي وڃي ٿي، ۽ مال اسٽاڪ ۾ واپس اچي ٿو.
 
 ## طريقو
 
 1. **سڀ بل** دٻائي گراهڪ جو بل کوليو. **واپسي** دٻايو.
-   ![Tillo جي اسڪرين: «واپسي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-6e65cc37.webp)
+   ![Tillo جي اسڪرين: «واپسي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-2350dfcb.webp)
 2. جيڪا شيءِ واپس آئي ان تي + دٻايو، يا سڀ ڪجهه واپس آيو هجي ته **سڀ**.
-   ![Tillo جي اسڪرين: «+» (مٿي کاٻي پاسي)، «سڀ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-return-e789442b.webp)
+   ![Tillo جي اسڪرين: «+» (مٿي کاٻي پاسي)، «سڀ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-return-c7aa81a2.webp)
 3. **واپس ڪريو** دٻايو، نقد يا کاتي مان گهٽ چونڊيو، ۽ محفوظ ڪريو.
-   ![Tillo جي اسڪرين: «واپس ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-return-b7b9701a.webp)
+   ![Tillo جي اسڪرين: «واپس ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-return-4deac5c9.webp)
 
 ## وڌيڪ سوال
 

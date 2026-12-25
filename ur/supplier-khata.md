@@ -1,19 +1,21 @@
 # سپلائر کا کھاتہ کیسے رکھیں اور ادائیگی کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/supplier-khata
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/supplier-khata
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** کھولیں اور **سپلائر** دبائیں۔ آپ جو خریداری لکھتے ہیں وہ اسی سپلائر کے کھاتے میں جاتی ہے۔ رقم دیں تو سپلائر کھول کر **ادا کیے** دبائیں۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، پھر اوپر **سپلائر**۔ نیا سپلائر **سپلائر** سے شامل کریں۔
-   ![ٹلو کی اسکرین: «سپلائر» (اوپر)، «سپلائر» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/suppliers-a27cd2a8.webp)
+   ![ٹلو کی اسکرین: «سپلائر» (اوپر)، «سپلائر» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/suppliers-6c4e75c0.webp)
 2. سپلائر پر ٹیپ کریں، ہر خریداری اور ادائیگی اس کے بعد کے بقایا کے ساتھ دکھے گی۔
-   ![ٹلو کی اسکرین: سپلائر کا کھاتہ](https://tillopro.com/help/img/ur/supplier-35aa023a.webp)
+   ![ٹلو کی اسکرین: سپلائر کا کھاتہ](https://tillopro.com/help/img/ur/supplier-8b2e3cfa.webp)
 3. **ادا کیے** دبائیں، رقم لکھیں، نقد یا بینک چنیں اور محفوظ کریں۔ نقد گلے سے کم ہو جاتا ہے۔
-   ![ٹلو کی اسکرین: «ادا کیے» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-0caffdb6.webp)
+   ![ٹلو کی اسکرین: «ادا کیے» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-2fc1487f.webp)
 4. اس سے آیا مال لکھنے کے لیے **خریداری کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «خریداری کریں» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-31add14b.webp)
+   ![ٹلو کی اسکرین: «خریداری کریں» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-bd8ecd1e.webp)
 
 ## مزید سوال
 

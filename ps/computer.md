@@ -1,6 +1,8 @@
 # ایا Tillo Khata پر کمپیوټر یا لپټاپ کار کوي؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/computer
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/computer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 هو، وړیا. پر کمپیوټر په Chrome یا Edge کې my.tillopro.com/app خلاص کړئ. پر تلیفون **نور**، **تلیفونونه او کمپیوټرونه**، **کمپیوټر وصل کړئ** ووهئ او کمره د کمپیوټر پر سکرین کوډ ته ونیسئ.
 
@@ -10,7 +12,7 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 2. پر اصلي تلیفون **نور**، **تلیفونونه او کمپیوټرونه**، بیا **کمپیوټر وصل کړئ** ووهئ.
    ![د Tillo سکرین: پر «کمپیوټر وصل کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-b8cb366f.webp)
 3. د تلیفون کمره د کمپیوټر پر سکرین کوډ ته ونیسئ. د کمپیوټر نوم ولیکئ، وټاکئ چې څه کولی شي، او **وصل کړئ** ووهئ.
-   ![د Tillo سکرین: پر کمپیوټر Tillo وکاروئ](https://tillopro.com/help/img/ps/computer-5883ff99.webp)
+   ![د Tillo سکرین: پر کمپیوټر Tillo وکاروئ](https://tillopro.com/help/img/ps/computer-8153d480.webp)
 4. ستاسو دوکان پر کمپیوټر خلاصېږي، له هماغو توکو، بلونو او کاتې سره.
 
 ## په یاد ولرئ

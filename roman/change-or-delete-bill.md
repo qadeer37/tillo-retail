@@ -1,18 +1,20 @@
 # Save kiya hua bill kaise badlen, cancel karen ya delete karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/change-or-delete-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** ya **Hisaab** mein **Tamam bill** dabayen, bill kholen, aur **Badlen** ya **Delete karen** dabayen. Stock, khata aur din ka hisaab khud theek ho jata hai.
 
 ## Tareeqa
 
 1. **Becho** ke upar **Tamam bill** dabayen aur bill par tap karen. Bill number ya gahak ke naam se bhi dhoond sakte hain.
-   ![Tillo ki screen: “Tamam bill” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-26d3cf57.webp)
-   ![Tillo ki screen: Save kiya hua bill badlen ya delete karen](https://tillopro.com/help/img/ro/all-bills-57551931.webp)
+   ![Tillo ki screen: “Tamam bill” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-63b1b8a4.webp)
+   ![Tillo ki screen: Save kiya hua bill badlen ya delete karen](https://tillopro.com/help/img/ro/all-bills-160fc3bf.webp)
 2. Durust karne ke liye **Badlen** dabayen. Bill **Becho** par khul jayega: cheezen dalen, nikalen ya badlen, phir **Tabdeeliyan save karen** dabayen.
-   ![Tillo ki screen: “Badlen” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/bill-008ac772.webp)
+   ![Tillo ki screen: “Badlen” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/bill-4a5f5fd6.webp)
 3. Cancel karne ke liye **Delete karen** dabayen aur chahen to wajah likh den.
-   ![Tillo ki screen: “Delete karen” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/bill-9d5c6e85.webp)
+   ![Tillo ki screen: “Delete karen” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/bill-3ed3861b.webp)
 
 ## Yaad rakhen
 

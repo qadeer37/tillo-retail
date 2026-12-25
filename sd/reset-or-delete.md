@@ -1,15 +1,17 @@
 # سڀ ڪجهه ڊليٽ ڪري نئين سر ڪيئن شروع ڪريون، يا اڪائونٽ ڪيئن ڊليٽ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/reset-or-delete
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/reset-or-delete
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **Tillo ري سيٽ ڪريو** کوليو. بيڪ اپ آن هجي ته Tillo پهريان دڪان جو بيڪ اپ ڪري ٿو، پوءِ فون مان ڊليٽ ڪري ٿو. آن لائن اڪائونٽ پنهنجي الڳ اسڪرين مان ڊليٽ ٿئي ٿو.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو ۽ بلڪل هيٺ وڃو. **Tillo ري سيٽ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «Tillo ري سيٽ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-c907383c.webp)
+   ![Tillo جي اسڪرين: «Tillo ري سيٽ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-bdb0a41a.webp)
 2. پڙهو ته ڇا ڊليٽ ٿيندو ۽ ڇا رهندو، پوءِ **بيڪ اپ ٺاهي ري سيٽ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «بيڪ اپ ٺاهي ري سيٽ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/reset-069a5074.webp)
+   ![Tillo جي اسڪرين: «بيڪ اپ ٺاهي ري سيٽ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/reset-4ad98d42.webp)
 
 ## ياد رکو
 

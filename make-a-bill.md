@@ -1,22 +1,24 @@
 # How do I make a bill in Tillo Khata?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/make-a-bill
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/make-a-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell**, scan each item or find it by name, tap **Pay**, choose cash, udhaar or QR, and tap **Complete sale**. The bill, the stock and the day's hisaab are saved together.
 
 ## Steps
 
 1. Tap **Sell**. Tap **Scan barcode** and hold the camera over the item's barcode. It beeps and the item is on the bill.
-   ![Tillo screen: Make a bill](https://tillopro.com/help/img/en/sell-scan-5caecd75.webp)
+   ![Tillo screen: Make a bill](https://tillopro.com/help/img/en/sell-scan-f3e5b4bd.webp)
 2. No barcode? Tap **Search product** and type a few letters of the name, or tap **List** to pick from all your products.
-   ![Tillo screen: “Search product” (at the top on the left), “List” (at the top on the left) marked](https://tillopro.com/help/img/en/sell-scan-70fda512.webp)
+   ![Tillo screen: “Search product” (at the top on the left), “List” (at the top on the left) marked](https://tillopro.com/help/img/en/sell-scan-b7a963dc.webp)
 3. Use + and − to change how many. The total is on the **Pay** button. Tap it when the bill is ready.
-   ![Tillo screen: “1” (in the middle on the right), “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/sell-bill-eb053c75.webp)
+   ![Tillo screen: “1” (in the middle on the right), “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/sell-bill-67cd8247.webp)
 4. **Cash** is already chosen. Tap the note the customer gave you, and Tillo shows the change to give back.
-   ![Tillo screen: “Exact” (in the middle) marked](https://tillopro.com/help/img/en/pay-cash-76d3bc8b.webp)
+   ![Tillo screen: “Exact” (in the middle) marked](https://tillopro.com/help/img/en/pay-cash-c581edc2.webp)
 5. Tap **Complete sale**. You are back on **Sell**, where you can print the bill or send it on WhatsApp.
-   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-cash-cb70cd64.webp)
-   ![Tillo screen: “Print” (in the middle on the left), “WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/sell-saved-a81edcc1.webp)
+   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-cash-88587325.webp)
+   ![Tillo screen: “Print” (in the middle on the left), “WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/sell-saved-c1a144fc.webp)
 
 ## Good to know
 

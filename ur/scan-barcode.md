@@ -1,18 +1,20 @@
 # کیمرا بارکوڈ اسکین نہیں کر رہا۔ کیا کروں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/scan-barcode
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/scan-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 فون 10 سے 15 سینٹی میٹر دور رکھیں تاکہ ایک پورا بارکوڈ سنہری خانے میں آ جائے، صاف کرنے کے لیے تصویر پر ٹیپ کریں، اور اندھیرا ہو تو ٹارچ جلائیں۔ کیمرا کھلتا ہی نہ ہو تو فون کی سیٹنگز میں ٹلو کو کیمرے کی اجازت دیں۔
 
 ## طریقہ
 
 1. **بیچیں** پر **بارکوڈ اسکین** دبائیں۔ فون پوچھے تو کیمرے کی اجازت دے دیں۔
-   ![ٹلو کی اسکرین: کیمرا اسکین نہیں کر رہا](https://tillopro.com/help/img/ur/sell-scan-3ce9fb28.webp)
+   ![ٹلو کی اسکرین: کیمرا اسکین نہیں کر رہا](https://tillopro.com/help/img/ur/sell-scan-711ed0ef.webp)
 2. خانے میں ایک ہی پیکٹ رکھیں، دو نہیں۔ بیپ ہونے تک فون آہستہ آہستہ آگے پیچھے کریں۔ تصویر پر ٹیپ کرنے سے فوکس ہوتا ہے۔
 3. اندھیرے میں کیمرے کی تصویر پر ٹارچ کا بٹن دبائیں۔
-   ![ٹلو کی اسکرین: «ٹارچ» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-226c289e.webp)
+   ![ٹلو کی اسکرین: «ٹارچ» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-ba535ede.webp)
 4. وہی چیز دوبارہ ڈالنی ہو تو اسے خانے سے ہٹا کر پھر اسکین کریں، یا اس کی لائن پر + دبائیں۔
-   ![ٹلو کی اسکرین: «1» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-bill-9f6cc0fc.webp)
+   ![ٹلو کی اسکرین: «1» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-bill-9d16dcdf.webp)
 
 ## مزید سوال
 

@@ -1,17 +1,19 @@
 # كيف أعطي خصمًا على الفاتورة؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/discount
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/discount
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **بيع** اضغط **خصم** تحت الأصناف، واكتب مبلغًا أو نسبة، واضغط **تم**. يُطبع الخصم على الفاتورة ويُطرح من ربحك.
 
 ## الخطوات
 
 1. أضف الأصناف، ثم اضغط **خصم** تحتها.
-   ![شاشة Tillo: علامة على «خصم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-tools-ce1afc19.webp)
+   ![شاشة Tillo: علامة على «خصم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-tools-d3f62e6f.webp)
 2. اكتب المبلغ المخصوم، أو اضغط نسبة مثل 5% أو 10%. يعرض Tillo ما سيدفعه العميل.
-   ![شاشة Tillo: علامة على «5%» (في الأسفل على اليمين)، «10%» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/sell-discount-9f465e96.webp)
+   ![شاشة Tillo: علامة على «5%» (في الأسفل على اليمين)، «10%» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/sell-discount-2165bbba.webp)
 3. اضغط **تم**، ثم **الدفع**.
-   ![شاشة Tillo: علامة على «تم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-discount-c4be612d.webp)
+   ![شاشة Tillo: علامة على «تم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-discount-86f0b3f0.webp)
 
 ## معلومات مفيدة
 

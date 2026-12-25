@@ -1,17 +1,19 @@
 # Cheeni, chawal ya daal wazan se ya rupon se kaise bechen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/loose-items
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/loose-items
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par khuli cheez par tap karen. Wazan likhen, ya gahak jitne rupay ki maange wo likhen, doosra hisaab Tillo khud laga lega. Phir **Bill mein dalen** dabayen.
 
 ## Tareeqa
 
 1. **Becho** ki qatar mein cheez par tap karen, ya **Product talash karen** se dhoonden.
-   ![Tillo ki screen: “Sugar” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-67d9db03.webp)
+   ![Tillo ki screen: “Sugar” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-7b20ce6b.webp)
 2. **Wazan se** chun kar maslan 1.25 likhen, ya **Rupay se** chun kar maslan 100 likhen.
-   ![Tillo ki screen: “Wazan se” (darmiyan mein baen taraf), “Rupay se” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-loose-d17699e5.webp)
+   ![Tillo ki screen: “Wazan se” (darmiyan mein baen taraf), “Rupay se” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-loose-0ab9161c.webp)
 3. **Bill mein dalen** dabayen.
-   ![Tillo ki screen: “Bill mein dalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-loose-9544b9f1.webp)
+   ![Tillo ki screen: “Bill mein dalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-loose-3f02e255.webp)
 
 ## Yaad rakhen
 

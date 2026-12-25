@@ -1,23 +1,29 @@
 # دن کے آخر میں گلہ (کیش) کیسے گنیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/count-galla
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/count-galla
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں، پھر **گلہ گنیں**۔ جتنا کیش گنا وہ لکھیں۔ ٹلو بتا دے گا کہ ٹھیک ہے، زیادہ ہے یا کم۔ پھر **دن بند کریں** دبائیں۔
 
 ## طریقہ
 
 1. صبح **حساب** میں **دن کے شروع کا کیش** دبا کر گلے میں رکھے کھلے پیسے لکھیں۔
-   ![ٹلو کی اسکرین: «دن کے شروع کا کیش» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-a7392078.webp)
+   ![ٹلو کی اسکرین: «دن کے شروع کا کیش» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-de891aa5.webp)
 2. بند کرتے وقت **گلہ گنیں** دبائیں۔ کل رقم لکھیں، یا **نوٹ گنیں** دبا کر ہر نوٹ کی تعداد لکھیں۔
-   ![ٹلو کی اسکرین: «گلہ گنیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-2c8217b4.webp)
+   ![ٹلو کی اسکرین: «گلہ گنیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/hisaab-6451834f.webp)
 3. فرق دیکھیں اور **دن بند کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «دن بند کریں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/count-galla-c803230e.webp)
+   ![ٹلو کی اسکرین: «دن بند کریں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/count-galla-f70ead36.webp)
 
 ## یاد رکھیں
 
 - ٹلو صبح کا کیش، نقد سیل اور کھاتے کی وصولی جمع کرتا ہے، اور خرچے، ادائیگیاں اور دیا ہوا نقد نکالتا ہے۔
 
 ## مزید سوال
+
+### کیا ہر دن کل کے بچے ہوئے کیش سے شروع ہو سکتا ہے؟
+
+جی ہاں۔ **مزید**، پھر **سیٹنگز** کھولیں اور **کیش ہر روز آگے لے جائیں** چالو کریں۔ پھر ہر دن پچھلے دن کے بچے ہوئے کیش سے شروع ہوگا۔ کسی دن بدلنا ہو تو **حساب** میں **شروع میں** دبائیں۔
 
 ### گلہ روز کم نکلتا ہے۔
 
@@ -38,6 +44,10 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 | دن بند کریں | Close day |
 | دن کے شروع کا کیش | Cash at start of day |
 | نوٹ گنیں | Count notes |
+| مزید | More |
+| سیٹنگز | Settings |
+| کیش ہر روز آگے لے جائیں | Carry the cash over every day |
+| شروع میں | Started with |
 | اخراجات | Expenses |
 | والیٹ | Wallet |
 

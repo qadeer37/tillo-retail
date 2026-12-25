@@ -1,18 +1,20 @@
 # کمره بارکوډ نه سکین کوي. څه وکړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/scan-barcode
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/scan-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 تلیفون له 10 تر 15 سانتي متره لرې ونیسئ چې یو بشپړ بارکوډ په زرین چوکاټ کې راشي، د روښانه کولو لپاره پر انځور ټک وکړئ، او که تیاره وي څراغ بل کړئ. که کمره هېڅ نه خلاصېږي، د تلیفون په ترتیباتو کې Tillo ته د کمرې اجازه ورکړئ.
 
 ## ګامونه
 
 1. په **پلورل** کې **بارکوډ سکین** ووهئ. که تلیفون پوښتنه وکړي، د کمرې اجازه ورکړئ.
-   ![د Tillo سکرین: کمره سکین نه کوي](https://tillopro.com/help/img/ps/sell-scan-0f042695.webp)
+   ![د Tillo سکرین: کمره سکین نه کوي](https://tillopro.com/help/img/ps/sell-scan-f40a37db.webp)
 2. په چوکاټ کې یوازې یو پاکټ وساتئ، دوه نه. تر غږ پورې تلیفون ورو ورو نږدې او لرې کړئ. پر انځور ټک کول فوکس کوي.
 3. په تیاره کې د کمرې پر انځور د څراغ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «څراغ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-scan-ed7863c9.webp)
+   ![د Tillo سکرین: پر «څراغ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-scan-7c426799.webp)
 4. که هماغه توکی بیا اچوئ، له چوکاټ یې لرې کړئ او بیا یې سکین کړئ، یا یې پر کرښه + ووهئ.
-   ![د Tillo سکرین: پر «1» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-bill-ae830092.webp)
+   ![د Tillo سکرین: پر «1» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-bill-d7262fb5.webp)
 
 ## نورې پوښتنې
 

@@ -1,22 +1,24 @@
 # ٹلو کھاتہ میں بل کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/make-a-bill
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/make-a-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر ہر چیز اسکین کریں یا نام سے ڈھونڈیں، **پیسے لیں** دبائیں، نقد، ادھار یا QR چنیں، اور **سیل مکمل کریں** دبا دیں۔ بل، اسٹاک اور دن کا حساب ایک ساتھ محفوظ ہو جاتا ہے۔
 
 ## طریقہ
 
 1. **بیچیں** دبائیں۔ **بارکوڈ اسکین** دبا کر کیمرا چیز کے بارکوڈ پر رکھیں۔ بیپ ہوگی اور چیز بل پر آ جائے گی۔
-   ![ٹلو کی اسکرین: بل بنائیں](https://tillopro.com/help/img/ur/sell-scan-3ce9fb28.webp)
+   ![ٹلو کی اسکرین: بل بنائیں](https://tillopro.com/help/img/ur/sell-scan-711ed0ef.webp)
 2. بارکوڈ نہیں ہے؟ **پروڈکٹ تلاش کریں** دبا کر نام کے چند حروف لکھیں، یا **فہرست** دبا کر اپنے سارے سامان میں سے چنیں۔
-   ![ٹلو کی اسکرین: «پروڈکٹ تلاش کریں» (اوپر دائیں طرف)، «فہرست» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-b1d280ed.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹ تلاش کریں» (اوپر دائیں طرف)، «فہرست» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-e516d935.webp)
 3. تعداد + اور − سے بدلیں۔ کل رقم **پیسے لیں** کے بٹن پر لکھی ہے۔ بل تیار ہو جائے تو اسے دبائیں۔
-   ![ٹلو کی اسکرین: «1» (درمیان میں بائیں طرف)، «پیسے لیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-bill-a2a937a7.webp)
+   ![ٹلو کی اسکرین: «1» (درمیان میں بائیں طرف)، «پیسے لیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-bill-3341bf9c.webp)
 4. **نقد** پہلے سے چنا ہوا ہے۔ گاہک نے جو نوٹ دیا اس پر ٹیپ کریں، ٹلو بتا دے گا کتنے واپس کرنے ہیں۔
-   ![ٹلو کی اسکرین: «پورے» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-069f72b0.webp)
+   ![ٹلو کی اسکرین: «پورے» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-7b908b31.webp)
 5. **سیل مکمل کریں** دبائیں۔ آپ واپس **بیچیں** پر آ جائیں گے، جہاں سے بل پرنٹ یا واٹس ایپ کر سکتے ہیں۔
-   ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-310779ba.webp)
-   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف)، «WhatsApp» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-saved-c30f52fe.webp)
+   ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-371cb586.webp)
+   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف)، «WhatsApp» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-saved-300ed47e.webp)
 
 ## یاد رکھیں
 

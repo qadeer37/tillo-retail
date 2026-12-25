@@ -1,13 +1,15 @@
 # Tillo Khata ki zaban kaise badlen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/change-language
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/change-language
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur** par jayen, **Zaban** dabayen aur apni zaban chun len. Sari app usi waqt badal jati hai aur dukan ka kuch bhi zaya nahi hota.
 
 ## Tareeqa
 
 1. Neeche **Aur** dabayen, thora neeche jayen aur **Zaban** par tap karen.
-   ![Tillo ki screen: “Zaban” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-below-65b0ce50.webp)
+   ![Tillo ki screen: “Zaban” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-below-35a745b5.webp)
 2. Apni zaban chunen: English, Urdu, Roman Urdu, Sindhi, Pashto ya Arabic.
    ![Tillo ki screen: Zaban badlen](https://tillopro.com/help/img/ro/language-ff8b23d3.webp)
 

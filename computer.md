@@ -1,6 +1,8 @@
 # Can I use Tillo Khata on a computer or laptop?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/computer
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/computer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Yes, free. On the computer open my.tillopro.com/app in Chrome or Edge. On your phone tap **More**, **Phones & computers**, **Connect a computer** and point the camera at the code on the computer's screen.
 
@@ -10,7 +12,7 @@ Yes, free. On the computer open my.tillopro.com/app in Chrome or Edge. On your p
 2. On the main phone tap **More**, **Phones & computers**, then **Connect a computer**.
    ![Tillo screen: “Connect a computer” (in the middle) marked](https://tillopro.com/help/img/en/phones-61ba5147.webp)
 3. Point the phone's camera at the code on the computer's screen. Give the computer a name, choose what it can do, and tap **Connect**.
-   ![Tillo screen: Use Tillo on a computer](https://tillopro.com/help/img/en/computer-2bd19cac.webp)
+   ![Tillo screen: Use Tillo on a computer](https://tillopro.com/help/img/en/computer-3b98ea39.webp)
 4. Your shop opens on the computer with the same products, bills and khata.
 
 ## Good to know

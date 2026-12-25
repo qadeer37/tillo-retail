@@ -1,18 +1,20 @@
 # Tillo زما زکات څنګه حسابوي؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/zakat
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/zakat
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **زکات** خلاص کړئ. Tillo ستاسو صندوق، سټاک، د اخیستلو پور او د بانک پیسې جمع کوي، هغه ترې کموي چې پر تاسو پور دي، او که له نصاب پورته وي 2.5% حسابوي. هره کرښه بدلولی شئ.
 
 ## ګامونه
 
 1. **نور**، بیا **زکات** ووهئ. هغه ورځ وټاکئ چې ستاسو د زکات کال پرې پیلېږي، لکه د روژې لومړۍ.
-   ![د Tillo سکرین: پر «زکات» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-434113a8.webp)
-   ![د Tillo سکرین: زکات حساب کړئ](https://tillopro.com/help/img/ps/zakat-f692df24.webp)
+   ![د Tillo سکرین: پر «زکات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-1b730a46.webp)
+   ![د Tillo سکرین: زکات حساب کړئ](https://tillopro.com/help/img/ps/zakat-b5ebf175.webp)
 2. د هرې کرښې د کتلو لپاره **حساب** ووهئ. د بدلولو یا ایستلو لپاره پر کرښه ټک وکړئ.
-   ![د Tillo سکرین: پر «حساب» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/zakat-b10d4e05.webp)
+   ![د Tillo سکرین: پر «حساب» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/zakat-7b682f5b.webp)
 3. چې زکات ورکوئ، **زکات ورکړئ** ووهئ او ولیکئ چې څومره او چا ته. Tillo ښیي چې څومره پاتې دی.
-   ![د Tillo سکرین: پر «زکات ورکړئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/zakat-dff6c061.webp)
+   ![د Tillo سکرین: پر «زکات ورکړئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/zakat-080131d1.webp)
 
 ## په یاد ولرئ
 

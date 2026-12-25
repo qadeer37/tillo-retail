@@ -1,17 +1,19 @@
 # Gahak ko us ka poora khata ya ledger kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/full-khata-pdf
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/full-khata-pdf
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** mein gahak kholen, **Poora khata** dabayen, din chunen aur **WhatsApp par PDF bhejen** dabayen. PDF mein har bill aur har payment us ke baad ke baqaya ke sath hoti hai.
 
 ## Tareeqa
 
 1. **Khata** se gahak kholen aur **Poora khata** dabayen.
-   ![Tillo ki screen: “Poora khata” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-cd64df2f.webp)
+   ![Tillo ki screen: “Poora khata” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-57d52d95.webp)
 2. Ye mahina, pichla mahina, 3 mahine ya sab chunen.
-   ![Tillo ki screen: Gahak ko poora khata bhejen](https://tillopro.com/help/img/ro/full-khata-72150dfe.webp)
+   ![Tillo ki screen: Gahak ko poora khata bhejen](https://tillopro.com/help/img/ro/full-khata-87717605.webp)
 3. **WhatsApp par PDF bhejen** dabayen.
-   ![Tillo ki screen: “WhatsApp par PDF bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/full-khata-cd2f208b.webp)
+   ![Tillo ki screen: “WhatsApp par PDF bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/full-khata-6f54bf7a.webp)
 
 ## Yaad rakhen
 

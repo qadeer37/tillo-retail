@@ -1,15 +1,17 @@
 # چې په دوکان کې نه یم، د دوکان پلور څنګه وګورم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/online-reports
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/online-reports
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آنلاین راپورونه وړیا چالان کړئ: **نور**، **راپورونه**، **آنلاین راپورونه**. بیا له هر تلیفون یا کمپیوټر څخه په my.tillopro.com کې د دوکان د موبایل په شمېره او خپل پاسورډ ننوځئ.
 
 ## ګامونه
 
 1. **نور**، **راپورونه**، بیا **آنلاین راپورونه** ووهئ.
-   ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-5e88d7e4.webp)
+   ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-83d4319a.webp)
 2. د دوکان د موبایل شمېره ولیکئ، پاسورډ وټاکئ او **آنلاین راپورونه چالان کړئ** ووهئ.
-   ![د Tillo سکرین: پر «آنلاین راپورونه چالان کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/online-reports-1bee7fa6.webp)
+   ![د Tillo سکرین: پر «آنلاین راپورونه چالان کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/online-reports-53e67909.webp)
 3. پر بل تلیفون یا کمپیوټر my.tillopro.com خلاص کړئ او په هماغه شمېره او پاسورډ ننوځئ.
 
 ## په یاد ولرئ

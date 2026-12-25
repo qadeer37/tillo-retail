@@ -1,6 +1,6 @@
 # Tillo Khata button names in six languages
 
-What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, Roman Urdu, Sindhi, Pashto and Arabic. Use it to tell someone where to tap in the language their app is in. Where the English is different in the UAE, that name is in the last column.
+What 273 buttons and boxes of the Tillo Khata app are called in English, Urdu, Roman Urdu, Sindhi, Pashto and Arabic. Use it to tell someone where to tap in the language their app is in. Where the English is different in the UAE, that name is in the last column.
 
 | English | Urdu | Roman Urdu | Sindhi | Pashto | Arabic | English in the UAE |
 |---|---|---|---|---|---|---|
@@ -8,6 +8,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Add a phone | فون جوڑیں | Phone joren | فون ڳنڍيو | تلیفون ور زیات کړئ | أضف هاتفًا |  |
 | Add a tax | ٹیکس شامل کریں | Tax shamil karen | ٽيڪس شامل ڪريو | مالیه ور زیاته کړئ | أضف ضريبة |  |
 | Add another shop | ایک اور دکان شامل کریں | Aik aur dukan shamil karen | ٻيو دڪان شامل ڪريو | بل دوکان ور زیات کړئ | أضف محلًا آخر |  |
+| Add measurements | ناپ شامل کریں | Naap shamil karen | ماپ شامل ڪريو | اندازې ور زیاتې کړئ | أضف مقاسات |  |
 | Add salesman | سیلز مین شامل کریں | Salesman shamil karen | سيلز مين شامل ڪريو | پلورونکی ور زیات کړئ | أضف مندوبًا |  |
 | Add staff | عملہ شامل کریں | Staff add karen | عملو شامل ڪريو | کارکوونکی ور زیات کړئ | أضف موظفًا |  |
 | Add tax to bills | بلوں میں ٹیکس لگائیں | Bills mein tax lagayen | بلن ۾ ٽيڪس لڳايو | په بلونو مالیه ور زیاته کړئ | أضف الضريبة إلى الفواتير |  |
@@ -17,7 +18,10 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Advance | پیشگی | Advance | پيشگي | مخکینۍ ورکړه | مقدَّم |  |
 | All | سب | Sab | سڀ | ټول | الكل |  |
 | All bills | تمام بل | Tamam bill | سڀ بل | ټول بلونه | كل الفواتير |  |
+| All columns | سب کالم | Sab columns | سڀ ڪالم | ټول ستونونه | كل الأعمدة |  |
 | All shops together | سب دکانیں ایک ساتھ | Sab dukanen aik saath | سڀ دڪان گڏ | ټول دوکانونه یوځای | كل المحلات معًا |  |
+| Always | ہمیشہ | Hamesha | هميشه | تل | دائمًا |  |
+| Another date | ایک اور تاریخ | Aik aur tareekh | هڪ ٻي تاريخ | بله نېټه | تاريخ آخر |  |
 | App lock | ایپ لاک | App lock | ايپ لاڪ | د اپ قفل | قفل التطبيق |  |
 | Arabic | عربی | Arabic | عربي | عربي | العربية |  |
 | Attendance | حاضری | Haziri | حاضري | حاضري | الحضور |  |
@@ -27,6 +31,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Backup | بیک اپ | Backup | بيڪ اپ | بیک اپ | النسخ الاحتياطي |  |
 | Backup settings | بیک اپ سیٹنگز | Backup settings | بيڪ اپ سيٽنگون | د بیک اپ ترتیبات | إعدادات النسخ الاحتياطي |  |
 | Bank / wallet | بینک / والیٹ | Bank / wallet | بئنڪ / والٽ | بانک / بټوه | بنك / محفظة |  |
+| Barber & salon | حجام و سیلون | Barber aur salon | حجام ۽ سيلون | نایي او سیلون | حلاق وصالون |  |
 | Bill items on the khata PDF | کھاتے کی PDF پر بل کی چیزیں | Khate ki PDF par bill ki cheezen | کاتي جي PDF تي بل جون شيون | د کاته په PDF کې د بل توکي | أصناف الفاتورة في PDF الدفتر | Bill items on the account PDF |
 | Bill reminders | بلوں کی یاد دہانی | Bills ki yaad dihani | بلن جي ياد ڏياريندڙ | د بلونو یادونه | تذكير بالفواتير |  |
 | Bill size | بل کا سائز | Bill ka size | بل جي سائيز | د بل اندازه | حجم الفاتورة |  |
@@ -36,6 +41,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | By rupees | روپے سے | Rupay se | روپين سان | په روپیو | بالدرهم | By dirhams |
 | By weight | وزن سے | Wazan se | وزن سان | په وزن | بالوزن |  |
 | Calculator | کیلکولیٹر | Calculator | ڪيلڪيوليٽر | حسابګر | الآلة الحاسبة |  |
+| Carry the cash over every day | کیش ہر روز آگے لے جائیں | Cash har roz aage le jayen | نقدي هر روز اڳتي کڻو | نغدې هره ورځ راوړئ | ترحيل النقد كل يوم |  |
 | Carton | کارٹن | Carton | ڪارٽن | کارټن | كرتونة |  |
 | Cash | نقد | Naqd | نقد | نغدې | نقدًا |  |
 | Cash at start of day | دن کے شروع کا کیش | Din ke shuru ka cash | ڏينهن جي شروع جي نقدي | د ورځې د پیل نغدې | النقد في بداية اليوم |  |
@@ -45,6 +51,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Choose Excel or CSV file | ایکسل یا CSV فائل چنیں | Excel ya CSV file chunen | ايڪسل يا CSV فائل چونڊيو | Excel یا CSV فایل وټاکئ | اختر ملف Excel أو CSV |  |
 | Choose Google account | گوگل اکاؤنٹ چنیں | Google account chunen | گوگل اڪائونٽ چونڊيو | ګوګل حساب وټاکئ | اختر حساب Google |  |
 | Clear | صاف کریں | Saaf karen | صاف ڪريو | پاک یې کړئ | إفراغ |  |
+| Clear all | سب ہٹائیں | Sab hatayen | سڀ هٽايو | ټول لرې کړئ | مسح الكل |  |
 | Close day | دن بند کریں | Din band karen | ڏينهن بند ڪريو | ورځ وتړئ | إغلاق اليوم |  |
 | Complete sale | سیل مکمل کریں | Sale mukammal karen | وڪرو مڪمل ڪريو | پلور بشپړ کړئ | إتمام البيع |  |
 | Connect | جوڑیں | Joren | ڳنڍيو | وصل کړئ | توصيل |  |
@@ -58,23 +65,29 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Country | ملک | Mulk | ملڪ | هېواد | الدولة |  |
 | Create shop | دکان بنائیں | Dukan banayen | دڪان ٺاهيو | دوکان جوړ کړئ | أنشئ المحل |  |
 | Customer | گاہک | Gahak | گراهڪ | پېرودونکی | عميل |  |
+| Dark | گہرا | Gehra | ڪارو | تیاره | داكن |  |
 | Day they will pay | ادائیگی کا دن | Adaigi ka din | ادائگي جو ڏينهن | د تادیې ورځ | يوم الدفع |  |
 | Delete | ڈیلیٹ کریں | Delete karen | ڊليٽ ڪريو | ړنګ یې کړئ | حذف |  |
 | Delete customer | گاہک ڈیلیٹ کریں | Gahak delete karen | گراهڪ ڊليٽ ڪريو | پېرودونکی ړنګ کړئ | حذف العميل |  |
 | Delete expense | خرچ ڈیلیٹ کریں | Kharch delete karen | خرچ ڊليٽ ڪريو | لګښت ړنګ کړئ | حذف المصروف |  |
 | Delete my online account | میرا آن لائن اکاؤنٹ ختم کریں | Mera online account khatam karen | منهنجو آن لائن اڪائونٽ ختم ڪريو | زما آنلاین حساب ړنګ کړئ | احذف حسابي على الإنترنت |  |
 | Delete product | پروڈکٹ ڈیلیٹ کریں | Product delete karen | شيءِ ڊليٽ ڪريو | توکی ړنګ کړئ | حذف المنتج |  |
+| Delete these measurements | یہ ناپ ڈیلیٹ کریں | Ye naap delete karen | هي ماپ ڊليٽ ڪريو | دا اندازې ړنګې کړئ | حذف هذه المقاسات |  |
 | Deleted | ڈیلیٹ شدہ | Delete shuda | ڊليٽ ٿيل | ړنګ شوي | المحذوفات |  |
+| Deliveries | ڈیلیوری | Delivery | ڊليوري | سپارل | التسليم |  |
 | Delivery charges | ڈیلیوری چارجز | Delivery charges | ڊليوري چارجز | د رسولو لګښت | رسوم التوصيل |  |
+| Delivery date | ڈیلیوری کی تاریخ | Delivery ki tareekh | ڊليوري جي تاريخ | د سپارلو نېټه | تاريخ التسليم |  |
 | Delivery day | ڈلیوری کا دن | Delivery ka din | ڊليوري جو ڏينهن | د رسولو ورځ | يوم التوريد |  |
 | Discount | رعایت | Riayat | رعايت | تخفیف | خصم |  |
 | Done | ٹھیک ہے | Theek hai | ٺيڪ آهي | سمه ده | تم |  |
+| Each item on its own row | ہر چیز الگ لائن میں | Har cheez alag line mein | هر شيءِ الڳ لائين ۾ | هر توکی په جلا کرښه کې | كل منتج في سطر مستقل |  |
 | Edit quote | کوٹیشن بدلیں | Quotation badlen | ڪوٽيشن بدلايو | نرخنامه بدله کړئ | تعديل عرض السعر |  |
 | Electricity | بجلی | Bijli | بجلي | برېښنا | كهرباء |  |
 | English and Arabic | انگریزی اور عربی | English aur Arabic | انگريزي ۽ عربي | انګلیسي او عربي | الإنجليزية والعربية |  |
 | Expense | خرچ | Kharch | خرچ | لګښت | مصروف |  |
 | Expenses | اخراجات | Akhrajaat | خرچ | لګښتونه | المصروفات |  |
 | Expiry (if any) | میعاد (اگر ہو) | Expiry (agar ho) | ميعاد (جيڪڏهن هجي) | د تېرېدو نېټه (که وي) | الصلاحية (إن وجدت) |  |
+| Expiry dates | میعاد کی تاریخیں | Expiry ki tareekhen | ميعاد جون تاريخون | د تېرېدو نېټې | تواريخ الصلاحية |  |
 | Export data | ڈیٹا ایکسپورٹ کریں | Data export karen | ڊيٽا ايڪسپورٽ ڪريو | معلومات وباسئ | تصدير البيانات |  |
 | Extras | ایکسٹرا | Extras | اضافي | اضافي | إضافات |  |
 | Forgot PIN? | پن بھول گئے؟ | PIN bhool gaye? | پن وسري ويو؟ | پن مو هېر شو؟ | نسيت الرمز؟ |  |
@@ -85,8 +98,11 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Give back | واپس کریں | Wapas karen | واپس ڪريو | بېرته ورکړئ | أعِد |  |
 | Give loyalty points | لائلٹی پوائنٹس دیں | Loyalty points den | لائلٽي پوائنٽس ڏيو | د وفادارۍ نمرې ورکړئ | امنح نقاط الولاء |  |
 | Given | دیے | Diye | ڏنا | ورکړل | مدفوع |  |
+| Given | دے دیے | De diye | ڏئي ڇڏيا | ورکړل شوې | سُلِّمت |  |
 | Google needs you to sign in again | گوگل دوبارہ سائن ان مانگ رہا ہے | Google dobara sign in maang raha hai | گوگل ٻيهر سائن ان گهري رهيو آهي | ګوګل غواړي بیا ننوځئ | يطلب Google تسجيل الدخول مجددًا |  |
+| Help | مدد | Madad | مدد | مرسته | المساعدة |  |
 | Help on WhatsApp | واٹس ایپ پر مدد | WhatsApp par madad | واٽس ايپ تي مدد | په واټس اپ مرسته | المساعدة عبر واتساب |  |
+| Hide products with no stock | جن پروڈکٹس کا اسٹاک نہیں وہ چھپائیں | Jin products ka stock nahi wo chhupayen | جن شين جو اسٽاڪ ناهي اهي لڪايو | هغه توکي پټ کړئ چې سټاک نه لري | إخفاء المنتجات بلا مخزون |  |
 | Hisaab | حساب | Hisaab | حساب | حساب | الحساب | Summary |
 | Hold | ہولڈ | Hold | هولڊ | تمه | تعليق |  |
 | Import products | پروڈکٹس امپورٹ کریں | Products import karen | شيون امپورٽ ڪريو | توکي راوړئ | استيراد المنتجات |  |
@@ -98,7 +114,9 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Label came out blank? Fix it | لیبل خالی نکلا؟ ٹھیک کریں | Label khali nikla? Theek karen | ليبل خالي نڪتو؟ ٺيڪ ڪريو | لیبل سپین راووت؟ سم یې کړئ | خرج الملصق فارغًا؟ أصلحه |  |
 | Label printer | لیبل پرنٹر | Label printer | ليبل پرنٽر | د لیبل پرنټر | طابعة الملصقات |  |
 | Language | زبان | Zaban | ٻولي | ژبه | اللغة |  |
+| Large | بڑا | Bara | وڏو | لوی | كبير |  |
 | Lena Dena | لینا دینا | Lena Dena | لين ڏين | راکړه ورکړه | أخذ وعطاء | Get & pay |
+| Light | روشن | Roshan | روشن | روښانه | فاتح |  |
 | Line at the bottom of receipts | رسید کے نیچے کی سطر | Raseed ke neeche ki line | رسيد جي هيٺان واري سٽ | د رسید لاندې کرښه | سطر أسفل الإيصال |  |
 | List | فہرست | List | لسٽ | لېست | القائمة |  |
 | Logo (optional) | لوگو (اختیاری) | Logo (ikhtiyari) | لوگو (اختياري) | لوګو (اختیاري) | الشعار (اختياري) |  |
@@ -111,6 +129,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Manage salesmen | سیلز مین سنبھالیں | Salesman sambhalen | سيلز مين سنڀاليو | پلورونکي اداره کړئ | إدارة المندوبين |  |
 | Manager | مینیجر | Manager | مئنيجر | مدیر | مدير |  |
 | Measure the labels | لیبل ناپیں | Label napen | ليبل ماپيو | لیبلونه اندازه کړئ | قِس الملصقات |  |
+| Measurements | ناپ | Naap | ماپ | اندازې | المقاسات |  |
 | Month | مہینہ | Mahina | مهينو | میاشت | شهر |  |
 | More | مزید | Aur | وڌيڪ | نور | المزيد |  |
 | More details: Urdu name, item code, discount | مزید تفصیل: اردو نام، آئٹم کوڈ، رعایت | Mazeed tafseel: Urdu naam, item code, riayat | وڌيڪ تفصيل: سنڌي نالو، آئٽم ڪوڊ، رعايت | نور معلومات: پښتو نوم، د توکي کوډ، تخفیف | تفاصيل أكثر: الاسم بالعربية، رمز الصنف، الخصم | More details: Arabic name, item code, discount |
@@ -121,7 +140,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | No cost price | قیمت خرید نہیں | Khareed qeemat nahi | خريد قيمت ناهي | د پېر بیه نشته | بلا سعر تكلفة |  |
 | No discount | کوئی رعایت نہیں | Koi riayat nahi | ڪا رعايت ناهي | تخفیف نشته | بلا خصم |  |
 | No payment for 30 days | 30 دن سے ادائیگی نہیں | 30 din se adaigi nahi | 30 ڏينهن کان ادائگي ناهي | 30 ورځې تادیه نه ده شوې | لا دفع منذ 30 يومًا |  |
-| No printer yet? Connect it later | ابھی پرنٹر نہیں؟ بعد میں جوڑ لیں | Abhi printer nahi? Baad mein jor len | اڃا پرنٽر ناهي؟ بعد ۾ ڳنڍيو | لا پرنټر نشته؟ وروسته یې وصل کړئ | لا طابعة بعد؟ وصّلها لاحقًا |  |
+| Not sold in 30 days | 30 دن سے نہیں بکا | 30 din se nahi bika | 30 ڏينهن کان نه وڪاميو | 30 ورځې نه دی پلورل شوی | لم يُبع منذ 30 يومًا |  |
 | Note | نوٹ | Note | نوٽ | یادښت | ملاحظة |  |
 | Old udhaar (optional) | پرانا ادھار (اختیاری) | Purana udhaar (ikhtiyari) | پراڻو اڌار (اختياري) | زوړ پور (اختیاري) | دين قديم (اختياري) | Old balance (optional) |
 | On your online store | آپ کے آن لائن سٹور پر | Aap ke online store par | توهان جي آن لائن اسٽور تي | ستاسو په آنلاین پلورنځي کې | في متجرك الإلكتروني |  |
@@ -144,6 +163,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Phones | فونز | Phones | فون | تلیفونونه | الهواتف |  |
 | Phones & computers | فونز اور کمپیوٹر | Phones aur computer | فون ۽ ڪمپيوٽر | تلیفونونه او کمپیوټرونه | الهواتف والحواسيب |  |
 | Photo | تصویر | Tasveer | تصوير | عکس | صورة |  |
+| Price customers see | گاہک کون سی قیمت دیکھیں | Gahak kaun si qeemat dekhen | گراهڪ ڪهڙي قيمت ڏسن | پېرودونکي کومه بیه وویني | السعر الذي يراه العملاء |  |
 | Print | پرنٹ | Print | پرنٽ | چاپ | طباعة |  |
 | Print a test | ٹیسٹ پرنٹ | Test print | ٽيسٽ پرنٽ | ازمایښتي چاپ | طباعة تجريبية |  |
 | Print in the printer's letters | پرنٹر کے اپنے حروف میں پرنٹ | Printer ke apne huroof mein print | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | د پرنټر په خپلو تورو چاپ | اطبع بحروف الطابعة |  |
@@ -154,6 +174,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Product | پروڈکٹ | Product | شيءِ | توکی | منتج |  |
 | Product ledger | پروڈکٹ کھاتہ | Product khata | شيءِ جو کاتو | د توکي کاته | دفتر المنتج |  |
 | Products | سامان | Saman | شيون | توکي | المنتجات |  |
+| Products | پروڈکٹس | Products | شيون | توکي | المنتجات |  |
 | Profit | منافع | Munafa | نفعو | ګټه | الربح |  |
 | Profit (approx.) | منافع (اندازاً) | Munafa (andazan) | نفعو (اندازي سان) | ګټه (اټکلي) | الربح (تقريبًا) |  |
 | Purchase | خریداری | Khareedari | خريداري | پېرود | الشراء |  |
@@ -162,6 +183,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | QR on the receipt | رسید پر QR | Raseed par QR | رسيد تي QR | په رسید QR | رمز QR على الإيصال |  |
 | QR without amount | رقم کے بغیر QR | Raqam ke baghair QR | رقم کان سواءِ QR | QR بې له رقم | رمز QR بلا مبلغ |  |
 | Quote | کوٹیشن | Quotation | ڪوٽيشن | نرخنامه | عرض سعر |  |
+| Ready | تیار | Tayyar | تيار | چمتو | جاهزة |  |
 | Receipt | رسید | Raseed | رسيد | رسید | إيصال |  |
 | Receipt text size | رسید کا فونٹ سائز | Raseed ka font size | رسيد جي اکرن جي سائيز | د رسید د لیکنې اندازه | حجم خط الإيصال |  |
 | Received | وصول ہوئے | Wasool hue | وصول ٿيا | ترلاسه شول | استُلم |  |
@@ -181,6 +203,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Sales | سیل | Sale | وڪرو | پلور | المبيعات |  |
 | Salesman | سیلز مین | Salesman | سيلز مين | پلورونکی | مندوب |  |
 | Salesmen | سیلز مین | Salesman | سيلز مين | پلورونکي | المندوبون |  |
+| Same as phone | فون جیسا | Phone jaisa | فون جهڙو | د تلیفون په څېر | مثل الهاتف |  |
 | Save | محفوظ کریں | Save karen | محفوظ ڪريو | خوندي کړئ | حفظ |  |
 | Save & add to bill | محفوظ کریں اور بل میں ڈالیں | Save karen aur bill mein dalen | محفوظ ڪريو ۽ بل ۾ وجهو | خوندي او بل ته ور زیات کړئ | حفظ وإضافة إلى الفاتورة |  |
 | Save & next | محفوظ، اگلی | Save, agli | محفوظ، ايندڙ | خوندي او بل | حفظ والتالي |  |
@@ -190,6 +213,7 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Scan | اسکین | Scan | اسڪين | سکین | مسح |  |
 | Scan barcode | بارکوڈ اسکین | Barcode scan | بارڪوڊ اسڪين | بارکوډ سکین | مسح الباركود |  |
 | Scan receipt | رسید اسکین کریں | Raseed scan karen | رسيد اسڪين ڪريو | رسید سکین کړئ | امسح الإيصال |  |
+| Screen stays on after the last scan or touch | آخری اسکین یا ٹچ کے بعد اسکرین کتنی دیر روشن رہے | Aakhri scan ya touch ke baad screen kitni der on rahe | آخري اسڪين يا ٽچ کانپوءِ اسڪرين ڪيتري دير روشن رهي | له وروستي سکین یا لمس وروسته سکرین څومره روښانه پاتې شي | تبقى الشاشة مضاءة بعد آخر مسح أو لمس |  |
 | Search nearby | قریب ڈھونڈیں | Qareeb dhoonden | ويجهو ڳوليو | نږدې ولټوئ | ابحث في الجوار |  |
 | Search product | پروڈکٹ تلاش کریں | Product talash karen | شيءِ ڳوليو | توکی ولټوئ | البحث عن منتج |  |
 | See sales, cost and profit | سیل، قیمت خرید اور منافع دیکھے | Sale, khareed qeemat aur munafa dekhe | وڪرو، خريد قيمت ۽ نفعو ڏسي | پلور، لګښت او ګټه ولیدلی شي | رؤية المبيعات والتكلفة والربح |  |
@@ -215,15 +239,19 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Staff | عملہ | Staff | عملو | کارکوونکي | الموظفون |  |
 | Start | شروع کریں | Shuru karen | شروع ڪريو | پیل کړئ | ابدأ |  |
 | Start selling | بیچنا شروع کریں | Bechna shuru karen | وڪڻڻ شروع ڪريو | پلور پیل کړئ | ابدأ البيع |  |
+| Started with | شروع میں | Shuru mein | شروع ۾ | په پیل کې | البداية |  |
 | Stock value | اسٹاک کی مالیت | Stock ki maliyat | اسٽاڪ جي قيمت | د سټاک ارزښت | قيمة المخزون |  |
 | Supplier | سپلائر | Supplier | سپلائر | سپلایر | مورّد |  |
 | Suppliers | سپلائر | Supplier | سپلائر | سپلایران | الموردون |  |
 | Synced | سنک ہوا | Sync hua | سنڪ ٿيو | همغږی شو | تمت المزامنة |  |
+| Tailor | درزی (ٹیلر) | Tailor (darzi) | درزي (ٽيلر) | خیاط | خياط |  |
 | Tax | ٹیکس | Tax | ٽيڪس | مالیه | الضريبة |  |
 | Tax on bills | بلوں پر ٹیکس | Bills par tax | بلن تي ٽيڪس | په بلونو مالیه | الضريبة على الفواتير |  |
 | Terms on A4 and A5 bills | A4 اور A5 بل پر شرائط | A4 aur A5 bill par sharait | A4 ۽ A5 بل تي شرطون | په A4 او A5 بلونو شرطونه | الشروط على فواتير A4 وA5 |  |
+| Theme | تھیم | Theme | ٿيم | بڼه | المظهر |  |
 | Tillo users group | Tillo صارفین کا گروپ | Tillo users group | Tillo استعمال ڪندڙن جو گروپ | د Tillo کاروونکو ګروپ | مجموعة مستخدمي Tillo |  |
 | To collect today | آج لینے ہیں | Aaj lene hain | اڄ وٺڻا آهن | نن اخیستل دي | للتحصيل اليوم |  |
+| To stitch | سلائی باقی | Silai baqi | سلائي باقي | ګنډل پاتې | للخياطة |  |
 | Today | آج | Aaj | اڄ | نن | اليوم |  |
 | Transfer money | رقم منتقل کریں | Raqam muntaqil karen | رقم منتقل ڪريو | پیسې انتقال کړئ | تحويل المال |  |
 | Try another account | دوسرا اکاؤنٹ آزمائیں | Doosra account azmayen | ٻيو اڪائونٽ آزمايو | بل حساب وازمویئ | جرّب حسابًا آخر |  |
@@ -237,9 +265,11 @@ What 243 buttons and boxes of the Tillo Khata app are called in English, Urdu, R
 | Use another account | دوسرا اکاؤنٹ | Doosra account | ٻيو اڪائونٽ | بل حساب | حساب آخر |  |
 | Use points | پوائنٹس استعمال کریں | Points istemal karen | پوائنٽس استعمال ڪريو | نمرې وکاروئ | استخدم النقاط |  |
 | Verify on WhatsApp | واٹس ایپ پر تصدیق کریں | WhatsApp par tasdeeq karen | واٽس ايپ تي تصديق ڪريو | په واټس اپ تایید کړئ | تحقق عبر واتساب |  |
+| Walk-In Customer in customer list | گاہکوں کی فہرست میں واک اِن کسٹمر | Gahakon ki list mein Walk-In Customer | گراهڪن جي لسٽ ۾ واڪ ان گراهڪ | د پېرودونکو په لېست کې عادي پېرودونکی | العميل العابر في قائمة العملاء |  |
 | Wallet | والیٹ | Wallet | والٽ | بټوه | المحفظة |  |
 | Warn when stock is | کم ہونے پر بتائیں | Kam hone par batayen | گهٽ ٿيڻ تي ٻڌايو | خبر راکړئ کله چې سټاک وي | نبّه عندما يكون المخزون |  |
 | Week | ہفتہ | Hafta | هفتو | اونۍ | أسبوع |  |
+| What do you sell? | آپ کیا بیچتے ہیں؟ | Aap kya bechte hain? | توهان ڇا ٿا وڪڻو؟ | تاسو څه پلورئ؟ | ماذا تبيع؟ |  |
 | What to order | کیا منگوانا ہے | Kya mangwana hai | ڇا گهرائڻو آهي | څه راوغواړئ | ماذا تطلب |  |
 | WhatsApp offers | واٹس ایپ آفرز | WhatsApp offers | واٽس ايپ آفرون | د واټس اپ وړاندیزونه | عروض واتساب |  |
 | Wholesale | تھوک | Thok | هول سيل | عمده | جملة |  |

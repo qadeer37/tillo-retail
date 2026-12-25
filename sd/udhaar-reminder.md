@@ -1,15 +1,17 @@
 # گراهڪ کي واٽس ايپ تي اڌار ڪيئن ياد ڏياريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/udhaar-reminder
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/udhaar-reminder
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** ۾ گراهڪ سان گڏ واٽس ايپ جو بٽڻ دٻايو. Tillo دڪان جي نالي ۽ رقم واري تصوير ٺاهي ٿو ۽ تيار پيغام سان واٽس ايپ کولي ٿو. موڪلڻ جو بٽڻ توهان دٻايو ٿا.
 
 ## طريقو
 
 1. **کاتو** دٻايو. جنهن گراهڪ کان وٺڻا آهن ان سان گڏ واٽس ايپ جو بٽڻ دٻايو.
-   ![Tillo جي اسڪرين: «واٽس ايپ ياد ڏياريندڙ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-8a0cee2b.webp)
+   ![Tillo جي اسڪرين: «واٽس ايپ ياد ڏياريندڙ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-625cb5ae.webp)
 2. تصوير ڏسي وٺو ۽ **واٽس ايپ تي موڪليو** يا **SMS موڪليو** دٻايو.
-   ![Tillo جي اسڪرين: «واٽس ايپ تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/reminder-f4c2857f.webp)
+   ![Tillo جي اسڪرين: «واٽس ايپ تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/reminder-dbb29da4.webp)
 3. واٽس ايپ ۾ گراهڪ جي چيٽ کلندي. اتي موڪلڻ جو بٽڻ دٻايو.
 
 ## ياد رکو

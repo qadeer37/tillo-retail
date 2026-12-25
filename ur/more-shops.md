@@ -1,17 +1,19 @@
 # کیا ایک ہی فون پر ٹلو میں دو یا زیادہ دکانیں رکھ سکتے ہیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/more-shops
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/more-shops
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 جی ہاں، 9 تک۔ **مزید** میں دکان کے نام کے ساتھ والا چھوٹا بٹن دبائیں، پھر **ایک اور دکان شامل کریں**۔ ہر دکان کا سامان، بل، کھاتہ، اسٹاک اور بیک اپ الگ رہتا ہے۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر دکان کے نام والے کارڈ کے آخر میں چھوٹا بٹن دبائیں۔
-   ![ٹلو کی اسکرین: «دکان» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-e3188329.webp)
+   ![ٹلو کی اسکرین: «دکان» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-06db528e.webp)
 2. **ایک اور دکان شامل کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «ایک اور دکان شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/your-shops-80d94f06.webp)
+   ![ٹلو کی اسکرین: «ایک اور دکان شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/your-shops-287d77cf.webp)
 3. نئی دکان کا نام لکھیں۔ برانچ ہو تو اسی دکان کا سامان لے کر شروع کریں۔ الگ کاروبار ہو تو 3 نمونوں سے شروع کریں۔ پھر **دکان بنائیں** دبائیں۔
-   ![ٹلو کی اسکرین: «دکان بنائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/add-shop-a841e1c0.webp)
+   ![ٹلو کی اسکرین: «دکان بنائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/add-shop-7d8c4726.webp)
 
 ## یاد رکھیں
 

@@ -1,18 +1,20 @@
 # جس چیز پر بارکوڈ نہیں، اسے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/sell-without-barcode
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/sell-without-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر **پروڈکٹ تلاش کریں** دبا کر نام کا کچھ حصہ لکھیں، یا **فہرست** میں سے چنیں۔ جو چیزیں سارا دن بکتی ہیں انہیں ستارہ لگا دیں، پھر وہ سیل اسکرین پر ہی رہیں گی اور ایک ٹیپ میں بل پر آئیں گی۔
 
 ## طریقہ
 
 1. **پروڈکٹ تلاش کریں** دبائیں اور چند حروف لکھیں، اردو، انگریزی یا رومن اردو میں: "cheeni" لکھنے سے چینی مل جاتی ہے۔ چیز پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «12» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-search-a91d4ed0.webp)
+   ![ٹلو کی اسکرین: «12» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-search-e2de5a42.webp)
 2. یا اوپر **فہرست** دبائیں، سارا سامان تصویروں اور کیٹیگری کے ساتھ آ جائے گا۔
-   ![ٹلو کی اسکرین: «فہرست» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-list-537a62ae.webp)
+   ![ٹلو کی اسکرین: «فہرست» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-list-6b0b3776.webp)
 3. **پروڈکٹ تلاش کریں** میں جو چیز زیادہ بکتی ہے اس کے ساتھ ستارہ دبائیں۔ پھر وہ **بیچیں** پر ایک قطار میں رہے گی اور ایک ٹیپ سے بل پر آ جائے گی۔
-   ![ٹلو کی اسکرین: «سیل اسکرین پر رکھیں» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-search-632e3c1a.webp)
-   ![ٹلو کی اسکرین: «چینی» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-f7ee3fb4.webp)
+   ![ٹلو کی اسکرین: «سیل اسکرین پر رکھیں» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-search-dcb324f8.webp)
+   ![ٹلو کی اسکرین: «چینی» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-5575f6ef.webp)
 
 ## یاد رکھیں
 

@@ -1,16 +1,21 @@
 # Tillo Khata ki madad (support) se kaise baat karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
 
-App mein **Aur**, **WhatsApp par madad** dabayen. Ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+
+Pehle app se poochen: **Aur**, **Madad** dabayen aur apna sawal likhen ya bolen. Hamari team se baat ke liye **WhatsApp par madad** dabayen, ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
 
 ## Tareeqa
 
-1. **Aur** dabayen, neeche ja kar **WhatsApp par madad** dabayen. WhatsApp mein Tillo ki chat khul jayegi.
-   ![Tillo ki screen: “WhatsApp par madad” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-below-e92c40de.webp)
-2. Likhen aap kya kar rahe the aur kya hua, aur screen ki tasveer (screenshot) bhejen.
-3. Tillo ka version bhi bhejen. Wo **Aur** mein sab se neeche likha hai.
-   ![Tillo ki screen: “Tillo Mobile” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-end-1fd449ae.webp)
+1. **Aur** dabayen, phir upar **Madad** dabayen. Apna sawal likhen, ya mic daba kar bolen. Tareeqa tasveeron ke sath khul jayega.
+   ![Tillo ki screen: “Madad” (upar) par nishan hai](https://tillopro.com/help/img/ro/more-cb14f338.webp)
+   ![Tillo ki screen: “Bolen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/help-a36982eb.webp)
+2. Phir bhi masla hai? **Aur** mein neeche ja kar **WhatsApp par madad** dabayen. WhatsApp mein Tillo ki chat khul jayegi.
+   ![Tillo ki screen: “WhatsApp par madad” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-below-e21aa9ec.webp)
+3. Likhen aap kya kar rahe the aur kya hua, aur screen ki tasveer (screenshot) bhejen.
+4. Tillo ka version bhi bhejen. Wo **Aur** mein sab se neeche likha hai.
+   ![Tillo ki screen: “Tillo Khata” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-end-d02488f7.webp)
 
 ## Yaad rakhen
 
@@ -34,6 +39,7 @@ Ji haan. Batayen ke aap Tillo Khata use karte hain aur apni zaban mein poochen. 
 | Roman Urdu | English |
 |---|---|
 | Aur | More |
+| Madad | Help |
 | WhatsApp par madad | Help on WhatsApp |
 | Tillo users group | Tillo users group |
 

@@ -1,17 +1,19 @@
 # گاہک کو اس کا پورا کھاتہ یا لیجر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** میں گاہک کھولیں، **پورا کھاتہ** دبائیں، دن چنیں اور **واٹس ایپ پر PDF بھیجیں** دبائیں۔ PDF میں ہر بل اور ہر ادائیگی اس کے بعد کے بقایا کے ساتھ ہوتی ہے۔
 
 ## طریقہ
 
 1. **کھاتہ** سے گاہک کھولیں اور **پورا کھاتہ** دبائیں۔
-   ![ٹلو کی اسکرین: «پورا کھاتہ» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-81e44cb6.webp)
+   ![ٹلو کی اسکرین: «پورا کھاتہ» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-c0482fd5.webp)
 2. یہ مہینہ، پچھلا مہینہ، 3 مہینے یا سب چنیں۔
-   ![ٹلو کی اسکرین: گاہک کو پورا کھاتہ بھیجیں](https://tillopro.com/help/img/ur/full-khata-a426d3a2.webp)
+   ![ٹلو کی اسکرین: گاہک کو پورا کھاتہ بھیجیں](https://tillopro.com/help/img/ur/full-khata-092171d5.webp)
 3. **واٹس ایپ پر PDF بھیجیں** دبائیں۔
-   ![ٹلو کی اسکرین: «واٹس ایپ پر PDF بھیجیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/full-khata-cb18e0e5.webp)
+   ![ٹلو کی اسکرین: «واٹس ایپ پر PDF بھیجیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/full-khata-cccb0072.webp)
 
 ## یاد رکھیں
 

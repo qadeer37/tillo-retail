@@ -1,17 +1,19 @@
 # كيف أصحّح قيدًا خاطئًا في الدفتر أو أحذفه؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/fix-khata-entry
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/fix-khata-entry
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح العميل أو المورّد واضغط على السطر الخاطئ. اضغط **تغيير**، واكتب المبلغ الصحيح ثم اضغط **حفظ**. ولإزالته اضغط **حذف**. يُصحَّح الرصيد بنفسه.
 
 ## الخطوات
 
 1. اضغط **الدفتر** وافتح العميل أو المورّد.
-   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/khata-4aaa79d1.webp)
+   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/khata-3e9da2fd.webp)
 2. اضغط على السطر الذي عليه علامة القلم.
-   ![شاشة Tillo: علامة على «تعديل أو حذف» (في الوسط)](https://tillopro.com/help/img/ar/customer-0cd4bcd0.webp)
+   ![شاشة Tillo: علامة على «تعديل أو حذف» (في الوسط)](https://tillopro.com/help/img/ar/customer-481297d9.webp)
 3. اضغط **تغيير**، واكتب المبلغ الصحيح ثم اضغط **حفظ**. أو اضغط **حذف**.
-   ![شاشة Tillo: علامة على «تغيير» (في الأسفل على اليمين)، «حذف» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/customer-entry-1fb8c41e.webp)
+   ![شاشة Tillo: علامة على «تغيير» (في الأسفل على اليمين)، «حذف» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/customer-entry-3d916bc1.webp)
 
 ## معلومات مفيدة
 

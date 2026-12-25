@@ -1,17 +1,19 @@
 # گراهڪ اڌار جي رقم ڏئي ته ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو، گراهڪ دٻايو، **وصول ٿيا** دٻايو، رقم لکو ۽ **محفوظ ڪريو** دٻايو. باقي گهٽجي وڃي ٿو، ۽ رسيد واٽس ايپ ڪري سگهو ٿا.
 
 ## طريقو
 
 1. **کاتو** دٻايو ۽ گراهڪ دٻايو.
-   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-8517a44e.webp)
+   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-f2b9be18.webp)
 2. هيٺ سائو بٽڻ **وصول ٿيا** دٻايو.
-   ![Tillo جي اسڪرين: «وصول ٿيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-9d2ab3de.webp)
+   ![Tillo جي اسڪرين: «وصول ٿيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-f62048ca.webp)
 3. رقم لکو، يا سڄو باقي دٻايو. نقد يا QR چونڊيو، پوءِ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-received-32dd77ab.webp)
+   ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-received-bcb432c4.webp)
 
 ## ياد رکو
 

@@ -1,16 +1,18 @@
 # How do I set up an online store for my shop?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/online-store
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/online-store
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Extras**, **Set up my online store**. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
 
 ## Steps
 
 1. Tap **More**, **Extras**, then **Set up my online store**.
-   ![Tillo screen: “Extras” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-cae5f49a.webp)
+   ![Tillo screen: “Extras” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-9ec5698b.webp)
    ![Tillo screen: “Set up my online store” (in the middle) marked](https://tillopro.com/help/img/en/extras-8b9cb268.webp)
 2. Type the shop's name and WhatsApp number, agree to the store terms, and tap **Verify on WhatsApp**.
-   ![Tillo screen: “Verify on WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/online-store-977d590f.webp)
+   ![Tillo screen: “Verify on WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/online-store-57f8e132.webp)
 3. WhatsApp opens with a message to Tillo. Tap Send there, then come back to Tillo and choose your Google account. It is free and shows customers that the number is yours.
 4. Share your store's link or QR with customers. Orders come to your phone with a notification.
 5. Open an order and tap **Make bill** to sell it.
@@ -30,6 +32,10 @@ On the store's page open **Delivery charges** and choose the same for all, or by
 
 Open the product and switch off **On your online store**.
 
+### Can customers see wholesale prices on my store?
+
+Yes. On your store's page, under **Price customers see**, choose **Wholesale**. A product without a wholesale price shows its retail price.
+
 ## Related guides
 
 - [How do I send a bill to a customer on WhatsApp or SMS?](https://tillopro.com/help/send-bill-on-whatsapp.md)
@@ -47,6 +53,8 @@ Open the product and switch off **On your online store**.
 | Make bill | Make bill | بل بنائیں | Bill banayen | بل ٺاهيو | بل جوړ کړئ | أصدر فاتورة |
 | Delivery charges | Delivery charges | ڈیلیوری چارجز | Delivery charges | ڊليوري چارجز | د رسولو لګښت | رسوم التوصيل |
 | On your online store | On your online store | آپ کے آن لائن سٹور پر | Aap ke online store par | توهان جي آن لائن اسٽور تي | ستاسو په آنلاین پلورنځي کې | في متجرك الإلكتروني |
+| Price customers see | Price customers see | گاہک کون سی قیمت دیکھیں | Gahak kaun si qeemat dekhen | گراهڪ ڪهڙي قيمت ڏسن | پېرودونکي کومه بیه وویني | السعر الذي يراه العملاء |
+| Wholesale | Wholesale | تھوک | Thok | هول سيل | عمده | جملة |
 
 ## Support
 

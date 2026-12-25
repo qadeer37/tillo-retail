@@ -1,17 +1,19 @@
 # How do I take back goods a customer returns?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/return-goods
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/return-goods
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the bill, tap **Return**, tap + on the items that came back and save. The money comes off the galla or the customer's khata, and the goods go back in stock.
 
 ## Steps
 
 1. Tap **All bills** and open the customer's bill. Tap **Return**.
-   ![Tillo screen: “Return” (at the bottom) marked](https://tillopro.com/help/img/en/bill-337a36f4.webp)
+   ![Tillo screen: “Return” (at the bottom) marked](https://tillopro.com/help/img/en/bill-740a301d.webp)
 2. Tap + on each item that came back, or **All** if everything did.
-   ![Tillo screen: “+” (at the top on the right), “All” (at the top on the right) marked](https://tillopro.com/help/img/en/bill-return-bcfa1cb1.webp)
+   ![Tillo screen: “+” (at the top on the right), “All” (at the top on the right) marked](https://tillopro.com/help/img/en/bill-return-ec069ebe.webp)
 3. Tap **Give back**, choose cash or off khata, and save.
-   ![Tillo screen: “Give back” (at the bottom) marked](https://tillopro.com/help/img/en/bill-return-93a7d86d.webp)
+   ![Tillo screen: “Give back” (at the bottom) marked](https://tillopro.com/help/img/en/bill-return-ca92d810.webp)
 
 ## More questions
 

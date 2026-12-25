@@ -1,15 +1,17 @@
 # Parchoon aur thok ki alag qeematen kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen, har cheez thok qeemat par aa jayegi.
 
 ## Tareeqa
 
 1. **Saman** kholen, product par tap karen, **Thok qeemat** likhen aur **Product save karen** dabayen.
-   ![Tillo ki screen: “Thok qeemat” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-c8bde45b.webp)
+   ![Tillo ki screen: “Thok qeemat” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-03ca5e43.webp)
 2. **Becho** par **Thok** dabayen. Bill par pehle se maujood cheezen bhi badal jayengi.
-   ![Tillo ki screen: “Thok” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-wholesale-4a7519b4.webp)
+   ![Tillo ki screen: “Thok” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-wholesale-d113c4fa.webp)
 3. Bill mamool ke mutabiq mukammal karen. Agla bill phir **Parchoon** se shuru hoga.
 
 ## Yaad rakhen

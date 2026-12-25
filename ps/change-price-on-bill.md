@@ -1,17 +1,19 @@
 # پر بل د یوه توکي بیه یا شمېر څنګه بدل کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/change-price-on-bill
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/change-price-on-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د توکي پر کرښه پنسل ووهئ. نوې بیه یا شمېر ولیکئ، بل سمدستي بدلېږي. د توکي خپله بیه د راتلونکي بل لپاره هماغه پاتې کېږي.
 
 ## ګامونه
 
 1. پر بل د توکي په کرښه کې پنسل ووهئ.
-   ![د Tillo سکرین: پر «بدل یې کړئ چائے کی پتی» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-bill-88d6e3cc.webp)
+   ![د Tillo سکرین: پر «بدل یې کړئ چائے کی پتی» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-bill-47f3fa67.webp)
 2. شمېر ولیکئ، یا بله بیه ولیکئ. همدلته پر دې توکي تخفیف هم ورکولی شئ یا یې له بل ایستلی شئ.
-   ![د Tillo سکرین: پر «بیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-line-8feccce1.webp)
+   ![د Tillo سکرین: پر «بیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-line-98a8b3ff.webp)
 3. **سمه ده** ووهئ.
-   ![د Tillo سکرین: پر «سمه ده» (لاندې) نښه ده](https://tillopro.com/help/img/ps/sell-line-e950e019.webp)
+   ![د Tillo سکرین: پر «سمه ده» (لاندې) نښه ده](https://tillopro.com/help/img/ps/sell-line-f42dcf5f.webp)
 
 ## په یاد ولرئ
 

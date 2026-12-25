@@ -1,18 +1,20 @@
 # كيف يحسب Tillo زكاتي؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/zakat
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/zakat
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **الزكاة**. يجمع Tillo الصندوق والمخزون والديون التي لك وأموال البنك، ويطرح ما عليك، ويحسب 2.5% إن بلغ النصاب. ويمكنك تغيير أي سطر.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم **الزكاة**. اختر اليوم الذي يبدأ فيه حولك، مثل أول رمضان.
-   ![شاشة Tillo: علامة على «الزكاة» (في الأسفل)](https://tillopro.com/help/img/ar/more-1e81f532.webp)
-   ![شاشة Tillo: احسب الزكاة](https://tillopro.com/help/img/ar/zakat-d6161a69.webp)
+   ![شاشة Tillo: علامة على «الزكاة» (في الأسفل)](https://tillopro.com/help/img/ar/more-25b75ba4.webp)
+   ![شاشة Tillo: احسب الزكاة](https://tillopro.com/help/img/ar/zakat-1cc4cc67.webp)
 2. اضغط **الحساب** لترى كل سطر. اضغط على السطر لتغييره أو استبعاده.
-   ![شاشة Tillo: علامة على «الحساب» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/zakat-4187e59f.webp)
+   ![شاشة Tillo: علامة على «الحساب» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/zakat-1e4d2c7b.webp)
 3. عندما تُخرج الزكاة اضغط **ادفع الزكاة**، واكتب كم ولمن. يعرض Tillo ما تبقى.
-   ![شاشة Tillo: علامة على «ادفع الزكاة» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/zakat-09aec82c.webp)
+   ![شاشة Tillo: علامة على «ادفع الزكاة» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/zakat-2ea68268.webp)
 
 ## معلومات مفيدة
 

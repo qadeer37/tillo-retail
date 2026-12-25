@@ -1,17 +1,19 @@
 # Kisi product ka stock ghalat hai. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chunen, tadad aur wajah likhen aur save karen. Ghalti ki wajah dekhni ho to **Product khata** dabayen.
 
 ## Tareeqa
 
 1. **Saman** se product kholen. **Stock theek karen** dabayen.
-   ![Tillo ki screen: “Stock theek karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-below-f1afc4bc.webp)
+   ![Tillo ki screen: “Stock theek karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-below-c1288674.webp)
 2. Aap ke paas Tillo se ziada hai to **Dalen** chunen, kam hai to **Nikalen**.
-   ![Tillo ki screen: “Dalen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/product-adjust-68299d73.webp)
+   ![Tillo ki screen: “Dalen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/product-adjust-93050398.webp)
 3. Tadad likhen, wajah chunen, jaise ginti, expiry ya kharab, aur save karen.
-   ![Tillo ki screen: (neeche), “Stock se nikalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-reduce-5a8052da.webp)
+   ![Tillo ki screen: (neeche), “Stock se nikalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-reduce-fb159616.webp)
 
 ## Mazeed sawal
 

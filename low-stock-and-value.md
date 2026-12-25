@@ -1,18 +1,20 @@
 # How do I see what is running low and how much my stock is worth?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/low-stock-and-value
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/low-stock-and-value
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products**. Tap **Low stock** or **Out of stock** at the top to see what to buy. Tap **Stock value** to see the money in your stock.
 
 ## Steps
 
 1. Tap **Products**, then **Low stock** or **Out of stock** at the top.
-   ![Tillo screen: “Low stock · 4” (at the top on the right), “Out of stock · 1” (at the top) marked](https://tillopro.com/help/img/en/products-6b2a5d28.webp)
+   ![Tillo screen: “Low stock · 4” (at the top on the right), “Out of stock · 1” (at the top) marked](https://tillopro.com/help/img/en/products-1f594054.webp)
 2. To choose when a product counts as low, open it and type a number under **Warn when stock is**.
-   ![Tillo screen: “Warn when stock is” (in the middle on the right) marked](https://tillopro.com/help/img/en/product-below-e2fa9219.webp)
+   ![Tillo screen: “Warn when stock is” (in the middle on the right) marked](https://tillopro.com/help/img/en/product-below-d6abcde4.webp)
 3. Tap **Stock value** for the total at cost and at sale price, by category.
-   ![Tillo screen: “Stock value” (at the top on the left) marked](https://tillopro.com/help/img/en/products-b690443b.webp)
-   ![Tillo screen: Low stock and stock value](https://tillopro.com/help/img/en/stock-value-b52791db.webp)
+   ![Tillo screen: “Stock value” (at the top on the left) marked](https://tillopro.com/help/img/en/products-2a228b4d.webp)
+   ![Tillo screen: Low stock and stock value](https://tillopro.com/help/img/en/stock-value-47dee282.webp)
 
 ## Good to know
 
@@ -27,6 +29,10 @@ It shows only when something is low, and only for products whose stock Tillo cou
 ### Can Tillo tell me what to order from each supplier?
 
 Yes. On the supplier's page in **Khata** tap **What to order**.
+
+### Which goods are not selling?
+
+Tap **Stock value** and scroll down to **Not sold in 30 days**. It lists them, with the money stuck in each.
 
 ## Related guides
 
@@ -45,6 +51,7 @@ Yes. On the supplier's page in **Khata** tap **What to order**.
 | Warn when stock is | Warn when stock is | کم ہونے پر بتائیں | Kam hone par batayen | گهٽ ٿيڻ تي ٻڌايو | خبر راکړئ کله چې سټاک وي | نبّه عندما يكون المخزون |
 | Khata | Accounts | کھاتہ | Khata | کاتو | کاته | الدفتر |
 | What to order | What to order | کیا منگوانا ہے | Kya mangwana hai | ڇا گهرائڻو آهي | څه راوغواړئ | ماذا تطلب |
+| Not sold in 30 days | Not sold in 30 days | 30 دن سے نہیں بکا | 30 din se nahi bika | 30 ڏينهن کان نه وڪاميو | 30 ورځې نه دی پلورل شوی | لم يُبع منذ 30 يومًا |
 
 ## Support
 

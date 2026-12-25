@@ -1,13 +1,15 @@
 # Tillo تي PIN يا فنگر پرنٽ جو لاڪ ڪيئن لڳايون، ۽ PIN وسري وڃي ته؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/app-lock
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/app-lock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **ايپ لاڪ** کوليو ۽ **ايپ لاڪ هلايو** دٻايو. 4 انگن جو PIN چونڊيو. فنگر پرنٽ يا چهري سان به کولي سگهو ٿا.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ **ايپ لاڪ**.
-   ![Tillo جي اسڪرين: «ايپ لاڪ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-008168ca.webp)
+   ![Tillo جي اسڪرين: «ايپ لاڪ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-55bbb4d7.webp)
 2. **ايپ لاڪ هلايو** دٻايو ۽ PIN ٻه ڀيرا لکو.
    ![Tillo جي اسڪرين: «ايپ لاڪ هلايو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/app-lock-8571232d.webp)
 3. **فنگر پرنٽ يا چهري سان کوليو** آن ڪريو، ۽ چونڊيو ته Tillo ڪيتري دير کان پوءِ ٻيهر پڇي.

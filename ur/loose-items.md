@@ -1,17 +1,19 @@
 # چینی، چاول یا دال وزن سے یا روپوں سے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/loose-items
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/loose-items
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر کھلی چیز پر ٹیپ کریں۔ وزن لکھیں، یا گاہک جتنے روپے کی مانگے وہ لکھیں، دوسرا حساب ٹلو خود لگا لے گا۔ پھر **بل میں ڈالیں** دبائیں۔
 
 ## طریقہ
 
 1. **بیچیں** کی قطار میں چیز پر ٹیپ کریں، یا **پروڈکٹ تلاش کریں** سے ڈھونڈیں۔
-   ![ٹلو کی اسکرین: «چینی» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-83d03097.webp)
+   ![ٹلو کی اسکرین: «چینی» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-scan-13a6e415.webp)
 2. **وزن سے** چن کر مثلاً 1.25 لکھیں، یا **روپے سے** چن کر مثلاً 100 لکھیں۔
-   ![ٹلو کی اسکرین: «وزن سے» (درمیان میں دائیں طرف)، «روپے سے» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-loose-2f41c9aa.webp)
+   ![ٹلو کی اسکرین: «وزن سے» (درمیان میں دائیں طرف)، «روپے سے» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-loose-c600e612.webp)
 3. **بل میں ڈالیں** دبائیں۔
-   ![ٹلو کی اسکرین: «بل میں ڈالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-loose-ee892a3f.webp)
+   ![ٹلو کی اسکرین: «بل میں ڈالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-loose-ee1171a4.webp)
 
 ## یاد رکھیں
 

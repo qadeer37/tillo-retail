@@ -1,6 +1,8 @@
 # ایا Tillo Khata وړیا دی، له انټرنېټ پرته کار کوي، او زما معلومات خوندي دي؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/free-and-internet
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/free-and-internet
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tillo Khata د هر دوکان لپاره وړیا دی: نه ازمایښتي موده، نه لایسنس، نه میاشتنی فیس. پلور، چاپ، کاته، سټاک او راپورونه له انټرنېټ پرته کار کوي. ستاسو د دوکان معلومات ستاسو پر خپل تلیفون دي، او بیک اپ یې ستاسو په خپل ګوګل حساب کې دی.
 
@@ -26,6 +28,10 @@ Tillo Khata د هر دوکان لپاره وړیا دی: نه ازمایښتي �
 ### د Tillo Khata او Tillo Retail for Windows توپیر څه دی؟
 
 Tillo Khata د اندرویډ وړیا اپ دی. Tillo Retail for Windows د دوکان د کاونټر د کمپیوټر جلا سافټویر دی چې په لایسنس پلورل کېږي.
+
+### که برېښنا نه وي، کار کوي؟
+
+هو، تر هغې چې تلیفون چارج ولري. که تلیفون بند هم شي، خوندي شوي بلونه نه ورکېږي.
 
 ## اړوند لارښودونه
 

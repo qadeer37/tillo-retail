@@ -1,15 +1,17 @@
 # ملازم Tillo ۾ ڇا ڏسي ۽ ڇا ڪري، اهو ڪيئن طئي ڪريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/staff-rights
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 مکيه فون تي **وڌيڪ**، **فون ۽ ڪمپيوٽر**، پوءِ ملازم جي فون جي هيٺان **اجازتون** دٻايو. **سيلز مين** جهڙو تيار سيٽ چونڊيو، يا هر اجازت الڳ الڳ آن يا بند ڪريو.
 
 ## طريقو
 
 1. مکيه فون تي **وڌيڪ** ۽ پوءِ **فون ۽ ڪمپيوٽر** دٻايو.
-   ![Tillo جي اسڪرين: «فون ۽ ڪمپيوٽر» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-c345f1d8.webp)
+   ![Tillo جي اسڪرين: «فون ۽ ڪمپيوٽر» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-1605d751.webp)
 2. ملازم جي فون جي هيٺان **اجازتون** دٻايو.
-   ![Tillo جي اسڪرين: «اجازتون» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/phones-joined-b8c3092e.webp)
+   ![Tillo جي اسڪرين: «اجازتون» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/phones-joined-cf6077ae.webp)
 3. ڪو سيٽ چونڊيو، جيئن **مئنيجر** يا **سيلز مين**، يا اجازتون هڪ هڪ ڪري بدلايو. نفعو لڪائڻ لاءِ **وڪرو، خريد قيمت ۽ نفعو ڏسي** بند ڪريو.
    ![Tillo جي اسڪرين: «مئنيجر» (مٿي)، «سيلز مين» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/phones-rights-ef6babfa.webp)
 4. **محفوظ ڪريو** دٻايو. ٻيو فون جيئن ئي انٽرنيٽ تي ايندو، بدلجي ويندو.

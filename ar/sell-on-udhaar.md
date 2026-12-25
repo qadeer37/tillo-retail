@@ -1,19 +1,21 @@
 # كيف أبيع بالآجل، أو آخذ جزءًا من المبلغ الآن؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الدفع**، ثم **آجل**، واختر العميل أو اكتب اسمًا جديدًا، ثم اضغط **إتمام البيع**. وإن دفع جزءًا الآن فاكتبه في **المدفوع الآن (الباقي إلى الدفتر)**، ويذهب الباقي إلى دفتره.
 
 ## الخطوات
 
 1. أضف الأصناف واضغط **الدفع**. ثم اضغط **آجل**.
-   ![شاشة Tillo: علامة على «آجل» (في الأعلى)](https://tillopro.com/help/img/ar/pay-cash-63788d22.webp)
+   ![شاشة Tillo: علامة على «آجل» (في الأعلى)](https://tillopro.com/help/img/ar/pay-cash-448418a8.webp)
 2. اضغط على العميل، أو اكتب اسمًا جديدًا. رقم الهاتف اختياري لكنه يتيح لك إرسال تذكير.
-   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/pay-udhaar-536d8fb7.webp)
+   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/pay-udhaar-1fdcffe7.webp)
 3. إن دفع العميل جزءًا الآن فاكتبه تحت **المدفوع الآن (الباقي إلى الدفتر)**.
-   ![شاشة Tillo: علامة على «المدفوع الآن (الباقي إلى الدفتر)» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/pay-udhaar-customer-4f6bc8a1.webp)
+   ![شاشة Tillo: علامة على «المدفوع الآن (الباقي إلى الدفتر)» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/pay-udhaar-customer-3b9d1036.webp)
 4. اضغط **إتمام البيع**. تذهب الفاتورة إلى صفحة العميل في **الدفتر**.
-   ![شاشة Tillo: علامة على «إتمام البيع» (في الأسفل)](https://tillopro.com/help/img/ar/pay-udhaar-customer-bf67505c.webp)
+   ![شاشة Tillo: علامة على «إتمام البيع» (في الأسفل)](https://tillopro.com/help/img/ar/pay-udhaar-customer-98eb7faf.webp)
 
 ## أسئلة أخرى
 

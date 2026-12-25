@@ -1,13 +1,15 @@
 # كيف أضع اسم محلي وهاتفه وشعاره على الفاتورة؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/shop-details
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/shop-details
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط على اسم محلك في أعلى **المزيد**، واكتب البيانات، واضغط **حفظ**. تُطبع على كل فاتورة بعد ذلك.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم البطاقة التي عليها اسم محلك في الأعلى.
-   ![شاشة Tillo: علامة على «بقالة ركن النخيل» (في الأعلى)](https://tillopro.com/help/img/ar/more-a2d769f5.webp)
+   ![شاشة Tillo: علامة على «بقالة ركن النخيل» (في الأعلى)](https://tillopro.com/help/img/ar/more-709d87c2.webp)
 2. اكتب اسم المحل واسمه بالعربية وعنوانه ومدينته و**الهاتف على الإيصالات** ورقم الرخصة التجارية. وتحت **الشعار (اختياري)** صوّر شعارك أو اختر صورته.
    ![شاشة Tillo: علامة على «الشعار (اختياري)» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/shop-92a14312.webp)
 3. اكتب سطرك الخاص تحت **سطر أسفل الإيصال**، مثل "لا إرجاع دون إيصال". ثم اضغط **حفظ**.

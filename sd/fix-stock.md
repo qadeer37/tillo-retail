@@ -1,17 +1,19 @@
 # ڪنهن شيءِ جو اسٽاڪ غلط آهي. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ کوليو ۽ **اسٽاڪ ٺيڪ ڪريو** دٻايو. **وجهي** يا **ڪڍو** چونڊيو، تعداد ۽ سبب لکو ۽ محفوظ ڪريو. غلطي جو سبب ڏسڻو هجي ته **شيءِ جو کاتو** دٻايو.
 
 ## طريقو
 
 1. **شيون** مان شيءِ کوليو. **اسٽاڪ ٺيڪ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «اسٽاڪ ٺيڪ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-below-dba71583.webp)
+   ![Tillo جي اسڪرين: «اسٽاڪ ٺيڪ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-below-0e6476d2.webp)
 2. توهان وٽ Tillo کان وڌيڪ آهي ته **وجهي** چونڊيو، گهٽ آهي ته **ڪڍو**.
-   ![Tillo جي اسڪرين: «وجهي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-adjust-ffdf8778.webp)
+   ![Tillo جي اسڪرين: «وجهي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-adjust-44d770e6.webp)
 3. تعداد لکو، سبب چونڊيو، جيئن ڳڻپ، ميعاد ختم يا خراب، ۽ محفوظ ڪريو.
-   ![Tillo جي اسڪرين: (هيٺ)، «اسٽاڪ مان ڪڍو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-reduce-93e8d5ad.webp)
+   ![Tillo جي اسڪرين: (هيٺ)، «اسٽاڪ مان ڪڍو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-reduce-32bdf2de.webp)
 
 ## وڌيڪ سوال
 

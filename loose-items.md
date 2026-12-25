@@ -1,17 +1,19 @@
 # How do I sell sugar, rice or daal by weight or by rupees?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/loose-items
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/loose-items
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap the loose item on **Sell**. Type the weight, or type the rupees the customer wants, and Tillo works out the other. Then tap **Add to bill**.
 
 ## Steps
 
 1. Tap the item in the row on **Sell**, or find it with **Search product**.
-   ![Tillo screen: “Sugar” (in the middle) marked](https://tillopro.com/help/img/en/sell-scan-20c2eb4d.webp)
+   ![Tillo screen: “Sugar” (in the middle) marked](https://tillopro.com/help/img/en/sell-scan-838fa149.webp)
 2. Choose **By weight** and type for example 1.25, or choose **By rupees** and type for example 100.
-   ![Tillo screen: “By weight” (in the middle on the left), “By rupees” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-loose-fa82f053.webp)
+   ![Tillo screen: “By weight” (in the middle on the left), “By rupees” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-loose-d37cfd6d.webp)
 3. Tap **Add to bill**.
-   ![Tillo screen: “Add to bill” (at the bottom) marked](https://tillopro.com/help/img/en/sell-loose-5d15e82e.webp)
+   ![Tillo screen: “Add to bill” (at the bottom) marked](https://tillopro.com/help/img/en/sell-loose-6055b20a.webp)
 
 ## Good to know
 

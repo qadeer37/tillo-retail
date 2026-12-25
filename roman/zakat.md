@@ -1,18 +1,20 @@
 # Tillo meri zakat ka hisaab kaise lagata hai?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/zakat
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/zakat
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Zakat** kholen. Tillo galla, stock, lene wala udhaar aur bank ki raqam jama karta hai, jo aap ne dena hai wo nikalta hai, aur nisab se upar ho to 2.5% batata hai. Har line aap badal sakte hain.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir **Zakat**. Jis din aap ka zakat ka saal shuru hota hai wo chunen, maslan 1 Ramzan.
-   ![Tillo ki screen: “Zakat” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-747f3071.webp)
-   ![Tillo ki screen: Zakat ka hisaab](https://tillopro.com/help/img/ro/zakat-1cc30a9e.webp)
+   ![Tillo ki screen: “Zakat” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-5fc9c325.webp)
+   ![Tillo ki screen: Zakat ka hisaab](https://tillopro.com/help/img/ro/zakat-c8ee11bd.webp)
 2. Har line dekhne ke liye **Hisaab** dabayen. Line badalne ya chhorne ke liye us par tap karen.
-   ![Tillo ki screen: “Hisaab” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/zakat-c5c80ade.webp)
+   ![Tillo ki screen: “Hisaab” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/zakat-393b931b.webp)
 3. Zakat den to **Zakat ada karen** dabayen, kitni di aur kis ko, ye likhen. Tillo batata rehta hai kitni baqi hai.
-   ![Tillo ki screen: “Zakat ada karen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/zakat-147cfd77.webp)
+   ![Tillo ki screen: “Zakat ada karen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/zakat-842bfd9a.webp)
 
 ## Yaad rakhen
 

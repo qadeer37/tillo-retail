@@ -1,18 +1,20 @@
 # الكاميرا لا تمسح الباركود. ماذا أفعل؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/scan-barcode
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/scan-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 أبعد الهاتف 10 إلى 15 سم بحيث يظهر باركود واحد كامل داخل الإطار الذهبي، واضغط على الصورة لتوضيحها، وشغّل الضوء إن كان المكان مظلمًا. وإن لم تفتح الكاميرا أبدًا فاسمح لـ Tillo باستخدامها من إعدادات الهاتف.
 
 ## الخطوات
 
 1. في **بيع** اضغط **مسح الباركود**. اسمح باستخدام الكاميرا إن سألك الهاتف.
-   ![شاشة Tillo: الكاميرا لا تمسح](https://tillopro.com/help/img/ar/sell-scan-f564911b.webp)
+   ![شاشة Tillo: الكاميرا لا تمسح](https://tillopro.com/help/img/ar/sell-scan-c7ac0acc.webp)
 2. ضع عبوة واحدة في الإطار، لا اثنتين. قرّب الهاتف وأبعده ببطء حتى يصدر صوتًا. الضغط على الصورة يضبط التركيز.
 3. في الأماكن المظلمة اضغط زر الضوء على صورة الكاميرا.
-   ![شاشة Tillo: علامة على «الكشاف» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/sell-scan-439bce1e.webp)
+   ![شاشة Tillo: علامة على «الكشاف» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/sell-scan-cf751dc6.webp)
 4. لإضافة الصنف نفسه مرة أخرى أخرجه من الإطار ثم امسحه مجددًا، أو اضغط + في سطره.
-   ![شاشة Tillo: علامة على «1» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-82f124c1.webp)
+   ![شاشة Tillo: علامة على «1» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-50855526.webp)
 
 ## أسئلة أخرى
 

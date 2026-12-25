@@ -1,6 +1,8 @@
 # ڇا Tillo Khata ڪمپيوٽر يا ليپ ٽاپ تي هلي سگهي ٿو؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/computer
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/computer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ها، مفت. ڪمپيوٽر تي Chrome يا Edge ۾ my.tillopro.com/app کوليو. فون تي **وڌيڪ**، **فون ۽ ڪمپيوٽر**، **ڪمپيوٽر ڳنڍيو** دٻايو ۽ ڪئميرا ڪمپيوٽر جي اسڪرين واري ڪوڊ تي رکو.
 
@@ -10,7 +12,7 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 2. مکيه فون تي **وڌيڪ**، **فون ۽ ڪمپيوٽر**، پوءِ **ڪمپيوٽر ڳنڍيو** دٻايو.
    ![Tillo جي اسڪرين: «ڪمپيوٽر ڳنڍيو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/phones-98addfd8.webp)
 3. فون جو ڪئميرا ڪمپيوٽر جي اسڪرين واري ڪوڊ تي رکو. ڪمپيوٽر جو نالو لکو، چونڊيو ته اهو ڇا ڪري سگهي ٿو، ۽ **ڳنڍيو** دٻايو.
-   ![Tillo جي اسڪرين: ڪمپيوٽر تي Tillo هلايو](https://tillopro.com/help/img/sd/computer-e11f62ce.webp)
+   ![Tillo جي اسڪرين: ڪمپيوٽر تي Tillo هلايو](https://tillopro.com/help/img/sd/computer-71677743.webp)
 4. توهان جو دڪان ڪمپيوٽر تي کلي ويندو، ساڳين شين، بلن ۽ کاتي سان.
 
 ## ياد رکو

@@ -1,21 +1,23 @@
 # How do I make a shop card, get on Google Maps, or send offers to customers?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/shop-card-maps-and-offers
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Extras**. There you can make a picture card of your shop, put the shop on Google Maps step by step, send offers on WhatsApp, and be reminded of electricity, gas and rent bills.
 
 ## Steps
 
 1. Tap **More**, then **Extras** near the end.
-   ![Tillo screen: “Extras” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-cae5f49a.webp)
+   ![Tillo screen: “Extras” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-9ec5698b.webp)
 2. **Shop card** makes a picture with your shop's name, phone, address and QR. Send it on WhatsApp or print it.
-   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/shop-card-9b445b45.webp)
+   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/shop-card-ec53b7ad.webp)
 3. **Put your shop on Google Maps** shows each step, with your details ready to copy.
-   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/google-maps-6783b9da.webp)
+   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/google-maps-5842adb1.webp)
 4. **WhatsApp offers** makes an offer card for your WhatsApp Status, or to send to customers one by one.
-   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/offers-08a2b32f.webp)
+   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/offers-9c3bcc76.webp)
 5. **Bill reminders** tells you two days before each bill is due, and opens the bill for you.
-   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/bill-reminders-ccdd7f5f.webp)
+   ![Tillo screen: Shop card, Google Maps, offers and bill reminders](https://tillopro.com/help/img/en/bill-reminders-b9fc791c.webp)
 
 ## Related guides
 

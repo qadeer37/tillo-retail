@@ -1,13 +1,13 @@
 # Tillo Khata Help
 
-> Step-by-step help for Tillo Khata, the free shop app for Android, in six languages: 66 guides with short answers and pictures.
+> Step-by-step help for Tillo Khata, the free shop app for Android, in six languages: 71 guides with short answers and pictures.
 
 Tillo Khata is a free Android app for shops, made by Tillo Retail (tillopro.com): billing with the phone's camera as a barcode
 scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth receipt printing, daily hisaab, reports and
 backup. On Google Play it is "Tillo Khata: POS & Billing" by Tillo Retail:
 https://play.google.com/store/apps/details?id=com.tilloretail.mobile
 It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
-pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at tillo.com.
+pages are for version 1.0.22 (25 December 2026). It is not related to Tillo at tillo.com.
 
 ## How to help someone with the app
 
@@ -47,6 +47,7 @@ pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at t
 - [How do I change the language in Tillo Khata?](https://tillopro.com/help/change-language.md): Tap “More”, tap “Language”, and tap the language you want. Every screen changes at once and nothing in your shop is lost.
 - [How do I put my shop's name, phone number and logo on bills?](https://tillopro.com/help/shop-details.md): Tap “More”, tap your shop's name at the top, fill in the details and tap “Save”. They are on every bill from then on.
 - [How do I change the country or the currency?](https://tillopro.com/help/country-and-currency.md): Tap “More”, tap your shop's name, and under “Country” choose Pakistan (Rs) or UAE (AED). Tillo picks it by itself the first time you open it.
+- [How do I turn on the dark theme, keep the screen on, or change how Sell works?](https://tillopro.com/help/settings.md): Open “More”, “Settings”. Under “Theme” choose “Light”, “Dark” or “Same as phone”. The switches below it change how you sell, and at the end you choose how long the screen stays on.
 - [How do I use Tillo Khata on a second phone?](https://tillopro.com/help/second-phone.md): On the shop's phone tap “More”, “Phones & computers”, “Add a phone”. On the new phone tap “Join a shop (second phone)” and scan the code. Up to 5 phones share the same products, bills, khata and stock, free.
 - [How do I choose what my staff can see and do in Tillo?](https://tillopro.com/help/staff-rights.md): On the main phone tap “More”, “Phones & computers”, then “Rights” under the staff member's phone. Pick a ready-made set such as “Salesman”, or switch each right on or off.
 - [Can I keep two or more shops in Tillo on one phone?](https://tillopro.com/help/more-shops.md): Yes, up to 9. Tap “More”, tap the small button beside your shop's name, then “Add another shop”. Each shop has its own products, bills, khata, stock and backup.
@@ -88,7 +89,7 @@ pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at t
 - [The stock of a product is wrong. How do I correct it?](https://tillopro.com/help/fix-stock.md): Open the product and tap “Adjust stock”. Choose “Add” or “Reduce”, type how many and why, and save. To see why it was wrong, tap “Product ledger”.
 - [How do I count my stock and match it with Tillo?](https://tillopro.com/help/count-stock.md): Open “Products”, tap “Count stock”, and scan or tap each product as you count it. At the end Tillo shows what is missing or extra and corrects the stock with one tap.
 - [How do I see what is running low and how much my stock is worth?](https://tillopro.com/help/low-stock-and-value.md): Open “Products”. Tap “Low stock” or “Out of stock” at the top to see what to buy. Tap “Stock value” to see the money in your stock.
-- [How do I keep track of expiry dates?](https://tillopro.com/help/expiry-dates.md): Type the expiry on each item when you enter a purchase. Then tap “Near expiry” in “Products” to see what expires soon or has expired.
+- [How do I keep track of expiry dates?](https://tillopro.com/help/expiry-dates.md): Type the expiry with the stock: on a new product, or on each item of a purchase. Then tap “Near expiry” in “Products” to see what expires soon or has expired.
 
 ### Khata, suppliers and staff
 
@@ -120,6 +121,10 @@ pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at t
 
 ### More for your shop
 
+- [How do I use Tillo Khata in a tailor's shop?](https://tillopro.com/help/tailor-shop.md): Choose “Tailor” under “What do you sell?”. Tillo then has a ready list of stitching rates, keeps each customer's measurements, prints the delivery date on the bill, and shows which orders are late or due today.
+- [How do I save a customer's measurements?](https://tillopro.com/help/customer-measurements.md): In a tailor's shop, tap “Khata”, the customer, and “Measurements”. Tap “Add measurements”, choose the clothes, type each measure in inches and tap “Save”. They are there for every order.
+- [How do I see which clothes are late, ready or given?](https://tillopro.com/help/delivery-dates.md): Pick the “Delivery date” on “Payment”. “Deliveries” on “Sell” then shows what is late or due today. Tap “Ready” when the clothes are done, and “Given” when the customer takes them.
+- [How do I use Tillo Khata in a barber's shop or salon?](https://tillopro.com/help/barber-shop.md): Choose “Barber & salon” under “What do you sell?”. “Sell” then opens on a ready rate list: haircut, shave, facial and more. Tap + on the work done, then “Pay”.
 - [How do I set up an online store for my shop?](https://tillopro.com/help/online-store.md): Open “More”, “Extras”, “Set up my online store”. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
 - [How do I give customers loyalty points?](https://tillopro.com/help/loyalty-points.md): Open “More”, “Loyalty points” and switch on “Give loyalty points”. Customers then earn points on what they pay and use them for money off a later bill.
 - [How do I add GST, sales tax or VAT to my bills?](https://tillopro.com/help/tax-on-bills.md): Open “More”, “Settings”, “Tax” and switch on “Add tax to bills”. Add your tax with its name and rate. It is then worked out and printed on every bill.
@@ -132,7 +137,7 @@ pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at t
 - [Bills from one phone do not show on the other. What should I do?](https://tillopro.com/help/phones-not-syncing.md): Connect both phones to the internet and open Tillo on both. In “More”, “Phones & computers” each phone should say “Synced”. Bills made without internet are sent when the phone is online again.
 - [Backup does not work or has stopped. How do I fix it?](https://tillopro.com/help/backup-not-working.md): Open “More”, “Backup settings” and read the message there. Most often the phone has no internet, Google wants you to sign in again, or the Google account's storage is full.
 - [Is Tillo Khata free, does it work without internet, and is my data safe?](https://tillopro.com/help/free-and-internet.md): Tillo Khata is free for every shop, with no trial, licence or monthly fee. Selling, printing, khata, stock and reports work without internet. Your shop's data is on your own phone, and the backup is in your own Google account.
-- [How do I contact Tillo Khata support?](https://tillopro.com/help/contact-support.md): In the app tap “More”, “Help on WhatsApp”. Or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
+- [How do I contact Tillo Khata support?](https://tillopro.com/help/contact-support.md): Ask the app first: tap “More”, “Help”, and type or say your question. To talk to our team, tap “Help on WhatsApp”, or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
 
 ## Button names
 

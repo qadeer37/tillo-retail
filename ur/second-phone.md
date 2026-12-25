@@ -1,21 +1,23 @@
 # ٹلو کھاتہ دوسرے فون پر کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/second-phone
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/second-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دکان والے فون پر **مزید**، پھر **فونز اور کمپیوٹر**، پھر **فون جوڑیں** دبائیں۔ نئے فون پر **دکان سے جڑیں (دوسرا فون)** دبا کر کوڈ اسکین کریں۔ 5 فون تک ایک ہی سامان، بل، کھاتہ اور اسٹاک پر مفت چلتے ہیں۔
 
 ## طریقہ
 
 1. جس فون پر دکان ہے اس پر **مزید** اور پھر **فونز اور کمپیوٹر** دبائیں۔
-   ![ٹلو کی اسکرین: «فونز اور کمپیوٹر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-6655e83b.webp)
+   ![ٹلو کی اسکرین: «فونز اور کمپیوٹر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-9956db99.webp)
 2. **فون جوڑیں** دبائیں۔ پہلی بار دکان کا موبائل نمبر لکھیں اور ایک پاس ورڈ چنیں۔ اس کے لیے انٹرنیٹ چاہیے۔
-   ![ٹلو کی اسکرین: «فون جوڑیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-a67863c5.webp)
+   ![ٹلو کی اسکرین: «فون جوڑیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-8c055b36.webp)
 3. ایک چوکور کوڈ آئے گا۔ یہ 10 منٹ اور ایک ہی فون کے لیے چلتا ہے۔
-   ![ٹلو کی اسکرین: (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/phones-qr-3a1111b3.webp)
+   ![ٹلو کی اسکرین: (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/phones-qr-2cfeb185.webp)
 4. نئے فون پر ٹلو کھاتہ انسٹال کر کے کھولیں، **دکان سے جڑیں (دوسرا فون)** دبائیں اور کیمرا کوڈ پر رکھیں۔
-   ![ٹلو کی اسکرین: «دکان سے جڑیں (دوسرا فون)» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-end-e95762d6.webp)
+   ![ٹلو کی اسکرین: «دکان سے جڑیں (دوسرا فون)» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-end-a1e71ec4.webp)
 5. مین فون پر چنیں کہ نیا فون کیا کیا کر سکتا ہے، مثلاً **سیلز مین**، اور **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «سیلز مین» (اوپر)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-c06ae392.webp)
+   ![ٹلو کی اسکرین: «سیلز مین» (اوپر)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-7544d47d.webp)
 
 ## یاد رکھیں
 

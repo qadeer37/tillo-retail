@@ -1,13 +1,15 @@
 # How do I make a bill by speaking?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/voice-billing
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/voice-billing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell** tap **Speak** and say the items and how many, for example "do kilo cheeni, ek Tapal". Tillo puts them on the bill for you to check. It needs internet.
 
 ## Steps
 
 1. Tap **Speak** at the top of **Sell**. Allow the microphone the first time.
-   ![Tillo screen: “Speak” (at the top on the right) marked](https://tillopro.com/help/img/en/sell-scan-b0f6d301.webp)
+   ![Tillo screen: “Speak” (at the top on the right) marked](https://tillopro.com/help/img/en/sell-scan-80e5d7ad.webp)
 2. Say the items in Urdu, Punjabi or English, with how many of each. Say a price if you want to change it.
 3. Check the bill, then tap **Pay**.
 

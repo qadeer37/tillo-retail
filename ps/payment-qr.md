@@ -1,18 +1,20 @@
 # په QR (راست، جاز کېش، ایزي پیسه یا بانک) پیسې څنګه واخلو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/payment-qr
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/payment-qr
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسې واخلئ** ووهئ، بیا **QR / بټوه**. په لومړي ځل خپل بانک یا بټوه وټاکئ او د حساب شمېره یو ځل ولیکئ. له دې وروسته Tillo هغه QR ښیي چې د بل پیسې پکې وي او پېرودونکی یې له هر بانک یا بټوې اپ څخه ورکوي.
 
 ## ګامونه
 
 1. توکي پر بل واچوئ، **پیسې واخلئ** ووهئ، بیا **QR / بټوه**.
-   ![د Tillo سکرین: پر «QR / بټوه» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/pay-cash-c622e519.webp)
+   ![د Tillo سکرین: پر «QR / بټوه» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/pay-cash-e99dfd67.webp)
 2. په لومړي ځل بانک یا بټوه وټاکئ، د حساب شمېره یا IBAN ولیکئ او **QR جوړ کړئ** ووهئ.
 3. پېرودونکي ته QR وښیئ. پیسې پکې له مخکې لیکلې دي.
-   ![د Tillo سکرین: په QR پیسې واخلئ](https://tillopro.com/help/img/ps/pay-qr-75cffa0f.webp)
+   ![د Tillo سکرین: په QR پیسې واخلئ](https://tillopro.com/help/img/ps/pay-qr-695abc31.webp)
 4. چې پیسې ستاسو د بانک یا بټوې اپ ته راشي، **پلور بشپړ کړئ** ووهئ.
-   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-qr-c4adc6d1.webp)
+   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-qr-24d9fcd1.webp)
 
 ## په یاد ولرئ
 

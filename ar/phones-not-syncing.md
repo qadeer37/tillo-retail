@@ -1,6 +1,8 @@
 # فواتير هاتف لا تظهر على الهاتف الآخر. ماذا أفعل؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/phones-not-syncing
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/phones-not-syncing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 صل الهاتفين بالإنترنت وافتح Tillo عليهما. في **المزيد**، **الهواتف** يجب أن تظهر تحت كل هاتف **تمت المزامنة**. الفواتير الصادرة دون إنترنت تُرسل عندما يتصل الهاتف من جديد.
 
@@ -8,10 +10,10 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 
 1. شغّل بيانات الهاتف أو الواي فاي على الهاتفين وافتح Tillo Khata.
 2. على الهاتف الرئيسي اضغط **المزيد**، ثم **الهواتف**، وانظر إلى السطر تحت كل هاتف.
-   ![شاشة Tillo: علامة على «تمت المزامنة» (في الوسط)](https://tillopro.com/help/img/ar/phones-joined-249334ba.webp)
+   ![شاشة Tillo: علامة على «تمت المزامنة» (في الوسط)](https://tillopro.com/help/img/ar/phones-joined-a4d95e8b.webp)
 3. إن ظهر أن شيئًا بانتظار الإرسال فأبقِ ذلك الهاتف متصلًا وTillo مفتوحًا عليه دقيقة.
 4. إن ظهر أن الهاتف لم يُرَ منذ 30 يومًا فاضغط **أضف هاتفًا** وامسح الرمز الجديد به.
-   ![شاشة Tillo: علامة على «أضف هاتفًا» (في الوسط)](https://tillopro.com/help/img/ar/phones-joined-9ec32a2b.webp)
+   ![شاشة Tillo: علامة على «أضف هاتفًا» (في الوسط)](https://tillopro.com/help/img/ar/phones-joined-8444b989.webp)
 
 ## معلومات مفيدة
 

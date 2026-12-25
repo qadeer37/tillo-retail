@@ -1,15 +1,17 @@
 # كيف أحذف كل شيء وأبدأ من جديد؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/reset-or-delete
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/reset-or-delete
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعادة ضبط Tillo**. إن كان النسخ الاحتياطي مفعّلًا يحفظ Tillo نسخة من المحل أولًا، ثم يحذفه من الهاتف.
 
 ## الخطوات
 
 1. اضغط **المزيد** وانزل إلى النهاية. اضغط **إعادة ضبط Tillo**.
-   ![شاشة Tillo: علامة على «إعادة ضبط Tillo» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-0beb2abc.webp)
+   ![شاشة Tillo: علامة على «إعادة ضبط Tillo» (في الأسفل)](https://tillopro.com/help/img/ar/more-below-d23e2678.webp)
 2. اقرأ ما سيُحذف وما سيبقى، ثم اضغط **انسخ احتياطيًا ثم أعد الضبط**.
-   ![شاشة Tillo: علامة على «انسخ احتياطيًا ثم أعد الضبط» (في الأسفل)](https://tillopro.com/help/img/ar/reset-04c3b48a.webp)
+   ![شاشة Tillo: علامة على «انسخ احتياطيًا ثم أعد الضبط» (في الأسفل)](https://tillopro.com/help/img/ar/reset-851a55f3.webp)
 
 ## معلومات مفيدة
 

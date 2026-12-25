@@ -1,17 +1,19 @@
 # اڄ جو وڪرو ۽ نفعو ڪيئن ڏسون؟ نفعو ڏسڻ ۾ نٿو اچي يا غلط ڇو آهي؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/todays-sales-and-profit
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو. اڄ، هفتي يا مهيني جو وڪرو، نقد، اڌار ۽ نفعو سڀ هتي آهي. نفعي لاءِ وڪاميل شين جي خريد قيمت گهرجي، ان ڪري پنهنجين شين تي خريد قيمت لکو.
 
 ## طريقو
 
 1. **حساب** دٻايو. **اڄ**، **هفتو** يا **مهينو** چونڊيو، يا ٻين ڏينهن لاءِ ڪئلينڊر دٻايو.
-   ![Tillo جي اسڪرين: «اڄ» (مٿي ساڄي پاسي)، «تاريخون چونڊيو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-97d36221.webp)
+   ![Tillo جي اسڪرين: «اڄ» (مٿي ساڄي پاسي)، «تاريخون چونڊيو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-fd61f19c.webp)
 2. هيٺ **نفعو (اندازي سان)** تائين وڃو. ڪجهه شين جي خريد قيمت نه هجي ته **خريد قيمتون** دٻائي لکو.
-   ![Tillo جي اسڪرين: «نفعو (اندازي سان)» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-profit-abb9f8f6.webp)
+   ![Tillo جي اسڪرين: «نفعو (اندازي سان)» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-profit-decd1d2c.webp)
 3. ڏينهن جو حساب پاڻ کي يا پارٽنر کي موڪلڻو هجي ته **خلاصو واٽس ايپ تي موڪليو** دٻايو.
-   ![Tillo جي اسڪرين: «خلاصو واٽس ايپ تي موڪليو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-below-d45dbe24.webp)
+   ![Tillo جي اسڪرين: «خلاصو واٽس ايپ تي موڪليو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-below-78587ca8.webp)
 
 ## وڌيڪ سوال
 

@@ -1,22 +1,24 @@
 # Tillo Khata mein bill kaise banayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par har cheez scan karen ya naam se dhoonden, **Paise len** dabayen, naqad, udhaar ya QR chunen, aur **Sale mukammal karen** daba den. Bill, stock aur din ka hisaab aik sath mehfooz ho jata hai.
 
 ## Tareeqa
 
 1. **Becho** dabayen. **Barcode scan** daba kar camera cheez ke barcode par rakhen. Beep hogi aur cheez bill par aa jayegi.
-   ![Tillo ki screen: Bill banayen](https://tillopro.com/help/img/ro/sell-scan-a53be6df.webp)
+   ![Tillo ki screen: Bill banayen](https://tillopro.com/help/img/ro/sell-scan-6fb3914e.webp)
 2. Barcode nahi hai? **Product talash karen** daba kar naam ke chand huroof likhen, ya **List** daba kar apne sare saman mein se chunen.
-   ![Tillo ki screen: “Product talash karen” (upar baen taraf), “List” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-f67a086b.webp)
+   ![Tillo ki screen: “Product talash karen” (upar baen taraf), “List” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-6c1bec60.webp)
 3. Tadad + aur − se badlen. Kul raqam **Paise len** ke button par likhi hai. Bill tayyar ho jaye to use dabayen.
-   ![Tillo ki screen: “1” (darmiyan mein daen taraf), “Paise len” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-bill-49d7f9c2.webp)
+   ![Tillo ki screen: “1” (darmiyan mein daen taraf), “Paise len” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-bill-230570b1.webp)
 4. **Naqd** pehle se chuna hua hai. Gahak ne jo note diya us par tap karen, Tillo bata dega kitne wapas karne hain.
-   ![Tillo ki screen: “Poore” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-cd69088a.webp)
+   ![Tillo ki screen: “Poore” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-d47b5884.webp)
 5. **Sale mukammal karen** dabayen. Aap wapas **Becho** par aa jayenge, jahan se bill print ya WhatsApp kar sakte hain.
-   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-5250b198.webp)
-   ![Tillo ki screen: “Print” (darmiyan mein baen taraf), “WhatsApp” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-85284760.webp)
+   ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-1b789d5a.webp)
+   ![Tillo ki screen: “Print” (darmiyan mein baen taraf), “WhatsApp” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-95e76fcb.webp)
 
 ## Yaad rakhen
 

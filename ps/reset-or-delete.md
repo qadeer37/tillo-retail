@@ -1,15 +1,17 @@
 # هر څه څنګه ړنګ او له سره پیل کړم، یا خپل حساب څنګه ړنګ کړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/reset-or-delete
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/reset-or-delete
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **Tillo بیا تنظیم کړئ** خلاص کړئ. که بیک اپ چالان وي، Tillo لومړی د دوکان بیک اپ کوي، بیا یې له تلیفون ړنګوي. آنلاین حسابونه پر خپلو سکرینونو ړنګېږي.
 
 ## ګامونه
 
 1. **نور** ووهئ او تر پایه ښکته ولاړ شئ. **Tillo بیا تنظیم کړئ** ووهئ.
-   ![د Tillo سکرین: پر «Tillo بیا تنظیم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-44e23573.webp)
+   ![د Tillo سکرین: پر «Tillo بیا تنظیم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-below-0dba40df.webp)
 2. ولولئ چې څه ړنګېږي او څه پاتې کېږي، بیا **بیک اپ او بیا تنظیم** ووهئ.
-   ![د Tillo سکرین: پر «بیک اپ او بیا تنظیم» (لاندې) نښه ده](https://tillopro.com/help/img/ps/reset-6174cbd7.webp)
+   ![د Tillo سکرین: پر «بیک اپ او بیا تنظیم» (لاندې) نښه ده](https://tillopro.com/help/img/ps/reset-a060ece7.webp)
 
 ## په یاد ولرئ
 

@@ -1,13 +1,15 @@
 # ملڪ يا ڪرنسي ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/country-and-currency
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/country-and-currency
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** ۾ دڪان جو نالو دٻايو ۽ **ملڪ** ۾ پاڪستان (Rs) يا امارات (AED) چونڊيو. پهريون ڀيرو کولڻ تي Tillo اهو پاڻ چونڊي وٺي ٿو.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ سڀ کان مٿي دڪان جي نالي وارو ڪارڊ دٻايو.
-   ![Tillo جي اسڪرين: «Madina General Store» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-e8381766.webp)
+   ![Tillo جي اسڪرين: «Madina General Store» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-3e8a5287.webp)
 2. **ملڪ** ۾ پاڪستان · Rs يا امارات · AED دٻايو.
    ![Tillo جي اسڪرين: «ملڪ» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/shop-021e9a70.webp)
 3. باقي تفصيل ڏسي وٺو ۽ **محفوظ ڪريو** دٻايو.

@@ -1,18 +1,20 @@
 # How do I write down shop expenses?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/expenses
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/expenses
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hisaab**, open **Expenses** and tap **Expense**. Choose what it was for, type the amount, say if it was paid from the galla or the bank, and save.
 
 ## Steps
 
 1. Tap **Hisaab**, scroll down and tap **Expenses**. Then tap **Expense**.
-   ![Tillo screen: “Expenses” (in the middle on the left) marked](https://tillopro.com/help/img/en/hisaab-expenses-64550049.webp)
-   ![Tillo screen: “+ Expense” (at the bottom) marked](https://tillopro.com/help/img/en/expenses-19b36ae2.webp)
+   ![Tillo screen: “Expenses” (in the middle on the left) marked](https://tillopro.com/help/img/en/hisaab-expenses-b92d37db.webp)
+   ![Tillo screen: “Expense” (at the bottom) marked](https://tillopro.com/help/img/en/expenses-a9898319.webp)
 2. Tap what it was for, such as **Rent** or **Electricity**, or type your own. Type the amount.
-   ![Tillo screen: “Rent” (at the top on the left), “Electricity” (at the top on the left) marked](https://tillopro.com/help/img/en/expense-new-50804ad6.webp)
+   ![Tillo screen: “Rent” (at the top on the left), “Electricity” (at the top on the left) marked](https://tillopro.com/help/img/en/expense-new-0f81d366.webp)
 3. Choose **Galla (cash)** or **Bank / wallet** under **Paid from**, and tap **Save**.
-   ![Tillo screen: “Galla (cash)” (in the middle on the left), “Bank / wallet” (in the middle on the right) marked](https://tillopro.com/help/img/en/expense-new-cab58aad.webp)
+   ![Tillo screen: “Galla (cash)” (in the middle on the left), “Bank / wallet” (in the middle on the right) marked](https://tillopro.com/help/img/en/expense-new-44ef37ee.webp)
 
 ## Good to know
 

@@ -1,15 +1,17 @@
 # Dukan par na hon to sale kaise dekhen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/online-reports
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/online-reports
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Online reports on karen, muft hain: **Aur**, **Reports**, **Online reports**. Phir kisi bhi phone ya computer par my.tillopro.com khol kar dukan ke mobile number aur apne password se sign in karen.
 
 ## Tareeqa
 
 1. **Aur**, **Reports**, phir **Online reports** dabayen.
-   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-75e57b37.webp)
+   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-288e1e0f.webp)
 2. Dukan ka mobile number likhen, password chunen aur **Online reports on karen** dabayen.
-   ![Tillo ki screen: “Online reports on karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/online-reports-b3467a24.webp)
+   ![Tillo ki screen: “Online reports on karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/online-reports-fe204ae6.webp)
 3. Doosre phone ya computer par my.tillopro.com kholen aur usi number aur password se sign in karen.
 
 ## Yaad rakhen

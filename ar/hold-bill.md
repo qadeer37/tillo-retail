@@ -1,17 +1,19 @@
 # كيف أعلّق فاتورة وأخدم عميلًا آخر؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/hold-bill
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/hold-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **تعليق** في صف الفاتورة. تُحفظ الفاتورة جانبًا وتصبح الشاشة فارغة. ولإعادتها اضغط الفواتير المعلّقة تحت الكاميرا.
 
 ## الخطوات
 
 1. مع وجود أصناف على الفاتورة اضغط **تعليق**.
-   ![شاشة Tillo: علامة على «تعليق» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-5673d5db.webp)
+   ![شاشة Tillo: علامة على «تعليق» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-93e7a60a.webp)
 2. أصدر فاتورة العميل التالي كالمعتاد. تظهر الفاتورة المعلّقة ومجموعها تحت الكاميرا.
-   ![شاشة Tillo: علامة على «فاتورة معلّقة واحدة» (في الوسط)](https://tillopro.com/help/img/ar/sell-hold-ee46d729.webp)
+   ![شاشة Tillo: علامة على «فاتورة معلّقة واحدة» (في الوسط)](https://tillopro.com/help/img/ar/sell-hold-fd3538b7.webp)
 3. اضغط عليها، ثم اضغط الفاتورة التي تريدها. تعود إلى الشاشة.
-   ![شاشة Tillo: علّق فاتورة](https://tillopro.com/help/img/ar/sell-hold-list-827bbb34.webp)
+   ![شاشة Tillo: علّق فاتورة](https://tillopro.com/help/img/ar/sell-hold-list-6eb5b62c.webp)
 
 ## معلومات مفيدة
 

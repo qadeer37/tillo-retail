@@ -1,17 +1,19 @@
 # شيءِ جي قيمت يا خريد قيمت ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/change-product-price
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو، شيءِ دٻايو، نئين **وڪري جي قيمت** يا **خريد قيمت** لکو ۽ **شيءِ محفوظ ڪريو** دٻايو. پراڻن بلن ۾ پراڻي قيمت ئي رهي ٿي.
 
 ## طريقو
 
 1. **شيون** دٻايو ۽ شيءِ ڳوليو يا اسڪين ڪريو. ان کي دٻايو.
-   ![Tillo جي اسڪرين: (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/products-f6edd6b6.webp)
+   ![Tillo جي اسڪرين: (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/products-720e0bd0.webp)
 2. نئين **وڪري جي قيمت** لکو. Tillo هر هڪ تي نفعو ٻڌائي ٿو.
-   ![Tillo جي اسڪرين: «وڪري جي قيمت» (وچ ۾ ساڄي پاسي)، «خريد قيمت» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-426d1506.webp)
+   ![Tillo جي اسڪرين: «وڪري جي قيمت» (وچ ۾ ساڄي پاسي)، «خريد قيمت» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-9d961158.webp)
 3. **شيءِ محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «شيءِ محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-f52f5362.webp)
+   ![Tillo جي اسڪرين: «شيءِ محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-a0e37eec.webp)
 
 ## ياد رکو
 

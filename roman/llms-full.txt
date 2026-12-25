@@ -9,8 +9,8 @@ Google Play se Tillo Khata install karen, apni zaban chunen, batayen aap kya bec
 ### Tareeqa
 
 1. Google Play se Tillo Khata install kar ke kholen. Apni zaban par tap karen, phir **Shuru karen** dabayen.
-2. Dukan ka naam aur mobile number likhen aur jo aap bechte hain us par tap karen. Ye khane khali bhi chhor sakte hain, baad mein bhar len. **Agla** dabayen.
-3. Bluetooth receipt printer hai to use on karen aur list mein us par tap karen. Nahi hai to **Abhi printer nahi? Baad mein jor len** dabayen.
+2. Jo aap bechte hain us par tap karen, jaise kiryana, pharmacy ya darzi, phir **Agla** dabayen.
+3. Dukan ka naam aur mobile number likhen, ya khali chhor den aur baad mein bhar len. **Agla** dabayen.
 4. Chahen to chhoti videos dekhen, phir **Bechna shuru karen** dabayen.
 5. Pehla bill khul jayega. Namoone ki kisi product par tap karen, ya koi cheez scan ya talash karen, phir **Paise len** aur **Sale mukammal karen** dabayen.
 
@@ -18,6 +18,7 @@ Google Play se Tillo Khata install karen, apni zaban chunen, batayen aap kya bec
 
 - Tillo mein seekhne ke liye teen namoone ki products pehle se hoti hain. Unhen **Saman** mein kabhi bhi badlen ya delete karen.
 - Pehle hi din muft Google backup on kar len, taake phone gum hone se dukan ka hisaab na jaye.
+- Bluetooth receipt printer hai? Use kabhi bhi **Aur**, **Print settings** mein jor len.
 
 ### Mazeed sawal
 
@@ -100,6 +101,35 @@ https://tillopro.com/help/roman/shop-details
 Abhi nahi. Tillo Khata Pakistani rupay aur UAE ke dirham mein chalta hai.
 
 https://tillopro.com/help/roman/country-and-currency
+
+## Dark theme kaise lagayen, screen ko band hone se kaise roken, ya bechne ka tareeqa kaise badlen?
+
+**Aur**, **Settings** kholen. **Theme** mein **Roshan**, **Gehra** ya **Phone jaisa** chunen. Is ke neeche wale button bechne ka tareeqa badalte hain, aur aakhir mein chunte hain ke screen kitni der on rahe.
+
+### Tareeqa
+
+1. **Aur** dabayen, phir **Settings**.
+2. **Theme** mein **Roshan**, **Gehra** ya **Phone jaisa** chunen.
+3. Neeche har button ke sath likha hai ke wo kya karta hai. Jo aap ki dukan ke liye theek hon wo on kar len.
+4. Bilkul neeche jayen. **Aakhri scan ya touch ke baad screen kitni der on rahe** mein minute chunen, ya **Hamesha**.
+
+### Yaad rakhen
+
+- **Jin products ka stock nahi wo chhupayen** on ho to khatam ho chuki products **Becho** par nahi dikhtin. Scan karne se phir bhi mil jati hain.
+- **Har cheez alag line mein** on ho to dobara scan ki hui cheez bill mein nai line par aati hai, tadad nahi barhti.
+- **Gahakon ki list mein Walk-In Customer** on ho to gahak chune baghair bane bill **Khata** mein sab se upar ikatthe rehte hain.
+
+### Mazeed sawal
+
+#### Likhai bohat chhoti hai.
+
+Phone ki apni Settings mein Display, Font size se bari kar len. Tillo phone ke mutabiq chalta hai.
+
+#### Kya beep ki awaz band ho sakti hai?
+
+Phone ki awaz kam kar den. Har scan par phone phir bhi halka sa hilta hai.
+
+https://tillopro.com/help/roman/settings
 
 ## Tillo Khata doosre phone par kaise chalayen?
 
@@ -610,6 +640,10 @@ Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Blue
 
 Roll ulta laga hai. Thermal kaghaz sirf aik taraf chhapta hai: roll palat kar lagayen.
 
+#### Huroof halke ya bareek chhapte hain.
+
+Printer charge karen aur us ka print head khushk kapre se saaf karen. Naya roll laga kar dekhen. **Print settings** mein **Raseed ka font size** ke neeche **Bara** chunen. Version 1.0.22 se Urdu gehri aur bari chhapti hai.
+
 #### Bill aik taraf se kat jata hai, ya bohat chhota aata hai.
 
 Kaghaz ki chaurai ghalat chuni hai. **Print settings** mein **Kaghaz ki chaurai** mein apne printer ke mutabiq 58 ya 80 mm chunen.
@@ -737,7 +771,7 @@ https://tillopro.com/help/roman/barcode-labels
 
 1. **Saman** dabayen, phir neeche **Product**.
 2. **Scan** daba kar barcode scan karen. Bohat si aam cheezon ka naam Tillo khud likh deta hai. Barcode na ho to khali chhor den.
-3. Naam aur **Bechne ki qeemat** likhen. Munafa dekhne ke liye **Khareed qeemat** likhen, aur stock ginna ho to **Abhi stock**.
+3. Naam aur **Bechne ki qeemat** likhen. Munafa dekhne ke liye **Khareed qeemat** likhen, aur stock ginna ho to **Abhi stock**. Stock likhte hi us ki expiry ka khana bhi khul jata hai.
 4. **Save karen** dabayen, ya aik aur shamil karne ke liye **Save, agli**.
 
 ### Yaad rakhen
@@ -915,23 +949,32 @@ Ye tabhi dikhta hai jab kuch kam ho, aur sirf un products ke liye jin ka stock T
 
 Ji haan. **Khata** mein supplier ke page par **Kya mangwana hai** dabayen.
 
+#### Kaun sa maal nahi bik raha?
+
+**Stock ki maliyat** dabayen aur neeche **30 din se nahi bika** tak jayen. Wahan aisi products aur un mein ruki hui raqam likhi hoti hai.
+
 https://tillopro.com/help/roman/low-stock-and-value
 
 ## Maal ki expiry ka hisaab kaise rakhen?
 
-Khareedari likhte waqt har cheez ki expiry likh den. Phir **Saman** mein **Expiry qareeb** daba kar dekhen kya jald khatam hoga ya ho chuka hai.
+Expiry stock ke sath likh den: nayi product par, ya khareedari ki har cheez par. Phir **Saman** mein **Expiry qareeb** daba kar dekhen kya jald khatam hoga ya ho chuka hai.
 
 ### Tareeqa
 
-1. **Saman** mein **Khareedari** daba kar cheez dalen. Us ki line par tap karen aur **Expiry (agar ho)** mein aise likhen: 08/28. Dawa ho to batch number bhi likhen.
-2. **Saman** ke upar **Expiry qareeb** dabayen. Jis ki expiry pehle hogi wo sab se upar hai.
-3. Expire maal stock se nikalen: product kholen, **Stock theek karen**, **Nikalen** dabayen aur expiry chunen.
+1. Jo maal dukan mein pehle se hai: nayi product mein **Abhi stock** ke neeche tadad likhen to expiry ka khana khul jata hai. Pack par likha mahina aur saal aise likhen: 08/28.
+2. Jo maal khareeden: **Saman** mein **Khareedari** daba kar cheez dalen. Us ki line par tap karen aur **Expiry (agar ho)** mein expiry likhen. Dawa ho to batch number bhi likhen.
+3. **Saman** ke upar **Expiry qareeb** dabayen. Jis ki expiry pehle hogi wo sab se upar hai.
+4. Expire maal stock se nikalen: product kholen, **Stock theek karen**, **Nikalen** dabayen aur expiry chunen.
 
 ### Yaad rakhen
 
 - Tillo 30 din aage tak dekhta hai. Badalna ho to **Aur**, **Settings** mein **Expiry qareeb** ke sath din likhen.
 
 ### Mazeed sawal
+
+#### Expiry ghalat likhi gayi, ya kuch maal ki expiry alag hai.
+
+Product kholen aur **Expiry ki tareekhen** dabayen. Wahan tareekh badal den, ya **Aik aur tareekh** daba kar likhen ke kitne kab khatam honge.
 
 #### Tillo pehle kaun sa batch bechta hai?
 
@@ -1200,6 +1243,10 @@ https://tillopro.com/help/roman/todays-sales-and-profit
 
 ### Mazeed sawal
 
+#### Kya har din kal ke bache hue cash se shuru ho sakta hai?
+
+Ji haan. **Aur**, phir **Settings** kholen aur **Cash har roz aage le jayen** on karen. Phir har din pichhle din ke bache hue cash se shuru hoga. Kisi din badalna ho to **Hisaab** mein **Shuru mein** dabayen.
+
 #### Galla roz kam nikalta hai.
 
 Aam taur par koi naqad kharcha ya ghar le jaya gaya paisa likhne se reh jata hai. Jis waqt ho usi waqt **Akhrajaat** ya **Wallet** mein likh den.
@@ -1238,12 +1285,20 @@ https://tillopro.com/help/roman/expenses
 1. **Aur** dabayen, phir **Reports**. Jo report chahiye us par tap karen.
 2. Upar din chunen. Kisi din ki lakeer par tap karen to usi din ki tafseel aa jati hai.
 3. Print karne ya PDF bhejne ke liye report ke upar WhatsApp ya print ka button dabayen.
-4. Excel ke liye **Aur**, **Data export karen** dabayen, din chunen, phir **File mein save karen** ya **File bhejen** dabayen.
+4. Excel ke liye **Aur**, phir **Data export karen** dabayen. File mein jo chahiye us par tick karen: sale, products, khata waghera.
+5. Koi column nikalna ho to us ke sath **Sab columns** dabayen. Sabz columns file mein jate hain.
+6. Din chunen, phir **File mein save karen** ya **File bhejen** dabayen.
 
 ### Yaad rakhen
 
-- Excel file mein sale, biki hui cheezon, khareedari, products, gahak, khata, supplier aur kharchon ki alag alag sheet hoti hai.
+- Jis jis par tick ho, file mein us ki alag sheet banti hai. Tillo aap ka intikhab yaad rakhta hai.
 - Reports aap ke phone par hi banti hain, internet nahi chahiye.
+
+### Mazeed sawal
+
+#### Kya sirf products export ho sakti hain?
+
+Ji haan. **Data export karen** par **Sab hatayen** dabayen, phir **Products** par tick karen.
 
 https://tillopro.com/help/roman/reports-and-excel
 
@@ -1287,6 +1342,7 @@ Ye aap ki apni dukan ke sawalon ke jawab deta hai, jaise "Is hafte sab se ziada 
 
 - Is ke liye internet chahiye, aur har din ke sawalon ki aik had hai.
 - Aap ki sale, khata, gahak aur products phone par hi rehte hain: jawab wahin banta hai. Sawal samajhne ke liye sirf sawal ke alfaz Tillo ke server aur Google ke AI tak ja sakte hain.
+- App mein koi kaam kaise karen, jaise bill delete karna, ye bhi yahin pooch sakte hain, ya **Aur**, **Madad** dabayen: tareeqa tasveeron ke sath aa jayega.
 
 ### Mazeed sawal
 
@@ -1407,6 +1463,109 @@ Is phone se haan, siwaye is ke ke Android ne copy rakhi ho. Google backup tab ta
 
 https://tillopro.com/help/roman/reset-or-delete
 
+## Darzi ki dukan mein Tillo Khata kaise chalayen?
+
+**Aap kya bechte hain?** mein **Tailor (darzi)** chunen. Phir Tillo mein silai ki tayyar rate list hoti hai, har gahak ka naap mehfooz rehta hai, bill par delivery ki tareekh chhapti hai, aur nazar aata hai ke kaunsa order late hai ya aaj dena hai.
+
+### Tareeqa
+
+1. Nayi dukan: Tillo set up karte hue **Aap kya bechte hain?** mein **Tailor (darzi)** chunen. Pehle se Tillo chala rahe hain: **Aur** dabayen, phir dukan ka naam, **Tailor (darzi)** chunen aur **Save karen** dabayen.
+2. **Becho** aap ke rate par khulta hai. Kaam par + dabayen, phir **Gahak** daba kar batayen kis ka hai. Koi rate pehli baar lage to Tillo poochta hai ke theek hai ya nahi.
+3. **Paise len** dabayen aur **Delivery ki tareekh** chunen. Us ke neeche **Naap** se gahak ka naap khulta hai.
+4. Gahak ka diya hua advance likhen, phir baqi ke liye "Rs 800 baad mein len" dabayen. Baqi raqam kapray dene tak bill par rehti hai.
+5. Bill par delivery ki tareekh chhapti hai. Kapray late hon ya aaj dene hon to **Becho** par **Delivery** mein nazar aa jata hai.
+
+### Yaad rakhen
+
+- Rate badalne ya apna kaam shamil karne ke liye **Saman** mein jayen.
+- Kis karigar ne kaam kiya aur use kitna dena hai, ye janne ke liye **Settings** mein **Salesman** on karen. Darzi ki dukan mein Tillo inhen karigar kehta hai.
+
+### Mazeed sawal
+
+#### Main kapra bhi bechta hoon.
+
+Har kapra **Saman** mein qeemat aur stock ke sath shamil karen. Kapra aur silai aik hi bill mein aa jate hain.
+
+https://tillopro.com/help/roman/tailor-shop
+
+## Gahak ka naap kaise mehfooz karen?
+
+Darzi ki dukan mein **Khata**, phir gahak, phir **Naap** dabayen. **Naap shamil karen** dabayen, kapray chunen, har naap inch mein likhen aur **Save karen** dabayen. Ye naap har order par yahin milega.
+
+### Tareeqa
+
+1. **Khata** dabayen, gahak par dabayen, phir **Naap**. Ye **Payment** par bhi hai, delivery ki tareekh ke neeche.
+2. **Naap shamil karen** dabayen.
+3. Kapray chunen aur har naap inch mein likhen. Sarhay atharah ke liye 18.5 likhen. Jo nahi naapte wo khali chhor den.
+4. Neeche likhen kis ka naap hai, agar bete ya bhai ka ho, aur note mein ke silai kaisi pasand hai. Phir **Save karen** dabayen.
+5. **Print** se karigar ke liye English aur Urdu mein parchi nikalti hai. WhatsApp se yehi parchi bhej sakte hain.
+
+### Yaad rakhen
+
+- Aik gahak ke 20 tak naap ho sakte hain: har qism ke kapray aur ghar ke har fard ka alag.
+
+### Mazeed sawal
+
+#### Naap kaise badlen ya delete karen?
+
+Us ke card par pencil dabayen. Naya number likh kar **Save karen** dabayen, ya **Ye naap delete karen** dabayen.
+
+#### Mujhe naap nazar nahi aata.
+
+Ye darzi ki dukan ke liye hai. **Aur** dabayen, phir dukan ka naam, **Aap kya bechte hain?** mein **Tailor (darzi)** chunen aur **Save karen** dabayen.
+
+https://tillopro.com/help/roman/customer-measurements
+
+## Kaise dekhen kaunse kapray late hain, tayyar hain ya de diye?
+
+**Payment** par **Delivery ki tareekh** chunen. Phir **Becho** par **Delivery** mein nazar aata hai kya late hai aur aaj kya dena hai. Kapray sil jayen to **Tayyar** dabayen, aur gahak le jaye to **De diye**.
+
+### Tareeqa
+
+1. **Payment** par **Delivery ki tareekh** dabayen aur din chunen: kal, aik hafte baad, ya calendar se koi bhi din.
+2. **Becho** par **Delivery** mein likha hota hai kitne order late hain aur aaj kitne dene hain. Use dabayen.
+3. **Silai baqi** mein order din ke hisaab se hain, late wale sab se upar. Kapray sil jayen to **Tayyar** dabayen, phir gahak ko WhatsApp ya SMS par batayen.
+4. Gahak aaye to upar **Tayyar** kholen aur order par **De diye** dabayen. Bill par raqam baqi ho to Tillo wusool karne ka poochta hai.
+
+### Yaad rakhen
+
+- Order par calendar ka button din badalta hai, aur feete ka button gahak ka naap kholta hai.
+
+### Mazeed sawal
+
+#### Aik order list mein nahi hai.
+
+List mein sirf wo bill aate hain jin par delivery ki tareekh ho. Bill kholen, **Badlen** dabayen, **Payment** tak jayen, **Delivery ki tareekh** chunen aur **Tabdeeliyan save karen** dabayen.
+
+https://tillopro.com/help/roman/delivery-dates
+
+## Hajam ki dukan ya salon mein Tillo Khata kaise chalayen?
+
+**Aap kya bechte hain?** mein **Barber aur salon** chunen. Phir **Becho** tayyar rate list par khulta hai: cutting, shave, facial aur mazeed. Jo kaam kiya us par + dabayen, phir **Paise len**.
+
+### Tareeqa
+
+1. Nayi dukan: Tillo set up karte hue **Aap kya bechte hain?** mein **Barber aur salon** chunen. Pehle se Tillo chala rahe hain: **Aur** dabayen, phir dukan ka naam, yehi chunen aur **Save karen** dabayen.
+2. **Becho** aap ke rate par khulta hai. Jo jo kaam kiya us par + dabayen, phir **Paise len**. Koi rate pehli baar lage to Tillo poochta hai ke theek hai ya nahi.
+3. Kaam kis ne kiya, ye janne ke liye **Aur**, **Settings** mein **Salesman** on karen (salon mein Tillo inhen karigar kehta hai). Har aik ko commission ke sath shamil karen.
+4. **Payment** par jis ne kaam kiya us ka naam dabayen. **Reports** mein har aik ka kaam aur commission dikhta hai.
+
+### Yaad rakhen
+
+- Rate badalne ya apna kaam shamil karne ke liye **Saman** mein jayen.
+
+### Mazeed sawal
+
+#### Main gel, shampoo aur cream bhi bechta hoon.
+
+Inhen **Saman** mein barcode aur stock ke sath shamil karen. Scan karne ke liye **Becho** mein sab se upar **Scan** dabayen.
+
+#### Kuch gahak mahine mein aik baar paise dete hain.
+
+**Payment** par **Udhaar** chunen aur gahak chunen. Us ke khate mein har baar ka hisaab jurta jayega.
+
+https://tillopro.com/help/roman/barber-shop
+
 ## Apni dukan ka online store kaise banayen?
 
 **Aur**, **Extras**, **Mera online store banayen** kholen. Dukan ka naam aur WhatsApp number likhen aur number verify karen. Dukan ka apna web page ban jata hai jahan gahak saman aur qeematen dekh kar order karte hain.
@@ -1433,6 +1592,10 @@ Store ke page par **Delivery charges** kholen aur sab ke liye aik ya faasle ke h
 #### Koi aik product store se kaise chhupaun?
 
 Product kholen aur **Aap ke online store par** band kar den.
+
+#### Kya store par thok qeematen dikha sakte hain?
+
+Ji haan. Store ke page par **Gahak kaun si qeemat dekhen** mein **Thok** chunen. Jis product ki thok qeemat na ho woh parchoon qeemat par dikhti hai.
 
 https://tillopro.com/help/roman/online-store
 
@@ -1610,17 +1773,22 @@ Sirf wo log jo aap ke phone istemal karte hain. Doosra phone, computer ya online
 
 Tillo Khata muft Android app hai. Tillo Retail for Windows counter wale computer ka alag software hai jo licence ke sath milta hai.
 
+#### Bijli na ho to chalega?
+
+Ji haan, jab tak phone mein charge hai. Phone band ho jaye to bhi save kiye hue bill zaya nahi hote.
+
 https://tillopro.com/help/roman/free-and-internet
 
 ## Tillo Khata ki madad (support) se kaise baat karen?
 
-App mein **Aur**, **WhatsApp par madad** dabayen. Ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
+Pehle app se poochen: **Aur**, **Madad** dabayen aur apna sawal likhen ya bolen. Hamari team se baat ke liye **WhatsApp par madad** dabayen, ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
 
 ### Tareeqa
 
-1. **Aur** dabayen, neeche ja kar **WhatsApp par madad** dabayen. WhatsApp mein Tillo ki chat khul jayegi.
-2. Likhen aap kya kar rahe the aur kya hua, aur screen ki tasveer (screenshot) bhejen.
-3. Tillo ka version bhi bhejen. Wo **Aur** mein sab se neeche likha hai.
+1. **Aur** dabayen, phir upar **Madad** dabayen. Apna sawal likhen, ya mic daba kar bolen. Tareeqa tasveeron ke sath khul jayega.
+2. Phir bhi masla hai? **Aur** mein neeche ja kar **WhatsApp par madad** dabayen. WhatsApp mein Tillo ki chat khul jayegi.
+3. Likhen aap kya kar rahe the aur kya hua, aur screen ki tasveer (screenshot) bhejen.
+4. Tillo ka version bhi bhejen. Wo **Aur** mein sab se neeche likha hai.
 
 ### Yaad rakhen
 

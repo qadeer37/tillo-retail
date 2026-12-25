@@ -1,17 +1,19 @@
 # How do I change the size, direction or text of receipts?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/receipt-settings
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/receipt-settings
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Print settings**. Choose the paper width, the text size, left to right or right to left for Urdu, and what QR to print. The picture on the screen shows how the receipt will look.
 
 ## Steps
 
 1. Tap **More**, then **Print settings**.
-   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-dd3f103d.webp)
+   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-21d7ce39.webp)
 2. Choose **Paper width** and **Receipt text size**. For receipts in Urdu choose **Right to left (Urdu)**.
-   ![Tillo screen: “58 mm (small)” (in the middle on the left), “Small” (in the middle) marked](https://tillopro.com/help/img/en/printer-receipt-e56c2d8c.webp)
+   ![Tillo screen: “58 mm (small)” (in the middle on the left), “Small” (in the middle) marked](https://tillopro.com/help/img/en/printer-receipt-90d14f87.webp)
 3. Under **QR on the receipt** choose payment, your shop's place on Google Maps, or no QR. First add **My payment QR** in **More**, or your Google Maps link in **Extras**.
-   ![Tillo screen: “No QR” (at the bottom) marked](https://tillopro.com/help/img/en/printer-below-a45f6e7a.webp)
+   ![Tillo screen: “No QR” (at the bottom) marked](https://tillopro.com/help/img/en/printer-below-42bbef44.webp)
 
 ## Good to know
 

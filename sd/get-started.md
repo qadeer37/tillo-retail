@@ -1,26 +1,29 @@
 # Tillo Khata ۾ پنهنجو دڪان ڪيئن شروع ڪريون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/get-started
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/get-started
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلي مان Tillo Khata انسٽال ڪريو، پنهنجي ٻولي چونڊيو، ٻڌايو ته توهان ڇا وڪڻو ٿا، ۽ پهريون بل ٺاهيو. لڳ ڀڳ ٻه منٽ لڳن ٿا، ايپ مفت آهي ۽ انٽرنيٽ کان سواءِ به هلي ٿي.
 
 ## طريقو
 
 1. گوگل پلي مان Tillo Khata انسٽال ڪري کوليو. پنهنجي ٻولي دٻايو، پوءِ **شروع ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «شروع ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-5b22a5e0.webp)
-2. دڪان جو نالو ۽ موبائل نمبر لکو ۽ جيڪو توهان وڪڻو ٿا ان کي دٻايو. اهي خانا خالي به ڇڏي سگهو ٿا، پوءِ ڀريو. **ايندڙ** دٻايو.
-   ![Tillo جي اسڪرين: «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-9933521a.webp)
-3. بلوٽوٿ رسيد پرنٽر آهي ته ان کي آن ڪريو ۽ لسٽ ۾ ان کي دٻايو. ناهي ته **اڃا پرنٽر ناهي؟ بعد ۾ ڳنڍيو** دٻايو.
-   ![Tillo جي اسڪرين: «اڃا پرنٽر ناهي؟ بعد ۾ ڳنڍيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-printer-eb4ae16e.webp)
+   ![Tillo جي اسڪرين: «شروع ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-187320f4.webp)
+2. جيڪو توهان وڪڻو ٿا ان کي دٻايو، جيئن ڪرياڻو، فارميسي يا درزي، پوءِ **ايندڙ** دٻايو.
+   ![Tillo جي اسڪرين: «ڪرياڻو ۽ گروسري» (مٿي ساڄي پاسي)، «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-90091a91.webp)
+3. دڪان جو نالو ۽ موبائل نمبر لکو، يا خالي ڇڏي ڏيو ۽ پوءِ ڀريو. **ايندڙ** دٻايو.
+   ![Tillo جي اسڪرين: «Madina General Store» (وچ ۾)، «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-shop-f1145b0d.webp)
 4. چاهيو ته ننڍيون وڊيوز ڏسو، پوءِ **وڪڻڻ شروع ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «وڪڻڻ شروع ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-videos-bbf36039.webp)
+   ![Tillo جي اسڪرين: «وڪڻڻ شروع ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-videos-c882c3a5.webp)
 5. پهريون بل کلي ويندو. نموني جي ڪا شيءِ دٻايو، يا ڪا شيءِ اسڪين ڪريو يا ڳوليو، پوءِ **پئسا وٺو** ۽ **وڪرو مڪمل ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/first-bill-e4130fe2.webp)
+   ![Tillo جي اسڪرين: «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/first-bill-95fb3d04.webp)
 
 ## ياد رکو
 
 - Tillo ۾ سکڻ لاءِ ٽي نموني جون شيون اڳي ئي هونديون آهن. انهن کي **شيون** ۾ ڪڏهن به بدلايو يا ڊليٽ ڪريو.
 - پهرين ڏينهن ئي مفت گوگل بيڪ اپ آن ڪريو، ته فون گم ٿيڻ سان دڪان جو حساب نه وڃي.
+- بلوٽوٿ رسيد پرنٽر آهي؟ ان کي ڪڏهن به **وڌيڪ**، **پرنٽ سيٽنگون** ۾ ڳنڍيو.
 
 ## وڌيڪ سوال
 
@@ -36,6 +39,7 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 
 - [Tillo Khata ۾ بل ڪيئن ٺاهيون؟](https://tillopro.com/help/sd/make-a-bill.md)
 - [Tillo Khata ۾ نئين شيءِ ڪيئن شامل ڪريون؟](https://tillopro.com/help/sd/add-product.md)
+- [Tillo Khata سان بلوٽوٿ رسيد پرنٽر ڪيئن ڳنڍيون؟](https://tillopro.com/help/sd/connect-printer.md)
 - [پنهنجي دڪان جو بيڪ اپ ڪيئن ڪريون ته ڊيٽا ضايع نه ٿئي؟](https://tillopro.com/help/sd/google-backup.md)
 - [Tillo Khata ٻئي فون تي ڪيئن هلايون؟](https://tillopro.com/help/sd/second-phone.md)
 
@@ -45,11 +49,12 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 |---|---|
 | شروع ڪريو | Start |
 | ايندڙ | Next |
-| اڃا پرنٽر ناهي؟ بعد ۾ ڳنڍيو | No printer yet? Connect it later |
 | وڪڻڻ شروع ڪريو | Start selling |
 | پئسا وٺو | Pay |
 | وڪرو مڪمل ڪريو | Complete sale |
 | شيون | Products |
+| وڌيڪ | More |
+| پرنٽ سيٽنگون | Print settings |
 | دڪان سان ڳنڍيو (ٻيو فون) | Join a shop (second phone) |
 | گوگل مان پنهنجو دڪان واپس آڻيو | Restore my shop from Google |
 

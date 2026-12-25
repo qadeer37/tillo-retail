@@ -1,6 +1,8 @@
 # كيف أطبع فاتورة أو أرسلها بحجم A4 أو A5؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/a4-bill
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/a4-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعدادات الطباعة**، وتحت **حجم الفاتورة** اختر صفحة A4 أو A5 لفواتير التجزئة أو الجملة. يمكنك الطباعة على أي طابعة يصل إليها الهاتف، أو حفظ الفاتورة PDF وإرسالها.
 
@@ -11,7 +13,7 @@ Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/he
 2. اختر الإيصال أو صفحة A4 أو صفحة A5. ويمكن أن يختلف حجم فواتير التجزئة عن الجملة.
 3. تحت **الشروط على فواتير A4 وA5** اكتب شروطك إن أردت طباعتها تحت المجموع.
 4. افتح فاتورة واضغط **طباعة**. تُفتح شاشة الطباعة في الهاتف: اختر الطابعة أو احفظها PDF.
-   ![شاشة Tillo: علامة على «اطبع مجددًا» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/bill-381aae41.webp)
+   ![شاشة Tillo: علامة على «اطبع مجددًا» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/bill-ca535c23.webp)
 
 ## معلومات مفيدة
 

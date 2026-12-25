@@ -1,20 +1,23 @@
 # What is Ask Tillo and how do I use it?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/ask-tillo
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/ask-tillo
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif owe?". Open **Hisaab**, tap the chat button at the top, and type or speak your question.
 
 ## Steps
 
 1. Tap **Hisaab**, then the chat button at the top.
-   ![Tillo screen: “Ask Tillo” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-20be4689.webp)
+   ![Tillo screen: “Ask Tillo” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-84889357.webp)
 2. Type your question or tap the microphone and say it, in Urdu, Roman Urdu or English.
-   ![Tillo screen: Ask Tillo a question](https://tillopro.com/help/img/en/ask-32f9c5d1.webp)
+   ![Tillo screen: Ask Tillo a question](https://tillopro.com/help/img/en/ask-3033ff65.webp)
 
 ## Good to know
 
 - It needs internet, and there is a limit on questions for each day.
 - Your sales, khata, customers and products stay on your phone: the answer is worked out there. Only the words of your question may go to Tillo's server and Google's AI, to understand what you asked.
+- To learn how to do something in the app, such as deleting a bill, ask here too, or tap **More**, **Help**: the steps show with pictures.
 - In the UAE some of these buttons have other names: “Hisaab” is “Summary”.
 
 ## More questions
@@ -34,6 +37,8 @@ No. It only answers questions.
 | English | English in the UAE | Urdu | Roman Urdu | Sindhi | Pashto | Arabic |
 |---|---|---|---|---|---|---|
 | Hisaab | Summary | حساب | Hisaab | حساب | حساب | الحساب |
+| More | More | مزید | Aur | وڌيڪ | نور | المزيد |
+| Help | Help | مدد | Madad | مدد | مرسته | المساعدة |
 
 ## Support
 

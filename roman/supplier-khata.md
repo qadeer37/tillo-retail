@@ -1,19 +1,21 @@
 # Supplier ka khata kaise rakhen aur payment kaise likhen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/supplier-khata
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/supplier-khata
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen aur **Supplier** dabayen. Aap jo khareedari likhte hain wo usi supplier ke khate mein jati hai. Raqam den to supplier khol kar **Ada kiye** dabayen.
 
 ## Tareeqa
 
 1. **Khata** dabayen, phir upar **Supplier**. Naya supplier **Supplier** se shamil karen.
-   ![Tillo ki screen: “Supplier” (upar), “Supplier” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/suppliers-399fe839.webp)
+   ![Tillo ki screen: “Supplier” (upar), “Supplier” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/suppliers-7c64d1ff.webp)
 2. Supplier par tap karen, har khareedari aur payment us ke baad ke baqaya ke sath dikhegi.
-   ![Tillo ki screen: Supplier ka khata](https://tillopro.com/help/img/ro/supplier-8ff27ee8.webp)
+   ![Tillo ki screen: Supplier ka khata](https://tillopro.com/help/img/ro/supplier-c1a2e711.webp)
 3. **Ada kiye** dabayen, raqam likhen, naqad ya bank chunen aur save karen. Naqad galle se kam ho jata hai.
-   ![Tillo ki screen: “Ada kiye” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/supplier-dcec2c8f.webp)
+   ![Tillo ki screen: “Ada kiye” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/supplier-6efdba89.webp)
 4. Us se aaya maal likhne ke liye **Khareedari karen** dabayen.
-   ![Tillo ki screen: “Khareedari karen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/supplier-6e8d2c5a.webp)
+   ![Tillo ki screen: “Khareedari karen” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/supplier-dc792311.webp)
 
 ## Mazeed sawal
 

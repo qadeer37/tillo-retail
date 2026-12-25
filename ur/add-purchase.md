@@ -1,20 +1,22 @@
 # سپلائر سے آیا ہوا مال (خریداری) کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/add-purchase
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/add-purchase
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **خریداری** دبائیں۔ ہر چیز اسکین کریں، تعداد اور ریٹ لکھیں، **اسٹاک میں ڈالیں** دبائیں، پھر سپلائر اور ادا کی ہوئی رقم چنیں۔ اسٹاک بڑھ جاتا ہے اور جو رقم باقی ہو وہ سپلائر کے کھاتے میں چلی جاتی ہے۔
 
 ## طریقہ
 
 1. **سامان** دبائیں، پھر نیچے **خریداری**۔
-   ![ٹلو کی اسکرین: «خریداری» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-4d9f3405.webp)
+   ![ٹلو کی اسکرین: «خریداری» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-17dea44b.webp)
 2. جو چیز آئی اسے اسکین کریں یا **پروڈکٹ تلاش کریں** سے ڈھونڈیں۔ اس کی لائن پر ٹیپ کر کے لکھیں کتنی آئی اور کس ریٹ پر۔
-   ![ٹلو کی اسکرین: «پروڈکٹ تلاش کریں» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-9ac13059.webp)
-   ![ٹلو کی اسکرین: خریدا ہوا مال لکھیں](https://tillopro.com/help/img/ur/purchase-line-3e142afe.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹ تلاش کریں» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-5e03207e.webp)
+   ![ٹلو کی اسکرین: خریدا ہوا مال لکھیں](https://tillopro.com/help/img/ur/purchase-line-c9eb97cc.webp)
 3. **اسٹاک میں ڈالیں** دبائیں۔
-   ![ٹلو کی اسکرین: «اسٹاک میں ڈالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-3b832644.webp)
+   ![ٹلو کی اسکرین: «اسٹاک میں ڈالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-3d4d2489.webp)
 4. سپلائر چنیں، ابھی جتنا دیا وہ لکھیں، اور **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «سپلائر (اختیاری)» (نیچے)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-pay-59656cd1.webp)
+   ![ٹلو کی اسکرین: «سپلائر (اختیاری)» (نیچے)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-pay-a08a8858.webp)
 
 ## یاد رکھیں
 

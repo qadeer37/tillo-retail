@@ -1,17 +1,19 @@
 # كيف أغيّر سعر صنف أو كميته على الفاتورة؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/change-price-on-bill
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/change-price-on-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط القلم في سطر الصنف، واكتب السعر أو الكمية الجديدة، فتتغيّر الفاتورة فورًا. ويبقى سعر المنتج نفسه كما هو للفاتورة القادمة.
 
 ## الخطوات
 
 1. على الفاتورة اضغط القلم في سطر الصنف.
-   ![شاشة Tillo: علامة على «تغيير شاي 100 كيس» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-38f15574.webp)
+   ![شاشة Tillo: علامة على «تغيير شاي 100 كيس» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-bill-b4588b22.webp)
 2. اكتب الكمية أو سعرًا آخر. ويمكنك هنا أيضًا خصم هذا الصنف أو إزالته من الفاتورة.
-   ![شاشة Tillo: علامة على «السعر» (في الوسط)](https://tillopro.com/help/img/ar/sell-line-655be94c.webp)
+   ![شاشة Tillo: علامة على «السعر» (في الوسط)](https://tillopro.com/help/img/ar/sell-line-be36ac28.webp)
 3. اضغط **تم**.
-   ![شاشة Tillo: علامة على «تم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-line-6828d569.webp)
+   ![شاشة Tillo: علامة على «تم» (في الأسفل)](https://tillopro.com/help/img/ar/sell-line-f5f970e7.webp)
 
 ## معلومات مفيدة
 

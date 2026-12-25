@@ -1,15 +1,17 @@
 # گراهڪ کي بل واٽس ايپ يا SMS تي ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/send-bill-on-whatsapp
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 وڪري کان پوءِ بل جي ڪارڊ تي واٽس ايپ دٻايو، يا **سڀ بل** مان ڪو به بل کولي واٽس ايپ جو بٽڻ دٻايو. تصوير يا PDF چونڊيو، واٽس ايپ بل سان کلي ويندو.
 
 ## طريقو
 
 1. **سڀ بل** دٻائي بل کوليو، يا وڪري کان فوري پوءِ **رسيد** دٻايو.
-   ![Tillo جي اسڪرين: «سڀ بل» (مٿي کاٻي پاسي)، «رسيد» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-saved-519fcb5e.webp)
+   ![Tillo جي اسڪرين: «سڀ بل» (مٿي کاٻي پاسي)، «رسيد» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-saved-f4db5497.webp)
 2. واٽس ايپ جو بٽڻ دٻايو ۽ تصوير يا PDF چونڊيو.
-   ![Tillo جي اسڪرين: «WhatsApp» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-7e89cfc2.webp)
+   ![Tillo جي اسڪرين: «WhatsApp» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/bill-48baa399.webp)
 3. واٽس ايپ ۾ گراهڪ جي چيٽ بل سان کلندي. اتي موڪلڻ جو بٽڻ دٻايو.
 
 ## ياد رکو

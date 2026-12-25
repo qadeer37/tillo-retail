@@ -1,25 +1,37 @@
 # Reports kaise dekhen, aur PDF ya Excel mein kaise len?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/reports-and-excel
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/reports-and-excel
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Reports** mein sale, munafa, products, stock, khareedari, khata aur kharchon ki reports hain. Report print karen ya PDF bana kar WhatsApp karen. Excel ke liye **Aur**, **Data export karen** par jayen.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir **Reports**. Jo report chahiye us par tap karen.
-   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-75e57b37.webp)
-   ![Tillo ki screen: Reports, PDF aur Excel](https://tillopro.com/help/img/ro/reports-bb7f4e5b.webp)
+   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-288e1e0f.webp)
+   ![Tillo ki screen: Reports, PDF aur Excel](https://tillopro.com/help/img/ro/reports-e2770d04.webp)
 2. Upar din chunen. Kisi din ki lakeer par tap karen to usi din ki tafseel aa jati hai.
-   ![Tillo ki screen: (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/report-sales-d02d3d0d.webp)
+   ![Tillo ki screen: (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/report-sales-747b4157.webp)
 3. Print karne ya PDF bhejne ke liye report ke upar WhatsApp ya print ka button dabayen.
-   ![Tillo ki screen: “WhatsApp” (upar daen taraf), “Print” (upar) par nishan hai](https://tillopro.com/help/img/ro/report-sales-4c4e0f57.webp)
-4. Excel ke liye **Aur**, **Data export karen** dabayen, din chunen, phir **File mein save karen** ya **File bhejen** dabayen.
-   ![Tillo ki screen: “File mein save karen” (darmiyan mein), “File bhejen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/export-557f010b.webp)
+   ![Tillo ki screen: “WhatsApp” (upar daen taraf), “Print” (upar) par nishan hai](https://tillopro.com/help/img/ro/report-sales-f6b4f2cf.webp)
+4. Excel ke liye **Aur**, phir **Data export karen** dabayen. File mein jo chahiye us par tick karen: sale, products, khata waghera.
+   ![Tillo ki screen: “Products” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/export-e4c7a0e4.webp)
+5. Koi column nikalna ho to us ke sath **Sab columns** dabayen. Sabz columns file mein jate hain.
+   ![Tillo ki screen: “Laagat” (neeche) par nishan hai](https://tillopro.com/help/img/ro/export-columns-13e4a24e.webp)
+6. Din chunen, phir **File mein save karen** ya **File bhejen** dabayen.
+   ![Tillo ki screen: “File mein save karen” (neeche), “File bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/export-4c79a928.webp)
 
 ## Yaad rakhen
 
-- Excel file mein sale, biki hui cheezon, khareedari, products, gahak, khata, supplier aur kharchon ki alag alag sheet hoti hai.
+- Jis jis par tick ho, file mein us ki alag sheet banti hai. Tillo aap ka intikhab yaad rakhta hai.
 - Reports aap ke phone par hi banti hain, internet nahi chahiye.
+
+## Mazeed sawal
+
+### Kya sirf products export ho sakti hain?
+
+Ji haan. **Data export karen** par **Sab hatayen** dabayen, phir **Products** par tick karen.
 
 ## Milte julte guide
 
@@ -34,8 +46,11 @@ Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.co
 | Aur | More |
 | Reports | Reports |
 | Data export karen | Export data |
+| Sab columns | All columns |
 | File mein save karen | Save to a file |
 | File bhejen | Send the file |
+| Sab hatayen | Clear all |
+| Products | Products |
 
 ## Support
 

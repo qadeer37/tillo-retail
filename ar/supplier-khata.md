@@ -1,19 +1,21 @@
 # كيف أحتفظ بحسابات المورّدين وأدفع لهم؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/supplier-khata
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/supplier-khata
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **الدفتر** واضغط **الموردون**. كل شراء تسجّله يذهب إلى دفتر ذلك المورّد. وعندما تدفع اضغط على المورّد ثم **المدفوع**.
 
 ## الخطوات
 
 1. اضغط **الدفتر**، ثم **الموردون** في الأعلى. أضف مورّدًا بـ **مورّد**.
-   ![شاشة Tillo: علامة على «الموردون» (في الأعلى)، «مورّد» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/suppliers-9d079685.webp)
+   ![شاشة Tillo: علامة على «الموردون» (في الأعلى)، «مورّد» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/suppliers-7fb3f6b9.webp)
 2. اضغط على المورّد لترى كل شراء ودفعة مع الرصيد بعدها.
-   ![شاشة Tillo: دفتر المورّدين](https://tillopro.com/help/img/ar/supplier-ba6a15e7.webp)
+   ![شاشة Tillo: دفتر المورّدين](https://tillopro.com/help/img/ar/supplier-379dfe01.webp)
 3. اضغط **المدفوع**، واكتب المبلغ، واختر نقدًا أو بنكًا، ثم احفظ. يخرج النقد من الصندوق.
-   ![شاشة Tillo: علامة على «المدفوع» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/supplier-a280525d.webp)
+   ![شاشة Tillo: علامة على «المدفوع» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/supplier-e39812e6.webp)
 4. لتسجيل بضاعة منه اضغط **سجّل شراء**.
-   ![شاشة Tillo: علامة على «سجّل شراء» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/supplier-d419a6ad.webp)
+   ![شاشة Tillo: علامة على «سجّل شراء» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/supplier-ce06a9f6.webp)
 
 ## أسئلة أخرى
 

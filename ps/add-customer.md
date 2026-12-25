@@ -1,17 +1,19 @@
 # له زوړ پور سره پېرودونکی څنګه زیات کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/add-customer
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/add-customer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ او **پېرودونکی** ووهئ. نوم، د موبایل شمېره، او هغه پیسې چې له مخکې پرې پور دي، د **زوړ پور (اختیاري)** لاندې ولیکئ، بیا **خوندي کړئ** ووهئ.
 
 ## ګامونه
 
 1. **کاته**، بیا د لټون د بکس تر څنګ **پېرودونکی** ووهئ.
-   ![د Tillo سکرین: پر «پېرودونکی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/khata-ad69df98.webp)
+   ![د Tillo سکرین: پر «پېرودونکی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/khata-676eae39.webp)
 2. نوم ولیکئ، یا **د تلیفون کتاب** ووهئ او له خپل تلیفون څخه یې وټاکئ. د موبایل په شمېره بل او یادونه لېږلی شئ.
-   ![د Tillo سکرین: پر «د تلیفون کتاب» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-new-2698cdda.webp)
+   ![د Tillo سکرین: پر «د تلیفون کتاب» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-new-f20cf61e.webp)
 3. که له زوړ کتاب څخه پور پرې وي، پیسې یې د **زوړ پور (اختیاري)** لاندې ولیکئ. بیا **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «زوړ پور (اختیاري)» (لاندې ښي خوا ته)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-new-4b361799.webp)
+   ![د Tillo سکرین: پر «زوړ پور (اختیاري)» (لاندې ښي خوا ته)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-new-7553505e.webp)
 
 ## په یاد ولرئ
 

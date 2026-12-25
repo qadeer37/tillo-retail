@@ -1,17 +1,19 @@
 # بل تي ڪنهن شيءِ جي قيمت يا تعداد ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/change-price-on-bill
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/change-price-on-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ جي لائين تي پينسل دٻايو. نئين قيمت يا تعداد لکو، بل ساڳئي وقت بدلجي ويندو. شيءِ جي پنهنجي قيمت ايندڙ بل لاءِ ساڳي رهي ٿي.
 
 ## طريقو
 
 1. بل تي شيءِ جي لائين ۾ پينسل دٻايو.
-   ![Tillo جي اسڪرين: «بدلايو چائے کی پتی» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-ff9fa219.webp)
+   ![Tillo جي اسڪرين: «بدلايو چائے کی پتی» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-da090f3b.webp)
 2. تعداد لکو، يا ٻي قيمت لکو. هتي ئي هن شيءِ تي رعايت به ڏئي سگهو ٿا يا ان کي بل مان ڪڍي سگهو ٿا.
-   ![Tillo جي اسڪرين: «قيمت» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-line-7b9322f9.webp)
+   ![Tillo جي اسڪرين: «قيمت» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-line-abe3dae5.webp)
 3. **ٺيڪ آهي** دٻايو.
-   ![Tillo جي اسڪرين: «ٺيڪ آهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-line-e7275426.webp)
+   ![Tillo جي اسڪرين: «ٺيڪ آهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-line-cbaea64c.webp)
 
 ## ياد رکو
 

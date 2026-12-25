@@ -1,19 +1,21 @@
 # How do I sell on udhaar, or take part of the money now?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/sell-on-udhaar
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Pay**, then **Udhaar**, choose or add the customer, and tap **Complete sale**. If they pay some of it now, type that under **Paid now (rest goes to khata)** and the rest goes on their khata.
 
 ## Steps
 
 1. Put the items on the bill and tap **Pay**. Then tap **Udhaar**.
-   ![Tillo screen: “Udhaar” (at the top) marked](https://tillopro.com/help/img/en/pay-cash-14e0670f.webp)
+   ![Tillo screen: “Udhaar” (at the top) marked](https://tillopro.com/help/img/en/pay-cash-a6d6ee61.webp)
 2. Tap the customer, or type a new name. A mobile number is optional but lets you send reminders.
-   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/pay-udhaar-8eeae4d8.webp)
+   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/pay-udhaar-d828136a.webp)
 3. If they pay some now, type it under **Paid now (rest goes to khata)**.
-   ![Tillo screen: “Paid now (rest goes to khata)” (at the top on the left) marked](https://tillopro.com/help/img/en/pay-udhaar-customer-0f246f39.webp)
+   ![Tillo screen: “Paid now (rest goes to khata)” (at the top on the left) marked](https://tillopro.com/help/img/en/pay-udhaar-customer-37a88b69.webp)
 4. Tap **Complete sale**. The bill is on the customer's page in **Khata**.
-   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-udhaar-customer-19969cab.webp)
+   ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-udhaar-customer-a1754920.webp)
 
 ## Good to know
 

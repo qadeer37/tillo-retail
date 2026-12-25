@@ -1,20 +1,22 @@
 # د خپلو توکو لپاره د بارکوډ یا بیې لیبلونه څنګه چاپ کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/barcode-labels
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/barcode-labels
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او د **سټاک وشمېرئ** تر څنګ د لیبل تڼۍ ووهئ. توکي او د هر یوه لیبلونه وټاکئ، بیا چاپ کړئ. کوم توکی چې بارکوډ نه لري، ستاسو د دوکان خپل بارکوډ ورته جوړېږي.
 
 ## ګامونه
 
 1. **توکي** خلاص کړئ او د **سټاک وشمېرئ** تر څنګ د لیبل تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «لیبلونه چاپ کړئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-5654a2a6.webp)
+   ![د Tillo سکرین: پر «لیبلونه چاپ کړئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-3212dff3.webp)
 2. په لومړي ځل **تنظیم کړئ** ووهئ او خپل پرنټر، د لیبل اندازه، او دا وټاکئ چې څه چاپ شي: بارکوډ یا QR، د دوکان نوم او بیه.
-   ![د Tillo سکرین: پر «تنظیم کړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/labels-caf019d0.webp)
-   ![د Tillo سکرین: د بارکوډ او بیې لیبلونه چاپ کړئ](https://tillopro.com/help/img/ps/label-printer-b853cb10.webp)
+   ![د Tillo سکرین: پر «تنظیم کړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/labels-b527ff47.webp)
+   ![د Tillo سکرین: د بارکوډ او بیې لیبلونه چاپ کړئ](https://tillopro.com/help/img/ps/label-printer-63c04c39.webp)
 3. پر هغو توکو ټک وکړئ چې لیبل ورته چاپوئ، او وټاکئ چې د هر یوه څو.
-   ![د Tillo سکرین: پر «آم کا جوس» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/labels-cd03a05f.webp)
+   ![د Tillo سکرین: پر «آم کا جوس» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/labels-ea4f9467.webp)
 4. لاندې د چاپ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «د لیبل پرنټر تنظیم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/labels-1df2e2f3.webp)
+   ![د Tillo سکرین: پر «د لیبل پرنټر تنظیم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/labels-b2ce80da.webp)
 
 ## په یاد ولرئ
 

@@ -1,6 +1,8 @@
 # میرا پرنٹر پرنٹ نہیں کر رہا۔ کیسے ٹھیک کروں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دیکھیں کہ پرنٹر آن ہے، چارج ہے، کاغذ سیدھی طرف ہے، اور فون کا بلوٹوتھ آن ہے۔ پھر **مزید**، **پرنٹ کی ترتیبات** کھولیں، پرنٹر پر دوبارہ ٹیپ کریں اور **ٹیسٹ پرنٹ** دبائیں۔
 
@@ -9,7 +11,7 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 1. پرنٹر بند کر کے دوبارہ آن کریں۔ اس کی بتی مدھم ہو یا جل بجھ رہی ہو تو چارج کریں۔
 2. دیکھیں کہ فون کا بلوٹوتھ آن ہے اور پرنٹر کسی دوسرے فون سے جڑا ہوا نہیں۔
 3. ٹلو میں **مزید**، **پرنٹ کی ترتیبات** کھولیں اور فہرست میں اپنے پرنٹر پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «MPT-II» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/printer-896b933e.webp)
+   ![ٹلو کی اسکرین: «MPT-II» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/printer-57d13976.webp)
 4. **ٹیسٹ پرنٹ** دبائیں۔
 
 ## مزید سوال
@@ -17,6 +19,10 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 ### کاغذ خالی نکلتا ہے۔
 
 رول الٹا لگا ہے۔ تھرمل کاغذ صرف ایک طرف چھپتا ہے: رول پلٹ کر لگائیں۔
+
+### حروف ہلکے یا باریک چھپتے ہیں۔
+
+پرنٹر چارج کریں اور اس کا پرنٹ ہیڈ خشک کپڑے سے صاف کریں۔ نیا رول لگا کر دیکھیں۔ **پرنٹ کی ترتیبات** میں **رسید کا فونٹ سائز** کے نیچے **بڑا** چنیں۔ ورژن 1.0.22 سے اردو گہری اور بڑی چھپتی ہے۔
 
 ### بل ایک طرف سے کٹ جاتا ہے، یا بہت چھوٹا آتا ہے۔
 
@@ -51,6 +57,8 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 | مزید | More |
 | پرنٹ کی ترتیبات | Print settings |
 | ٹیسٹ پرنٹ | Print a test |
+| رسید کا فونٹ سائز | Receipt text size |
+| بڑا | Large |
 | کاغذ کی چوڑائی | Paper width |
 | پرنٹر کے اپنے حروف میں پرنٹ | Print in the printer's letters |
 | بیچیں | Sell |

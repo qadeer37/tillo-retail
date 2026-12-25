@@ -1,15 +1,17 @@
 # Gahak ko WhatsApp par udhaar kaise yaad dilayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/udhaar-reminder
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/udhaar-reminder
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** mein gahak ke sath WhatsApp ka button dabayen. Tillo dukan ke naam aur raqam wali tasveer banata hai aur tayyar message ke sath WhatsApp khol deta hai. Send aap dabate hain.
 
 ## Tareeqa
 
 1. **Khata** dabayen. Jis gahak se lene hain us ke sath WhatsApp ka button dabayen.
-   ![Tillo ki screen: “WhatsApp yaad dihani” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-4be47550.webp)
+   ![Tillo ki screen: “WhatsApp yaad dihani” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-567cae1d.webp)
 2. Tasveer dekh len aur **WhatsApp par bhejen** ya **SMS bhejen** dabayen.
-   ![Tillo ki screen: “WhatsApp par bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/reminder-edd84959.webp)
+   ![Tillo ki screen: “WhatsApp par bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/reminder-3885d1ff.webp)
 3. WhatsApp mein gahak ki chat khulegi. Wahan Send dabayen.
 
 ## Yaad rakhen

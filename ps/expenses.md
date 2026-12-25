@@ -1,18 +1,20 @@
 # د دوکان لګښتونه څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/expenses
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/expenses
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** ووهئ، **لګښتونه** خلاص کړئ او **لګښت** ووهئ. ووایئ چې د څه لپاره و، پیسې ولیکئ، له صندوق وې که له بانک، او خوندي یې کړئ.
 
 ## ګامونه
 
 1. **حساب** ووهئ، ښکته ولاړ شئ او **لګښتونه** ووهئ. بیا **لګښت** ووهئ.
-   ![د Tillo سکرین: پر «لګښتونه» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-expenses-1e07ed48.webp)
-   ![د Tillo سکرین: پر «+ لګښت» (لاندې) نښه ده](https://tillopro.com/help/img/ps/expenses-adb02523.webp)
+   ![د Tillo سکرین: پر «لګښتونه» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-expenses-f92eb552.webp)
+   ![د Tillo سکرین: پر «لګښت» (لاندې) نښه ده](https://tillopro.com/help/img/ps/expenses-2a76daea.webp)
 2. پر ډول ټک وکړئ، لکه **کرایه** یا **برېښنا**، یا خپل ولیکئ. پیسې ولیکئ.
-   ![د Tillo سکرین: پر «کرایه» (پاس ښي خوا ته)، «برېښنا» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/expense-new-e4a9cf33.webp)
+   ![د Tillo سکرین: پر «کرایه» (پاس ښي خوا ته)، «برېښنا» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/expense-new-8226d590.webp)
 3. په **له کومه ورکړل شول** کې **صندوق (نغدې)** یا **بانک / بټوه** وټاکئ او **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «صندوق (نغدې)» (په منځ کې ښي خوا ته)، «بانک / بټوه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/expense-new-2f10e5c6.webp)
+   ![د Tillo سکرین: پر «صندوق (نغدې)» (په منځ کې ښي خوا ته)، «بانک / بټوه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/expense-new-5c124e7d.webp)
 
 ## په یاد ولرئ
 

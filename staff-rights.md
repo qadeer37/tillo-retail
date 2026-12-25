@@ -1,15 +1,17 @@
 # How do I choose what my staff can see and do in Tillo?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/staff-rights
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On the main phone tap **More**, **Phones & computers**, then **Rights** under the staff member's phone. Pick a ready-made set such as **Salesman**, or switch each right on or off.
 
 ## Steps
 
 1. On the main phone tap **More**, then **Phones & computers**.
-   ![Tillo screen: “Phones & computers” (in the middle) marked](https://tillopro.com/help/img/en/more-03620573.webp)
+   ![Tillo screen: “Phones & computers” (in the middle) marked](https://tillopro.com/help/img/en/more-2ff689e6.webp)
 2. Under the staff member's phone tap **Rights**.
-   ![Tillo screen: “Rights” (in the middle) marked](https://tillopro.com/help/img/en/phones-joined-dfe10673.webp)
+   ![Tillo screen: “Rights” (in the middle) marked](https://tillopro.com/help/img/en/phones-joined-dcc2517a.webp)
 3. Pick a set, such as **Manager** or **Salesman**, or switch rights one by one. To hide your profit, switch off **See sales, cost and profit**.
    ![Tillo screen: “Manager” (at the top), “Salesman” (at the top on the right) marked](https://tillopro.com/help/img/en/phones-rights-102be914.webp)
 4. Tap **Save**. The other phone changes the next time it is online.

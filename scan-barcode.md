@@ -1,18 +1,20 @@
 # The camera does not scan the barcode. What should I do?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/scan-barcode
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/scan-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Hold the phone 10 to 15 cm away so that one whole barcode is inside the gold frame, tap the picture to focus, and switch on the torch if it is dark. If the camera does not open at all, allow Tillo to use it in the phone's settings.
 
 ## Steps
 
 1. On **Sell** tap **Scan barcode**. If the phone asks, allow the camera.
-   ![Tillo screen: The camera does not scan](https://tillopro.com/help/img/en/sell-scan-5caecd75.webp)
+   ![Tillo screen: The camera does not scan](https://tillopro.com/help/img/en/sell-scan-f3e5b4bd.webp)
 2. Keep one packet in the frame, not two. Move the phone slowly nearer or farther until it beeps. Tap the picture to focus.
 3. In the dark, tap the torch button on the camera picture.
-   ![Tillo screen: “Torch” (at the top on the right) marked](https://tillopro.com/help/img/en/sell-scan-8a478dd6.webp)
+   ![Tillo screen: “Torch” (at the top on the right) marked](https://tillopro.com/help/img/en/sell-scan-5ce2acb1.webp)
 4. To add the same item again, take it out of the frame and scan it again, or tap + on its line.
-   ![Tillo screen: “1” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-793456b0.webp)
+   ![Tillo screen: “1” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-6b30d5e7.webp)
 
 ## More questions
 

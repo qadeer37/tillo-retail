@@ -1,17 +1,19 @@
 # بل تي رعايت (ڊسڪائونٽ) ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/discount
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/discount
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي شين جي هيٺان **رعايت** دٻايو، رپيا يا سيڪڙو لکو ۽ **ٺيڪ آهي** دٻايو. رعايت بل تي ڇپجي ٿي ۽ نفعي مان گهٽجي وڃي ٿي.
 
 ## طريقو
 
 1. شيون بل تي وجهو، پوءِ هيٺ **رعايت** دٻايو.
-   ![Tillo جي اسڪرين: «رعايت» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-tools-e27ba7a8.webp)
+   ![Tillo جي اسڪرين: «رعايت» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-tools-04bd6c09.webp)
 2. جيترا رپيا گهٽائڻا آهن لکو، يا 5% يا 10% جهڙو سيڪڙو دٻايو. Tillo ٻڌائيندو ته گراهڪ ڪيترا ڏيندو.
-   ![Tillo جي اسڪرين: «5%» (هيٺ ساڄي پاسي)، «10%» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-discount-48d86dd5.webp)
+   ![Tillo جي اسڪرين: «5%» (هيٺ ساڄي پاسي)، «10%» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-discount-76a4ead4.webp)
 3. **ٺيڪ آهي** دٻايو، پوءِ **پئسا وٺو**.
-   ![Tillo جي اسڪرين: «ٺيڪ آهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-discount-4a325259.webp)
+   ![Tillo جي اسڪرين: «ٺيڪ آهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/sell-discount-993e6070.webp)
 
 ## ياد رکو
 

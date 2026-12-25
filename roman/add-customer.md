@@ -1,17 +1,19 @@
 # Purane udhaar ke sath naya gahak kaise shamil karen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen aur **Gahak** dabayen. Naam aur mobile number likhen, pehle se jo udhaar hai wo **Purana udhaar (ikhtiyari)** mein likhen, phir **Save karen** dabayen.
 
 ## Tareeqa
 
 1. **Khata** dabayen, phir talash ke khane ke sath **Gahak**.
-   ![Tillo ki screen: “Gahak” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-33b6fafc.webp)
+   ![Tillo ki screen: “Gahak” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-3fc03308.webp)
 2. Naam likhen, ya **Contacts** daba kar phone se banda chun len. Mobile number ho to bill aur yaad dihani bhej sakte hain.
-   ![Tillo ki screen: “Contacts” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-new-6551af0d.webp)
+   ![Tillo ki screen: “Contacts” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-new-8a718589.webp)
 3. Purani copy ka udhaar baqi ho to raqam **Purana udhaar (ikhtiyari)** mein likhen. Phir **Save karen** dabayen.
-   ![Tillo ki screen: “Purana udhaar (ikhtiyari)” (neeche baen taraf), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-new-d62389e6.webp)
+   ![Tillo ki screen: “Purana udhaar (ikhtiyari)” (neeche baen taraf), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-new-eeee642c.webp)
 
 ## Yaad rakhen
 

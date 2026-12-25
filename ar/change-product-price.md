@@ -1,17 +1,19 @@
 # كيف أغيّر سعر بيع منتج أو تكلفته؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/change-product-price
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات**، واضغط على المنتج، واكتب **سعر البيع** أو **سعر التكلفة** الجديد، ثم اضغط **حفظ المنتج**. تبقى الفواتير القديمة بالسعر القديم.
 
 ## الخطوات
 
 1. اضغط **المنتجات** وابحث عن المنتج أو امسحه، ثم اضغط عليه.
-   ![شاشة Tillo: علامة على (في الأعلى)](https://tillopro.com/help/img/ar/products-aaaaca5d.webp)
+   ![شاشة Tillo: علامة على (في الأعلى)](https://tillopro.com/help/img/ar/products-0e18e0a3.webp)
 2. اكتب **سعر البيع** الجديد. يعرض Tillo الربح في كل قطعة.
-   ![شاشة Tillo: علامة على «سعر البيع» (في الوسط على اليمين)، «سعر التكلفة» (في الوسط)](https://tillopro.com/help/img/ar/product-9080f5f5.webp)
+   ![شاشة Tillo: علامة على «سعر البيع» (في الوسط على اليمين)، «سعر التكلفة» (في الوسط)](https://tillopro.com/help/img/ar/product-a8dc6ed1.webp)
 3. اضغط **حفظ المنتج**.
-   ![شاشة Tillo: علامة على «حفظ المنتج» (في الأسفل)](https://tillopro.com/help/img/ar/product-560e46de.webp)
+   ![شاشة Tillo: علامة على «حفظ المنتج» (في الأسفل)](https://tillopro.com/help/img/ar/product-523a0e2a.webp)
 
 ## معلومات مفيدة
 

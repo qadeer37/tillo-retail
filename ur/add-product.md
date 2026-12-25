@@ -1,19 +1,21 @@
 # ٹلو کھاتہ میں نئی پروڈکٹ کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/add-product
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/add-product
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **پروڈکٹ** دبائیں۔ بارکوڈ اسکین کریں یا لکھیں، نام اور **قیمت فروخت** لکھیں، اور **محفوظ کریں** دبائیں۔ صرف نام ضروری ہے۔
 
 ## طریقہ
 
 1. **سامان** دبائیں، پھر نیچے **پروڈکٹ**۔
-   ![ٹلو کی اسکرین: «پروڈکٹ» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-119abf43.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹ» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-f0c5f7ce.webp)
 2. **اسکین** دبا کر بارکوڈ اسکین کریں۔ بہت سی عام چیزوں کا نام ٹلو خود لکھ دیتا ہے۔ بارکوڈ نہ ہو تو خالی چھوڑ دیں۔
-   ![ٹلو کی اسکرین: «اسکین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-01255703.webp)
-3. نام اور **قیمت فروخت** لکھیں۔ منافع دیکھنے کے لیے **قیمت خرید** لکھیں، اور اسٹاک گننا ہو تو **ابھی اسٹاک**۔
-   ![ٹلو کی اسکرین: «قیمت فروخت» (درمیان میں دائیں طرف)، «قیمت خرید» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-73f8b9d0.webp)
+   ![ٹلو کی اسکرین: «اسکین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-46667464.webp)
+3. نام اور **قیمت فروخت** لکھیں۔ منافع دیکھنے کے لیے **قیمت خرید** لکھیں، اور اسٹاک گننا ہو تو **ابھی اسٹاک**۔ اسٹاک لکھتے ہی اس کی میعاد کا خانہ بھی کھل جاتا ہے۔
+   ![ٹلو کی اسکرین: «قیمت فروخت» (درمیان میں دائیں طرف)، «قیمت خرید» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-8bfaebd6.webp)
 4. **محفوظ کریں** دبائیں، یا ایک اور شامل کرنے کے لیے **محفوظ، اگلی**۔
-   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے بائیں طرف)، «محفوظ، اگلی» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-ef1af069.webp)
+   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے بائیں طرف)، «محفوظ، اگلی» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-4f2f9487.webp)
 
 ## یاد رکھیں
 
@@ -36,6 +38,7 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 - [کوئی چیز کارٹن، ڈبے، درجن یا پتے کے حساب سے کیسے بیچیں؟](https://tillopro.com/help/ur/cartons-and-packs.md)
 - [سپلائر سے آیا ہوا مال (خریداری) کیسے لکھیں؟](https://tillopro.com/help/ur/add-purchase.md)
 - [پروڈکٹ کی قیمت یا خریداری قیمت کیسے بدلیں؟](https://tillopro.com/help/ur/change-product-price.md)
+- [مال کی میعاد (ایکسپائری) کا حساب کیسے رکھیں؟](https://tillopro.com/help/ur/expiry-dates.md)
 
 ## The buttons on this page in the other languages of the app
 

@@ -1,15 +1,17 @@
 # پرچون ۽ هول سيل جون الڳ قيمتون ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ تي **هول سيل قيمت** لکو. **وڪڻو** تي بل جي مٿان **هول سيل** دٻايو، هر شيءِ هول سيل قيمت تي اچي ويندي.
 
 ## طريقو
 
 1. **شيون** کوليو، شيءِ دٻايو، **هول سيل قيمت** لکو ۽ **شيءِ محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «هول سيل قيمت» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-92cbc98e.webp)
+   ![Tillo جي اسڪرين: «هول سيل قيمت» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-5c7c9bed.webp)
 2. **وڪڻو** تي **هول سيل** دٻايو. بل تي اڳي ئي موجود شيون به بدلجي وينديون.
-   ![Tillo جي اسڪرين: «هول سيل» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-wholesale-2c5b53b6.webp)
+   ![Tillo جي اسڪرين: «هول سيل» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-wholesale-9017f4d7.webp)
 3. بل معمول موجب مڪمل ڪريو. ايندڙ بل ٻيهر **پرچون** سان شروع ٿيندو.
 
 ## ياد رکو

@@ -1,17 +1,19 @@
 # Can I keep two or more shops in Tillo on one phone?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/more-shops
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/more-shops
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Yes, up to 9. Tap **More**, tap the small button beside your shop's name, then **Add another shop**. Each shop has its own products, bills, khata, stock and backup.
 
 ## Steps
 
 1. Tap **More**, then the small button at the end of the card with your shop's name.
-   ![Tillo screen: “Shop” (at the top on the right) marked](https://tillopro.com/help/img/en/more-5c0ab72c.webp)
+   ![Tillo screen: “Shop” (at the top on the right) marked](https://tillopro.com/help/img/en/more-6b48d265.webp)
 2. Tap **Add another shop**.
-   ![Tillo screen: “Add another shop” (at the bottom) marked](https://tillopro.com/help/img/en/your-shops-f37d9092.webp)
+   ![Tillo screen: “Add another shop” (at the bottom) marked](https://tillopro.com/help/img/en/your-shops-58cabc18.webp)
 3. Type the new shop's name. For a branch, start with this shop's products. For a different business, start with 3 samples. Then tap **Create shop**.
-   ![Tillo screen: “Create shop” (at the bottom) marked](https://tillopro.com/help/img/en/add-shop-e63a1715.webp)
+   ![Tillo screen: “Create shop” (at the bottom) marked](https://tillopro.com/help/img/en/add-shop-ae4c8826.webp)
 
 ## Good to know
 

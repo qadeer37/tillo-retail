@@ -1,15 +1,17 @@
 # Bill par GST, sales tax ya VAT kaise lagayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/tax-on-bills
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/tax-on-bills
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Settings**, **Tax** kholen aur **Bills mein tax lagayen** on karen. Apna tax naam aur rate ke sath shamil karen. Phir wo har bill par khud lagta aur chhapta hai.
 
 ## Tareeqa
 
 1. **Aur**, **Settings**, phir **Tax** dabayen.
-   ![Tillo ki screen: “Tax” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/settings-6331d925.webp)
+   ![Tillo ki screen: “Tax” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/settings-baa457ec.webp)
 2. **Bills mein tax lagayen** on karen aur **Tax shamil karen** dabayen.
-   ![Tillo ki screen: “Bills mein tax lagayen” (upar), “Tax shamil karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/tax-40616e1e.webp)
+   ![Tillo ki screen: “Bills mein tax lagayen” (upar), “Tax shamil karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/tax-8357e28f.webp)
 3. Naam likhen jaise GST, aur rate jaise 18. Poore bill par ya sirf chuni hui products par, ye chunen aur save karen.
 4. Bill par chhapna ho to apna NTN ya STRN likh den.
 

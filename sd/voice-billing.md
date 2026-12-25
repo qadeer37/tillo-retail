@@ -1,13 +1,15 @@
 # ڳالهائي بل ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/voice-billing
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/voice-billing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي **ڳالهايو** دٻايو ۽ شيون ۽ تعداد چئو، مثال طور "دو ڪلو چيني، ايڪ ٽپال". Tillo انهن کي بل تي وجهي ٿو، توهان ڏسي وٺو. ان لاءِ انٽرنيٽ گهرجي.
 
 ## طريقو
 
 1. **وڪڻو** جي مٿان **ڳالهايو** دٻايو. پهريون ڀيرو مائيڪ جي اجازت ڏيو.
-   ![Tillo جي اسڪرين: «ڳالهايو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-484444f4.webp)
+   ![Tillo جي اسڪرين: «ڳالهايو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-89341c65.webp)
 2. شيون اردو، پنجابي يا انگريزي ۾ چئو، هر هڪ جي تعداد سان. قيمت بدلائڻي هجي ته اها به چئو.
 3. بل ڏسي وٺو، پوءِ **پئسا وٺو** دٻايو.
 

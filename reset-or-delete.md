@@ -1,15 +1,17 @@
 # How do I delete everything and start fresh, or delete my account?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/reset-or-delete
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/reset-or-delete
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Reset Tillo**. If backup is on, Tillo backs the shop up first, then deletes it from the phone. Online accounts are deleted on their own screens.
 
 ## Steps
 
 1. Tap **More** and scroll to the end. Tap **Reset Tillo**.
-   ![Tillo screen: “Reset Tillo” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-dcd8205f.webp)
+   ![Tillo screen: “Reset Tillo” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-16941059.webp)
 2. Read what will be deleted and what stays, then tap **Back up and reset**.
-   ![Tillo screen: “Back up and reset” (at the bottom) marked](https://tillopro.com/help/img/en/reset-cd7be2e3.webp)
+   ![Tillo screen: “Back up and reset” (at the bottom) marked](https://tillopro.com/help/img/en/reset-359678ff.webp)
 
 ## Good to know
 

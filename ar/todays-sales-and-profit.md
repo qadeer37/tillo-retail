@@ -1,17 +1,19 @@
 # كيف أرى مبيعات اليوم وربحه؟ ولماذا لا يظهر الربح أو يظهر خطأ؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/todays-sales-and-profit
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الحساب**. يعرض المبيعات والنقد والآجل والربح لليوم أو الأسبوع أو الشهر. يحتاج الربح إلى سعر تكلفة ما بعته، فأضف أسعار التكلفة إلى منتجاتك.
 
 ## الخطوات
 
 1. اضغط **الحساب**. اختر **اليوم** أو **أسبوع** أو **شهر**، أو اضغط التقويم لأيام أخرى.
-   ![شاشة Tillo: علامة على «اليوم» (في الأعلى على اليمين)، «اختر التواريخ» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/hisaab-d0a701be.webp)
+   ![شاشة Tillo: علامة على «اليوم» (في الأعلى على اليمين)، «اختر التواريخ» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/hisaab-a5876ed5.webp)
 2. انزل إلى **الربح (تقريبًا)**. إن كانت بعض الأصناف بلا سعر تكلفة فاضغط **أسعار التكلفة** واكتبها.
-   ![شاشة Tillo: علامة على «الربح (تقريبًا)» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/hisaab-profit-55071ff9.webp)
+   ![شاشة Tillo: علامة على «الربح (تقريبًا)» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/hisaab-profit-3c57a1dd.webp)
 3. لإرسال حساب اليوم إلى نفسك أو إلى شريكك اضغط **أرسل الملخص على واتساب**.
-   ![شاشة Tillo: علامة على «أرسل الملخص على واتساب» (في الوسط)](https://tillopro.com/help/img/ar/hisaab-below-898a775f.webp)
+   ![شاشة Tillo: علامة على «أرسل الملخص على واتساب» (في الوسط)](https://tillopro.com/help/img/ar/hisaab-below-e3208f7f.webp)
 
 ## أسئلة أخرى
 

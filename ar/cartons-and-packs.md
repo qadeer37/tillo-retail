@@ -1,15 +1,17 @@
 # كيف أبيع منتجًا بالكرتون أو العلبة أو الدرزن أو الشريط؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/cartons-and-packs
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/cartons-and-packs
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح المنتج وأضف عبوة تحت **التعبئة**: اسمها، وكم قطعة بداخلها، وسعرها. وعلى الفاتورة تختار القطعة أو العبوة بضغطة.
 
 ## الخطوات
 
 1. افتح **المنتجات** واضغط على المنتج.
-   ![شاشة Tillo: علامة على «141.5 kg» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/products-b93ac8cf.webp)
+   ![شاشة Tillo: علامة على «141.5 kg» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/products-2841a950.webp)
 2. انزل إلى **التعبئة** واضغط **كرتونة**، أو **آخر** لعبوة أخرى. اكتب كم قطعة بداخلها مثل 24، وسعر الكرتون.
-   ![شاشة Tillo: علامة على «التعبئة» (في الوسط على اليمين)، «بالداخل» (في الوسط)](https://tillopro.com/help/img/ar/product-packs-28b2ccfb.webp)
+   ![شاشة Tillo: علامة على «التعبئة» (في الوسط على اليمين)، «بالداخل» (في الوسط)](https://tillopro.com/help/img/ar/product-packs-d9fadf6b.webp)
 3. إن كان للكرتون باركود خاص به فامسحه في العبوة. ثم اضغط **حفظ المنتج**.
 4. في **بيع** أضف الصنف واضغط اسم العبوة في سطره. ومسح باركود الكرتون يضيف الكرتون مباشرة.
 

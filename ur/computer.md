@@ -1,6 +1,8 @@
 # کیا ٹلو کھاتہ کمپیوٹر یا لیپ ٹاپ پر چل سکتا ہے؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/computer
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/computer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 جی ہاں، مفت۔ کمپیوٹر پر Chrome یا Edge میں my.tillopro.com/app کھولیں۔ فون پر **مزید**، **فونز اور کمپیوٹر**، **کمپیوٹر جوڑیں** دبائیں اور کیمرا کمپیوٹر کی اسکرین والے کوڈ پر رکھیں۔
 
@@ -8,9 +10,9 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 
 1. کمپیوٹر پر Chrome یا Edge کھولیں اور my.tillopro.com/app لکھیں۔ ایک چوکور کوڈ آئے گا۔
 2. مین فون پر **مزید**، **فونز اور کمپیوٹر**، پھر **کمپیوٹر جوڑیں** دبائیں۔
-   ![ٹلو کی اسکرین: «کمپیوٹر جوڑیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-5c4eb9fc.webp)
+   ![ٹلو کی اسکرین: «کمپیوٹر جوڑیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-6049f2e8.webp)
 3. فون کا کیمرا کمپیوٹر کی اسکرین والے کوڈ پر رکھیں۔ کمپیوٹر کا نام لکھیں، چنیں کہ وہ کیا کر سکتا ہے، اور **جوڑیں** دبائیں۔
-   ![ٹلو کی اسکرین: کمپیوٹر پر ٹلو چلائیں](https://tillopro.com/help/img/ur/computer-8aefd758.webp)
+   ![ٹلو کی اسکرین: کمپیوٹر پر ٹلو چلائیں](https://tillopro.com/help/img/ur/computer-2971480f.webp)
 4. آپ کی دکان کمپیوٹر پر کھل جائے گی، وہی سامان، بل اور کھاتہ لیے ہوئے۔
 
 ## یاد رکھیں

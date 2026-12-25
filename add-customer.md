@@ -1,17 +1,19 @@
 # How do I add a customer with their old balance?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/add-customer
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/add-customer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata** and tap **Customer**. Type the name, the mobile number, and what they already owe under **Old udhaar (optional)**, then tap **Save**.
 
 ## Steps
 
 1. Tap **Khata**, then **Customer** beside the search box.
-   ![Tillo screen: “Customer” (at the top on the right) marked](https://tillopro.com/help/img/en/khata-2910e01f.webp)
+   ![Tillo screen: “Customer” (at the top on the right) marked](https://tillopro.com/help/img/en/khata-b54cf810.webp)
 2. Type the name, or tap **Contacts** to pick the person from your phone. A mobile number lets you send bills and reminders.
-   ![Tillo screen: “Contacts” (in the middle on the right) marked](https://tillopro.com/help/img/en/customer-new-dd62bacc.webp)
+   ![Tillo screen: “Contacts” (in the middle on the right) marked](https://tillopro.com/help/img/en/customer-new-c80b2a4a.webp)
 3. If they owe you from your old book, type the amount under **Old udhaar (optional)**. Then tap **Save**.
-   ![Tillo screen: “Old udhaar (optional)” (at the bottom on the left), “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-new-5c869aa0.webp)
+   ![Tillo screen: “Old udhaar (optional)” (at the bottom on the left), “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-new-98cf026b.webp)
 
 ## Good to know
 

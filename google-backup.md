@@ -1,17 +1,19 @@
 # How do I back up my shop so I do not lose it?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/google-backup
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/google-backup
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, tap **Turn on backup** and choose your Google account. It is free. From then on Tillo backs up by itself every hour when something changed and there is internet.
 
 ## Steps
 
 1. Tap **More**. Under **Backup** tap **Turn on backup**.
-   ![Tillo screen: “Turn on backup” (at the top) marked](https://tillopro.com/help/img/en/more-backup-off-e01ebba5.webp)
+   ![Tillo screen: “Turn on backup” (in the middle) marked](https://tillopro.com/help/img/en/more-backup-off-b188254a.webp)
 2. Choose your Google account and allow Tillo to keep its backup there.
-   ![Tillo screen: “Choose Google account” (at the top) marked](https://tillopro.com/help/img/en/backup-off-bbfa95c3.webp)
+   ![Tillo screen: “Choose Google account” (at the top) marked](https://tillopro.com/help/img/en/backup-off-3531e183.webp)
 3. Tap **Back up now** once and wait for **Backed up.**
-   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-35cee993.webp)
+   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-f6496f60.webp)
 
 ## Good to know
 

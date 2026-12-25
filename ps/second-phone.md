@@ -1,19 +1,21 @@
 # Tillo Khata پر دویم تلیفون څنګه وکاروو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/second-phone
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/second-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د دوکان پر تلیفون **نور**، بیا **تلیفونونه او کمپیوټرونه**، بیا **تلیفون ور زیات کړئ** ووهئ. پر نوي تلیفون **له دوکان سره یوځای شئ (دویم تلیفون)** ووهئ او کوډ سکین کړئ. تر 5 تلیفونونو پورې له یو شان توکو، بلونو، کاتې او سټاک سره وړیا کار کوي.
 
 ## ګامونه
 
 1. پر هغه تلیفون چې دوکان پرې دی، **نور** او بیا **تلیفونونه او کمپیوټرونه** ووهئ.
-   ![د Tillo سکرین: پر «تلیفونونه او کمپیوټرونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-91d51789.webp)
+   ![د Tillo سکرین: پر «تلیفونونه او کمپیوټرونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-6270bc35.webp)
 2. **تلیفون ور زیات کړئ** ووهئ. په لومړي ځل د دوکان د موبایل شمېره ولیکئ او یو پاسورډ وټاکئ. د دې لپاره انټرنېټ پکار دی.
    ![د Tillo سکرین: پر «تلیفون ور زیات کړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/phones-a0caecaa.webp)
 3. یو څلورکونجی کوډ راځي. دا د 10 دقیقو او یوازې د یوه تلیفون لپاره کار کوي.
    ![د Tillo سکرین: پر (پاس) نښه ده](https://tillopro.com/help/img/ps/phones-qr-02b52ac6.webp)
 4. پر نوي تلیفون Tillo Khata نصب او خلاص کړئ، **له دوکان سره یوځای شئ (دویم تلیفون)** ووهئ او کمره پر کوډ ونیسئ.
-   ![د Tillo سکرین: پر «له دوکان سره یوځای شئ (دویم تلیفون)» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-end-5d15015d.webp)
+   ![د Tillo سکرین: پر «له دوکان سره یوځای شئ (دویم تلیفون)» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-end-5fd5eb34.webp)
 5. پر اصلي تلیفون وټاکئ چې نوی تلیفون څه کولی شي، د بېلګې په توګه **پلورونکی**، او **خوندي کړئ** ووهئ.
    ![د Tillo سکرین: پر «پلورونکی» (پاس)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/phones-rights-5fce1af6.webp)
 

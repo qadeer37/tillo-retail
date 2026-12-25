@@ -1,6 +1,8 @@
 # Mera printer print nahi kar raha. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Bluetooth on hai. Phir **Aur**, **Print settings** kholen, printer par dobara tap karen aur **Test print** dabayen.
 
@@ -9,7 +11,7 @@ Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Blue
 1. Printer band kar ke dobara on karen. Us ki batti madham ho ya jal bujh rahi ho to charge karen.
 2. Dekhen ke phone ka Bluetooth on hai aur printer kisi doosre phone se jura hua nahi.
 3. Tillo mein **Aur**, **Print settings** kholen aur list mein apne printer par tap karen.
-   ![Tillo ki screen: “MPT-II” (upar) par nishan hai](https://tillopro.com/help/img/ro/printer-1a992c9a.webp)
+   ![Tillo ki screen: “MPT-II” (upar) par nishan hai](https://tillopro.com/help/img/ro/printer-d495082c.webp)
 4. **Test print** dabayen.
 
 ## Mazeed sawal
@@ -17,6 +19,10 @@ Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Blue
 ### Kaghaz khali nikalta hai.
 
 Roll ulta laga hai. Thermal kaghaz sirf aik taraf chhapta hai: roll palat kar lagayen.
+
+### Huroof halke ya bareek chhapte hain.
+
+Printer charge karen aur us ka print head khushk kapre se saaf karen. Naya roll laga kar dekhen. **Print settings** mein **Raseed ka font size** ke neeche **Bara** chunen. Version 1.0.22 se Urdu gehri aur bari chhapti hai.
 
 ### Bill aik taraf se kat jata hai, ya bohat chhota aata hai.
 
@@ -51,6 +57,8 @@ Bill mehfooz hai. **Becho** par **Print** dabayen, ya **Tamam bill** se bill kho
 | Aur | More |
 | Print settings | Print settings |
 | Test print | Print a test |
+| Raseed ka font size | Receipt text size |
+| Bara | Large |
 | Kaghaz ki chaurai | Paper width |
 | Printer ke apne huroof mein print | Print in the printer's letters |
 | Becho | Sell |

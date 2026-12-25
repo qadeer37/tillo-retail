@@ -1,6 +1,8 @@
 # ایک فون کے بل دوسرے پر نہیں آ رہے۔ کیا کروں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/phones-not-syncing
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/phones-not-syncing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دونوں فونز پر انٹرنیٹ چلائیں اور ٹلو کھولیں۔ **مزید**، **فونز اور کمپیوٹر** میں ہر فون کے نیچے **سنک ہوا** لکھا ہونا چاہیے۔ انٹرنیٹ کے بغیر بنے بل فون کے دوبارہ آن لائن ہوتے ہی چلے جاتے ہیں۔
 
@@ -8,10 +10,10 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 
 1. دونوں فونز پر موبائل ڈیٹا یا Wi-Fi چلائیں اور ٹلو کھاتہ کھولیں۔
 2. مین فون پر **مزید**، پھر **فونز اور کمپیوٹر** دبائیں اور ہر فون کے نیچے والی لائن پڑھیں۔
-   ![ٹلو کی اسکرین: «سنک ہوا» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-4e0676ff.webp)
+   ![ٹلو کی اسکرین: «سنک ہوا» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-53e9012c.webp)
 3. لکھا ہو کہ کچھ بھیجنا باقی ہے تو اس فون کو ایک منٹ ٹلو کھلا رکھ کر آن لائن رہنے دیں۔
 4. لکھا ہو کہ فون 30 دن سے نہیں دیکھا گیا تو **فون جوڑیں** دبائیں اور اس فون سے نیا کوڈ اسکین کریں۔
-   ![ٹلو کی اسکرین: «فون جوڑیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-a465895d.webp)
+   ![ٹلو کی اسکرین: «فون جوڑیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-1549a830.webp)
 
 ## یاد رکھیں
 

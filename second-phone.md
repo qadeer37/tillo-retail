@@ -1,19 +1,21 @@
 # How do I use Tillo Khata on a second phone?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/second-phone
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/second-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On the shop's phone tap **More**, **Phones & computers**, **Add a phone**. On the new phone tap **Join a shop (second phone)** and scan the code. Up to 5 phones share the same products, bills, khata and stock, free.
 
 ## Steps
 
 1. On the phone that has your shop, tap **More**, then **Phones & computers**.
-   ![Tillo screen: “Phones & computers” (in the middle) marked](https://tillopro.com/help/img/en/more-03620573.webp)
+   ![Tillo screen: “Phones & computers” (in the middle) marked](https://tillopro.com/help/img/en/more-2ff689e6.webp)
 2. Tap **Add a phone**. The first time, type the shop's mobile number and choose a password. The phone needs internet for this.
    ![Tillo screen: “Add a phone” (at the top) marked](https://tillopro.com/help/img/en/phones-d7410364.webp)
 3. A square code shows. It works for 10 minutes and for one phone.
    ![Tillo screen: (at the top) marked](https://tillopro.com/help/img/en/phones-qr-b761ca57.webp)
 4. On the new phone install Tillo Khata, open it, tap **Join a shop (second phone)** and point the camera at the code.
-   ![Tillo screen: “Join a shop (second phone)” (at the bottom) marked](https://tillopro.com/help/img/en/welcome-end-c34e981c.webp)
+   ![Tillo screen: “Join a shop (second phone)” (at the bottom) marked](https://tillopro.com/help/img/en/welcome-end-7f0e4150.webp)
 5. On the main phone choose what the new phone may do, for example **Salesman**, and tap **Save**.
    ![Tillo screen: “Salesman” (at the top on the right), “Save” (at the bottom) marked](https://tillopro.com/help/img/en/phones-rights-cbbcdd09.webp)
 

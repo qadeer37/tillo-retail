@@ -1,20 +1,22 @@
 # How do I print barcode or price labels for my products?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/barcode-labels
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/barcode-labels
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products** and tap the label button beside **Count stock**. Pick the products and how many labels of each, then print. Items without a barcode get one of your shop's own.
 
 ## Steps
 
 1. Open **Products** and tap the label button beside **Count stock**.
-   ![Tillo screen: “Print labels” (at the top on the right) marked](https://tillopro.com/help/img/en/products-6ce3b2ca.webp)
+   ![Tillo screen: “Print labels” (at the top on the right) marked](https://tillopro.com/help/img/en/products-621491b0.webp)
 2. The first time, tap **Set up** and choose your printer, the label size, and what to print: barcode or QR, shop name and price.
-   ![Tillo screen: “Set up” (at the top) marked](https://tillopro.com/help/img/en/labels-6b3e7396.webp)
-   ![Tillo screen: Print barcode and price labels](https://tillopro.com/help/img/en/label-printer-51536c3f.webp)
+   ![Tillo screen: “Set up” (at the top) marked](https://tillopro.com/help/img/en/labels-9acb0e9a.webp)
+   ![Tillo screen: Print barcode and price labels](https://tillopro.com/help/img/en/label-printer-68c30219.webp)
 3. Tap the products to label and set how many of each.
-   ![Tillo screen: “Basmati rice” (in the middle) marked](https://tillopro.com/help/img/en/labels-1efca7b8.webp)
+   ![Tillo screen: “Basmati rice” (in the middle) marked](https://tillopro.com/help/img/en/labels-d1882ca5.webp)
 4. Tap the print button at the bottom.
-   ![Tillo screen: “Set up the label printer” (at the bottom) marked](https://tillopro.com/help/img/en/labels-348f9222.webp)
+   ![Tillo screen: “Set up the label printer” (at the bottom) marked](https://tillopro.com/help/img/en/labels-8d13f89f.webp)
 
 ## Good to know
 

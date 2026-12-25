@@ -1,15 +1,17 @@
 # دڪان تي نه هجون ته وڪرو ڪيئن ڏسون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/online-reports
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/online-reports
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آن لائن رپورٽون آن ڪريو، مفت آهن: **وڌيڪ**، **رپورٽون**، **آن لائن رپورٽون**. پوءِ ڪنهن به فون يا ڪمپيوٽر تي my.tillopro.com کولي دڪان جي موبائل نمبر ۽ پنهنجي پاسورڊ سان سائن ان ڪريو.
 
 ## طريقو
 
 1. **وڌيڪ**، **رپورٽون**، پوءِ **آن لائن رپورٽون** دٻايو.
-   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-24bdb8af.webp)
+   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-e1ec83ea.webp)
 2. دڪان جو موبائل نمبر لکو، پاسورڊ چونڊيو ۽ **آن لائن رپورٽون هلايو** دٻايو.
-   ![Tillo جي اسڪرين: «آن لائن رپورٽون هلايو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/online-reports-b0885beb.webp)
+   ![Tillo جي اسڪرين: «آن لائن رپورٽون هلايو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/online-reports-afc453f6.webp)
 3. ٻئي فون يا ڪمپيوٽر تي my.tillopro.com کوليو ۽ ان ئي نمبر ۽ پاسورڊ سان سائن ان ڪريو.
 
 ## ياد رکو

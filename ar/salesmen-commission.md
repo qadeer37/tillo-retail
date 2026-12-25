@@ -1,15 +1,17 @@
 # كيف أتابع مبيعات كل مندوب وعمولته؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/salesmen-commission
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/salesmen-commission
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **الإعدادات**، وشغّل **المندوبون**، وأضف كل مندوب مع عمولته. اختر المندوب عند استلام الدفع. ثم يعرض **التقارير** مبيعات كل منهم وعمولته.
 
 ## الخطوات
 
 1. اضغط **المزيد**، **الإعدادات** وشغّل **المندوبون**.
-   ![شاشة Tillo: علامة على «المندوبون» (في الأسفل)](https://tillopro.com/help/img/ar/settings-below-c3eac5c8.webp)
+   ![شاشة Tillo: علامة على «المندوبون» (في الوسط)](https://tillopro.com/help/img/ar/settings-below-451a593d.webp)
 2. اضغط **إدارة المندوبين**، ثم **أضف مندوبًا**. اكتب الاسم والعمولة: نسبة من المبيعات، أو مبلغًا لكل قطعة، أو نسبة من الربح.
-   ![شاشة Tillo: علامة على «أضف مندوبًا» (في الأسفل)](https://tillopro.com/help/img/ar/salesmen-56887f08.webp)
+   ![شاشة Tillo: علامة على «أضف مندوبًا» (في الأسفل)](https://tillopro.com/help/img/ar/salesmen-ff275310.webp)
 3. في **الدفع** اختر المندوب، أو أعطِ المندوب هاتفًا خاصًا به فتكون كل فاتورة عليه له.
 4. اعرض العمولة وادفعها في **المزيد**، **التقارير**، **المندوبون**.
 

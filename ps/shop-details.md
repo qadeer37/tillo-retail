@@ -1,13 +1,15 @@
 # پر بل د خپل دوکان نوم، د تلیفون شمېره او لوګو څنګه ولګوو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/shop-details
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/shop-details
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **نور** کې تر ټولو پاس د دوکان پر نوم ټک وکړئ، معلومات ډک کړئ او **خوندي کړئ** ووهئ. له دې وروسته به پر هر بل همدا چاپېږي.
 
 ## ګامونه
 
 1. **نور** ووهئ، بیا تر ټولو پاس د خپل دوکان د نوم پر کارت ټک وکړئ.
-   ![د Tillo سکرین: پر «Madina General Store» (پاس) نښه ده](https://tillopro.com/help/img/ps/more-e4919ae6.webp)
+   ![د Tillo سکرین: پر «Madina General Store» (پاس) نښه ده](https://tillopro.com/help/img/ps/more-4e989502.webp)
 2. د دوکان نوم، په اردو کې نوم، پته، ښار او **په رسید تلیفون** ولیکئ. په **لوګو (اختیاري)** کې د خپل لوګو انځور واخلئ یا وټاکئ.
    ![د Tillo سکرین: پر «لوګو (اختیاري)» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/shop-443d5634.webp)
 3. په **د رسید لاندې کرښه** کې خپله کرښه ولیکئ، د بېلګې په توګه "له رسید پرته بېرته نه اخیستل کېږي". بیا **خوندي کړئ** ووهئ.

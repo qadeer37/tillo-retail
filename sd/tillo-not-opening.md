@@ -1,6 +1,8 @@
 # Tillo Khata پاڻ بند ٿي وڃي ٿو يا نٿو کلي. ڇا ڪريان؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/tillo-not-opening
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/tillo-not-opening
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلي مان Tillo Khata اپڊيٽ ڪريو ۽ فون ٻيهر هلايو. ان کي هٽايو نه ۽ ان جو ڊيٽا صاف نه ڪريو، ڇو ته جنهن دڪان جو بيڪ اپ نه هجي اهو ضايع ٿي ويندو. پوءِ به بند ٿئي ته Tillo کي واٽس ايپ ڪريو.
 

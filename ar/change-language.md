@@ -1,13 +1,15 @@
 # كيف أغيّر لغة Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/change-language
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/change-language
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، واضغط **اللغة**، واختر لغتك. يتغيّر التطبيق كله فورًا ولا يضيع شيء من بيانات محلك.
 
 ## الخطوات
 
 1. اضغط **المزيد** في الأسفل، وانزل قليلًا ثم اضغط **اللغة**.
-   ![شاشة Tillo: علامة على «اللغة» (في الوسط)](https://tillopro.com/help/img/ar/more-below-9d9c2d10.webp)
+   ![شاشة Tillo: علامة على «اللغة» (في الوسط)](https://tillopro.com/help/img/ar/more-below-1882f3f9.webp)
 2. اختر لغتك: الإنجليزية أو الأردية أو الأردية بحروف لاتينية أو السندية أو البشتو أو العربية.
    ![شاشة Tillo: غيّر اللغة](https://tillopro.com/help/img/ar/language-73f67153.webp)
 

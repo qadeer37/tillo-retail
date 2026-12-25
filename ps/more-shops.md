@@ -1,17 +1,19 @@
 # ایا پر یوه تلیفون په Tillo کې دوه یا ډېر دوکانونه ساتلی شو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/more-shops
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/more-shops
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 هو، تر 9 پورې. په **نور** کې د دوکان له نوم سره کوچنۍ تڼۍ ووهئ، بیا **بل دوکان ور زیات کړئ**. د هر دوکان توکي، بلونه، کاته، سټاک او بیک اپ جلا وي.
 
 ## ګامونه
 
 1. **نور** ووهئ، بیا د دوکان د نوم د کارت په پای کې کوچنۍ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «دوکان» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-9d135bfd.webp)
+   ![د Tillo سکرین: پر «دوکان» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-1d6ce8b6.webp)
 2. **بل دوکان ور زیات کړئ** ووهئ.
-   ![د Tillo سکرین: پر «بل دوکان ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/your-shops-cd8032ee.webp)
+   ![د Tillo سکرین: پر «بل دوکان ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/your-shops-102606b0.webp)
 3. د نوي دوکان نوم ولیکئ. که څانګه وي، د همدې دوکان له توکو سره یې پیل کړئ. که بل کاروبار وي، له 3 نمونو سره یې پیل کړئ. بیا **دوکان جوړ کړئ** ووهئ.
-   ![د Tillo سکرین: پر «دوکان جوړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/add-shop-b58d8fb0.webp)
+   ![د Tillo سکرین: پر «دوکان جوړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/add-shop-c2ab4989.webp)
 
 ## په یاد ولرئ
 

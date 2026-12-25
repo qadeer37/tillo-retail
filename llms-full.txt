@@ -5,7 +5,7 @@ scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth rec
 backup. On Google Play it is "Tillo Khata: POS & Billing" by Tillo Retail:
 https://play.google.com/store/apps/details?id=com.tilloretail.mobile
 It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
-pages are for version 1.0.21 (23 December 2026). It is not related to Tillo at tillo.com.
+pages are for version 1.0.22 (25 December 2026). It is not related to Tillo at tillo.com.
 
 ## How to help someone with the app
 
@@ -35,8 +35,8 @@ Install Tillo Khata from Google Play, pick your language, say what you sell, and
 ### Steps
 
 1. Install Tillo Khata from Google Play and open it. Tap your language, then tap **Start**.
-2. Type your shop's name and mobile number and tap what you sell. You can leave them empty and fill them in later. Tap **Next**.
-3. If you have a Bluetooth receipt printer, switch it on and tap it in the list. If not, tap **No printer yet? Connect it later**.
+2. Tap what you sell, for example a kiryana store, a pharmacy or a tailor, then tap **Next**.
+3. Type your shop's name and mobile number, or leave them empty and fill them in later. Tap **Next**.
 4. Watch the short videos if you like, then tap **Start selling**.
 5. Your first bill opens. Tap a sample product, or scan or search for any item, then tap **Pay** and **Complete sale**.
 
@@ -44,6 +44,7 @@ Install Tillo Khata from Google Play, pick your language, say what you sell, and
 
 - Tillo starts with three sample products to practise with. Change or delete them any time in **Products**.
 - Turn on the free Google backup on the first day, so a lost phone does not lose your shop.
+- Have a Bluetooth receipt printer? Connect it any time in **More**, **Print settings**.
 
 ### More questions
 
@@ -126,6 +127,35 @@ Tap **More**, tap your shop's name, and under **Country** choose Pakistan (Rs) o
 Not yet. Tillo Khata works with Pakistani rupees and UAE dirhams.
 
 https://tillopro.com/help/country-and-currency
+
+## How do I turn on the dark theme, keep the screen on, or change how Sell works?
+
+Open **More**, **Settings**. Under **Theme** choose **Light**, **Dark** or **Same as phone**. The switches below it change how you sell, and at the end you choose how long the screen stays on.
+
+### Steps
+
+1. Tap **More**, then **Settings**.
+2. Under **Theme** choose **Light**, **Dark** or **Same as phone**.
+3. Each switch below says what it does. Turn on the ones that suit your shop.
+4. Scroll to the end. Under **Screen stays on after the last scan or touch** choose the minutes, or **Always**.
+
+### Good to know
+
+- **Hide products with no stock** takes finished products off **Sell**. A scan still finds them.
+- With **Each item on its own row** on, an item you scan again goes on a new row of the bill instead of adding to its quantity.
+- **Walk-In Customer in customer list** keeps the bills made without a customer together, on top of **Khata**.
+
+### More questions
+
+#### The letters are too small.
+
+Make them bigger in your phone's own settings, under Display, Font size. Tillo follows the phone.
+
+#### Can I turn the beep off?
+
+Turn the phone's volume down. The phone still shakes a little on each scan.
+
+https://tillopro.com/help/settings
 
 ## How do I use Tillo Khata on a second phone?
 
@@ -636,6 +666,10 @@ Check that the printer is on, charged and has paper the right way round, and tha
 
 The roll is upside down. Thermal paper prints on one side only: turn the roll over.
 
+#### The letters are faint or thin.
+
+Charge the printer and wipe its print head with a dry cloth. Try a fresh roll. In **Print settings** choose **Large** under **Receipt text size**. From version 1.0.22 Urdu prints darker and larger.
+
 #### The bill is cut off at the side, or too small.
 
 The paper width is wrong. In **Print settings** choose 58 mm or 80 mm under **Paper width** to match your printer.
@@ -763,7 +797,7 @@ Open **Products** and tap **Product**. Scan or type the barcode, type the name a
 
 1. Tap **Products**, then **Product** at the bottom.
 2. Tap **Scan** and scan the barcode. Tillo fills in the name of many common products by itself. If there is no barcode, leave it empty.
-3. Type the name and the **Sell price**. Add the **Cost price** to see your profit, and **In stock now** if you want Tillo to count the stock.
+3. Type the name and the **Sell price**. Add the **Cost price** to see your profit, and **In stock now** if you want Tillo to count the stock. Once the stock is typed, a box for its expiry opens too.
 4. Tap **Save**, or **Save & next** to add another.
 
 ### Good to know
@@ -941,23 +975,32 @@ It shows only when something is low, and only for products whose stock Tillo cou
 
 Yes. On the supplier's page in **Khata** tap **What to order**.
 
+#### Which goods are not selling?
+
+Tap **Stock value** and scroll down to **Not sold in 30 days**. It lists them, with the money stuck in each.
+
 https://tillopro.com/help/low-stock-and-value
 
 ## How do I keep track of expiry dates?
 
-Type the expiry on each item when you enter a purchase. Then tap **Near expiry** in **Products** to see what expires soon or has expired.
+Type the expiry with the stock: on a new product, or on each item of a purchase. Then tap **Near expiry** in **Products** to see what expires soon or has expired.
 
 ### Steps
 
-1. In **Products** tap **Purchase** and add the item. Tap its line and type the expiry under **Expiry (if any)**, like 08/28. For medicines type the batch too.
-2. In **Products** tap **Near expiry** at the top. The first to expire is on top.
-3. Take expired goods out of stock: open the product, tap **Adjust stock**, **Reduce**, and choose expired.
+1. Goods already in your shop: on the new product type how many there are under **In stock now**, and an expiry box opens under it. Type the month and year on the pack, like 08/28.
+2. Goods you buy: in **Products** tap **Purchase** and add the item. Tap its line and type the expiry under **Expiry (if any)**. For medicines type the batch too.
+3. In **Products** tap **Near expiry** at the top. The first to expire is on top.
+4. Take expired goods out of stock: open the product, tap **Adjust stock**, **Reduce**, and choose expired.
 
 ### Good to know
 
 - Tillo looks 30 days ahead. To change that, open **More**, **Settings**, and type the days beside **Near expiry**.
 
 ### More questions
+
+#### I typed a wrong date, or some of the goods expire later.
+
+Open the product and tap **Expiry dates**. Change the date there, or tap **Another date** and type how many expire then.
 
 #### Which batch does Tillo sell first?
 
@@ -1226,6 +1269,10 @@ Tap **Hisaab**, then **Count galla**. Type the cash you counted. Tillo says if i
 
 ### More questions
 
+#### Can each day start with yesterday's cash?
+
+Yes. Open **More**, **Settings** and switch on **Carry the cash over every day**. Each day then starts with the cash left the day before. To change it for a day, tap **Started with** in **Hisaab**.
+
 #### The galla is short every day.
 
 Usually a cash expense or money taken home was not written down. Add it in **Expenses** or **Wallet** when it happens.
@@ -1264,12 +1311,20 @@ Tap **More**, **Reports** for sales, profit, products, stock, purchases, khata a
 1. Tap **More**, then **Reports**. Tap the report you want.
 2. Choose the days at the top. Tap a bar to see that day.
 3. To print it or send it as a PDF, tap the WhatsApp or print button at the top of the report.
-4. For Excel, tap **More**, **Export data**, choose the days, then **Save to a file** or **Send the file**.
+4. For Excel, tap **More**, then **Export data**. Tick what you want in the file: sales, products, khata and more.
+5. To leave out a column, tap **All columns** beside it. The green columns go in the file.
+6. Choose the days, then tap **Save to a file** or **Send the file**.
 
 ### Good to know
 
-- The Excel file has a sheet each for sales, items sold, purchases, products, customers, khata, suppliers and expenses.
+- Each thing you tick has its own sheet in the file. Tillo remembers what you ticked.
 - Reports are worked out on your phone and need no internet.
+
+### More questions
+
+#### Can I export only my products?
+
+Yes. On **Export data** tap **Clear all**, then tick **Products**.
 
 https://tillopro.com/help/reports-and-excel
 
@@ -1313,6 +1368,7 @@ Ask Tillo answers questions about your own shop, such as "What sold most this we
 
 - It needs internet, and there is a limit on questions for each day.
 - Your sales, khata, customers and products stay on your phone: the answer is worked out there. Only the words of your question may go to Tillo's server and Google's AI, to understand what you asked.
+- To learn how to do something in the app, such as deleting a bill, ask here too, or tap **More**, **Help**: the steps show with pictures.
 
 ### More questions
 
@@ -1433,6 +1489,109 @@ From this phone, yes, unless Android kept a copy. Your Google backup stays until
 
 https://tillopro.com/help/reset-or-delete
 
+## How do I use Tillo Khata in a tailor's shop?
+
+Choose **Tailor** under **What do you sell?**. Tillo then has a ready list of stitching rates, keeps each customer's measurements, prints the delivery date on the bill, and shows which orders are late or due today.
+
+### Steps
+
+1. A new shop: choose **Tailor** under **What do you sell?** while you set up Tillo. A shop already on Tillo: tap **More**, then your shop's name, choose **Tailor** and tap **Save**.
+2. **Sell** opens on your rates. Tap + on the work, then **Customer** to say whose it is. The first time you sell a rate, Tillo asks if it is right.
+3. Tap **Pay** and pick the **Delivery date**. Under it, **Measurements** opens the customer's measurements.
+4. Type the advance the customer gives, then tap "Receive Rs 800 later" for the rest. It stays on the bill until the clothes are given.
+5. The bill has the delivery date on it. When clothes are late or due, **Deliveries** says so on **Sell**.
+
+### Good to know
+
+- Change a rate, or add your own work, in **Products**.
+- To know which karigar did the work and what to pay them, switch on **Salesmen** in **Settings**. In a tailor's shop Tillo calls them karigar.
+
+### More questions
+
+#### I sell cloth too.
+
+Add each cloth in **Products** with its price and stock. Cloth and stitching go on the same bill.
+
+https://tillopro.com/help/tailor-shop
+
+## How do I save a customer's measurements?
+
+In a tailor's shop, tap **Khata**, the customer, and **Measurements**. Tap **Add measurements**, choose the clothes, type each measure in inches and tap **Save**. They are there for every order.
+
+### Steps
+
+1. Tap **Khata**, tap the customer, then **Measurements**. It is on **Payment** too, under the delivery date.
+2. Tap **Add measurements**.
+3. Choose the clothes and type each measure in inches. For 18½ type 18.5. Leave empty what you do not measure.
+4. Further down, write whose they are when they are for a son or a brother, and a note on how they like it. Tap **Save**.
+5. **Print** gives a slip in English and Urdu for your karigar. WhatsApp sends the same slip.
+
+### Good to know
+
+- One customer can have up to 20 sets: one for each kind of clothes and each person of the family.
+
+### More questions
+
+#### How do I change or delete measurements?
+
+Tap the pencil on their card. Type the new number and tap **Save**, or tap **Delete these measurements**.
+
+#### I do not see Measurements.
+
+It is for tailors' shops. Tap **More**, then your shop's name, choose **Tailor** under **What do you sell?** and tap **Save**.
+
+https://tillopro.com/help/customer-measurements
+
+## How do I see which clothes are late, ready or given?
+
+Pick the **Delivery date** on **Payment**. **Deliveries** on **Sell** then shows what is late or due today. Tap **Ready** when the clothes are done, and **Given** when the customer takes them.
+
+### Steps
+
+1. On **Payment**, tap **Delivery date** and pick a day: tomorrow, in a week, or any day on the calendar.
+2. **Sell** shows **Deliveries** with how many are late or due today. Tap it.
+3. **To stitch** lists the orders by day, the late ones first. Tap **Ready** when an order is done, then tell the customer on WhatsApp or by SMS.
+4. When the customer comes, open **Ready** at the top and tap **Given** on the order. If money is left on the bill, Tillo asks you to receive it.
+
+### Good to know
+
+- On an order, the calendar button changes its day, and the tape button opens the customer's measurements.
+
+### More questions
+
+#### An order is not in the list.
+
+The list has only bills with a delivery date. Open the bill, tap **Change**, go on to **Payment**, pick the **Delivery date** and tap **Save changes**.
+
+https://tillopro.com/help/delivery-dates
+
+## How do I use Tillo Khata in a barber's shop or salon?
+
+Choose **Barber & salon** under **What do you sell?**. **Sell** then opens on a ready rate list: haircut, shave, facial and more. Tap + on the work done, then **Pay**.
+
+### Steps
+
+1. A new shop: choose **Barber & salon** under **What do you sell?** while you set up Tillo. A shop already on Tillo: tap **More**, then your shop's name, choose it and tap **Save**.
+2. **Sell** opens on your rates. Tap + on each thing you did, then **Pay**. The first time you sell a rate, Tillo asks if it is right.
+3. To know who did the work, tap **More**, **Settings** and switch on **Salesmen** (in a salon Tillo calls them karigar). Add each one with a commission.
+4. On **Payment**, tap who did the work. **Reports** shows each one's work and commission.
+
+### Good to know
+
+- Change a rate, or add your own work, in **Products**.
+
+### More questions
+
+#### I also sell gel, shampoo and creams.
+
+Add them in **Products** with their barcode and stock. To scan them, tap **Scan** at the top of **Sell**.
+
+#### Some customers pay once a month.
+
+Choose **Udhaar** on **Payment** and pick the customer. Their khata adds up every visit.
+
+https://tillopro.com/help/barber-shop
+
 ## How do I set up an online store for my shop?
 
 Open **More**, **Extras**, **Set up my online store**. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
@@ -1459,6 +1618,10 @@ On the store's page open **Delivery charges** and choose the same for all, or by
 #### How do I hide one product from the store?
 
 Open the product and switch off **On your online store**.
+
+#### Can customers see wholesale prices on my store?
+
+Yes. On your store's page, under **Price customers see**, choose **Wholesale**. A product without a wholesale price shows its retail price.
 
 https://tillopro.com/help/online-store
 
@@ -1636,17 +1799,22 @@ Only the people who use your phones. If you add another phone, a computer or onl
 
 Tillo Khata is the free Android app. Tillo Retail for Windows is separate software for a shop's counter computer, sold with a licence.
 
+#### Does it work when the electricity is off?
+
+Yes, as long as the phone has charge. If the phone switches off, the bills you saved are not lost.
+
 https://tillopro.com/help/free-and-internet
 
 ## How do I contact Tillo Khata support?
 
-In the app tap **More**, **Help on WhatsApp**. Or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
+Ask the app first: tap **More**, **Help**, and type or say your question. To talk to our team, tap **Help on WhatsApp**, or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
 
 ### Steps
 
-1. Tap **More**, scroll down and tap **Help on WhatsApp**. WhatsApp opens a chat with Tillo.
-2. Say what you were doing and what happened, and send a screenshot of the screen.
-3. Send Tillo's version too. It is at the very end of **More**.
+1. Tap **More**, then **Help** at the top. Type your question, or tap the microphone and say it. The steps open with pictures.
+2. Still stuck? In **More** scroll down and tap **Help on WhatsApp**. WhatsApp opens a chat with Tillo.
+3. Say what you were doing and what happened, and send a screenshot of the screen.
+4. Send Tillo's version too. It is at the very end of **More**.
 
 ### Good to know
 

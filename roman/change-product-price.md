@@ -1,17 +1,19 @@
 # Product ki qeemat ya khareed qeemat kaise badlen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/change-product-price
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen, product par tap karen, nayi **Bechne ki qeemat** ya **Khareed qeemat** likhen aur **Product save karen** dabayen. Purane billon mein purani qeemat hi rehti hai.
 
 ## Tareeqa
 
 1. **Saman** dabayen aur product talash ya scan karen. Us par tap karen.
-   ![Tillo ki screen: “Naam se talash karen” (upar) par nishan hai](https://tillopro.com/help/img/ro/products-894d8ed9.webp)
+   ![Tillo ki screen: “Naam se talash karen” (upar) par nishan hai](https://tillopro.com/help/img/ro/products-2350f38e.webp)
 2. Nayi **Bechne ki qeemat** likhen. Tillo har aik par munafa bata deta hai.
-   ![Tillo ki screen: “Bechne ki qeemat” (darmiyan mein baen taraf), “Khareed qeemat” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-1f35ffd7.webp)
+   ![Tillo ki screen: “Bechne ki qeemat” (darmiyan mein baen taraf), “Khareed qeemat” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-15a8633c.webp)
 3. **Product save karen** dabayen.
-   ![Tillo ki screen: “Product save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-c403a560.webp)
+   ![Tillo ki screen: “Product save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-289661f2.webp)
 
 ## Yaad rakhen
 

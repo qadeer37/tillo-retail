@@ -1,18 +1,20 @@
 # How does Tillo work out my zakat?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/zakat
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/zakat
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you owe, and works out 2.5% if it is above the nisab. You can change any line.
 
 ## Steps
 
 1. Tap **More**, then **Zakat**. Pick the day your zakat year starts, for example 1 Ramadan.
-   ![Tillo screen: “Zakat” (in the middle) marked](https://tillopro.com/help/img/en/more-2b2e7317.webp)
-   ![Tillo screen: Work out zakat](https://tillopro.com/help/img/en/zakat-78f08c49.webp)
+   ![Tillo screen: “Zakat” (at the bottom) marked](https://tillopro.com/help/img/en/more-e223c9f1.webp)
+   ![Tillo screen: Work out zakat](https://tillopro.com/help/img/en/zakat-49c63810.webp)
 2. Tap **Hisaab** to see each line. Tap a line to change it, or leave it out.
-   ![Tillo screen: “Hisaab” (in the middle on the left) marked](https://tillopro.com/help/img/en/zakat-2c5547b0.webp)
+   ![Tillo screen: “Hisaab” (in the middle on the left) marked](https://tillopro.com/help/img/en/zakat-354f63f2.webp)
 3. When you give zakat tap **Pay zakat**, type how much and to whom. Tillo shows what is left to pay.
-   ![Tillo screen: “Pay zakat” (in the middle on the right) marked](https://tillopro.com/help/img/en/zakat-a53eef09.webp)
+   ![Tillo screen: “Pay zakat” (in the middle on the right) marked](https://tillopro.com/help/img/en/zakat-61d3c768.webp)
 
 ## Good to know
 

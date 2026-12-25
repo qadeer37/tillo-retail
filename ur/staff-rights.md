@@ -1,19 +1,21 @@
 # ملازم ٹلو میں کیا دیکھے اور کیا کرے، یہ کیسے طے کریں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/staff-rights
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 مین فون پر **مزید**، **فونز اور کمپیوٹر**، پھر ملازم کے فون کے نیچے **اجازتیں** دبائیں۔ **سیلز مین** جیسا تیار سیٹ چنیں، یا ہر اجازت الگ الگ چالو یا بند کریں۔
 
 ## طریقہ
 
 1. مین فون پر **مزید** اور پھر **فونز اور کمپیوٹر** دبائیں۔
-   ![ٹلو کی اسکرین: «فونز اور کمپیوٹر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-6655e83b.webp)
+   ![ٹلو کی اسکرین: «فونز اور کمپیوٹر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-9956db99.webp)
 2. ملازم کے فون کے نیچے **اجازتیں** دبائیں۔
-   ![ٹلو کی اسکرین: «اجازتیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-04333469.webp)
+   ![ٹلو کی اسکرین: «اجازتیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/phones-joined-64e64486.webp)
 3. کوئی سیٹ چنیں، جیسے **مینیجر** یا **سیلز مین**، یا اجازتیں ایک ایک کر کے بدلیں۔ منافع چھپانے کے لیے **سیل، قیمت خرید اور منافع دیکھے** بند کر دیں۔
-   ![ٹلو کی اسکرین: «مینیجر» (اوپر)، «سیلز مین» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-f4e8ea2b.webp)
+   ![ٹلو کی اسکرین: «مینیجر» (اوپر)، «سیلز مین» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-0bcfcc28.webp)
 4. **محفوظ کریں** دبائیں۔ دوسرا فون جیسے ہی انٹرنیٹ پر آئے گا، بدل جائے گا۔
-   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-02b953e2.webp)
+   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/phones-rights-44bf48a2.webp)
 
 ## یاد رکھیں
 

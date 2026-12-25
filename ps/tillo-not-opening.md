@@ -1,6 +1,8 @@
 # Tillo Khata پخپله بندېږي یا نه خلاصېږي. څه وکړم؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/tillo-not-opening
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/tillo-not-opening
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tillo Khata له ګوګل پلی څخه نوی کړئ او تلیفون بند او بیا چالان کړئ. اپ مه لرې کوئ او معلومات یې مه پاکوئ، ځکه بې بیک اپه دوکان ورکېږي. که بیا هم بندېږي، Tillo ته په واټس اپ پیغام ولېږئ.
 

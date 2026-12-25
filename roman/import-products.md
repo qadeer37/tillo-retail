@@ -1,6 +1,8 @@
 # Excel ya CSV se apni products Tillo mein kaise layen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/import-products
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/import-products
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Products import karen** kholen aur apni Excel (.xlsx) ya CSV file chunen. Naam, qeemat, khareed qeemat, barcode aur stock ke khane Tillo khud pehchan leta hai, aur kuch bhi dalne se pehle aap ko list dikhata hai.
 
@@ -16,8 +18,8 @@ Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.co
 
 2. File WhatsApp ya email se apne phone par bhejen aur save karen.
 3. Tillo mein **Aur**, **Products import karen**, phir **Excel ya CSV file chunen** dabayen.
-   ![Tillo ki screen: “Products import karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-a32090b1.webp)
-   ![Tillo ki screen: “Excel ya CSV file chunen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/import-9ef97e52.webp)
+   ![Tillo ki screen: “Products import karen” (upar) par nishan hai](https://tillopro.com/help/img/ro/more-below-510f3442.webp)
+   ![Tillo ki screen: “Excel ya CSV file chunen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/import-2be5f5e5.webp)
 4. Tillo ne jo products aur khane dhoonde unhen dekh len. Khana badalna ho to us par tap karen, phir products shamil kar den.
 
 ## Yaad rakhen

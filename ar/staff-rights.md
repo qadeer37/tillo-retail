@@ -1,15 +1,17 @@
 # كيف أحدّد ما يراه الموظف وما يفعله في Tillo؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/staff-rights
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 على الهاتف الرئيسي افتح **المزيد**، ثم **الهواتف**، واضغط **الصلاحيات** تحت هاتف الموظف. اختر مجموعة جاهزة مثل **مندوب**، أو شغّل كل صلاحية أو أوقفها.
 
 ## الخطوات
 
 1. على الهاتف الرئيسي اضغط **المزيد**، ثم **الهواتف**.
-   ![شاشة Tillo: علامة على «الهواتف» (في الوسط)](https://tillopro.com/help/img/ar/more-7640a503.webp)
+   ![شاشة Tillo: علامة على «الهواتف» (في الوسط)](https://tillopro.com/help/img/ar/more-a59ce2f0.webp)
 2. تحت هاتف الموظف اضغط **الصلاحيات**.
-   ![شاشة Tillo: علامة على «الصلاحيات» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/phones-joined-7eb64ae5.webp)
+   ![شاشة Tillo: علامة على «الصلاحيات» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/phones-joined-1b5af58f.webp)
 3. اختر مجموعة مثل **مدير** أو **مندوب**، أو غيّر الصلاحيات واحدة واحدة. لإخفاء الربح أوقف **رؤية المبيعات والتكلفة والربح**.
    ![شاشة Tillo: علامة على «مدير» (في الأعلى)، «مندوب» (في الأعلى)](https://tillopro.com/help/img/ar/phones-rights-e81cb8cf.webp)
 4. اضغط **حفظ**. يتغيّر الهاتف الآخر عندما يتصل بالإنترنت.

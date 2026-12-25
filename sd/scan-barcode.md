@@ -1,18 +1,20 @@
 # ڪئميرا بارڪوڊ اسڪين نٿو ڪري. ڇا ڪريان؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/scan-barcode
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/scan-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 فون 10 کان 15 سينٽي ميٽر پري رکو ته هڪ سڄو بارڪوڊ سونهري خاني ۾ اچي وڃي، صاف ڪرڻ لاءِ تصوير دٻايو، ۽ اونداهي هجي ته ٽارچ ٻاريو. ڪئميرا کلي ئي نٿو ته فون جي سيٽنگن ۾ Tillo کي ڪئميرا جي اجازت ڏيو.
 
 ## طريقو
 
 1. **وڪڻو** تي **بارڪوڊ اسڪين** دٻايو. فون پڇي ته ڪئميرا جي اجازت ڏيو.
-   ![Tillo جي اسڪرين: ڪئميرا اسڪين نٿو ڪري](https://tillopro.com/help/img/sd/sell-scan-669b9af5.webp)
+   ![Tillo جي اسڪرين: ڪئميرا اسڪين نٿو ڪري](https://tillopro.com/help/img/sd/sell-scan-38c7876c.webp)
 2. خاني ۾ هڪ ئي پيڪيٽ رکو، ٻه نه. بيپ ٿيڻ تائين فون آهستي آهستي اڳتي پوئتي ڪريو. تصوير دٻائڻ سان فوڪس ٿئي ٿو.
 3. اونداهي ۾ ڪئميرا جي تصوير تي ٽارچ جو بٽڻ دٻايو.
-   ![Tillo جي اسڪرين: «ٽارچ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-ab2eb1ab.webp)
+   ![Tillo جي اسڪرين: «ٽارچ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-7832bc10.webp)
 4. ساڳي شيءِ ٻيهر وجهڻي هجي ته ان کي خاني مان ڪڍي ٻيهر اسڪين ڪريو، يا ان جي لائين تي + دٻايو.
-   ![Tillo جي اسڪرين: «1» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-2f2e3d26.webp)
+   ![Tillo جي اسڪرين: «1» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-bill-f92b9b03.webp)
 
 ## وڌيڪ سوال
 

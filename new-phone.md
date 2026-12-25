@@ -1,20 +1,22 @@
 # How do I move my shop to a new phone, or get it back after losing my phone?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/new-phone
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/new-phone
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Install Tillo Khata on the new phone, tap **Restore my shop from Google** on the first screen, and choose the Google account your backup is in. Products, bills, khata and stock come back.
 
 ## Steps
 
 1. If you still have the old phone, open **More**, **Backup settings** on it and tap **Back up now**.
-   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-b6e987d0.webp)
+   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-3da8cc50.webp)
 2. On the new phone install Tillo Khata, open it and tap **Restore my shop from Google**.
-   ![Tillo screen: “Restore my shop from Google” (at the bottom) marked](https://tillopro.com/help/img/en/welcome-8c04b1fd.webp)
+   ![Tillo screen: “Restore my shop from Google” (at the bottom) marked](https://tillopro.com/help/img/en/welcome-991256db.webp)
 3. Tap **Choose Google account** and pick the account that has the backup.
    ![Tillo screen: “Choose Google account” (at the top) marked](https://tillopro.com/help/img/en/restore-d4c2ffaf.webp)
 4. Tap the newest backup, then **Bring it back**.
 5. Connect your printer again in **More**, **Print settings**.
-   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-145143a0.webp)
+   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-3b68bc41.webp)
 
 ## Good to know
 

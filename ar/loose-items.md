@@ -1,17 +1,19 @@
 # كيف أبيع أصنافًا سائبة كالسكر أو الأرز بالوزن أو بالمبلغ؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/loose-items
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/loose-items
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط على الصنف السائب في **بيع**. اكتب الوزن، أو اكتب المبلغ الذي يريد العميل الشراء به، ويحسب Tillo الباقي. ثم اضغط **أضف إلى الفاتورة**.
 
 ## الخطوات
 
 1. اضغط على الصنف السائب في الصف على **بيع**، أو ابحث عنه بـ **البحث عن منتج**.
-   ![شاشة Tillo: علامة على «تمر» (في الوسط)](https://tillopro.com/help/img/ar/sell-scan-19c0c07a.webp)
+   ![شاشة Tillo: علامة على «تمر» (في الوسط)](https://tillopro.com/help/img/ar/sell-scan-7d2d0de3.webp)
 2. اختر **بالوزن** واكتب مثلًا 1.25، أو اختر **بالدرهم** واكتب مثلًا 10.
-   ![شاشة Tillo: علامة على «بالوزن» (في الوسط على اليمين)، «بالدرهم» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-loose-27076fdc.webp)
+   ![شاشة Tillo: علامة على «بالوزن» (في الوسط على اليمين)، «بالدرهم» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/sell-loose-7c6e6350.webp)
 3. اضغط **أضف إلى الفاتورة**.
-   ![شاشة Tillo: علامة على «أضف إلى الفاتورة» (في الأسفل)](https://tillopro.com/help/img/ar/sell-loose-49ef925a.webp)
+   ![شاشة Tillo: علامة على «أضف إلى الفاتورة» (في الأسفل)](https://tillopro.com/help/img/ar/sell-loose-51981c90.webp)
 
 ## معلومات مفيدة
 

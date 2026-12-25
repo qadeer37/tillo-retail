@@ -1,15 +1,17 @@
 # ٹلو کھاتہ کی زبان کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/change-language
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/change-language
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید** پر جائیں، **زبان** دبائیں اور اپنی زبان چن لیں۔ ساری ایپ اسی وقت بدل جاتی ہے اور دکان کا کچھ بھی ضائع نہیں ہوتا۔
 
 ## طریقہ
 
 1. نیچے **مزید** دبائیں، تھوڑا نیچے جائیں اور **زبان** پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «زبان» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-b68bce4a.webp)
+   ![ٹلو کی اسکرین: «زبان» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-edb2ec11.webp)
 2. اپنی زبان چنیں: انگریزی، اردو، رومن اردو، سندھی، پشتو یا عربی۔
-   ![ٹلو کی اسکرین: زبان بدلیں](https://tillopro.com/help/img/ur/language-535efe6e.webp)
+   ![ٹلو کی اسکرین: زبان بدلیں](https://tillopro.com/help/img/ur/language-1074544d.webp)
 
 ## یاد رکھیں
 

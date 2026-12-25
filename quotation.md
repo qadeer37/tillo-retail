@@ -1,17 +1,19 @@
 # How do I give a customer a quotation?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/quotation
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/quotation
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Put the items on the bill and tap **Quote** instead of **Pay**. Choose the customer, then send the quotation on WhatsApp or print it. Stock and khata do not change until you sell.
 
 ## Steps
 
 1. On **Sell** add the items with the prices you want to offer, then tap **Quote**.
-   ![Tillo screen: “Quote” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-63638438.webp)
+   ![Tillo screen: “Quote” (in the middle on the right) marked](https://tillopro.com/help/img/en/sell-bill-2ada67b8.webp)
 2. Choose the customer. The quotation opens as a page with your shop's name.
-   ![Tillo screen: Make a quotation](https://tillopro.com/help/img/en/quote-9fd63384.webp)
+   ![Tillo screen: Make a quotation](https://tillopro.com/help/img/en/quote-15be8df7.webp)
 3. Send it on WhatsApp as a picture or PDF, or print it.
-   ![Tillo screen: “WhatsApp” (at the bottom on the right), “Print” (at the bottom on the left) marked](https://tillopro.com/help/img/en/quote-e3c08ec0.webp)
+   ![Tillo screen: “WhatsApp” (at the bottom on the right), “Print” (at the bottom on the left) marked](https://tillopro.com/help/img/en/quote-f4548bfc.webp)
 4. When the customer buys, open the quotation on their page in **Khata** and tap **Make sale**.
 
 ## Good to know

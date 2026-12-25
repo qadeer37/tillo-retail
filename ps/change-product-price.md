@@ -1,17 +1,19 @@
 # د یوه توکي د پلور یا پېر بیه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/change-product-price
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ، پر توکي ټک وکړئ، نوې **د پلور بیه** یا **د پېر بیه** ولیکئ او **توکی خوندي کړئ** ووهئ. زاړه بلونه پر زړې بیې پاتې کېږي.
 
 ## ګامونه
 
 1. **توکي** ووهئ، توکی ولټوئ یا یې سکین کړئ، او پرې ټک وکړئ.
-   ![د Tillo سکرین: پر (پاس) نښه ده](https://tillopro.com/help/img/ps/products-12908509.webp)
+   ![د Tillo سکرین: پر (پاس) نښه ده](https://tillopro.com/help/img/ps/products-fed59d79.webp)
 2. نوې **د پلور بیه** ولیکئ. Tillo پر هره دانه ګټه درښیي.
-   ![د Tillo سکرین: پر «د پلور بیه» (په منځ کې ښي خوا ته)، «د پېر بیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-48a71b72.webp)
+   ![د Tillo سکرین: پر «د پلور بیه» (په منځ کې ښي خوا ته)، «د پېر بیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-1bd890ee.webp)
 3. **توکی خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «توکی خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-6236557b.webp)
+   ![د Tillo سکرین: پر «توکی خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-b98ccbfb.webp)
 
 ## په یاد ولرئ
 

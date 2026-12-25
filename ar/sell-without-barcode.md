@@ -1,18 +1,20 @@
 # كيف أبيع صنفًا ليس عليه باركود؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/sell-without-barcode
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/sell-without-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **بيع** اضغط **البحث عن منتج** واكتب جزءًا من الاسم، أو اختره من **القائمة**. وللأصناف التي تبيعها طوال اليوم أضف نجمة، فتبقى على شاشة البيع وتُضاف بضغطة واحدة.
 
 ## الخطوات
 
 1. اضغط **البحث عن منتج** واكتب بعض الحروف بالعربية أو الإنجليزية. اضغط على الصنف.
-   ![شاشة Tillo: علامة على «279» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/sell-search-17bac1cc.webp)
+   ![شاشة Tillo: علامة على «279» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/sell-search-d8af77da.webp)
 2. أو اضغط **القائمة** في الأعلى لترى كل المنتجات بصورها وفئاتها.
-   ![شاشة Tillo: علامة على «القائمة» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/sell-list-e71ec805.webp)
+   ![شاشة Tillo: علامة على «القائمة» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/sell-list-fe941c93.webp)
 3. في **البحث عن منتج** اضغط النجمة بجانب صنف تبيعه كثيرًا. يبقى في صف على **بيع** ويُضاف بضغطة واحدة.
-   ![شاشة Tillo: علامة على «أبقِ على شاشة البيع» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/sell-search-04ba2adf.webp)
-   ![شاشة Tillo: علامة على «تمر» (في الوسط)](https://tillopro.com/help/img/ar/sell-scan-7e2ed9bf.webp)
+   ![شاشة Tillo: علامة على «أبقِ على شاشة البيع» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/sell-search-3e0aad1a.webp)
+   ![شاشة Tillo: علامة على «تمر» (في الوسط)](https://tillopro.com/help/img/ar/sell-scan-568bcaa4.webp)
 
 ## معلومات مفيدة
 

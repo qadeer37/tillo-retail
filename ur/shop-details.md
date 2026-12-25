@@ -1,17 +1,19 @@
 # بل پر اپنی دکان کا نام، فون نمبر اور لوگو کیسے لگائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/shop-details
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/shop-details
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید** میں سب سے اوپر دکان کے نام پر ٹیپ کریں، تفصیل بھریں اور **محفوظ کریں** دبائیں۔ اس کے بعد ہر بل پر یہی چھپے گا۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر سب سے اوپر اپنی دکان کے نام والے کارڈ پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «Madina General Store» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/more-4393a8c9.webp)
+   ![ٹلو کی اسکرین: «Madina General Store» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/more-85a5f802.webp)
 2. دکان کا نام، اردو میں نام، پتہ، شہر اور **رسید پر فون** لکھیں۔ **لوگو (اختیاری)** میں اپنے لوگو کی تصویر لیں یا چنیں۔
-   ![ٹلو کی اسکرین: «لوگو (اختیاری)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/shop-72c5bf23.webp)
+   ![ٹلو کی اسکرین: «لوگو (اختیاری)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/shop-a8bb6781.webp)
 3. **رسید کے نیچے کی سطر** میں اپنی لائن لکھیں، مثلاً "رسید کے بغیر واپسی نہیں ہوگی"۔ پھر **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/shop-4216dc1a.webp)
+   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/shop-4fbf5b94.webp)
 
 ## یاد رکھیں
 

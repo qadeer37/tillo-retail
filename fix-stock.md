@@ -1,17 +1,19 @@
 # The stock of a product is wrong. How do I correct it?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/fix-stock
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type how many and why, and save. To see why it was wrong, tap **Product ledger**.
 
 ## Steps
 
 1. Tap **Products** and open the product. Tap **Adjust stock**.
-   ![Tillo screen: “Adjust stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-below-ec4dadfc.webp)
+   ![Tillo screen: “Adjust stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-below-0d389049.webp)
 2. Choose **Add** if you have more than Tillo shows, or **Reduce** if you have less.
-   ![Tillo screen: “Add” (in the middle) marked](https://tillopro.com/help/img/en/product-adjust-746fa730.webp)
+   ![Tillo screen: “Add” (in the middle) marked](https://tillopro.com/help/img/en/product-adjust-88465a95.webp)
 3. Type how many, choose why, such as counted, expired or damaged, and save.
-   ![Tillo screen: (at the bottom), “Remove from stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-reduce-e54d2246.webp)
+   ![Tillo screen: (at the bottom), “Remove from stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-reduce-00400298.webp)
 
 ## Good to know
 

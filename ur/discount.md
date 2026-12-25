@@ -1,17 +1,19 @@
 # بل پر رعایت (ڈسکاؤنٹ) کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/discount
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/discount
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر سامان کے نیچے **رعایت** دبائیں، روپے یا فیصد لکھیں اور **ٹھیک ہے** دبائیں۔ رعایت بل پر چھپتی ہے اور منافع میں سے کم ہو جاتی ہے۔
 
 ## طریقہ
 
 1. سامان بل پر ڈالیں، پھر نیچے **رعایت** دبائیں۔
-   ![ٹلو کی اسکرین: «رعایت» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-tools-5092bc09.webp)
+   ![ٹلو کی اسکرین: «رعایت» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-tools-4f223858.webp)
 2. جتنے روپے کم کرنے ہیں لکھیں، یا 5% یا 10% جیسے فیصد پر ٹیپ کریں۔ ٹلو بتا دے گا گاہک کتنے دے گا۔
-   ![ٹلو کی اسکرین: «5%» (نیچے دائیں طرف)، «10%» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-discount-1a77bed8.webp)
+   ![ٹلو کی اسکرین: «5%» (نیچے دائیں طرف)، «10%» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-discount-a322645b.webp)
 3. **ٹھیک ہے** دبائیں، پھر **پیسے لیں**۔
-   ![ٹلو کی اسکرین: «ٹھیک ہے» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-discount-ea3b9943.webp)
+   ![ٹلو کی اسکرین: «ٹھیک ہے» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/sell-discount-feecd75f.webp)
 
 ## یاد رکھیں
 

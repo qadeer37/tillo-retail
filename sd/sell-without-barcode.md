@@ -1,18 +1,20 @@
 # جنهن شيءِ تي بارڪوڊ ناهي، ان کي ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/sell-without-barcode
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/sell-without-barcode
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي **شيءِ ڳوليو** دٻائي نالي جو ڪجهه حصو لکو، يا **لسٽ** مان چونڊيو. جيڪي شيون سڄو ڏينهن وڪامن ٿيون انهن کي تارو لڳايو، پوءِ اهي وڪري واري اسڪرين تي ئي رهنديون ۽ هڪ دٻاءَ سان بل تي اينديون.
 
 ## طريقو
 
 1. **شيءِ ڳوليو** دٻايو ۽ ڪجهه اکر لکو، انگريزي، اردو يا رومن اردو ۾: "cheeni" لکڻ سان کنڊ ملي وڃي ٿي. شيءِ دٻايو.
-   ![Tillo جي اسڪرين: «12» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-search-c1ecbf80.webp)
+   ![Tillo جي اسڪرين: «12» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-search-baaf1cc2.webp)
 2. يا مٿي **لسٽ** دٻايو، سڀ شيون تصويرن ۽ ڪيٽيگري سان اچي وينديون.
-   ![Tillo جي اسڪرين: «لسٽ» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-list-c1987df1.webp)
+   ![Tillo جي اسڪرين: «لسٽ» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-list-1e33f6eb.webp)
 3. **شيءِ ڳوليو** ۾ جيڪا شيءِ گهڻي وڪامي ٿي ان سان گڏ تارو دٻايو. پوءِ اها **وڪڻو** تي هڪ قطار ۾ رهندي ۽ هڪ دٻاءَ سان بل تي اچي ويندي.
-   ![Tillo جي اسڪرين: «وڪري جي اسڪرين تي رکو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-search-07d73b3a.webp)
-   ![Tillo جي اسڪرين: «چینی» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-0862d83a.webp)
+   ![Tillo جي اسڪرين: «وڪري جي اسڪرين تي رکو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/sell-search-dd8eb90d.webp)
+   ![Tillo جي اسڪرين: «چینی» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/sell-scan-e92ba33d.webp)
 
 ## ياد رکو
 

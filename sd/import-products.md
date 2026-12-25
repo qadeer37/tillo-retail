@@ -1,6 +1,8 @@
 # ايڪسل يا CSV مان پنهنجون شيون Tillo ۾ ڪيئن آڻيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/import-products
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/import-products
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **شيون امپورٽ ڪريو** کوليو ۽ پنهنجي ايڪسل (.xlsx) يا CSV فائل چونڊيو. نالو، قيمت، خريد قيمت، بارڪوڊ ۽ اسٽاڪ جا خانا Tillo پاڻ سڃاڻي ٿو، ۽ ڪجهه به وجهڻ کان اڳ توهان کي لسٽ ڏيکاري ٿو.
 
@@ -16,8 +18,8 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 
 2. فائل واٽس ايپ يا اي ميل سان پنهنجي فون تي موڪليو ۽ محفوظ ڪريو.
 3. Tillo ۾ **وڌيڪ**، **شيون امپورٽ ڪريو**، پوءِ **ايڪسل يا CSV فائل چونڊيو** دٻايو.
-   ![Tillo جي اسڪرين: «شيون امپورٽ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-d46b6d3a.webp)
-   ![Tillo جي اسڪرين: «ايڪسل يا CSV فائل چونڊيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/import-efd48a78.webp)
+   ![Tillo جي اسڪرين: «شيون امپورٽ ڪريو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-0638cb5e.webp)
+   ![Tillo جي اسڪرين: «ايڪسل يا CSV فائل چونڊيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/import-07b98064.webp)
 4. Tillo جيڪي شيون ۽ خانا ڳوليا انهن کي ڏسي وٺو. خانو بدلائڻو هجي ته ان کي دٻايو، پوءِ شيون شامل ڪريو.
 
 ## ياد رکو

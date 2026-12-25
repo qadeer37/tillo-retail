@@ -1,6 +1,8 @@
 # ایکسل یا CSV سے اپنی پروڈکٹس ٹلو میں کیسے لائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/import-products
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/import-products
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **پروڈکٹس امپورٹ کریں** کھولیں اور اپنی ایکسل (.xlsx) یا CSV فائل چنیں۔ نام، قیمت، خریداری قیمت، بارکوڈ اور اسٹاک کے خانے ٹلو خود پہچان لیتا ہے، اور کچھ بھی ڈالنے سے پہلے آپ کو فہرست دکھاتا ہے۔
 
@@ -16,8 +18,8 @@ Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help
 
 2. فائل واٹس ایپ یا ای میل سے اپنے فون پر بھیجیں اور محفوظ کریں۔
 3. ٹلو میں **مزید**، **پروڈکٹس امپورٹ کریں**، پھر **ایکسل یا CSV فائل چنیں** دبائیں۔
-   ![ٹلو کی اسکرین: «پروڈکٹس امپورٹ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-4a77616b.webp)
-   ![ٹلو کی اسکرین: «ایکسل یا CSV فائل چنیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/import-f8a48671.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹس امپورٹ کریں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-dbd37bed.webp)
+   ![ٹلو کی اسکرین: «ایکسل یا CSV فائل چنیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/import-32bebe70.webp)
 4. ٹلو نے جو پروڈکٹس اور خانے ڈھونڈے انہیں دیکھ لیں۔ خانہ بدلنا ہو تو اس پر ٹیپ کریں، پھر پروڈکٹس شامل کر دیں۔
 
 ## یاد رکھیں

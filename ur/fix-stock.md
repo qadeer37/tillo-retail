@@ -1,17 +1,19 @@
 # کسی پروڈکٹ کا اسٹاک غلط ہے۔ کیسے ٹھیک کروں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/fix-stock
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/fix-stock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ کھولیں اور **اسٹاک ٹھیک کریں** دبائیں۔ **ڈالیں** یا **نکالیں** چنیں، تعداد اور وجہ لکھیں اور محفوظ کریں۔ غلطی کی وجہ دیکھنی ہو تو **پروڈکٹ کھاتہ** دبائیں۔
 
 ## طریقہ
 
 1. **سامان** سے پروڈکٹ کھولیں۔ **اسٹاک ٹھیک کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «اسٹاک ٹھیک کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-below-1cb0bba5.webp)
+   ![ٹلو کی اسکرین: «اسٹاک ٹھیک کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-below-11f4d5dc.webp)
 2. آپ کے پاس ٹلو سے زیادہ ہے تو **ڈالیں** چنیں، کم ہے تو **نکالیں**۔
-   ![ٹلو کی اسکرین: «ڈالیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-adjust-d660f581.webp)
+   ![ٹلو کی اسکرین: «ڈالیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-adjust-3ab06920.webp)
 3. تعداد لکھیں، وجہ چنیں، جیسے گنتی، میعاد ختم یا خراب، اور محفوظ کریں۔
-   ![ٹلو کی اسکرین: (نیچے)، «اسٹاک سے نکالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-reduce-1aff90d1.webp)
+   ![ٹلو کی اسکرین: (نیچے)، «اسٹاک سے نکالیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/product-reduce-888954f4.webp)
 
 ## مزید سوال
 

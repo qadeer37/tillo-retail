@@ -1,20 +1,22 @@
 # له سپلایر څخه پېرل شوی مال (پېرود) څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/add-purchase
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/add-purchase
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او **پېرود** ووهئ. هر توکی سکین کړئ، شمېر او نرخ یې ولیکئ، **سټاک ته ور زیات کړئ** ووهئ، سپلایر وټاکئ او ورکړې پیسې ولیکئ. سټاک زیاتېږي او پاتې پیسې د سپلایر په کاته کې راځي.
 
 ## ګامونه
 
 1. **توکي**، بیا لاندې **پېرود** ووهئ.
-   ![د Tillo سکرین: پر «پېرود» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-1f091382.webp)
+   ![د Tillo سکرین: پر «پېرود» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-721dcf48.webp)
 2. هر راغلی توکی سکین کړئ یا یې په **توکی ولټوئ** ولټوئ. پر کرښه یې ټک وکړئ او ولیکئ چې څو راغلي او په کوم نرخ.
-   ![د Tillo سکرین: پر «توکی ولټوئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/purchase-9fad025b.webp)
-   ![د Tillo سکرین: پېرل شوی مال ولیکئ](https://tillopro.com/help/img/ps/purchase-line-755ad10c.webp)
+   ![د Tillo سکرین: پر «توکی ولټوئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/purchase-1f83aa75.webp)
+   ![د Tillo سکرین: پېرل شوی مال ولیکئ](https://tillopro.com/help/img/ps/purchase-line-18c7cac2.webp)
 3. **سټاک ته ور زیات کړئ** ووهئ.
-   ![د Tillo سکرین: پر «سټاک ته ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-dbcc19f2.webp)
+   ![د Tillo سکرین: پر «سټاک ته ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-75cdd264.webp)
 4. سپلایر وټاکئ، هغه پیسې ولیکئ چې اوس مو ورکړې، او **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «سپلایر (اختیاري)» (لاندې)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-pay-9e0f914d.webp)
+   ![د Tillo سکرین: پر «سپلایر (اختیاري)» (لاندې)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-pay-e4de3bf8.webp)
 
 ## په یاد ولرئ
 

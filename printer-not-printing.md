@@ -1,6 +1,8 @@
 # My printer does not print. How do I fix it?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/printer-not-printing
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/printer-not-printing
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Check that the printer is on, charged and has paper the right way round, and that the phone's Bluetooth is on. Then open **More**, **Print settings**, tap the printer again and tap **Print a test**.
 
@@ -9,7 +11,7 @@ Check that the printer is on, charged and has paper the right way round, and tha
 1. Switch the printer off and on again. Charge it if its light is weak or blinking.
 2. Check that Bluetooth is on in the phone, and that no other phone is connected to the printer.
 3. In Tillo open **More**, **Print settings** and tap your printer in the list.
-   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-2968d1f7.webp)
+   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-fb813da2.webp)
 4. Tap **Print a test**.
 
 ## More questions
@@ -17,6 +19,10 @@ Check that the printer is on, charged and has paper the right way round, and tha
 ### The paper comes out blank.
 
 The roll is upside down. Thermal paper prints on one side only: turn the roll over.
+
+### The letters are faint or thin.
+
+Charge the printer and wipe its print head with a dry cloth. Try a fresh roll. In **Print settings** choose **Large** under **Receipt text size**. From version 1.0.22 Urdu prints darker and larger.
 
 ### The bill is cut off at the side, or too small.
 
@@ -51,6 +57,8 @@ The bill is safe. Tap **Print** on **Sell**, or open the bill from **All bills**
 | More | More | مزید | Aur | وڌيڪ | نور | المزيد |
 | Print settings | Print settings | پرنٹ کی ترتیبات | Print settings | پرنٽ سيٽنگون | د چاپ ترتیبات | إعدادات الطباعة |
 | Print a test | Print a test | ٹیسٹ پرنٹ | Test print | ٽيسٽ پرنٽ | ازمایښتي چاپ | طباعة تجريبية |
+| Large | Large | بڑا | Bara | وڏو | لوی | كبير |
+| Receipt text size | Receipt text size | رسید کا فونٹ سائز | Raseed ka font size | رسيد جي اکرن جي سائيز | د رسید د لیکنې اندازه | حجم خط الإيصال |
 | Paper width | Paper width | کاغذ کی چوڑائی | Kaghaz ki chaurai | ڪاغذ جي ويڪر | د کاغذ پلنوالی | عرض الورق |
 | Print in the printer's letters | Print in the printer's letters | پرنٹر کے اپنے حروف میں پرنٹ | Printer ke apne huroof mein print | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | د پرنټر په خپلو تورو چاپ | اطبع بحروف الطابعة |
 | Print | Print | پرنٹ | Print | پرنٽ | چاپ | طباعة |

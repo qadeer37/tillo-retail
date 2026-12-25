@@ -1,15 +1,17 @@
 # How do I see my shop's sales when I am not in the shop?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/online-reports
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/online-reports
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Turn on online reports, free: **More**, **Reports**, **Online reports**. Then sign in at my.tillopro.com from any phone or computer with the shop's mobile number and the password you chose.
 
 ## Steps
 
 1. Tap **More**, **Reports**, then **Online reports**.
-   ![Tillo screen: “Reports” (in the middle) marked](https://tillopro.com/help/img/en/more-d3ba11d7.webp)
+   ![Tillo screen: “Reports” (in the middle) marked](https://tillopro.com/help/img/en/more-d402ad59.webp)
 2. Type the shop's mobile number, choose a password and tap **Turn on online reports**.
-   ![Tillo screen: “Turn on online reports” (in the middle) marked](https://tillopro.com/help/img/en/online-reports-b2b9f29b.webp)
+   ![Tillo screen: “Turn on online reports” (in the middle) marked](https://tillopro.com/help/img/en/online-reports-58aaa4c5.webp)
 3. On another phone or computer open my.tillopro.com and sign in with that number and password.
 
 ## Good to know

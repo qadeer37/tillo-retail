@@ -1,15 +1,17 @@
 # یو توکی د کارتن، بکس، درجن یا پټۍ په حساب څنګه وپلورو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/cartons-and-packs
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/cartons-and-packs
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکی خلاص کړئ او په **بسته بندي** کې کڅوړه زیاته کړئ: نوم، دننه څو دي، او بیه. بیا پر بل په یوه ټک لوز یا کڅوړه ټاکلی شئ.
 
 ## ګامونه
 
 1. **توکي** خلاص کړئ او پر توکي ټک وکړئ.
-   ![د Tillo سکرین: پر «30» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-22b9ec97.webp)
+   ![د Tillo سکرین: پر «30» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-be4e9a1c.webp)
 2. ښکته **بسته بندي** ته ولاړ شئ او **کارټن** ووهئ، یا د بلې کڅوړې لپاره **بل څه**. ولیکئ چې دننه څو دي لکه 24، او د کارتن بیه.
-   ![د Tillo سکرین: پر «بسته بندي» (په منځ کې ښي خوا ته)، «دننه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-packs-422affdc.webp)
+   ![د Tillo سکرین: پر «بسته بندي» (په منځ کې ښي خوا ته)، «دننه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-packs-50c66e04.webp)
 3. که کارتن خپل بارکوډ لري، په کڅوړه کې یې سکین کړئ. بیا **توکی خوندي کړئ** ووهئ.
 4. په **پلورل** کې توکی واچوئ او پر کرښه یې د کڅوړې نوم ووهئ. که د کارتن خپل بارکوډ سکین کړئ، کارتن پخپله پر بل راځي.
 

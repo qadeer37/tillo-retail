@@ -1,15 +1,17 @@
 # Gahak ko bill WhatsApp ya SMS par kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/send-bill-on-whatsapp
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Sale ke baad bill ke card par WhatsApp dabayen, ya **Tamam bill** se koi bhi bill khol kar WhatsApp ka button dabayen. Tasveer ya PDF chunen, WhatsApp bill ke sath khul jayega.
 
 ## Tareeqa
 
 1. **Tamam bill** daba kar bill kholen, ya sale ke fauran baad **Raseed** dabayen.
-   ![Tillo ki screen: “Tamam bill” (upar daen taraf), “Raseed” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-a815b639.webp)
+   ![Tillo ki screen: “Tamam bill” (upar daen taraf), “Raseed” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-ad174610.webp)
 2. WhatsApp ka button dabayen aur tasveer ya PDF chunen.
-   ![Tillo ki screen: “WhatsApp” (neeche) par nishan hai](https://tillopro.com/help/img/ro/bill-e47aace3.webp)
+   ![Tillo ki screen: “WhatsApp” (neeche) par nishan hai](https://tillopro.com/help/img/ro/bill-45abe349.webp)
 3. WhatsApp mein gahak ki chat bill ke sath khulegi. Wahan Send dabayen.
 
 ## Yaad rakhen

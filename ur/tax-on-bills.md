@@ -1,15 +1,17 @@
 # بل پر GST، سیلز ٹیکس یا VAT کیسے لگائیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/tax-on-bills
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/tax-on-bills
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **سیٹنگز**، **ٹیکس** کھولیں اور **بلوں میں ٹیکس لگائیں** چالو کریں۔ اپنا ٹیکس نام اور شرح کے ساتھ شامل کریں۔ پھر وہ ہر بل پر خود لگتا اور چھپتا ہے۔
 
 ## طریقہ
 
 1. **مزید**، **سیٹنگز**، پھر **ٹیکس** دبائیں۔
-   ![ٹلو کی اسکرین: «ٹیکس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/settings-9a4f65b3.webp)
+   ![ٹلو کی اسکرین: «ٹیکس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/settings-56f122b9.webp)
 2. **بلوں میں ٹیکس لگائیں** چالو کریں اور **ٹیکس شامل کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «بلوں میں ٹیکس لگائیں» (اوپر)، «ٹیکس شامل کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/tax-f6c9fb5e.webp)
+   ![ٹلو کی اسکرین: «بلوں میں ٹیکس لگائیں» (اوپر)، «ٹیکس شامل کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/tax-ad0bf469.webp)
 3. نام لکھیں جیسے GST، اور شرح جیسے 18۔ پورے بل پر یا صرف چنی ہوئی پروڈکٹس پر، یہ چنیں اور محفوظ کریں۔
 4. بل پر چھاپنا ہو تو اپنا NTN یا STRN لکھ دیں۔
 

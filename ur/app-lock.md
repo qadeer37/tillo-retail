@@ -1,15 +1,17 @@
 # ٹلو پر PIN یا فنگر پرنٹ کا تالا کیسے لگائیں، اور PIN بھول جائیں تو؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/app-lock
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/app-lock
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایپ لاک** کھولیں اور **ایپ لاک چالو کریں** دبائیں۔ 4 ہندسوں کا PIN چنیں۔ فنگر پرنٹ یا چہرے سے بھی کھول سکتے ہیں۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر **ایپ لاک**۔
-   ![ٹلو کی اسکرین: «ایپ لاک» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-ec42fe03.webp)
+   ![ٹلو کی اسکرین: «ایپ لاک» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-below-5a22aa85.webp)
 2. **ایپ لاک چالو کریں** دبائیں اور PIN دو بار لکھیں۔
-   ![ٹلو کی اسکرین: «ایپ لاک چالو کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/app-lock-25c903c1.webp)
+   ![ٹلو کی اسکرین: «ایپ لاک چالو کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/app-lock-63acdee9.webp)
 3. **فنگر پرنٹ یا چہرے سے کھولیں** چالو کریں، اور چنیں کہ ٹلو کتنی دیر بعد دوبارہ پوچھے۔
 
 ## مزید سوال

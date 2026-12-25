@@ -1,17 +1,19 @@
 # How do I change the price or cost of a product?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/change-product-price
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/change-product-price
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products**, tap the product, type the new **Sell price** or **Cost price**, and tap **Save product**. Old bills keep the old price.
 
 ## Steps
 
 1. Tap **Products** and search for the product, or scan it. Tap it.
-   ![Tillo screen: “Search by name” (at the top) marked](https://tillopro.com/help/img/en/products-94a7e8f0.webp)
+   ![Tillo screen: “Search by name” (at the top) marked](https://tillopro.com/help/img/en/products-3e3cc580.webp)
 2. Type the new **Sell price**. Tillo shows the profit on each one.
-   ![Tillo screen: “Sell price” (in the middle on the left), “Cost price” (in the middle) marked](https://tillopro.com/help/img/en/product-3b83c063.webp)
+   ![Tillo screen: “Sell price” (in the middle on the left), “Cost price” (in the middle) marked](https://tillopro.com/help/img/en/product-9e1c797d.webp)
 3. Tap **Save product**.
-   ![Tillo screen: “Save product” (at the bottom) marked](https://tillopro.com/help/img/en/product-b7c2d5e5.webp)
+   ![Tillo screen: “Save product” (at the bottom) marked](https://tillopro.com/help/img/en/product-87be57c7.webp)
 
 ## Good to know
 

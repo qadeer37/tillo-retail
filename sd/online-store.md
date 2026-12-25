@@ -1,16 +1,18 @@
 # پنهنجي دڪان جو آن لائن اسٽور ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/online-store
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/online-store
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **اضافي**، **منهنجو آن لائن اسٽور ٺاهيو** کوليو. دڪان جو نالو ۽ واٽس ايپ نمبر لکو ۽ نمبر جي تصديق ڪريو. دڪان جو پنهنجو ويب پيج ٺهي ٿو جتي گراهڪ شيون ۽ قيمتون ڏسي آرڊر ڪن ٿا.
 
 ## طريقو
 
 1. **وڌيڪ**، **اضافي**، پوءِ **منهنجو آن لائن اسٽور ٺاهيو** دٻايو.
-   ![Tillo جي اسڪرين: «اضافي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-c371969b.webp)
+   ![Tillo جي اسڪرين: «اضافي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-ecafed79.webp)
    ![Tillo جي اسڪرين: «منهنجو آن لائن اسٽور ٺاهيو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/extras-7024ecbd.webp)
 2. دڪان جو نالو ۽ واٽس ايپ نمبر لکو، اسٽور جا شرط مڃيو، ۽ **واٽس ايپ تي تصديق ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «واٽس ايپ تي تصديق ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/online-store-f3b1bfca.webp)
+   ![Tillo جي اسڪرين: «منهنجو آن لائن اسٽور ٺاهيو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/online-store-32add80c.webp)
 3. واٽس ايپ Tillo جي نالي پيغام سان کلندو. اتي موڪلڻ جو بٽڻ دٻايو، پوءِ Tillo ۾ واپس اچي پنهنجو گوگل اڪائونٽ چونڊيو. هي مفت آهي ۽ گراهڪن کي ٻڌائي ٿو ته نمبر توهان جو ئي آهي.
 4. اسٽور جو لنڪ يا QR گراهڪن کي موڪليو. آرڊر توهان جي فون تي نوٽيفڪيشن سان اچن ٿا.
 5. آرڊر کوليو ۽ **بل ٺاهيو** دٻائي وڪڻو.
@@ -30,6 +32,10 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 
 شيءِ کوليو ۽ **توهان جي آن لائن اسٽور تي** بند ڪريو.
 
+### ڇا اسٽور تي هول سيل قيمتون ڏيکاري سگهجن ٿيون؟
+
+ها. اسٽور جي صفحي تي **گراهڪ ڪهڙي قيمت ڏسن** ۾ **هول سيل** چونڊيو. جنهن شيءِ جي هول سيل قيمت نه هجي اها پرچون قيمت تي ڏسجي ٿي.
+
 ## لاڳاپيل گائيڊ
 
 - [گراهڪ کي بل واٽس ايپ يا SMS تي ڪيئن موڪليون؟](https://tillopro.com/help/sd/send-bill-on-whatsapp.md)
@@ -47,6 +53,8 @@ Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/he
 | بل ٺاهيو | Make bill |
 | ڊليوري چارجز | Delivery charges |
 | توهان جي آن لائن اسٽور تي | On your online store |
+| گراهڪ ڪهڙي قيمت ڏسن | Price customers see |
+| هول سيل | Wholesale |
 
 ## Support
 

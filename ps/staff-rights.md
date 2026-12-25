@@ -1,15 +1,17 @@
 # څنګه وټاکو چې کارکوونکی په Tillo کې څه وویني او څه وکړي؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/staff-rights
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/staff-rights
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر اصلي تلیفون **نور**، **تلیفونونه او کمپیوټرونه**، بیا د کارکوونکي د تلیفون لاندې **اجازې** ووهئ. د **پلورونکی** په څېر چمتو ټولګه وټاکئ، یا هره اجازه جلا چالانه یا بنده کړئ.
 
 ## ګامونه
 
 1. پر اصلي تلیفون **نور** او بیا **تلیفونونه او کمپیوټرونه** ووهئ.
-   ![د Tillo سکرین: پر «تلیفونونه او کمپیوټرونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-91d51789.webp)
+   ![د Tillo سکرین: پر «تلیفونونه او کمپیوټرونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-6270bc35.webp)
 2. د کارکوونکي د تلیفون لاندې **اجازې** ووهئ.
-   ![د Tillo سکرین: پر «اجازې» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-70658b42.webp)
+   ![د Tillo سکرین: پر «اجازې» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/phones-joined-dc1897d0.webp)
 3. یوه ټولګه وټاکئ، لکه **مدیر** یا **پلورونکی**، یا اجازې یوه یوه بدلې کړئ. د ګټې د پټولو لپاره **پلور، لګښت او ګټه ولیدلی شي** بنده کړئ.
    ![د Tillo سکرین: پر «مدیر» (پاس ښي خوا ته)، «پلورونکی» (پاس) نښه ده](https://tillopro.com/help/img/ps/phones-rights-685b0a2f.webp)
 4. **خوندي کړئ** ووهئ. بل تلیفون چې انټرنېټ ته ونښلي، بدلېږي.

@@ -1,26 +1,29 @@
 # په Tillo Khata کې خپل دوکان څنګه پیل کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/get-started
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/get-started
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 له ګوګل پلی څخه Tillo Khata نصب کړئ، خپله ژبه وټاکئ، ووایئ چې څه پلورئ، او لومړی بل جوړ کړئ. شاوخوا دوه دقیقې وخت نیسي، اپ وړیا دی او له انټرنېټ پرته هم کار کوي.
 
 ## ګامونه
 
 1. له ګوګل پلی څخه Tillo Khata نصب او خلاص کړئ. په خپله ژبه ټک وکړئ، بیا **پیل کړئ** ووهئ.
-   ![د Tillo سکرین: پر «پیل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-d46fd924.webp)
-2. د دوکان نوم او د موبایل شمېره ولیکئ او په هغه څه ټک وکړئ چې تاسو یې پلورئ. دا ځایونه تش هم پرېښودلی شئ، وروسته یې ډک کړئ. **بل** ووهئ.
-   ![د Tillo سکرین: پر «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-d0f24bba.webp)
-3. که د بلوتوث رسید پرنټر لرئ، چالان یې کړئ او په لړلیک کې پرې ټک وکړئ. که یې نه لرئ، **لا پرنټر نشته؟ وروسته یې وصل کړئ** ووهئ.
-   ![د Tillo سکرین: پر «لا پرنټر نشته؟ وروسته یې وصل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-printer-7d19188c.webp)
+   ![د Tillo سکرین: پر «پیل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-d31ac172.webp)
+2. په هغه څه ټک وکړئ چې تاسو یې پلورئ، لکه د خوراکي توکو دوکان، درملتون یا خیاط، بیا **بل** ووهئ.
+   ![د Tillo سکرین: پر «پرچون او ګروسري» (پاس ښي خوا ته)، «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-836ea104.webp)
+3. د دوکان نوم او د موبایل شمېره ولیکئ، یا یې تش پرېږدئ او وروسته یې ډک کړئ. **بل** ووهئ.
+   ![د Tillo سکرین: پر «Madina General Store» (په منځ کې)، «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-shop-1f2ce1c2.webp)
 4. که غواړئ لنډې ویډیوګانې وګورئ، بیا **پلور پیل کړئ** ووهئ.
-   ![د Tillo سکرین: پر «پلور پیل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-videos-3acb3ec5.webp)
+   ![د Tillo سکرین: پر «پلور پیل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-videos-2737967d.webp)
 5. لومړی بل خلاصېږي. د نمونې په یوه توکي ټک وکړئ، یا یو شی سکین یا ولټوئ، بیا **پیسې واخلئ** او **پلور بشپړ کړئ** ووهئ.
-   ![د Tillo سکرین: پر «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/first-bill-88e6e09c.webp)
+   ![د Tillo سکرین: پر «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/first-bill-1849aa86.webp)
 
 ## په یاد ولرئ
 
 - په Tillo کې د زده کړې لپاره درې نمونه‌يي توکي له مخکې وي. په **توکي** کې یې هر وخت بدل یا ړنګ کړئ.
 - په لومړۍ ورځ وړیا ګوګل بیک اپ چالان کړئ، چې د تلیفون په ورکېدو سره ستاسو د دوکان حساب ورک نه شي.
+- د بلوتوث رسید پرنټر لرئ؟ هر وخت یې په **نور**، **د چاپ ترتیبات** کې وصل کړئ.
 
 ## نورې پوښتنې
 
@@ -36,6 +39,7 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 
 - [په Tillo Khata کې بل څنګه جوړ کړو؟](https://tillopro.com/help/ps/make-a-bill.md)
 - [په Tillo Khata کې نوی توکی څنګه زیات کړو؟](https://tillopro.com/help/ps/add-product.md)
+- [د بلوتوث رسید پرنټر له Tillo Khata سره څنګه ونښلوو؟](https://tillopro.com/help/ps/connect-printer.md)
 - [د خپل دوکان بیک اپ څنګه وکړم چې ورک نه شي؟](https://tillopro.com/help/ps/google-backup.md)
 - [Tillo Khata پر دویم تلیفون څنګه وکاروو؟](https://tillopro.com/help/ps/second-phone.md)
 
@@ -45,11 +49,12 @@ Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/he
 |---|---|
 | پیل کړئ | Start |
 | بل | Next |
-| لا پرنټر نشته؟ وروسته یې وصل کړئ | No printer yet? Connect it later |
 | پلور پیل کړئ | Start selling |
 | پیسې واخلئ | Pay |
 | پلور بشپړ کړئ | Complete sale |
 | توکي | Products |
+| نور | More |
+| د چاپ ترتیبات | Print settings |
 | له دوکان سره یوځای شئ (دویم تلیفون) | Join a shop (second phone) |
 | خپل دوکان له ګوګل څخه بېرته راوړئ | Restore my shop from Google |
 

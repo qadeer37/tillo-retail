@@ -1,15 +1,17 @@
 # بل تي GST، سيلز ٽيڪس يا VAT ڪيئن لڳايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/tax-on-bills
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/tax-on-bills
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **سيٽنگون**، **ٽيڪس** کوليو ۽ **بلن ۾ ٽيڪس لڳايو** آن ڪريو. پنهنجو ٽيڪس نالي ۽ شرح سان شامل ڪريو. پوءِ اهو هر بل تي پاڻ لڳي ۽ ڇپجي ٿو.
 
 ## طريقو
 
 1. **وڌيڪ**، **سيٽنگون**، پوءِ **ٽيڪس** دٻايو.
-   ![Tillo جي اسڪرين: «ٽيڪس» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/settings-149d7a09.webp)
+   ![Tillo جي اسڪرين: «ٽيڪس» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/settings-1a081348.webp)
 2. **بلن ۾ ٽيڪس لڳايو** آن ڪريو ۽ **ٽيڪس شامل ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «بلن ۾ ٽيڪس لڳايو» (مٿي)، «ٽيڪس شامل ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/tax-c9f4b121.webp)
+   ![Tillo جي اسڪرين: «بلن ۾ ٽيڪس لڳايو» (مٿي)، «ٽيڪس شامل ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/tax-c6c7ef2e.webp)
 3. نالو لکو جيئن GST، ۽ شرح جيئن 18. سڄي بل تي يا رڳو چونڊيل شين تي، اهو چونڊيو ۽ محفوظ ڪريو.
 4. بل تي ڇاپڻو هجي ته پنهنجو NTN يا STRN لکو.
 

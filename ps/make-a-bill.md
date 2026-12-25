@@ -1,22 +1,24 @@
 # په Tillo Khata کې بل څنګه جوړ کړو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/make-a-bill
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/make-a-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې هر شی سکین کړئ یا یې په نوم ولټوئ، **پیسې واخلئ** ووهئ، نغدې، پور یا QR وټاکئ، او **پلور بشپړ کړئ** ووهئ. بل، سټاک او د ورځې حساب یوځای خوندي کېږي.
 
 ## ګامونه
 
 1. **پلورل** ووهئ. **بارکوډ سکین** ووهئ او کمره د توکي پر بارکوډ ونیسئ. غږ کوي او توکی پر بل راځي.
-   ![د Tillo سکرین: بل جوړ کړئ](https://tillopro.com/help/img/ps/sell-scan-0f042695.webp)
+   ![د Tillo سکرین: بل جوړ کړئ](https://tillopro.com/help/img/ps/sell-scan-f40a37db.webp)
 2. بارکوډ نه لري؟ **توکی ولټوئ** ووهئ او د نوم څو توري ولیکئ، یا **لېست** ووهئ او له خپلو ټولو توکو یې وټاکئ.
-   ![د Tillo سکرین: پر «توکی ولټوئ» (پاس ښي خوا ته)، «لېست» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-scan-05023e87.webp)
+   ![د Tillo سکرین: پر «توکی ولټوئ» (پاس ښي خوا ته)، «لېست» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-scan-e3f208f8.webp)
 3. شمېر په + او − بدل کړئ. ټولې پیسې د **پیسې واخلئ** پر تڼۍ لیکل شوې دي. چې بل چمتو شي، هغه ووهئ.
-   ![د Tillo سکرین: پر «1» (په منځ کې کیڼ خوا ته)، «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/sell-bill-4cf75079.webp)
+   ![د Tillo سکرین: پر «1» (په منځ کې کیڼ خوا ته)، «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/sell-bill-5f7e899d.webp)
 4. **نغدې** له مخکې ټاکل شوې ده. پېرودونکي چې کوم نوټ درکړ، پرې ټک وکړئ، Tillo وایي چې څومره بېرته ورکړئ.
-   ![د Tillo سکرین: پر «بالکل» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/pay-cash-6128ac43.webp)
+   ![د Tillo سکرین: پر «بالکل» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/pay-cash-1d263577.webp)
 5. **پلور بشپړ کړئ** ووهئ. تاسو بېرته **پلورل** ته راځئ، چېرته چې بل چاپ یا واټس اپ کولی شئ.
-   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-cash-156e46f7.webp)
-   ![د Tillo سکرین: پر «چاپ» (په منځ کې ښي خوا ته)، «WhatsApp» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-saved-1f6729d6.webp)
+   ![د Tillo سکرین: پر «پلور بشپړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/pay-cash-21e3b6be.webp)
+   ![د Tillo سکرین: پر «چاپ» (په منځ کې ښي خوا ته)، «WhatsApp» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/sell-saved-1212c735.webp)
 
 ## په یاد ولرئ
 

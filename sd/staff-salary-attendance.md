@@ -1,19 +1,21 @@
 # ملازمن جي حاضري، پيشگي ۽ پگهار جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو**، **والٽ**، **عملو** کوليو. هر ملازم ان جي پگهار سان شامل ڪريو. جيڪو نه اچي ان کي غير حاضر لڳايو، پيشگي لکو، ۽ پگهار جي ڏينهن Tillo ٻڌائيندو ته ڪيتري ڏيڻي آهي.
 
 ## طريقو
 
 1. **کاتو**، **والٽ**، پوءِ **عملو** دٻايو. **عملو شامل ڪريو** دٻائي نالو ۽ ڏينهن، هفتي يا مهيني جي پگهار لکو.
-   ![Tillo جي اسڪرين: «عملو · 1» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-777ea32c.webp)
+   ![Tillo جي اسڪرين: «عملو · 1» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-c162064b.webp)
 2. **حاضري** دٻايو. سڀ اڳي ئي حاضر هوندا آهن، ان ڪري رڳو اهو لڳايو جيڪو نه آيو يا اڌ ڏينهن آيو.
-   ![Tillo جي اسڪرين: «ڪم تي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/attendance-7a34b1ec.webp)
+   ![Tillo جي اسڪرين: «ڪم تي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/attendance-7e6f8b01.webp)
 3. ملازم دٻائي ان جو صفحو کوليو. اهو اڳواٽ پئسا وٺي ته **پيشگي** دٻايو.
-   ![Tillo جي اسڪرين: «پيشگي» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-page-cb0defce.webp)
+   ![Tillo جي اسڪرين: «پيشگي» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-page-8317e15e.webp)
 4. پگهار جي ڏينهن **پگهار ڏيو** دٻايو. غير حاضري ۽ پيشگي Tillo اڳي ئي ڪٽي ڇڏي هوندي آهي. ڏسي محفوظ ڪريو.
-   ![Tillo جي اسڪرين: «ڏيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/staff-pay-47fc4a17.webp)
+   ![Tillo جي اسڪرين: «ڏيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/staff-pay-5f7504fb.webp)
 
 ## ياد رکو
 

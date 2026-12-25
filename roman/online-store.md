@@ -1,16 +1,18 @@
 # Apni dukan ka online store kaise banayen?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Extras**, **Mera online store banayen** kholen. Dukan ka naam aur WhatsApp number likhen aur number verify karen. Dukan ka apna web page ban jata hai jahan gahak saman aur qeematen dekh kar order karte hain.
 
 ## Tareeqa
 
 1. **Aur**, **Extras**, phir **Mera online store banayen** dabayen.
-   ![Tillo ki screen: “Extras” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-below-704ef538.webp)
+   ![Tillo ki screen: “Extras” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-below-fa6b42a4.webp)
    ![Tillo ki screen: “Mera online store banayen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/extras-c386c32e.webp)
 2. Dukan ka naam aur WhatsApp number likhen, store ki sharten manen, aur **WhatsApp par tasdeeq karen** dabayen.
-   ![Tillo ki screen: “WhatsApp par tasdeeq karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/online-store-896701f5.webp)
+   ![Tillo ki screen: “WhatsApp par tasdeeq karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/online-store-3412109c.webp)
 3. WhatsApp Tillo ke naam message ke sath khulega. Wahan Send dabayen, phir Tillo mein wapas aa kar apna Google account chunen. Ye muft hai aur gahakon ko batata hai ke number aap ka hi hai.
 4. Store ka link ya QR gahakon ko bhejen. Order aap ke phone par notification ke sath aate hain.
 5. Order kholen aur **Bill banayen** daba kar bech den.
@@ -30,6 +32,10 @@ Store ke page par **Delivery charges** kholen aur sab ke liye aik ya faasle ke h
 
 Product kholen aur **Aap ke online store par** band kar den.
 
+### Kya store par thok qeematen dikha sakte hain?
+
+Ji haan. Store ke page par **Gahak kaun si qeemat dekhen** mein **Thok** chunen. Jis product ki thok qeemat na ho woh parchoon qeemat par dikhti hai.
+
 ## Milte julte guide
 
 - [Gahak ko bill WhatsApp ya SMS par kaise bhejen?](https://tillopro.com/help/roman/send-bill-on-whatsapp.md)
@@ -47,6 +53,8 @@ Product kholen aur **Aap ke online store par** band kar den.
 | Bill banayen | Make bill |
 | Delivery charges | Delivery charges |
 | Aap ke online store par | On your online store |
+| Gahak kaun si qeemat dekhen | Price customers see |
+| Thok | Wholesale |
 
 ## Support
 

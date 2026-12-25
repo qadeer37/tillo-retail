@@ -1,17 +1,19 @@
 # بل A4 يا A5 پني تي ڪيئن پرنٽ ڪريون يا موڪليون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/a4-bill
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/a4-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **پرنٽ سيٽنگون** کوليو ۽ **بل جي سائيز** ۾ پرچون يا هول سيل بل لاءِ A4 يا A5 صفحو چونڊيو. فون جنهن پرنٽر تائين پهچي سگهي ان تي ڇاپيو، يا بل PDF ڪري محفوظ ڪريو ۽ موڪليو.
 
 ## طريقو
 
 1. **وڌيڪ**، پوءِ **پرنٽ سيٽنگون** دٻايو ۽ هيٺ **بل جي سائيز** تائين وڃو.
-   ![Tillo جي اسڪرين: «بل جي سائيز» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-size-8d99dd3e.webp)
+   ![Tillo جي اسڪرين: «بل جي سائيز» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-size-9ae47e18.webp)
 2. رسيد، A4 صفحو يا A5 صفحو چونڊيو. پرچون ۽ هول سيل بل جو سائيز الڳ الڳ ٿي سگهي ٿو.
 3. ڪل رقم جي هيٺان پنهنجا شرط ڇاپڻا هجن ته **A4 ۽ A5 بل تي شرطون** ۾ لکو.
 4. بل کولي **پرنٽ** دٻايو. فون جي پرنٽ اسڪرين کلندي: پرنٽر چونڊيو، يا PDF محفوظ ڪريو.
-   ![Tillo جي اسڪرين: «ٻيهر پرنٽ» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-05ca2b2a.webp)
+   ![Tillo جي اسڪرين: «ٻيهر پرنٽ» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/bill-d61f12f1.webp)
 
 ## ياد رکو
 

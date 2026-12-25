@@ -1,17 +1,19 @@
 # How do I print or send a bill on A4 or A5 paper?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/a4-bill
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/a4-bill
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Print settings**, and under **Bill size** choose an A4 or A5 page for retail or wholesale bills. You can print on any printer the phone can reach, or save and send the bill as a PDF.
 
 ## Steps
 
 1. Tap **More**, then **Print settings**, and scroll to **Bill size**.
-   ![Tillo screen: “Bill size” (in the middle on the left) marked](https://tillopro.com/help/img/en/bill-size-30b04748.webp)
+   ![Tillo screen: “Bill size” (in the middle on the left) marked](https://tillopro.com/help/img/en/bill-size-503cdc8b.webp)
 2. Choose the receipt, an A4 page or an A5 page. Retail and wholesale bills can have different sizes.
 3. Under **Terms on A4 and A5 bills** type your terms if you want them printed under the total.
 4. Open a bill and tap **Print**. The phone's print screen opens: choose the printer, or save as PDF.
-   ![Tillo screen: “Print again” (at the bottom on the left) marked](https://tillopro.com/help/img/en/bill-b850f68f.webp)
+   ![Tillo screen: “Print again” (at the bottom on the left) marked](https://tillopro.com/help/img/en/bill-acf50d62.webp)
 
 ## Good to know
 

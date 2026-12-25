@@ -1,17 +1,19 @@
 # د بلوتوث رسید پرنټر له Tillo Khata سره څنګه ونښلوو؟
 
-Tillo Khata (Android app, version 1.0.21), Pashto. Page: https://tillopro.com/help/ps/connect-printer
+Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/connect-printer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پرنټر چالان کړئ، **نور**، **د چاپ ترتیبات** خلاص کړئ او په لړلیک کې پر خپل پرنټر ټک وکړئ. 58 یا 80 ملي متره کاغذ وټاکئ او **ازمایښتي چاپ** ووهئ. د 58 یا 80 ملي مترو هر بلوتوث حرارتي پرنټر کار کوي.
 
 ## ګامونه
 
 1. په پرنټر کې د کاغذ رول کېږدئ او چالان یې کړئ. په Tillo کې **نور**، بیا **د چاپ ترتیبات** ووهئ.
-   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-6c5ed8a3.webp)
+   ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-f616b6f2.webp)
 2. که تلیفون پوښتنه وکړي، Tillo ته د پرنټر د موندلو اجازه ورکړئ. د **پرنټرونه** لاندې پر خپل پرنټر ټک وکړئ. که اندرویډ کوډ وغواړي، 0000 یا 1234 ولیکئ.
-   ![د Tillo سکرین: پر «MPT-II» (پاس) نښه ده](https://tillopro.com/help/img/ps/printer-49743077.webp)
+   ![د Tillo سکرین: پر «MPT-II» (پاس) نښه ده](https://tillopro.com/help/img/ps/printer-7a63cca9.webp)
 3. په **د کاغذ پلنوالی** کې د کوچني پرنټر لپاره 58 ملي متره یا د لوی لپاره 80 ملي متره وټاکئ.
-   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «80 ملي متره (پلن)» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-f6cf59e2.webp)
+   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «80 ملي متره (پلن)» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-f2850f6a.webp)
 4. **ازمایښتي چاپ** ووهئ. که ښه چاپ شي، **هو، ښه دی** ووهئ.
 
 ## په یاد ولرئ

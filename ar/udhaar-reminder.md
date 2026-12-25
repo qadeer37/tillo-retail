@@ -1,15 +1,17 @@
 # كيف أذكّر عميلًا بالدفع على واتساب؟
 
-Tillo Khata (Android app, version 1.0.21), Arabic. Page: https://tillopro.com/help/ar/udhaar-reminder
+Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/udhaar-reminder
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **الدفتر** اضغط زر واتساب بجانب العميل. يُعدّ Tillo صورة عليها اسم محلك والمبلغ، ويفتح واتساب والرسالة جاهزة. وأنت تضغط إرسال.
 
 ## الخطوات
 
 1. اضغط **الدفتر**. اضغط زر واتساب بجانب عميل عليه مبلغ.
-   ![شاشة Tillo: علامة على «تذكير واتساب» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/khata-262d1008.webp)
+   ![شاشة Tillo: علامة على «تذكير واتساب» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/khata-3d3748d0.webp)
 2. راجع الصورة واضغط **أرسل على واتساب** أو **أرسل SMS**.
-   ![شاشة Tillo: علامة على «أرسل على واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/reminder-43e03732.webp)
+   ![شاشة Tillo: علامة على «أرسل على واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/reminder-0e39187f.webp)
 3. يُفتح واتساب على محادثة العميل. اضغط إرسال هناك.
 
 ## أسئلة أخرى

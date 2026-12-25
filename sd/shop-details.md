@@ -1,13 +1,15 @@
 # بل تي پنهنجي دڪان جو نالو، فون نمبر ۽ لوگو ڪيئن لڳايون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/shop-details
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/shop-details
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** ۾ سڀ کان مٿي دڪان جو نالو دٻايو، تفصيل ڀريو ۽ **محفوظ ڪريو** دٻايو. ان کان پوءِ هر بل تي اهو ئي ڇپجندو.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ سڀ کان مٿي پنهنجي دڪان جي نالي وارو ڪارڊ دٻايو.
-   ![Tillo جي اسڪرين: «Madina General Store» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-e8381766.webp)
+   ![Tillo جي اسڪرين: «Madina General Store» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/more-3e8a5287.webp)
 2. دڪان جو نالو، اردو ۾ نالو، پتو، شهر ۽ **رسيد تي فون** لکو. **لوگو (اختياري)** ۾ پنهنجي لوگو جي تصوير ڪڍو يا چونڊيو.
    ![Tillo جي اسڪرين: «لوگو (اختياري)» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/shop-e6336d0d.webp)
 3. **رسيد جي هيٺان واري سٽ** ۾ پنهنجي لائين لکو، مثال طور "رسيد کان سواءِ واپسي نه ٿيندي". پوءِ **محفوظ ڪريو** دٻايو.

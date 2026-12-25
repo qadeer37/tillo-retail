@@ -1,17 +1,19 @@
 # How do I connect a Bluetooth receipt printer to Tillo Khata?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/connect-printer
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/connect-printer
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Switch the printer on, open **More**, **Print settings**, and tap your printer in the list. Choose 58 or 80 mm paper and tap **Print a test**. Any 58 or 80 mm Bluetooth thermal printer works.
 
 ## Steps
 
 1. Put a paper roll in the printer and switch it on. In Tillo tap **More**, then **Print settings**.
-   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-dd3f103d.webp)
+   ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-21d7ce39.webp)
 2. Allow Tillo to find the printer if the phone asks. Tap your printer under **Printers**. If Android asks for a pairing code, type 0000 or 1234.
-   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-906a3e4d.webp)
+   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-d7fc4251.webp)
 3. Under **Paper width** choose 58 mm for a small printer or 80 mm for a wide one.
-   ![Tillo screen: “58 mm (small)” (in the middle on the left), “80 mm (wide)” (in the middle on the right) marked](https://tillopro.com/help/img/en/printer-receipt-492d3b6f.webp)
+   ![Tillo screen: “58 mm (small)” (in the middle on the left), “80 mm (wide)” (in the middle on the right) marked](https://tillopro.com/help/img/en/printer-receipt-742ba84c.webp)
 4. Tap **Print a test**. If it prints well, tap **Yes, looks good**.
 
 ## Good to know

@@ -1,17 +1,19 @@
 # Bill par riayat (discount) kaise den?
 
-Tillo Khata (Android app, version 1.0.21), Roman Urdu. Page: https://tillopro.com/help/roman/discount
+Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/discount
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par saman ke neeche **Riayat** dabayen, rupay ya feesad likhen aur **Theek hai** dabayen. Riayat bill par chhapti hai aur munafa mein se kam ho jati hai.
 
 ## Tareeqa
 
 1. Saman bill par dalen, phir neeche **Riayat** dabayen.
-   ![Tillo ki screen: “Riayat” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-tools-ecdb2849.webp)
+   ![Tillo ki screen: “Riayat” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-tools-e7a41738.webp)
 2. Jitne rupay kam karne hain likhen, ya 5% ya 10% jaise feesad par tap karen. Tillo bata dega gahak kitne dega.
-   ![Tillo ki screen: “5%” (neeche baen taraf), “10%” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-discount-4d601fec.webp)
+   ![Tillo ki screen: “5%” (neeche baen taraf), “10%” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-discount-def71f30.webp)
 3. **Theek hai** dabayen, phir **Paise len**.
-   ![Tillo ki screen: “Theek hai” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-discount-c6b85477.webp)
+   ![Tillo ki screen: “Theek hai” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-discount-aa06effb.webp)
 
 ## Yaad rakhen
 

@@ -1,17 +1,19 @@
 # How do I enter money a customer paid on their udhaar?
 
-Tillo Khata (Android app, version 1.0.21), English. Page: https://tillopro.com/help/receive-payment
+Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/receive-payment
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata**, tap the customer, tap **Received**, type the amount and tap **Save**. The balance goes down, and you can send the receipt on WhatsApp.
 
 ## Steps
 
 1. Tap **Khata** and tap the customer.
-   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-00898210.webp)
+   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-b9fb0ffe.webp)
 2. Tap the green **Received** button at the bottom.
-   ![Tillo screen: “Received” (at the bottom on the left) marked](https://tillopro.com/help/img/en/customer-a89e4269.webp)
+   ![Tillo screen: “Received” (at the bottom on the left) marked](https://tillopro.com/help/img/en/customer-1e5d02dd.webp)
 3. Type the amount, or tap the full balance. Choose cash or QR, then tap **Save**.
-   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-received-f5b6f372.webp)
+   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-received-f7aa8b6b.webp)
 
 ## Good to know
 

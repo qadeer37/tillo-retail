@@ -1,21 +1,23 @@
 # دڪان جو ڪارڊ ڪيئن ٺاهيون، گوگل ميپس تي ڪيئن اچون، يا گراهڪن کي آفر ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.21), Sindhi. Page: https://tillopro.com/help/sd/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/shop-card-maps-and-offers
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **اضافي** کوليو. هتي دڪان جو تصويري ڪارڊ ٺهي ٿو، دڪان قدم به قدم گوگل ميپس تي اچي ٿو، واٽس ايپ تي آفرون وڃن ٿيون، ۽ بجلي، گئس ۽ ڪرايي جا بل ياد ڏياريا وڃن ٿا.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ لڳ ڀڳ آخر ۾ **اضافي**.
-   ![Tillo جي اسڪرين: «اضافي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-c371969b.webp)
+   ![Tillo جي اسڪرين: «اضافي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-ecafed79.webp)
 2. **دڪان جو ڪارڊ** دڪان جي نالي، فون، پتي ۽ QR واري تصوير ٺاهي ٿو. ان کي واٽس ايپ ڪريو يا پرنٽ ڪريو.
-   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/shop-card-961d0dbc.webp)
+   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/shop-card-060f5cb2.webp)
 3. **دڪان گوگل ميپس تي آڻيو** هر قدم ٻڌائي ٿو، توهان جو تفصيل ڪاپي ڪرڻ لاءِ تيار هوندو آهي.
-   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/google-maps-2b57c5e4.webp)
+   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/google-maps-bc50470c.webp)
 4. **واٽس ايپ آفرون** واٽس ايپ اسٽيٽس لاءِ آفر ڪارڊ ٺاهي ٿو، يا گراهڪن کي هڪ هڪ ڪري موڪلي ٿو.
-   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/offers-67525a8a.webp)
+   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/offers-fedc90a0.webp)
 5. **بلن جي ياد ڏياريندڙ** هر بل جي آخري تاريخ کان ٻه ڏينهن اڳ ٻڌائي ٿو، ۽ بل کولي ٿو.
-   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/bill-reminders-85f1aa4f.webp)
+   ![Tillo جي اسڪرين: دڪان جو ڪارڊ، گوگل ميپس، آفرون ۽ بل ياد ڏياريندڙ](https://tillopro.com/help/img/sd/bill-reminders-a2bb10d0.webp)
 
 ## لاڳاپيل گائيڊ
 

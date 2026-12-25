@@ -1,15 +1,17 @@
 # دکان پر نہ ہوں تو سیل کیسے دیکھیں؟
 
-Tillo Khata (Android app, version 1.0.21), Urdu. Page: https://tillopro.com/help/ur/online-reports
+Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/online-reports
+
+The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آن لائن رپورٹس چالو کریں، مفت ہیں: **مزید**، **رپورٹس**، **آن لائن رپورٹس**۔ پھر کسی بھی فون یا کمپیوٹر پر my.tillopro.com کھول کر دکان کے موبائل نمبر اور اپنے پاس ورڈ سے سائن اِن کریں۔
 
 ## طریقہ
 
 1. **مزید**، **رپورٹس**، پھر **آن لائن رپورٹس** دبائیں۔
-   ![ٹلو کی اسکرین: «رپورٹس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-547a31b0.webp)
+   ![ٹلو کی اسکرین: «رپورٹس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-ce02a869.webp)
 2. دکان کا موبائل نمبر لکھیں، پاس ورڈ چنیں اور **آن لائن رپورٹس چالو کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «آن لائن رپورٹس چالو کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/online-reports-e35436f0.webp)
+   ![ٹلو کی اسکرین: «آن لائن رپورٹس چالو کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/online-reports-080bab4c.webp)
 3. دوسرے فون یا کمپیوٹر پر my.tillopro.com کھولیں اور اسی نمبر اور پاس ورڈ سے سائن اِن کریں۔
 
 ## یاد رکھیں

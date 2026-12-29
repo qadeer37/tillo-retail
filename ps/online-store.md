@@ -1,8 +1,8 @@
 # د خپل دوکان لپاره آنلاین پلورنځی څنګه جوړ کړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/online-store
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/online-store
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **اضافي**، **زما آنلاین پلورنځی جوړ کړئ** خلاص کړئ. د دوکان نوم او د واټس اپ شمېره ولیکئ او شمېره تایید کړئ. دوکان ته خپله وېب پاڼه جوړېږي چې پېرودونکي پکې توکي او بیې ګوري او فرمایش ورکوي.
 
@@ -35,6 +35,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### ایا په پلورنځي کې د عمده بیې ښودلای شم؟
 
 هو. د پلورنځي پر پاڼه په **پېرودونکي کومه بیه وویني** کې **عمده** وټاکئ. هغه توکی چې د عمده بیه نه لري، په پرچون بیه ښکاري.
+
+### پېرودونکي په پلورنځي کې په کومه ژبه لټون کولای شي؟
+
+په اردو، رومن اردو یا انګلیسي، که تاسو د توکي نوم په هره ژبه لیکلی وي. د "چینی" په نوم توکی د cheeni او sugar په لیکلو هم موندل کېږي.
 
 ## اړوند لارښودونه
 

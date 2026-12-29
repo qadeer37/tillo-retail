@@ -1,15 +1,15 @@
 # What is Ask Tillo and how do I use it?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/ask-tillo
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/ask-tillo
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif owe?". Open **Hisaab**, tap the chat button at the top, and type or speak your question.
 
 ## Steps
 
 1. Tap **Hisaab**, then the chat button at the top.
-   ![Tillo screen: “Ask Tillo” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-84889357.webp)
+   ![Tillo screen: “Ask Tillo” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-b95d65e4.webp)
 2. Type your question or tap the microphone and say it, in Urdu, Roman Urdu or English.
    ![Tillo screen: Ask Tillo a question](https://tillopro.com/help/img/en/ask-3033ff65.webp)
 

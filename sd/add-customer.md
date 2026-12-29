@@ -1,19 +1,19 @@
 # پراڻي اڌار سان نئون گراهڪ ڪيئن شامل ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/add-customer
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-customer
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو ۽ **گراهڪ** دٻايو. نالو ۽ موبائل نمبر لکو، اڳ جو جيڪو اڌار آهي اهو **پراڻو اڌار (اختياري)** ۾ لکو، پوءِ **محفوظ ڪريو** دٻايو.
 
 ## طريقو
 
 1. **کاتو** دٻايو، پوءِ ڳولا جي خاني سان گڏ **گراهڪ**.
-   ![Tillo جي اسڪرين: «گراهڪ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-2f7c390d.webp)
+   ![Tillo جي اسڪرين: «گراهڪ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/khata-4602f813.webp)
 2. نالو لکو، يا **فون بڪ** دٻائي فون مان ماڻهو چونڊيو. موبائل نمبر هجي ته بل ۽ ياد ڏياريندڙ موڪلي سگهو ٿا.
-   ![Tillo جي اسڪرين: «فون بڪ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-7aab4fcb.webp)
+   ![Tillo جي اسڪرين: «فون بڪ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-0c429968.webp)
 3. پراڻي ڪاپي جو اڌار باقي هجي ته رقم **پراڻو اڌار (اختياري)** ۾ لکو. پوءِ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «پراڻو اڌار (اختياري)» (هيٺ ساڄي پاسي)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-3bf4388a.webp)
+   ![Tillo جي اسڪرين: «پراڻو اڌار (اختياري)» (هيٺ ساڄي پاسي)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-new-5c41b5d8.webp)
 
 ## ياد رکو
 
@@ -28,6 +28,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### ڇا سڀ گراهڪ گڏ آڻي سگهان ٿو؟
 
 فائل مان نه. هڪ هڪ ڪري شامل ڪريو، يا اڌار وڪڻندا وڃو، گراهڪ پاڻ ٺهندا ويندا.
+
+### ڇا گراهڪ جو پتو به لکي سگهجي ٿو؟
+
+ها. گراهڪ شامل ڪرڻ وقت **پتو (اختياري)** ۾ لکو، يا پوءِ سندس صفحي تي پينسل دٻائي. پتو سندس بل تي ڇپجي ٿو، ۽ ان کي دٻائڻ سان نقشو کلي ٿو. سپلائر جو پتو به لکي سگهو ٿا.
 
 ## لاڳاپيل گائيڊ
 
@@ -47,6 +51,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | اڌار | Udhaar |
 | گراهڪ ڊليٽ ڪريو | Delete customer |
 | حساب | Hisaab |
+| پتو (اختياري) | Address (optional) |
 
 ## Support
 

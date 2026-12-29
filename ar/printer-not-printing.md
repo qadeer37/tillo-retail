@@ -1,8 +1,8 @@
 # طابعتي لا تطبع. كيف أصلح ذلك؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 تأكد من أن الطابعة تعمل ومشحونة وفيها ورق على الوجه الصحيح، وأن بلوتوث الهاتف يعمل. ثم افتح **المزيد**، **إعدادات الطباعة**، واضغط على الطابعة من جديد، ثم **طباعة تجريبية**.
 
@@ -26,7 +26,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### الفاتورة مقطوعة من الجانب أو صغيرة جدًا.
 
-عرض الورق غير صحيح. في **إعدادات الطباعة** اختر 58 أو 80 مم تحت **عرض الورق** بحسب طابعتك.
+عرض الورق غير صحيح. في **إعدادات الطباعة** اختر 58 أو 80 مم تحت **عرض الورق** بحسب طابعتك. وإن قُطع الجانب الأيمن فقط على ورق 80 مم، فاضغط **طباعة تجريبية** ثم **هل يُقطع الجانب الأيمن؟ اضغط هنا**.
 
 ### يطلب Tillo السماح بالأجهزة المجاورة (Nearby devices).
 
@@ -56,6 +56,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | كبير | Large |
 | حجم خط الإيصال | Receipt text size |
 | عرض الورق | Paper width |
+| هل يُقطع الجانب الأيمن؟ اضغط هنا | Right side cut off? Tap here |
 | طباعة | Print |
 | بيع | Sell |
 | كل الفواتير | All bills |

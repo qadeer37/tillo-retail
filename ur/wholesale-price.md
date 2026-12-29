@@ -1,8 +1,8 @@
 # پرچون اور تھوک کی الگ قیمتیں کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/wholesale-price
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/wholesale-price
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ پر **تھوک قیمت** لکھیں۔ **بیچیں** پر بل کے اوپر **تھوک** دبائیں، ہر چیز تھوک قیمت پر آ جائے گی۔
 

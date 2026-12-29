@@ -1,17 +1,17 @@
 # کاتي ۾ غلط انٽري ڪيئن درست يا ڊليٽ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/fix-khata-entry
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/fix-khata-entry
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گراهڪ يا سپلائر کوليو ۽ غلط لائين دٻايو. **بدلايو** دٻايو، صحيح رقم لکو ۽ **محفوظ ڪريو** دٻايو. هٽائڻ لاءِ **ڊليٽ ڪريو** دٻايو. باقي پاڻ ٺيڪ ٿي وڃي ٿو.
 
 ## طريقو
 
 1. **کاتو** مان گراهڪ يا سپلائر کوليو.
-   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-f2b9be18.webp)
+   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-b81cb791.webp)
 2. جنهن لائين تي پينسل ٺهيل آهي ان کي دٻايو.
-   ![Tillo جي اسڪرين: «بدلايو يا ڊليٽ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/customer-11634c09.webp)
+   ![Tillo جي اسڪرين: «بدلايو يا ڊليٽ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/customer-dac3bb7e.webp)
 3. **بدلايو** دٻايو، صحيح رقم لکي **محفوظ ڪريو** دٻايو. يا **ڊليٽ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «بدلايو» (هيٺ ساڄي پاسي)، «ڊليٽ ڪريو» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-entry-9d4df690.webp)
 

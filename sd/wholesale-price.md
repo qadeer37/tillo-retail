@@ -1,8 +1,8 @@
 # پرچون ۽ هول سيل جون الڳ قيمتون ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ تي **هول سيل قيمت** لکو. **وڪڻو** تي بل جي مٿان **هول سيل** دٻايو، هر شيءِ هول سيل قيمت تي اچي ويندي.
 

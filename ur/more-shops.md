@@ -1,19 +1,19 @@
 # کیا ایک ہی فون پر ٹلو میں دو یا زیادہ دکانیں رکھ سکتے ہیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/more-shops
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 جی ہاں، 9 تک۔ **مزید** میں دکان کے نام کے ساتھ والا چھوٹا بٹن دبائیں، پھر **ایک اور دکان شامل کریں**۔ ہر دکان کا سامان، بل، کھاتہ، اسٹاک اور بیک اپ الگ رہتا ہے۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر دکان کے نام والے کارڈ کے آخر میں چھوٹا بٹن دبائیں۔
-   ![ٹلو کی اسکرین: «دکان» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-06db528e.webp)
+   ![ٹلو کی اسکرین: «دکان» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/more-a0f148fd.webp)
 2. **ایک اور دکان شامل کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «ایک اور دکان شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/your-shops-287d77cf.webp)
+   ![ٹلو کی اسکرین: «ایک اور دکان شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/your-shops-77d57d39.webp)
 3. نئی دکان کا نام لکھیں۔ برانچ ہو تو اسی دکان کا سامان لے کر شروع کریں۔ الگ کاروبار ہو تو 3 نمونوں سے شروع کریں۔ پھر **دکان بنائیں** دبائیں۔
-   ![ٹلو کی اسکرین: «دکان بنائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/add-shop-7d8c4726.webp)
+   ![ٹلو کی اسکرین: «دکان بنائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/add-shop-f254db06.webp)
 
 ## یاد رکھیں
 
@@ -25,9 +25,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 جی ہاں۔ **آپ کی دکانیں** کھولیں اور **سب دکانیں ایک ساتھ** دبائیں۔
 
-### دوسری دکان کیسے ڈیلیٹ کروں؟
+### اپنی کوئی دکان کیسے ڈیلیٹ کروں؟
 
-پہلے وہ دکان کھولیں جو رکھنی ہے، پھر **آپ کی دکانیں** کھول کر دوسری دکان کے ساتھ ڈیلیٹ کا نشان دبائیں۔ اس کا گوگل بیک اپ رہتا ہے، اس لیے بعد میں واپس لا سکتے ہیں۔
+**آپ کی دکانیں** کھولیں اور اس دکان کے ساتھ ڈیلیٹ کا نشان دبائیں، پہلی دکان بھی ایسے ہی ڈیلیٹ ہوتی ہے۔ ٹلو پہلے پوچھتا ہے۔ اس کا گوگل بیک اپ رہتا ہے، اس لیے بعد میں واپس لا سکتے ہیں۔
 
 ## ملتے جلتے گائیڈ
 

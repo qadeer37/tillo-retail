@@ -1,15 +1,15 @@
 # "له Tillo وپوښتئ" څه شی دی او څنګه یې وکاروم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/ask-tillo
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/ask-tillo
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دا ستاسو د خپل دوکان په اړه پوښتنو ته ځواب ورکوي، لکه "په دې اونۍ کې تر ټولو ډېر څه وپلورل شول؟" یا "پر آصف څومره پور دی؟". **حساب** خلاص کړئ، پاس د خبرو تڼۍ ووهئ، او خپله پوښتنه ولیکئ یا ووایئ.
 
 ## ګامونه
 
 1. **حساب**، بیا پاس د خبرو تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «له Tillo وپوښتئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-77293989.webp)
+   ![د Tillo سکرین: پر «له Tillo وپوښتئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-38d3f7c3.webp)
 2. پوښتنه ولیکئ، یا مایک ووهئ او په اردو، رومن اردو یا انګلیسي یې ووایئ.
    ![د Tillo سکرین: له Tillo پوښتنه وکړئ](https://tillopro.com/help/img/ps/ask-3c22f3e9.webp)
 

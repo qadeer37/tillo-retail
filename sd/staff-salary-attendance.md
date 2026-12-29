@@ -1,21 +1,24 @@
 # ملازمن جي حاضري، پيشگي ۽ پگهار جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو**، **والٽ**، **عملو** کوليو. هر ملازم ان جي پگهار سان شامل ڪريو. جيڪو نه اچي ان کي غير حاضر لڳايو، پيشگي لکو، ۽ پگهار جي ڏينهن Tillo ٻڌائيندو ته ڪيتري ڏيڻي آهي.
 
 ## طريقو
 
 1. **کاتو**، **والٽ**، پوءِ **عملو** دٻايو. **عملو شامل ڪريو** دٻائي نالو ۽ ڏينهن، هفتي يا مهيني جي پگهار لکو.
-   ![Tillo جي اسڪرين: «عملو · 1» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-c162064b.webp)
+   ![Tillo جي اسڪرين: «عملو · 1» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-cd4fbf9c.webp)
 2. **حاضري** دٻايو. سڀ اڳي ئي حاضر هوندا آهن، ان ڪري رڳو اهو لڳايو جيڪو نه آيو يا اڌ ڏينهن آيو.
    ![Tillo جي اسڪرين: «ڪم تي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/attendance-7e6f8b01.webp)
 3. ملازم دٻائي ان جو صفحو کوليو. اهو اڳواٽ پئسا وٺي ته **پيشگي** دٻايو.
-   ![Tillo جي اسڪرين: «پيشگي» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-page-8317e15e.webp)
+   ![Tillo جي اسڪرين: «پيشگي» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-page-c73ca399.webp)
 4. پگهار جي ڏينهن **پگهار ڏيو** دٻايو. غير حاضري ۽ پيشگي Tillo اڳي ئي ڪٽي ڇڏي هوندي آهي. ڏسي محفوظ ڪريو.
-   ![Tillo جي اسڪرين: «ڏيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/staff-pay-5f7504fb.webp)
+   ![Tillo جي اسڪرين: «ڏيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/staff-pay-3ef6a1a2.webp)
+5. ملازم کي ان جو حساب موڪلڻو هجي ته ان جو صفحو کوليو ۽ **کاتو موڪليو** دٻايو. ان ۾ هوندو آهي ته ڪيترا ڏينهن ڪم ڪيائين، اڌ ڏينهن، غير حاضري، ڪيترو ڪمايائين، ڪيترو ڏنو ۽ ڪيترو باقي آهي. ڏينهن چونڊيو، پوءِ **واٽس ايپ تي موڪليو** دٻايو.
+   ![Tillo جي اسڪرين: «کاتو موڪليو» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/staff-page-2a137914.webp)
+   ![Tillo جي اسڪرين: «واٽس ايپ تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/staff-khata-d2a4f118.webp)
 
 ## ياد رکو
 
@@ -26,6 +29,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### پگهار جي پرچي ڪيئن موڪليان؟
 
 پگهار ڏيندي **پگهار جي پرچي واٽس ايپ تي موڪليو** آن ڪريو، يا پوءِ ان ادائگي کي دٻائي موڪليو.
+
+### عملو شامل ڪندي محفوظ نٿو ٿئي؟
+
+نالو ۽ پگهار ٻئي لکو. ڪجهه رهجي وڃي ته **محفوظ ڪريو** دٻايو، Tillo ڏيکاريندو ته ڪهڙو خانو خالي آهي.
 
 ## لاڳاپيل گائيڊ
 
@@ -44,7 +51,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | حاضري | Attendance |
 | پيشگي | Advance |
 | پگهار ڏيو | Pay |
+| کاتو موڪليو | Share khata |
+| واٽس ايپ تي موڪليو | Send on WhatsApp |
 | پگهار جي پرچي واٽس ايپ تي موڪليو | Send pay slip on WhatsApp |
+| محفوظ ڪريو | Save |
 
 ## Support
 

@@ -1,19 +1,19 @@
 # گاہک کو اس کا پورا کھاتہ یا لیجر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** میں گاہک کھولیں، **پورا کھاتہ** دبائیں، دن چنیں اور **واٹس ایپ پر PDF بھیجیں** دبائیں۔ PDF میں ہر بل اور ہر ادائیگی اس کے بعد کے بقایا کے ساتھ ہوتی ہے۔
 
 ## طریقہ
 
 1. **کھاتہ** سے گاہک کھولیں اور **پورا کھاتہ** دبائیں۔
-   ![ٹلو کی اسکرین: «پورا کھاتہ» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-c0482fd5.webp)
+   ![ٹلو کی اسکرین: «پورا کھاتہ» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-dfcc6be1.webp)
 2. یہ مہینہ، پچھلا مہینہ، 3 مہینے یا سب چنیں۔
-   ![ٹلو کی اسکرین: گاہک کو پورا کھاتہ بھیجیں](https://tillopro.com/help/img/ur/full-khata-092171d5.webp)
+   ![ٹلو کی اسکرین: گاہک کو پورا کھاتہ بھیجیں](https://tillopro.com/help/img/ur/full-khata-4503238d.webp)
 3. **واٹس ایپ پر PDF بھیجیں** دبائیں۔
-   ![ٹلو کی اسکرین: «واٹس ایپ پر PDF بھیجیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/full-khata-cccb0072.webp)
+   ![ٹلو کی اسکرین: «واٹس ایپ پر PDF بھیجیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/full-khata-940a9bf5.webp)
 
 ## یاد رکھیں
 
@@ -23,7 +23,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### PDF میں ہر بل کی چیزیں کیسے دکھاؤں؟
 
-**مزید**، **پرنٹ کی ترتیبات** میں **کھاتے کی PDF پر بل کی چیزیں** چالو کریں۔
+**کھاتے کی PDF پر بل کی چیزیں** چالو کریں: اسی صفحے پر **واٹس ایپ پر PDF بھیجیں** کے اوپر، یا **مزید**، **پرنٹ کی ترتیبات** میں۔ پھر ہر بل کے نیچے پروڈکٹ، تعداد اور رقم آتی ہے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -39,9 +39,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | پورا کھاتہ | Full khata |
 | واٹس ایپ پر PDF بھیجیں | Send PDF on WhatsApp |
 | لینا دینا | Lena Dena |
+| کھاتے کی PDF پر بل کی چیزیں | Bill items on the khata PDF |
 | مزید | More |
 | پرنٹ کی ترتیبات | Print settings |
-| کھاتے کی PDF پر بل کی چیزیں | Bill items on the khata PDF |
 
 ## Support
 

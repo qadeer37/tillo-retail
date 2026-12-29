@@ -1,8 +1,8 @@
 # Tillo Khata ۾ پنهنجو دڪان ڪيئن شروع ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/get-started
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/get-started
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلي مان Tillo Khata انسٽال ڪريو، پنهنجي ٻولي چونڊيو، ٻڌايو ته توهان ڇا وڪڻو ٿا، ۽ پهريون بل ٺاهيو. لڳ ڀڳ ٻه منٽ لڳن ٿا، ايپ مفت آهي ۽ انٽرنيٽ کان سواءِ به هلي ٿي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. گوگل پلي مان Tillo Khata انسٽال ڪري کوليو. پنهنجي ٻولي دٻايو، پوءِ **شروع ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «شروع ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-187320f4.webp)
 2. جيڪو توهان وڪڻو ٿا ان کي دٻايو، جيئن ڪرياڻو، فارميسي يا درزي، پوءِ **ايندڙ** دٻايو.
-   ![Tillo جي اسڪرين: «ڪرياڻو ۽ گروسري» (مٿي ساڄي پاسي)، «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-90091a91.webp)
+   ![Tillo جي اسڪرين: «ڪرياڻو ۽ گروسري» (مٿي ساڄي پاسي)، «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-fdafab07.webp)
 3. دڪان جو نالو ۽ موبائل نمبر لکو، يا خالي ڇڏي ڏيو ۽ پوءِ ڀريو. **ايندڙ** دٻايو.
    ![Tillo جي اسڪرين: «Madina General Store» (وچ ۾)، «ايندڙ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/setup-shop-f1145b0d.webp)
 4. چاهيو ته ننڍيون وڊيوز ڏسو، پوءِ **وڪڻڻ شروع ڪريو** دٻايو.

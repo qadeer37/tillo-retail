@@ -1,15 +1,15 @@
 # "Tillo کان پڇو" ڇا آهي ۽ ڪيئن استعمال ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/ask-tillo
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/ask-tillo
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 هي توهان جي پنهنجي دڪان جي سوالن جا جواب ڏئي ٿو، جيئن "هن هفتي سڀ کان وڌيڪ ڇا وڪاڻو؟" يا "آصف تي ڪيترو اڌار آهي؟". **حساب** کوليو، مٿي چيٽ جو بٽڻ دٻايو، ۽ سوال لکو يا چئو.
 
 ## طريقو
 
 1. **حساب** دٻايو، پوءِ مٿي چيٽ جو بٽڻ.
-   ![Tillo جي اسڪرين: «Tillo کان پڇو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-9e361f00.webp)
+   ![Tillo جي اسڪرين: «Tillo کان پڇو» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-5d805c57.webp)
 2. سوال لکو، يا مائيڪ دٻائي اردو، رومن اردو يا انگريزي ۾ چئو.
    ![Tillo جي اسڪرين: Tillo کان پڇو](https://tillopro.com/help/img/sd/ask-c9cb5f5a.webp)
 

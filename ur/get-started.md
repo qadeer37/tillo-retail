@@ -1,8 +1,8 @@
 # ٹلو کھاتہ میں اپنی دکان کیسے شروع کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/get-started
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/get-started
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلے سے ٹلو کھاتہ انسٹال کریں، اپنی زبان چنیں، بتائیں آپ کیا بیچتے ہیں، اور پہلا بل بنا لیں۔ تقریباً دو منٹ لگتے ہیں، ایپ مفت ہے اور انٹرنیٹ کے بغیر بھی چلتی ہے۔
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. گوگل پلے سے ٹلو کھاتہ انسٹال کر کے کھولیں۔ اپنی زبان پر ٹیپ کریں، پھر **شروع کریں** دبائیں۔
    ![ٹلو کی اسکرین: «شروع کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-df17ccaf.webp)
 2. جو آپ بیچتے ہیں اس پر ٹیپ کریں، جیسے کریانہ، فارمیسی یا درزی، پھر **اگلا** دبائیں۔
-   ![ٹلو کی اسکرین: «کریانہ و گروسری» (اوپر دائیں طرف)، «اگلا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/setup-eac71e65.webp)
+   ![ٹلو کی اسکرین: «کریانہ و گروسری» (اوپر دائیں طرف)، «اگلا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/setup-a7247501.webp)
 3. دکان کا نام اور موبائل نمبر لکھیں، یا خالی چھوڑ دیں اور بعد میں بھر لیں۔ **اگلا** دبائیں۔
    ![ٹلو کی اسکرین: «Madina General Store» (درمیان میں)، «اگلا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/setup-shop-acfafb05.webp)
 4. چاہیں تو چھوٹی ویڈیوز دیکھیں، پھر **بیچنا شروع کریں** دبائیں۔

@@ -1,8 +1,8 @@
 # په Tillo Khata کې خپل دوکان څنګه پیل کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/get-started
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/get-started
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 له ګوګل پلی څخه Tillo Khata نصب کړئ، خپله ژبه وټاکئ، ووایئ چې څه پلورئ، او لومړی بل جوړ کړئ. شاوخوا دوه دقیقې وخت نیسي، اپ وړیا دی او له انټرنېټ پرته هم کار کوي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. له ګوګل پلی څخه Tillo Khata نصب او خلاص کړئ. په خپله ژبه ټک وکړئ، بیا **پیل کړئ** ووهئ.
    ![د Tillo سکرین: پر «پیل کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/welcome-d31ac172.webp)
 2. په هغه څه ټک وکړئ چې تاسو یې پلورئ، لکه د خوراکي توکو دوکان، درملتون یا خیاط، بیا **بل** ووهئ.
-   ![د Tillo سکرین: پر «پرچون او ګروسري» (پاس ښي خوا ته)، «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-836ea104.webp)
+   ![د Tillo سکرین: پر «پرچون او ګروسري» (پاس ښي خوا ته)، «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-0501e2cd.webp)
 3. د دوکان نوم او د موبایل شمېره ولیکئ، یا یې تش پرېږدئ او وروسته یې ډک کړئ. **بل** ووهئ.
    ![د Tillo سکرین: پر «Madina General Store» (په منځ کې)، «بل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/setup-shop-1f2ce1c2.webp)
 4. که غواړئ لنډې ویډیوګانې وګورئ، بیا **پلور پیل کړئ** ووهئ.

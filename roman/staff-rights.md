@@ -1,8 +1,8 @@
 # Mulazim Tillo mein kya dekhe aur kya kare, ye kaise tay karen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/staff-rights
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/staff-rights
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Main phone par **Aur**, **Phones aur computer**, phir mulazim ke phone ke neeche **Ijazaten** dabayen. **Salesman** jaisa tayyar set chunen, ya har ijazat alag alag on ya band karen.
 

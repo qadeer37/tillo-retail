@@ -1,8 +1,8 @@
 # Bill par kisi cheez ki qeemat ya tadad kaise badlen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/change-price-on-bill
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/change-price-on-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Cheez ki line par pencil dabayen. Nayi qeemat ya tadad likhen, bill usi waqt badal jayega. Product ki apni qeemat agle bill ke liye wohi rehti hai.
 

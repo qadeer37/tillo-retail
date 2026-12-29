@@ -1,8 +1,8 @@
 # گاہک کو کوٹیشن کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/quotation
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/quotation
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 سامان بل پر ڈالیں اور **پیسے لیں** کی جگہ **کوٹیشن** دبائیں۔ گاہک چنیں، پھر کوٹیشن واٹس ایپ کریں یا پرنٹ کریں۔ جب تک آپ بیچیں نہیں، اسٹاک اور کھاتہ نہیں بدلتا۔
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **بیچیں** پر چیزیں اپنی دی ہوئی قیمتوں کے ساتھ ڈالیں، پھر **کوٹیشن** دبائیں۔
    ![ٹلو کی اسکرین: «کوٹیشن» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/sell-bill-6f05daef.webp)
 2. گاہک چنیں۔ کوٹیشن آپ کی دکان کے نام کے ساتھ ایک صفحے پر کھل جائے گی۔
-   ![ٹلو کی اسکرین: کوٹیشن بنائیں](https://tillopro.com/help/img/ur/quote-b7cbdd7f.webp)
+   ![ٹلو کی اسکرین: کوٹیشن بنائیں](https://tillopro.com/help/img/ur/quote-10ebdc4a.webp)
 3. اسے تصویر یا PDF بنا کر واٹس ایپ کریں، یا پرنٹ کریں۔
    ![ٹلو کی اسکرین: «WhatsApp» (نیچے بائیں طرف)، «پرنٹ» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/quote-cf662461.webp)
 4. گاہک خرید لے تو **کھاتہ** میں اس کے صفحے سے کوٹیشن کھولیں اور **سیل بنائیں** دبائیں۔

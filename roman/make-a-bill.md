@@ -1,8 +1,8 @@
 # Tillo Khata mein bill kaise banayen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par har cheez scan karen ya naam se dhoonden, **Paise len** dabayen, naqad, udhaar ya QR chunen, aur **Sale mukammal karen** daba den. Bill, stock aur din ka hisaab aik sath mehfooz ho jata hai.
 
@@ -14,11 +14,11 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
    ![Tillo ki screen: “Product talash karen” (upar baen taraf), “List” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/sell-scan-6c1bec60.webp)
 3. Tadad + aur − se badlen. Kul raqam **Paise len** ke button par likhi hai. Bill tayyar ho jaye to use dabayen.
    ![Tillo ki screen: “1” (darmiyan mein daen taraf), “Paise len” (neeche) par nishan hai](https://tillopro.com/help/img/ro/sell-bill-230570b1.webp)
-4. **Naqd** pehle se chuna hua hai. Gahak ne jo note diya us par tap karen, Tillo bata dega kitne wapas karne hain.
+4. **Cash** pehle se chuna hua hai. Gahak ne jo note diya us par tap karen, Tillo bata dega kitne wapas karne hain.
    ![Tillo ki screen: “Poore” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-d47b5884.webp)
 5. **Sale mukammal karen** dabayen. Aap wapas **Becho** par aa jayenge, jahan se bill print ya WhatsApp kar sakte hain.
    ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-cash-1b789d5a.webp)
-   ![Tillo ki screen: “Print” (darmiyan mein baen taraf), “WhatsApp” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-95e76fcb.webp)
+   ![Tillo ki screen: “Print” (darmiyan mein baen taraf), “WhatsApp” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/sell-saved-164b7288.webp)
 
 ## Yaad rakhen
 
@@ -55,7 +55,7 @@ Ji haan. Bechna, print, khata aur reports sab internet ke baghair chalte hain.
 | Barcode scan | Scan barcode |
 | Product talash karen | Search product |
 | List | List |
-| Naqd | Cash |
+| Cash | Cash |
 | Saaf karen | Clear |
 | Wapas karen | Undo |
 | Save karen aur bill mein dalen | Save & add to bill |

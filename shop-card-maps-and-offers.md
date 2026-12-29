@@ -1,8 +1,8 @@
 # How do I make a shop card, get on Google Maps, or send offers to customers?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Extras**. There you can make a picture card of your shop, put the shop on Google Maps step by step, send offers on WhatsApp, and be reminded of electricity, gas and rent bills.
 

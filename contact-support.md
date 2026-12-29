@@ -1,21 +1,21 @@
 # How do I contact Tillo Khata support?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/contact-support
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/contact-support
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ask the app first: tap **More**, **Help**, and type or say your question. To talk to our team, tap **Help on WhatsApp**, or message Tillo on WhatsApp at +92 312 3245056 (0312-3245056 inside Pakistan).
 
 ## Steps
 
 1. Tap **More**, then **Help** at the top. Type your question, or tap the microphone and say it. The steps open with pictures.
-   ![Tillo screen: “Help” (at the top) marked](https://tillopro.com/help/img/en/more-bff2e984.webp)
+   ![Tillo screen: “Help” (at the top) marked](https://tillopro.com/help/img/en/more-5672b217.webp)
    ![Tillo screen: “Speak” (at the top on the right) marked](https://tillopro.com/help/img/en/help-b944df44.webp)
 2. Still stuck? In **More** scroll down and tap **Help on WhatsApp**. WhatsApp opens a chat with Tillo.
    ![Tillo screen: “Help on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/more-below-bfe647b8.webp)
 3. Say what you were doing and what happened, and send a screenshot of the screen.
 4. Send Tillo's version too. It is at the very end of **More**.
-   ![Tillo screen: “Tillo Khata” (at the bottom on the left) marked](https://tillopro.com/help/img/en/more-end-6e8b82c3.webp)
+   ![Tillo screen: “Tillo Khata” (at the bottom on the left) marked](https://tillopro.com/help/img/en/more-end-5095d099.webp)
 
 ## Good to know
 

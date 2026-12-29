@@ -1,8 +1,8 @@
 # The stock of a product is wrong. How do I correct it?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/fix-stock
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/fix-stock
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type how many and why, and save. To see why it was wrong, tap **Product ledger**.
 
@@ -11,9 +11,9 @@ Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type ho
 1. Tap **Products** and open the product. Tap **Adjust stock**.
    ![Tillo screen: “Adjust stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-below-0d389049.webp)
 2. Choose **Add** if you have more than Tillo shows, or **Reduce** if you have less.
-   ![Tillo screen: “Add” (in the middle) marked](https://tillopro.com/help/img/en/product-adjust-88465a95.webp)
+   ![Tillo screen: “Add” (in the middle) marked](https://tillopro.com/help/img/en/product-adjust-6ebac3f7.webp)
 3. Type how many, choose why, such as counted, expired or damaged, and save.
-   ![Tillo screen: (at the bottom), “Remove from stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-reduce-00400298.webp)
+   ![Tillo screen: (at the bottom), “Remove from stock” (at the bottom) marked](https://tillopro.com/help/img/en/product-reduce-448da6cd.webp)
 
 ## Good to know
 
@@ -32,6 +32,10 @@ Use **Reduce** and choose expired or damaged. Their cost shows as a loss in **Hi
 ### Stock does not go down when I sell.
 
 Tillo counts stock only for products that have a number under **In stock now**. Type what you have now, and it counts from there.
+
+### Where do I see a product's opening stock and its balance after every sale?
+
+Open the product and tap **Product ledger**. It starts from the opening stock and shows what every sale took out, what every purchase put in, and the balance after each. Print it or send it on WhatsApp from the same page.
 
 ## Related guides
 

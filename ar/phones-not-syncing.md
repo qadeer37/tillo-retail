@@ -1,8 +1,8 @@
 # فواتير هاتف لا تظهر على الهاتف الآخر. ماذا أفعل؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/phones-not-syncing
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/phones-not-syncing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 صل الهاتفين بالإنترنت وافتح Tillo عليهما. في **المزيد**، **الهواتف** يجب أن تظهر تحت كل هاتف **تمت المزامنة**. الفواتير الصادرة دون إنترنت تُرسل عندما يتصل الهاتف من جديد.
 

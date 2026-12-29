@@ -1,8 +1,8 @@
 # پرچون او عمده جلا بیې څنګه وساتو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر توکي **د عمده بیه** ولیکئ. په **پلورل** کې د بل پر سر **عمده** ووهئ، هر توکی خپلې عمده بیې ته ځي.
 

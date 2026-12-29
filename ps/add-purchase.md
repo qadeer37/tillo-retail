@@ -1,26 +1,26 @@
 # له سپلایر څخه پېرل شوی مال (پېرود) څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/add-purchase
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-purchase
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او **پېرود** ووهئ. هر توکی سکین کړئ، شمېر او نرخ یې ولیکئ، **سټاک ته ور زیات کړئ** ووهئ، سپلایر وټاکئ او ورکړې پیسې ولیکئ. سټاک زیاتېږي او پاتې پیسې د سپلایر په کاته کې راځي.
 
 ## ګامونه
 
 1. **توکي**، بیا لاندې **پېرود** ووهئ.
-   ![د Tillo سکرین: پر «پېرود» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-721dcf48.webp)
+   ![د Tillo سکرین: پر «پېرود» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-d1994dc6.webp)
 2. هر راغلی توکی سکین کړئ یا یې په **توکی ولټوئ** ولټوئ. پر کرښه یې ټک وکړئ او ولیکئ چې څو راغلي او په کوم نرخ.
    ![د Tillo سکرین: پر «توکی ولټوئ» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/purchase-1f83aa75.webp)
-   ![د Tillo سکرین: پېرل شوی مال ولیکئ](https://tillopro.com/help/img/ps/purchase-line-18c7cac2.webp)
+   ![د Tillo سکرین: پېرل شوی مال ولیکئ](https://tillopro.com/help/img/ps/purchase-line-b50ccf1c.webp)
 3. **سټاک ته ور زیات کړئ** ووهئ.
    ![د Tillo سکرین: پر «سټاک ته ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-75cdd264.webp)
 4. سپلایر وټاکئ، هغه پیسې ولیکئ چې اوس مو ورکړې، او **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «سپلایر (اختیاري)» (لاندې)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-pay-e4de3bf8.webp)
+   ![د Tillo سکرین: پر «سپلایر (اختیاري)» (لاندې)، «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/purchase-pay-71523785.webp)
 
 ## په یاد ولرئ
 
-- که د کرښې ټولې پیسې ولیکئ، Tillo نرخ پخپله راباسي. په درملتون کې چې کوم درمل وړیا راغلي وي، د **وړیا** لاندې یې ولیکئ.
+- که د کرښې ټولې پیسې ولیکئ، Tillo نرخ پخپله راباسي. که شرکت څه وړیا درکړي وي، لکه له 12 سره 1، د **وړیا** لاندې یې ولیکئ.
 
 ## نورې پوښتنې
 

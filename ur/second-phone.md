@@ -1,8 +1,8 @@
 # ٹلو کھاتہ دوسرے فون پر کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/second-phone
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/second-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دکان والے فون پر **مزید**، پھر **فونز اور کمپیوٹر**، پھر **فون جوڑیں** دبائیں۔ نئے فون پر **دکان سے جڑیں (دوسرا فون)** دبا کر کوڈ اسکین کریں۔ 5 فون تک ایک ہی سامان، بل، کھاتہ اور اسٹاک پر مفت چلتے ہیں۔
 

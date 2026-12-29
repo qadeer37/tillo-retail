@@ -1,20 +1,20 @@
 # رپورٹس کیسے دیکھیں، اور PDF یا ایکسل میں کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **رپورٹس** میں سیل، منافع، پروڈکٹس، اسٹاک، خریداری، کھاتہ اور خرچوں کی رپورٹس ہیں۔ رپورٹ پرنٹ کریں یا PDF بنا کر واٹس ایپ کریں۔ ایکسل کے لیے **مزید**، **ڈیٹا ایکسپورٹ کریں** پر جائیں۔
 
 ## طریقہ
 
 1. **مزید** دبائیں، پھر **رپورٹس**۔ جو رپورٹ چاہیے اس پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «رپورٹس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-ce02a869.webp)
-   ![ٹلو کی اسکرین: رپورٹس، PDF اور ایکسل](https://tillopro.com/help/img/ur/reports-ecb9f699.webp)
+   ![ٹلو کی اسکرین: «رپورٹس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/more-0cb988f4.webp)
+   ![ٹلو کی اسکرین: رپورٹس، PDF اور ایکسل](https://tillopro.com/help/img/ur/reports-a0806881.webp)
 2. اوپر دن چنیں۔ کسی دن کی لکیر پر ٹیپ کریں تو اسی دن کی تفصیل آ جاتی ہے۔
-   ![ٹلو کی اسکرین: (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/report-sales-7f89e7aa.webp)
+   ![ٹلو کی اسکرین: (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/report-sales-01f4be8a.webp)
 3. پرنٹ کرنے یا PDF بھیجنے کے لیے رپورٹ کے اوپر واٹس ایپ یا پرنٹ کا بٹن دبائیں۔
-   ![ٹلو کی اسکرین: «WhatsApp» (اوپر بائیں طرف)، «پرنٹ» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/report-sales-677eadd0.webp)
+   ![ٹلو کی اسکرین: «WhatsApp» (اوپر بائیں طرف)، «پرنٹ» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/report-sales-07d22db0.webp)
 4. ایکسل کے لیے **مزید**، پھر **ڈیٹا ایکسپورٹ کریں** دبائیں۔ فائل میں جو چاہیے اس پر ٹک کریں: سیل، پروڈکٹس، کھاتہ وغیرہ۔
    ![ٹلو کی اسکرین: «پروڈکٹس» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/export-dad51f52.webp)
 5. کوئی کالم نکالنا ہو تو اس کے ساتھ **سب کالم** دبائیں۔ سبز کالم فائل میں جاتے ہیں۔

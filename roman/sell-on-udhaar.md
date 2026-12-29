@@ -1,8 +1,8 @@
 # Udhaar par kaise bechen, ya kuch raqam abhi kaise len?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Paise len** dabayen, phir **Udhaar**, gahak chunen ya naya likhen, aur **Sale mukammal karen** dabayen. Kuch raqam abhi mile to **Abhi diye (baqi khate mein)** mein likhen, baqi us ke khate mein chali jayegi.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. Gahak par tap karen, ya naya naam likhen. Mobile number zaroori nahi, magar us se yaad dihani bhej sakte hain.
    ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-631ccf76.webp)
 3. Kuch raqam abhi de to **Abhi diye (baqi khate mein)** mein likhen.
-   ![Tillo ki screen: “Abhi diye (baqi khate mein)” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-be7c84ef.webp)
+   ![Tillo ki screen: “Abhi diye (baqi khate mein)” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-b50d90c9.webp)
 4. **Sale mukammal karen** dabayen. Bill **Khata** mein gahak ke page par aa jayega.
    ![Tillo ki screen: “Sale mukammal karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/pay-udhaar-customer-45aaa683.webp)
 
@@ -21,11 +21,15 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### Gahak ne bill se kam naqad diya.
 
-**Naqd** mein jitna diya wo likhen. Tillo batayega kitna kam hai aur aik tap se use udhaar par daal dega.
+**Cash** mein jitna diya wo likhen. Tillo batayega kitna kam hai aur aik tap se use udhaar par daal dega.
 
 ### Kya gahak ka naam likhe baghair bill ki kuch raqam baqi reh sakti hai?
 
 Ji haan, agar **Aur**, **Settings** mein **Kuch abhi, baqi baad mein** on karen. Baqi raqam usi bill par rehti hai jab tak aap **Tamam bill** se wusool na kar len.
+
+### Gahak ne bill ki kuch raqam di. Kya baqi raqam agle bill par aati hai?
+
+Ji haan. Wo gahak ke page, us ke agle bill aur khate ki PDF mein baqi raqam mein shamil hoti hai. Wo agle bill ke sath den ya aap un ke page par **Wasool hue** se len, raqam pehle udhaar se kam hoti hai, phir un billon se jin ki kuch raqam baqi hai, sab se purana bill pehle.
 
 ## Milte julte guide
 
@@ -42,11 +46,12 @@ Ji haan, agar **Aur**, **Settings** mein **Kuch abhi, baqi baad mein** on karen.
 | Sale mukammal karen | Complete sale |
 | Abhi diye (baqi khate mein) | Paid now (rest goes to khata) |
 | Khata | Khata |
-| Naqd | Cash |
+| Cash | Cash |
 | Aur | More |
 | Settings | Settings |
 | Kuch abhi, baqi baad mein | Bills paid in part |
 | Tamam bill | All bills |
+| Wasool hue | Received |
 
 ## Support
 

@@ -1,8 +1,8 @@
 # Apni dukan ka online store kaise banayen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Extras**, **Mera online store banayen** kholen. Dukan ka naam aur WhatsApp number likhen aur number verify karen. Dukan ka apna web page ban jata hai jahan gahak saman aur qeematen dekh kar order karte hain.
 
@@ -35,6 +35,10 @@ Product kholen aur **Aap ke online store par** band kar den.
 ### Kya store par thok qeematen dikha sakte hain?
 
 Ji haan. Store ke page par **Gahak kaun si qeemat dekhen** mein **Thok** chunen. Jis product ki thok qeemat na ho woh parchoon qeemat par dikhti hai.
+
+### Gahak store par kis zaban mein talash kar sakte hain?
+
+Urdu, Roman Urdu ya English mein, chahe aap ne product ka naam kisi bhi zaban mein likha ho. "چینی" naam ki product cheeni aur sugar likhne par bhi mil jati hai.
 
 ## Milte julte guide
 

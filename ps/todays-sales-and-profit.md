@@ -1,19 +1,19 @@
 # د نن ورځې پلور او ګټه څنګه وګورم؟ ګټه ولې نه ښکاري یا غلطه ده؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/todays-sales-and-profit
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** ووهئ. د نن، اونۍ یا میاشتې پلور، نغدې، پور او ګټه ښیي. د ګټې لپاره د پلورل شوي مال د پېر بیه پکار ده، نو پر توکو د پېر بیې ولیکئ.
 
 ## ګامونه
 
 1. **حساب** ووهئ. **نن**، **اونۍ** یا **میاشت** وټاکئ، یا د نورو ورځو لپاره کلیز ووهئ.
-   ![د Tillo سکرین: پر «نن» (پاس ښي خوا ته)، «نېټې وټاکئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-913d094f.webp)
+   ![د Tillo سکرین: پر «نن» (پاس ښي خوا ته)، «نېټې وټاکئ» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-9a1ce214.webp)
 2. ښکته **ګټه (اټکلي)** ته ولاړ شئ. که ځینې توکي د پېر بیه نه لري، **د پېر بیې** ووهئ او ویې لیکئ.
-   ![د Tillo سکرین: پر «ګټه (اټکلي)» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-profit-b4fd3a7a.webp)
+   ![د Tillo سکرین: پر «ګټه (اټکلي)» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-profit-61847c7c.webp)
 3. د ورځې حساب ځان یا شریک ته د لېږلو لپاره **لنډیز په واټس اپ ولېږئ** ووهئ.
-   ![د Tillo سکرین: پر «لنډیز په واټس اپ ولېږئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/hisaab-below-32a34412.webp)
+   ![د Tillo سکرین: پر «لنډیز په واټس اپ ولېږئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/hisaab-below-98fa8a8d.webp)
 
 ## نورې پوښتنې
 

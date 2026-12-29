@@ -1,8 +1,8 @@
 # Tillo منهنجي زڪوات جو حساب ڪيئن لڳائي ٿو؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/zakat
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/zakat
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **زڪوات** کوليو. Tillo گلو، اسٽاڪ، وٺڻ وارو اڌار ۽ بينڪ جي رقم جمع ڪري ٿو، جيڪو توهان کي ڏيڻو آهي اهو ڪڍي ٿو، ۽ نصاب کان مٿي هجي ته 2.5% ٻڌائي ٿو. هر لائين توهان بدلائي سگهو ٿا.
 
@@ -10,11 +10,11 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 1. **وڌيڪ** دٻايو، پوءِ **زڪوات**. جنهن ڏينهن توهان جو زڪوات جو سال شروع ٿئي ٿو اهو چونڊيو، مثال طور 1 رمضان.
    ![Tillo جي اسڪرين: «زڪوات» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-f3c2f7b0.webp)
-   ![Tillo جي اسڪرين: زڪوات جو حساب](https://tillopro.com/help/img/sd/zakat-9842a150.webp)
+   ![Tillo جي اسڪرين: زڪوات جو حساب](https://tillopro.com/help/img/sd/zakat-a57cefa2.webp)
 2. هر لائين ڏسڻ لاءِ **حساب** دٻايو. لائين بدلائڻ يا ڇڏڻ لاءِ ان کي دٻايو.
-   ![Tillo جي اسڪرين: «حساب» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/zakat-6b7527a7.webp)
+   ![Tillo جي اسڪرين: «حساب» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/zakat-d93213b6.webp)
 3. زڪوات ڏيو ته **زڪوات ادا ڪريو** دٻايو، ڪيتري ڏني ۽ ڪنهن کي، اهو لکو. Tillo ٻڌائيندو رهي ٿو ته ڪيتري باقي آهي.
-   ![Tillo جي اسڪرين: «زڪوات ادا ڪريو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/zakat-6071171c.webp)
+   ![Tillo جي اسڪرين: «زڪوات ادا ڪريو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/zakat-4514c257.webp)
 
 ## ياد رکو
 

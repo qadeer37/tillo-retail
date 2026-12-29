@@ -1,8 +1,8 @@
 # ڇا Tillo Khata مفت آهي، انٽرنيٽ کان سواءِ هلي ٿو، ۽ ڇا منهنجو ڊيٽا محفوظ آهي؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/free-and-internet
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/free-and-internet
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tillo Khata هر دڪان لاءِ مفت آهي، نه آزمائشي مدت، نه لائسنس، نه مهيني جي فيس. وڪڻڻ، پرنٽ، کاتو، اسٽاڪ ۽ رپورٽون انٽرنيٽ کان سواءِ هلن ٿا. دڪان جو ڊيٽا توهان جي پنهنجي فون تي آهي ۽ بيڪ اپ توهان جي پنهنجي گوگل اڪائونٽ ۾.
 

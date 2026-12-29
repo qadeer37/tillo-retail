@@ -1,8 +1,8 @@
 # ڪارو (ڊارڪ) ٿيم ڪيئن لڳائجي، اسڪرين کي بند ٿيڻ کان ڪيئن روڪجي، يا وڪري جو طريقو ڪيئن بدلائجي؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/settings
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **سيٽنگون** کوليو. **ٿيم** ۾ **روشن**، **ڪارو** يا **فون جهڙو** چونڊيو. ان جي هيٺان بٽڻ وڪري جو طريقو بدلائين ٿا، ۽ آخر ۾ چونڊيو ته اسڪرين ڪيتري دير روشن رهي.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. **ٿيم** ۾ **روشن**، **ڪارو** يا **فون جهڙو** چونڊيو.
    ![Tillo جي اسڪرين: «روشن» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/settings-111c322e.webp)
 3. هيٺ هر بٽڻ سان لکيل آهي ته اهو ڇا ٿو ڪري. جيڪي توهان جي دڪان لاءِ ٺيڪ هجن، اهي آن ڪريو.
-   ![Tillo جي اسڪرين: «هر شيءِ الڳ لائين ۾» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/settings-23645f39.webp)
+   ![Tillo جي اسڪرين: «هر شيءِ الڳ لائين ۾» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/settings-below-a32bffce.webp)
 4. بلڪل هيٺ وڃو. **آخري اسڪين يا ٽچ کانپوءِ اسڪرين ڪيتري دير روشن رهي** ۾ منٽ چونڊيو، يا **هميشه**.
    ![Tillo جي اسڪرين: «هميشه» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/settings-end-e1bdb04d.webp)
 

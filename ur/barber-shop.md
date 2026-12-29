@@ -1,18 +1,18 @@
 # حجام کی دکان یا سیلون میں ٹلو کھاتہ کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/barber-shop
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **آپ کیا بیچتے ہیں؟** میں **حجام و سیلون** چنیں۔ پھر **بیچیں** تیار ریٹ لسٹ پر کھلتا ہے: کٹنگ، شیو، فیشل اور مزید۔ جو کام کیا اس پر + دبائیں، پھر **پیسے لیں**۔
 
 ## طریقہ
 
 1. نئی دکان: ٹلو سیٹ اپ کرتے ہوئے **آپ کیا بیچتے ہیں؟** میں **حجام و سیلون** چنیں۔ پہلے سے ٹلو چلا رہے ہیں: **مزید** دبائیں، پھر دکان کا نام، یہی چنیں اور **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «حجام و سیلون» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/setup-kinds-0ef3e573.webp)
+   ![ٹلو کی اسکرین: «حجام و سیلون» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/setup-kinds-0e77d448.webp)
 2. **بیچیں** آپ کے ریٹ پر کھلتا ہے۔ جو جو کام کیا اس پر + دبائیں، پھر **پیسے لیں**۔ کوئی ریٹ پہلی بار لگے تو ٹلو پوچھتا ہے کہ ٹھیک ہے یا نہیں۔
-   ![ٹلو کی اسکرین: حجام کی دکان یا سیلون میں ٹلو](https://tillopro.com/help/img/ur/barber-sell-d0e26fe1.webp)
-   ![ٹلو کی اسکرین: «پیسے لیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/barber-bill-a44ab100.webp)
+   ![ٹلو کی اسکرین: حجام کی دکان یا سیلون میں ٹلو](https://tillopro.com/help/img/ur/barber-sell-d3e53883.webp)
+   ![ٹلو کی اسکرین: «پیسے لیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/barber-bill-384b6ce5.webp)
 3. کام کس نے کیا، یہ جاننے کے لیے **مزید**، **سیٹنگز** میں **سیلز مین** چالو کریں (سیلون میں ٹلو انہیں کاریگر کہتا ہے)۔ ہر ایک کو کمیشن کے ساتھ شامل کریں۔
    ![ٹلو کی اسکرین: «کاریگر» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/barber-karigar-1c4125b3.webp)
 4. **ادائیگی** پر جس نے کام کیا اس کا نام دبائیں۔ **رپورٹس** میں ہر ایک کا کام اور کمیشن دکھتا ہے۔

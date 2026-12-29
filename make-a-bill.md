@@ -1,8 +1,8 @@
 # How do I make a bill in Tillo Khata?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/make-a-bill
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/make-a-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell**, scan each item or find it by name, tap **Pay**, choose cash, udhaar or QR, and tap **Complete sale**. The bill, the stock and the day's hisaab are saved together.
 
@@ -18,7 +18,7 @@ On **Sell**, scan each item or find it by name, tap **Pay**, choose cash, udhaar
    ![Tillo screen: “Exact” (in the middle) marked](https://tillopro.com/help/img/en/pay-cash-c581edc2.webp)
 5. Tap **Complete sale**. You are back on **Sell**, where you can print the bill or send it on WhatsApp.
    ![Tillo screen: “Complete sale” (at the bottom) marked](https://tillopro.com/help/img/en/pay-cash-88587325.webp)
-   ![Tillo screen: “Print” (in the middle on the left), “WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/sell-saved-c1a144fc.webp)
+   ![Tillo screen: “Print” (in the middle on the left), “WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/sell-saved-df0234ff.webp)
 
 ## Good to know
 
@@ -55,7 +55,7 @@ Yes. Selling, printing, khata and reports all work without internet.
 | Scan barcode | Scan barcode | بارکوڈ اسکین | Barcode scan | بارڪوڊ اسڪين | بارکوډ سکین | مسح الباركود |
 | Search product | Search product | پروڈکٹ تلاش کریں | Product talash karen | شيءِ ڳوليو | توکی ولټوئ | البحث عن منتج |
 | List | List | فہرست | List | لسٽ | لېست | القائمة |
-| Cash | Cash | نقد | Naqd | نقد | نغدې | نقدًا |
+| Cash | Cash | نقد | Cash | نقد | نغدې | نقدًا |
 | Clear | Clear | صاف کریں | Saaf karen | صاف ڪريو | پاک یې کړئ | إفراغ |
 | Undo | Undo | واپس کریں | Wapas karen | واپس ڪريو | بېرته یې کړئ | تراجع |
 | Save & add to bill | Save & add to bill | محفوظ کریں اور بل میں ڈالیں | Save karen aur bill mein dalen | محفوظ ڪريو ۽ بل ۾ وجهو | خوندي او بل ته ور زیات کړئ | حفظ وإضافة إلى الفاتورة |

@@ -1,18 +1,18 @@
 # Apni products ke barcode ya qeemat wale label kaise chhapen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/barcode-labels
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/barcode-labels
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Stock ginen** ke sath label ka button dabayen. Products aur har aik ke label ki tadad chunen, phir print karen. Jin par barcode nahi unhen dukan ka apna barcode mil jata hai.
 
 ## Tareeqa
 
 1. **Saman** kholen aur **Stock ginen** ke sath label ka button dabayen.
-   ![Tillo ki screen: “Label print karen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-ac2fb57d.webp)
+   ![Tillo ki screen: “Label print karen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-444e5486.webp)
 2. Pehli baar **Set up karen** dabayen aur apna printer, label ka size, aur kya chhape ye chunen: barcode ya QR, dukan ka naam aur qeemat.
    ![Tillo ki screen: “Set up karen” (upar) par nishan hai](https://tillopro.com/help/img/ro/labels-30e6f323.webp)
-   ![Tillo ki screen: Barcode aur qeemat ke label](https://tillopro.com/help/img/ro/label-printer-724ed2a0.webp)
+   ![Tillo ki screen: Barcode aur qeemat ke label](https://tillopro.com/help/img/ro/label-printer-8a3543b1.webp)
 3. Jin products par label lagana hai un par tap karen aur tadad likhen.
    ![Tillo ki screen: “Basmati rice” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/labels-45dbc514.webp)
 4. Neeche print ka button dabayen.

@@ -1,21 +1,21 @@
 # سپلائر جو کاتو ڪيئن رکون ۽ ادائگي ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/supplier-khata
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/supplier-khata
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو ۽ **سپلائر** دٻايو. توهان جيڪا خريداري لکو ٿا اها ان ئي سپلائر جي کاتي ۾ وڃي ٿي. رقم ڏيو ته سپلائر کولي **ادا ڪيا** دٻايو.
 
 ## طريقو
 
 1. **کاتو** دٻايو، پوءِ مٿي **سپلائر**. نئون سپلائر **سپلائر** سان شامل ڪريو.
-   ![Tillo جي اسڪرين: «سپلائر» (مٿي)، «سپلائر» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/suppliers-0b79a9a9.webp)
+   ![Tillo جي اسڪرين: «سپلائر» (مٿي)، «سپلائر» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/suppliers-f196e67e.webp)
 2. سپلائر دٻايو، هر خريداري ۽ ادائگي ان کان پوءِ جي باقي سان ڏسبي.
-   ![Tillo جي اسڪرين: سپلائر جو کاتو](https://tillopro.com/help/img/sd/supplier-7b79b72b.webp)
+   ![Tillo جي اسڪرين: سپلائر جو کاتو](https://tillopro.com/help/img/sd/supplier-54e39835.webp)
 3. **ادا ڪيا** دٻايو، رقم لکو، نقد يا بينڪ چونڊيو ۽ محفوظ ڪريو. نقد گلي مان گهٽجي وڃي ٿو.
-   ![Tillo جي اسڪرين: «ادا ڪيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-2f67e026.webp)
+   ![Tillo جي اسڪرين: «ادا ڪيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-4077d661.webp)
 4. ان کان آيل مال لکڻ لاءِ **خريداري ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «خريداري ڪريو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-bd9041c5.webp)
+   ![Tillo جي اسڪرين: «خريداري ڪريو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-a889de2a.webp)
 
 ## وڌيڪ سوال
 

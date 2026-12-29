@@ -1,19 +1,19 @@
 # How do I count the galla (cash) at the end of the day?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/count-galla
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/count-galla
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hisaab**, then **Count galla**. Type the cash you counted. Tillo says if it is right, extra or short. Tap **Close day**.
 
 ## Steps
 
 1. In the morning tap **Cash at start of day** in **Hisaab** and type the change you put in the galla.
-   ![Tillo screen: “Cash at start of day” (in the middle) marked](https://tillopro.com/help/img/en/hisaab-02343f4e.webp)
+   ![Tillo screen: “Cash at start of day” (in the middle) marked](https://tillopro.com/help/img/en/hisaab-0dfbb785.webp)
 2. At closing tap **Count galla**. Type the total, or tap **Count notes** and type how many of each note.
-   ![Tillo screen: “Count galla” (in the middle on the right) marked](https://tillopro.com/help/img/en/hisaab-a9cc9636.webp)
+   ![Tillo screen: “Count galla” (in the middle on the right) marked](https://tillopro.com/help/img/en/hisaab-74dc7c32.webp)
 3. See the difference and tap **Close day**.
-   ![Tillo screen: “Close day” (in the middle on the right) marked](https://tillopro.com/help/img/en/count-galla-b4d6aee6.webp)
+   ![Tillo screen: “Close day” (in the middle on the right) marked](https://tillopro.com/help/img/en/count-galla-f1b39244.webp)
 
 ## Good to know
 

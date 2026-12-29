@@ -1,8 +1,8 @@
 # دکان کا کارڈ کیسے بنائیں، گوگل میپس پر کیسے آئیں، یا گاہکوں کو آفر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایکسٹرا** کھولیں۔ یہاں دکان کا تصویری کارڈ بنتا ہے، دکان قدم بہ قدم گوگل میپس پر آتی ہے، واٹس ایپ پر آفرز جاتی ہیں، اور بجلی، گیس اور کرائے کے بل یاد دلائے جاتے ہیں۔
 

@@ -1,8 +1,8 @@
 # رسید کا سائز، سمت یا لکھائی کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **پرنٹ کی ترتیبات** کھولیں۔ کاغذ کی چوڑائی، لکھائی کا سائز، بائیں سے دائیں یا اردو کے لیے دائیں سے بائیں، اور کون سا QR چھپے، یہ سب یہیں چنیں۔ اسکرین پر تصویر دکھاتی ہے کہ رسید کیسی لگے گی۔
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **مزید** دبائیں، پھر **پرنٹ کی ترتیبات**۔
    ![ٹلو کی اسکرین: «پرنٹ کی ترتیبات» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-eafe5a4c.webp)
 2. **کاغذ کی چوڑائی** اور **رسید کا فونٹ سائز** چنیں۔ اردو رسید کے لیے **دائیں سے بائیں (اردو)** چنیں۔
-   ![ٹلو کی اسکرین: «58 ملی میٹر (چھوٹا)» (درمیان میں دائیں طرف)، «چھوٹا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-receipt-33f4def0.webp)
+   ![ٹلو کی اسکرین: «58 ملی میٹر (چھوٹا)» (درمیان میں دائیں طرف)، «چھوٹا» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-receipt-efa73467.webp)
 3. **رسید پر QR** میں ادائیگی کا QR، گوگل میپس پر دکان کا مقام، یا کوئی QR نہیں، چنیں۔ پہلے **مزید** میں **میرا ادائیگی QR** لگائیں، یا **ایکسٹرا** میں گوگل میپس کا لنک۔
    ![ٹلو کی اسکرین: «QR نہیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/printer-below-7cc84fd4.webp)
 
@@ -28,6 +28,18 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### کیا کسی ایک بل پر نوٹ لکھ سکتا ہوں؟
 
 جی ہاں۔ **بیچیں** پر سامان کے نیچے **نوٹ** دبائیں۔ وہ اسی بل پر چھپے گا۔
+
+### کیا ایک ہی نوٹ ہر بل پر آ سکتا ہے؟
+
+جی ہاں۔ **مزید**، **سیٹنگز** میں **ہر بل پر نوٹ** دبائیں، نوٹ لکھیں اور **محفوظ کریں** دبائیں۔ پھر وہ ہر نئے بل پر خود آئے گا۔ کسی ایک بل پر اسے بدلنا یا ہٹانا ہو تو سامان کے نیچے **نوٹ** دبائیں۔
+
+### رسید سے "شکریہ! دوبارہ تشریف لائیں" کیسے ختم ہو گا؟
+
+گوگل پلے سے ٹلو کھاتہ اپ ڈیٹ کریں، پھر یہ لائن رسید پر نہیں چھپے گی۔ وہاں اپنی لائن چاہیے تو **مزید** میں دکان کے نام والا کارڈ کھولیں اور **رسید کے نیچے کی سطر** میں لکھیں۔
+
+### کیا رسید کا ڈیزائن بدل سکتے ہیں؟
+
+جی ہاں۔ **پرنٹ کی ترتیبات** میں **رسید کا ڈیزائن** کے نیچے **ڈیزائن 1** یا **ڈیزائن 2** پر ٹیپ کریں۔ دونوں میں آپ کی دکان کا نام دکھتا ہے۔ پھر ہر رسید اسی ڈیزائن میں چھپے گی، آپ کے سب فونز اور کمپیوٹر پر۔
 
 ## ملتے جلتے گائیڈ
 
@@ -50,6 +62,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | رسید پر قیمت دکھائیں | Show price on receipt |
 | بیچیں | Sell |
 | نوٹ | Note |
+| سیٹنگز | Settings |
+| ہر بل پر نوٹ | Note on every bill |
+| محفوظ کریں | Save |
+| رسید کے نیچے کی سطر | Line at the bottom of receipts |
+| رسید کا ڈیزائن | Receipt design |
+| ڈیزائن 1 | Design 1 |
+| ڈیزائن 2 | Design 2 |
 
 ## Support
 

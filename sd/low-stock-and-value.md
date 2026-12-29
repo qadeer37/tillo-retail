@@ -1,19 +1,19 @@
 # ڪيئن ڏسان ته ڇا ختم ٿي رهيو آهي ۽ اسٽاڪ ڪيتري جو آهي؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/low-stock-and-value
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/low-stock-and-value
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو. ڇا خريد ڪرڻو آهي اهو ڏسڻ لاءِ مٿي **گهٽ اسٽاڪ** يا **اسٽاڪ ختم** دٻايو. اسٽاڪ ۾ لڳل رقم لاءِ **اسٽاڪ جي قيمت** دٻايو.
 
 ## طريقو
 
 1. **شيون** دٻايو، پوءِ مٿي **گهٽ اسٽاڪ** يا **اسٽاڪ ختم**.
-   ![Tillo جي اسڪرين: «گهٽ اسٽاڪ · 4» (مٿي کاٻي پاسي)، «اسٽاڪ ختم · 1» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/products-d07d55b0.webp)
+   ![Tillo جي اسڪرين: «گهٽ اسٽاڪ · 4» (مٿي کاٻي پاسي)، «اسٽاڪ ختم · 1» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/products-846e6a2c.webp)
 2. ڪيتري تي گهٽ سمجهيو وڃي، اهو طئي ڪرڻ لاءِ شيءِ کوليو ۽ **گهٽ ٿيڻ تي ٻڌايو** ۾ تعداد لکو.
    ![Tillo جي اسڪرين: «گهٽ ٿيڻ تي ٻڌايو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-below-939576df.webp)
 3. خريد ۽ وڪري جي قيمت تي ڪل رقم، ڪيٽيگري جي حساب سان ڏسڻ لاءِ **اسٽاڪ جي قيمت** دٻايو.
-   ![Tillo جي اسڪرين: «اسٽاڪ جي قيمت» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-33b26a74.webp)
+   ![Tillo جي اسڪرين: «اسٽاڪ جي قيمت» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-c139a15f.webp)
    ![Tillo جي اسڪرين: گهٽ اسٽاڪ ۽ اسٽاڪ جي قيمت](https://tillopro.com/help/img/sd/stock-value-3d0c45b0.webp)
 
 ## وڌيڪ سوال

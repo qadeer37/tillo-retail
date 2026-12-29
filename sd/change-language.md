@@ -1,8 +1,8 @@
 # Tillo Khata جي ٻولي ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/change-language
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/change-language
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** تي وڃو، **ٻولي** دٻايو ۽ پنهنجي ٻولي چونڊيو. سڄي ايپ ساڳئي وقت بدلجي وڃي ٿي ۽ دڪان جو ڪجهه به ضايع نٿو ٿئي.
 

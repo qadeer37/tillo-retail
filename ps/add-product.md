@@ -1,17 +1,17 @@
 # په Tillo Khata کې نوی توکی څنګه زیات کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/add-product
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-product
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او **توکی** ووهئ. بارکوډ سکین یا ولیکئ، نوم او **د پلور بیه** ولیکئ، او **خوندي کړئ** ووهئ. یوازې نوم ضروري دی.
 
 ## ګامونه
 
 1. **توکي**، بیا لاندې **توکی** ووهئ.
-   ![د Tillo سکرین: پر «توکی» (لاندې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-718dea77.webp)
+   ![د Tillo سکرین: پر «توکی» (لاندې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/products-48034a72.webp)
 2. **سکین** ووهئ او بارکوډ سکین کړئ. Tillo د ډېرو عامو توکو نومونه پخپله ډکوي. که بارکوډ نه وي، تش یې پرېږدئ.
-   ![د Tillo سکرین: پر «سکین» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-new-349ed157.webp)
+   ![د Tillo سکرین: پر «سکین» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-new-130eb3bb.webp)
 3. نوم او **د پلور بیه** ولیکئ. د ګټې د کتلو لپاره **د پېر بیه** هم ولیکئ، او که غواړئ Tillo سټاک وشمېري، **اوس په سټاک کې** ولیکئ. کله چې سټاک ولیکئ، د تېرېدو نېټې خانه یې هم خلاصېږي.
    ![د Tillo سکرین: پر «د پلور بیه» (په منځ کې ښي خوا ته)، «د پېر بیه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-new-44891960.webp)
 4. **خوندي کړئ** ووهئ، یا د بل توکي لپاره **خوندي او بل**.

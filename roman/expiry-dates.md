@@ -1,8 +1,8 @@
 # Maal ki expiry ka hisaab kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/expiry-dates
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/expiry-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Expiry stock ke sath likh den: nayi product par, ya khareedari ki har cheez par. Phir **Saman** mein **Expiry qareeb** daba kar dekhen kya jald khatam hoga ya ho chuka hai.
 
@@ -11,7 +11,7 @@ Expiry stock ke sath likh den: nayi product par, ya khareedari ki har cheez par.
 1. Jo maal dukan mein pehle se hai: nayi product mein **Abhi stock** ke neeche tadad likhen to expiry ka khana khul jata hai. Pack par likha mahina aur saal aise likhen: 08/28.
    ![Tillo ki screen: “08/28” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-expiry-dc62b161.webp)
 2. Jo maal khareeden: **Saman** mein **Khareedari** daba kar cheez dalen. Us ki line par tap karen aur **Expiry (agar ho)** mein expiry likhen. Dawa ho to batch number bhi likhen.
-   ![Tillo ki screen: “Expiry (agar ho)” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/purchase-line-59162c3b.webp)
+   ![Tillo ki screen: “Expiry (agar ho)” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/purchase-line-898e44d0.webp)
 3. **Saman** ke upar **Expiry qareeb** dabayen. Jis ki expiry pehle hogi wo sab se upar hai.
 4. Expire maal stock se nikalen: product kholen, **Stock theek karen**, **Nikalen** dabayen aur expiry chunen.
 

@@ -1,8 +1,8 @@
 # Mera printer print nahi kar raha. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Bluetooth on hai. Phir **Aur**, **Print settings** kholen, printer par dobara tap karen aur **Test print** dabayen.
 
@@ -26,7 +26,7 @@ Printer charge karen aur us ka print head khushk kapre se saaf karen. Naya roll 
 
 ### Bill aik taraf se kat jata hai, ya bohat chhota aata hai.
 
-Kaghaz ki chaurai ghalat chuni hai. **Print settings** mein **Kaghaz ki chaurai** mein apne printer ke mutabiq 58 ya 80 mm chunen.
+Kaghaz ki chaurai ghalat chuni hai. **Print settings** mein **Kaghaz ki chaurai** mein apne printer ke mutabiq 58 ya 80 mm chunen. Agar 80 mm kaghaz par sirf daen taraf kat rahi ho to **Test print** dabayen, phir **Daen taraf kat rahi hai? Yahan dabayen** dabayen.
 
 ### Ajeeb huroof chhapte hain.
 
@@ -60,6 +60,7 @@ Bill mehfooz hai. **Becho** par **Print** dabayen, ya **Tamam bill** se bill kho
 | Raseed ka font size | Receipt text size |
 | Bara | Large |
 | Kaghaz ki chaurai | Paper width |
+| Daen taraf kat rahi hai? Yahan dabayen | Right side cut off? Tap here |
 | Printer ke apne huroof mein print | Print in the printer's letters |
 | Becho | Sell |
 | Print | Print |

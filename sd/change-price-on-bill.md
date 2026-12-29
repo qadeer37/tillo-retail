@@ -1,8 +1,8 @@
 # بل تي ڪنهن شيءِ جي قيمت يا تعداد ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/change-price-on-bill
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/change-price-on-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ جي لائين تي پينسل دٻايو. نئين قيمت يا تعداد لکو، بل ساڳئي وقت بدلجي ويندو. شيءِ جي پنهنجي قيمت ايندڙ بل لاءِ ساڳي رهي ٿي.
 

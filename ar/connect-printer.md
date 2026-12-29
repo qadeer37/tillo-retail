@@ -1,8 +1,8 @@
 # كيف أوصّل طابعة إيصالات بلوتوث بـ Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/connect-printer
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/connect-printer
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شغّل الطابعة، وافتح **المزيد**، ثم **إعدادات الطباعة**، واضغط على طابعتك في القائمة. اختر ورق 58 أو 80 مم واضغط **طباعة تجريبية**. تعمل أي طابعة حرارية بلوتوث بعرض 58 أو 80 مم.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. اسمح لـ Tillo بالعثور على الطابعة إن سألك الهاتف. اضغط على طابعتك تحت **الطابعات**. وإن طلب أندرويد رمز اقتران فاكتب 0000 أو 1234.
    ![شاشة Tillo: علامة على «MPT-II» (في الأعلى)](https://tillopro.com/help/img/ar/printer-4fdf0d26.webp)
 3. تحت **عرض الورق** اختر 58 مم للطابعة الصغيرة أو 80 مم للعريضة.
-   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «80 مم (عريض)» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/printer-receipt-5ec37ba6.webp)
+   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «80 مم (عريض)» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/printer-receipt-b09fe0b4.webp)
 4. اضغط **طباعة تجريبية**. إن كانت الطباعة جيدة فاضغط **نعم، يبدو جيدًا**.
 
 ## معلومات مفيدة

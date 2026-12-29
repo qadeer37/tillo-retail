@@ -1,8 +1,8 @@
 # څنګه وټاکو چې کارکوونکی په Tillo کې څه وویني او څه وکړي؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/staff-rights
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/staff-rights
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر اصلي تلیفون **نور**، **تلیفونونه او کمپیوټرونه**، بیا د کارکوونکي د تلیفون لاندې **اجازې** ووهئ. د **پلورونکی** په څېر چمتو ټولګه وټاکئ، یا هره اجازه جلا چالانه یا بنده کړئ.
 

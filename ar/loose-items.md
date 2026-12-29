@@ -1,8 +1,8 @@
 # كيف أبيع أصنافًا سائبة كالسكر أو الأرز بالوزن أو بالمبلغ؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/loose-items
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/loose-items
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط على الصنف السائب في **بيع**. اكتب الوزن، أو اكتب المبلغ الذي يريد العميل الشراء به، ويحسب Tillo الباقي. ثم اضغط **أضف إلى الفاتورة**.
 

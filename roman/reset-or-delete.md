@@ -1,8 +1,8 @@
 # Sab kuch delete kar ke naye sire se kaise shuru karen, ya account kaise delete karen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/reset-or-delete
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/reset-or-delete
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Tillo reset karen** kholen. Backup on ho to Tillo pehle dukan ka backup karta hai, phir phone se delete karta hai. Online account apni alag screen se delete hota hai.
 

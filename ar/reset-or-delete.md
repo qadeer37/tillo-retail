@@ -1,8 +1,8 @@
 # كيف أحذف كل شيء وأبدأ من جديد؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/reset-or-delete
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/reset-or-delete
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعادة ضبط Tillo**. إن كان النسخ الاحتياطي مفعّلًا يحفظ Tillo نسخة من المحل أولًا، ثم يحذفه من الهاتف.
 

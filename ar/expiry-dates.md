@@ -1,8 +1,8 @@
 # كيف أتابع تواريخ انتهاء الصلاحية؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/expiry-dates
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/expiry-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اكتب تاريخ الانتهاء مع المخزون: عند إضافة منتج جديد، أو على كل صنف في الشراء. ثم اضغط **قرب انتهاء الصلاحية** في **المنتجات** لترى ما سينتهي قريبًا أو انتهى.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. البضاعة الموجودة في محلك: في المنتج الجديد اكتب العدد تحت **في المخزون الآن**، فتظهر خانة الصلاحية تحته. اكتب الشهر والسنة المكتوبين على العبوة هكذا: 08/28.
    ![شاشة Tillo: علامة على «08/28» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/product-expiry-85e9063a.webp)
 2. البضاعة التي تشتريها: في **المنتجات** اضغط **الشراء** وأضف الصنف. اضغط على سطره واكتب التاريخ تحت **الصلاحية (إن وجدت)**. وللأدوية اكتب رقم التشغيلة أيضًا.
-   ![شاشة Tillo: علامة على «الصلاحية (إن وجدت)» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/purchase-line-4aa08e3a.webp)
+   ![شاشة Tillo: علامة على «الصلاحية (إن وجدت)» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/purchase-line-ac6c144f.webp)
 3. في **المنتجات** اضغط **قرب انتهاء الصلاحية** في الأعلى. الأقرب انتهاءً يكون أولًا.
 4. أخرج المنتهي من المخزون: افتح المنتج، واضغط **تعديل المخزون**، ثم **إنقاص**، واختر منتهي الصلاحية.
 

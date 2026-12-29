@@ -1,19 +1,19 @@
 # How do I see today's sales and profit? Why is the profit missing or wrong?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/todays-sales-and-profit
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hisaab**. It shows sales, cash, udhaar and profit for today, the week or the month. Profit needs the cost price of what you sold, so add cost prices to your products.
 
 ## Steps
 
 1. Tap **Hisaab**. Tap **Today**, **Week** or **Month**, or the calendar for other days.
-   ![Tillo screen: “Today” (at the top on the left), “Pick dates” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-46c0ebee.webp)
+   ![Tillo screen: “Today” (at the top on the left), “Pick dates” (at the top on the right) marked](https://tillopro.com/help/img/en/hisaab-d3e816f0.webp)
 2. Scroll down to **Profit (approx.)**. If some items have no cost price, tap **Cost prices** and type them.
-   ![Tillo screen: “Profit (approx.)” (at the bottom on the left) marked](https://tillopro.com/help/img/en/hisaab-profit-57b90fa0.webp)
+   ![Tillo screen: “Profit (approx.)” (at the bottom on the left) marked](https://tillopro.com/help/img/en/hisaab-profit-ef868f8f.webp)
 3. To send the day's hisaab to yourself or your partner, tap **Send summary on WhatsApp**.
-   ![Tillo screen: “Send summary on WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/hisaab-below-39905c56.webp)
+   ![Tillo screen: “Send summary on WhatsApp” (in the middle) marked](https://tillopro.com/help/img/en/hisaab-below-16b2d6e9.webp)
 
 ## Good to know
 

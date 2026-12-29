@@ -1,21 +1,24 @@
 # ملازموں کی حاضری، ایڈوانس اور تنخواہ کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ**، **والیٹ**، **عملہ** کھولیں۔ ہر ملازم اس کی تنخواہ کے ساتھ شامل کریں۔ جو نہ آئے اسے غیر حاضر لگائیں، ایڈوانس لکھیں، اور تنخواہ کے دن ٹلو بتا دے گا کتنی دینی ہے۔
 
 ## طریقہ
 
 1. **کھاتہ**، **والیٹ**، پھر **عملہ** دبائیں۔ **عملہ شامل کریں** دبا کر نام اور دن، ہفتے یا مہینے کی تنخواہ لکھیں۔
-   ![ٹلو کی اسکرین: «عملہ · 1» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-f592b6a0.webp)
+   ![ٹلو کی اسکرین: «عملہ · 1» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-7c358dce.webp)
 2. **حاضری** دبائیں۔ سب پہلے سے حاضر ہوتے ہیں، اس لیے صرف وہی لگائیں جو نہیں آیا یا آدھا دن آیا۔
    ![ٹلو کی اسکرین: «کام پر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/attendance-5e0dc938.webp)
 3. ملازم پر ٹیپ کر کے اس کا صفحہ کھولیں۔ وہ پہلے پیسے لے تو **پیشگی** دبائیں۔
-   ![ٹلو کی اسکرین: «پیشگی» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-page-526d291e.webp)
+   ![ٹلو کی اسکرین: «پیشگی» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-page-b9a633a8.webp)
 4. تنخواہ کے دن **تنخواہ دیں** دبائیں۔ غیر حاضری اور ایڈوانس ٹلو پہلے ہی کاٹ چکا ہوتا ہے۔ دیکھ کر محفوظ کریں۔
-   ![ٹلو کی اسکرین: «دیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/staff-pay-3f716f5f.webp)
+   ![ٹلو کی اسکرین: «دیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/staff-pay-da368ac0.webp)
+5. ملازم کو اس کا حساب بھیجنا ہو تو اس کا صفحہ کھولیں اور **کھاتہ بھیجیں** دبائیں۔ اس میں ہوتا ہے کتنے دن کام کیا، آدھے دن، غیر حاضری، کتنا کمایا، کتنا دیا اور کتنا باقی ہے۔ دن چنیں، پھر **واٹس ایپ پر بھیجیں** دبائیں۔
+   ![ٹلو کی اسکرین: «کھاتہ بھیجیں» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/staff-page-807515e6.webp)
+   ![ٹلو کی اسکرین: «واٹس ایپ پر بھیجیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/staff-khata-9fdacf55.webp)
 
 ## یاد رکھیں
 
@@ -26,6 +29,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### تنخواہ کی پرچی کیسے بھیجوں؟
 
 تنخواہ دیتے وقت **تنخواہ کی پرچی واٹس ایپ پر بھیجیں** چالو کریں، یا بعد میں اس ادائیگی پر ٹیپ کر کے بھیج دیں۔
+
+### عملہ شامل کرتے وقت محفوظ نہیں ہوتا؟
+
+نام اور تنخواہ دونوں لکھیں۔ کچھ رہ جائے تو **محفوظ کریں** دبائیں، ٹلو دکھا دے گا کون سا خانہ خالی ہے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -44,7 +51,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | حاضری | Attendance |
 | پیشگی | Advance |
 | تنخواہ دیں | Pay |
+| کھاتہ بھیجیں | Share khata |
+| واٹس ایپ پر بھیجیں | Send on WhatsApp |
 | تنخواہ کی پرچی واٹس ایپ پر بھیجیں | Send pay slip on WhatsApp |
+| محفوظ کریں | Save |
 
 ## Support
 

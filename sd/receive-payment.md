@@ -1,19 +1,19 @@
 # گراهڪ اڌار جي رقم ڏئي ته ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو، گراهڪ دٻايو، **وصول ٿيا** دٻايو، رقم لکو ۽ **محفوظ ڪريو** دٻايو. باقي گهٽجي وڃي ٿو، ۽ رسيد واٽس ايپ ڪري سگهو ٿا.
 
 ## طريقو
 
 1. **کاتو** دٻايو ۽ گراهڪ دٻايو.
-   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-f2b9be18.webp)
+   ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-b81cb791.webp)
 2. هيٺ سائو بٽڻ **وصول ٿيا** دٻايو.
-   ![Tillo جي اسڪرين: «وصول ٿيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-f62048ca.webp)
+   ![Tillo جي اسڪرين: «وصول ٿيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-c8883b00.webp)
 3. رقم لکو، يا سڄو باقي دٻايو. نقد يا QR چونڊيو، پوءِ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/customer-received-bcb432c4.webp)
+   ![Tillo جي اسڪرين: «محفوظ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/customer-received-47f860dd.webp)
 
 ## ياد رکو
 
@@ -29,6 +29,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### بل کان سواءِ اڌار، يا نقد ڏنل قرض ڪيئن لکان؟
 
 ڳاڙهو بٽڻ **ڏنا** دٻايو، رقم لکو، ۽ ٻڌايو ته نقد ڏنو يا نه.
+
+### ڇا گراهڪ جي پرچي تي پنهنجو نوٽ لکي سگهون ٿا؟
+
+ها. رقم وصول ڪريو يا اڌار ڏيو، محفوظ ڪرڻ کان اڳ **نوٽ لکو** دٻايو. توهان جيڪو لکندؤ اهو ئي پرچي تي ڇپبو، ڪاغذ تي به ۽ واٽس ايپ تي به.
 
 ## لاڳاپيل گائيڊ
 
@@ -46,6 +50,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | حساب | Hisaab |
 | رعايت | Discount |
 | ڏنا | Given |
+| نوٽ لکو | Add a note |
 
 ## Support
 

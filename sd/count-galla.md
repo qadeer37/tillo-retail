@@ -1,19 +1,19 @@
 # ڏينهن جي آخر ۾ گلو (نقد) ڪيئن ڳڻيون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/count-galla
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/count-galla
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو، پوءِ **گلو ڳڻيو**. جيترو نقد ڳڻيو اهو لکو. Tillo ٻڌائيندو ته ٺيڪ آهي، وڌيڪ آهي يا گهٽ. پوءِ **ڏينهن بند ڪريو** دٻايو.
 
 ## طريقو
 
 1. صبح جو **حساب** ۾ **ڏينهن جي شروع جي نقدي** دٻائي گلي ۾ رکيل کليل پئسا لکو.
-   ![Tillo جي اسڪرين: «ڏينهن جي شروع جي نقدي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-11b30adf.webp)
+   ![Tillo جي اسڪرين: «ڏينهن جي شروع جي نقدي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-934518eb.webp)
 2. بند ڪندي **گلو ڳڻيو** دٻايو. ڪل رقم لکو، يا **نوٽ ڳڻيو** دٻائي هر نوٽ جو تعداد لکو.
-   ![Tillo جي اسڪرين: «گلو ڳڻيو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-1074fdd0.webp)
+   ![Tillo جي اسڪرين: «گلو ڳڻيو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-fdc0e82b.webp)
 3. فرق ڏسو ۽ **ڏينهن بند ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «ڏينهن بند ڪريو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/count-galla-9181ad14.webp)
+   ![Tillo جي اسڪرين: «ڏينهن بند ڪريو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/count-galla-1d6b06d3.webp)
 
 ## ياد رکو
 

@@ -1,19 +1,19 @@
 # ڇا هڪ ئي فون تي Tillo ۾ ٻه يا وڌيڪ دڪان رکي سگهون ٿا؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/more-shops
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ها، 9 تائين. **وڌيڪ** ۾ دڪان جي نالي سان گڏ ننڍو بٽڻ دٻايو، پوءِ **ٻيو دڪان شامل ڪريو**. هر دڪان جون شيون، بل، کاتو، اسٽاڪ ۽ بيڪ اپ الڳ رهن ٿا.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ دڪان جي نالي واري ڪارڊ جي آخر ۾ ننڍو بٽڻ دٻايو.
-   ![Tillo جي اسڪرين: «دڪان» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/more-73123378.webp)
+   ![Tillo جي اسڪرين: «دڪان» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/more-c7373609.webp)
 2. **ٻيو دڪان شامل ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «ٻيو دڪان شامل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/your-shops-74a9ddbc.webp)
+   ![Tillo جي اسڪرين: «ٻيو دڪان شامل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/your-shops-604405fb.webp)
 3. نئين دڪان جو نالو لکو. برانچ هجي ته هن دڪان جون شيون کڻي شروع ڪريو. الڳ ڪاروبار هجي ته 3 نمونن سان شروع ڪريو. پوءِ **دڪان ٺاهيو** دٻايو.
-   ![Tillo جي اسڪرين: «دڪان ٺاهيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/add-shop-e09ac531.webp)
+   ![Tillo جي اسڪرين: «دڪان ٺاهيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/add-shop-ea59684c.webp)
 
 ## ياد رکو
 
@@ -25,9 +25,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ها. **توهان جا دڪان** کوليو ۽ **سڀ دڪان گڏ** دٻايو.
 
-### ٻيو دڪان ڪيئن ڊليٽ ڪريان؟
+### پنهنجو ڪو دڪان ڪيئن ڊليٽ ڪريان؟
 
-پهريان اهو دڪان کوليو جيڪو رکڻو آهي، پوءِ **توهان جا دڪان** کولي ٻئي دڪان سان گڏ ڊليٽ جو نشان دٻايو. ان جو گوگل بيڪ اپ رهي ٿو، ان ڪري پوءِ واپس آڻي سگهو ٿا.
+**توهان جا دڪان** کوليو ۽ ان دڪان سان گڏ ڊليٽ جو نشان دٻايو، پهريون دڪان به ائين ئي ڊليٽ ٿئي ٿو. Tillo پهريان پڇي ٿو. ان جو گوگل بيڪ اپ رهي ٿو، ان ڪري پوءِ واپس آڻي سگهو ٿا.
 
 ## لاڳاپيل گائيڊ
 

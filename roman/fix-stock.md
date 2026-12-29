@@ -1,8 +1,8 @@
 # Kisi product ka stock ghalat hai. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chunen, tadad aur wajah likhen aur save karen. Ghalti ki wajah dekhni ho to **Product khata** dabayen.
 
@@ -11,9 +11,9 @@ Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chune
 1. **Saman** se product kholen. **Stock theek karen** dabayen.
    ![Tillo ki screen: “Stock theek karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-below-c1288674.webp)
 2. Aap ke paas Tillo se ziada hai to **Dalen** chunen, kam hai to **Nikalen**.
-   ![Tillo ki screen: “Dalen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/product-adjust-93050398.webp)
+   ![Tillo ki screen: “Dalen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/product-adjust-ee283ad8.webp)
 3. Tadad likhen, wajah chunen, jaise ginti, expiry ya kharab, aur save karen.
-   ![Tillo ki screen: (neeche), “Stock se nikalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-reduce-fb159616.webp)
+   ![Tillo ki screen: (neeche), “Stock se nikalen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/product-reduce-eed50e4e.webp)
 
 ## Mazeed sawal
 
@@ -28,6 +28,10 @@ Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **P
 ### Bechne par stock kam nahi hota.
 
 Tillo sirf un products ka stock ginta hai jin ke **Abhi stock** mein tadad likhi ho. Abhi jitna hai likh den, wahin se ginti shuru ho jayegi.
+
+### Product ka shuru ka stock aur har sale ke baad ka baqaya kahan dekhun?
+
+Product kholen aur **Product khata** dabayen. Is mein shuru ka stock, har sale mein kitna gaya, har khareedari mein kitna aaya, aur har ek ke baad ka baqaya hota hai. Isi page se print karen ya WhatsApp par bhejen.
 
 ## Milte julte guide
 

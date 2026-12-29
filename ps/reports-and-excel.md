@@ -1,20 +1,20 @@
 # راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د پلور، ګټې، توکو، سټاک، پېرود، کاتې او لګښتونو لپاره **نور**، **راپورونه** ووهئ. راپور چاپ کړئ یا یې د PDF په بڼه په واټس اپ ولېږئ. د Excel لپاره **نور**، **معلومات وباسئ** ووهئ.
 
 ## ګامونه
 
 1. **نور**، بیا **راپورونه** ووهئ. پر هغه راپور ټک وکړئ چې غواړئ یې.
-   ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-83d4319a.webp)
-   ![د Tillo سکرین: راپورونه، PDF او Excel](https://tillopro.com/help/img/ps/reports-171886c5.webp)
+   ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-71d2d2de.webp)
+   ![د Tillo سکرین: راپورونه، PDF او Excel](https://tillopro.com/help/img/ps/reports-b03c82b1.webp)
 2. پاس ورځې وټاکئ. د یوې ورځې د کتلو لپاره پر ستنه یې ټک وکړئ.
-   ![د Tillo سکرین: پر (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/report-sales-1ace7e07.webp)
+   ![د Tillo سکرین: پر (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/report-sales-1cc82c0d.webp)
 3. د چاپولو یا د PDF په بڼه د لېږلو لپاره د راپور پر سر د چاپ یا واټس اپ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «WhatsApp» (پاس کیڼ خوا ته)، «چاپ» (پاس) نښه ده](https://tillopro.com/help/img/ps/report-sales-c6bf10f4.webp)
+   ![د Tillo سکرین: پر «WhatsApp» (پاس کیڼ خوا ته)، «چاپ» (پاس) نښه ده](https://tillopro.com/help/img/ps/report-sales-4ea3deb7.webp)
 4. د Excel لپاره **نور**، بیا **معلومات وباسئ** ووهئ. چې په فایل کې څه غواړئ، هغه په نښه کړئ: پلور، توکي، کاته او نور.
    ![د Tillo سکرین: پر «توکي» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/export-93e4a7fa.webp)
 5. که یو ستون ونه غواړئ، ورسره **ټول ستونونه** ووهئ. شنه ستونونه په فایل کې ځي.

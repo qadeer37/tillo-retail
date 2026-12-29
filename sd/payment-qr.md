@@ -1,8 +1,8 @@
 # QR (راست، جيز ڪيش، ايزي پيسا يا بينڪ) سان رقم ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/payment-qr
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/payment-qr
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پئسا وٺو** دٻايو، پوءِ **QR / والٽ**. پهريون ڀيرو پنهنجو بينڪ يا والٽ چونڊيو ۽ اڪائونٽ نمبر هڪ ڀيرو لکو. ان کان پوءِ Tillo بل جي رقم وارو QR ڏيکاري ٿو ۽ گراهڪ ڪنهن به بينڪ يا والٽ ايپ مان ادا ڪري ٿو.
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
    ![Tillo جي اسڪرين: «QR / والٽ» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/pay-cash-362bdc6b.webp)
 2. پهريون ڀيرو بينڪ يا والٽ چونڊيو، اڪائونٽ نمبر يا IBAN لکو ۽ **QR ٺاهيو** دٻايو.
 3. گراهڪ کي QR ڏيکاريو. رقم ان ۾ اڳي ئي لکيل آهي.
-   ![Tillo جي اسڪرين: QR سان رقم وٺو](https://tillopro.com/help/img/sd/pay-qr-be9f4ea5.webp)
+   ![Tillo جي اسڪرين: QR سان رقم وٺو](https://tillopro.com/help/img/sd/pay-qr-b53f4c9b.webp)
 4. رقم توهان جي بينڪ يا والٽ ايپ ۾ اچي وڃي ته **وڪرو مڪمل ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «وڪرو مڪمل ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/pay-qr-8209137a.webp)
 

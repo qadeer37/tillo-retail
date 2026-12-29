@@ -1,22 +1,22 @@
 # ڪيئن ڏسون ته ڪهڙا ڪپڙا ليٽ آهن، تيار آهن يا ڏئي ڇڏيا؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/delivery-dates
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/delivery-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ادائگي** تي **ڊليوري جي تاريخ** چونڊيو. پوءِ **وڪڻو** تي **ڊليوري** ۾ نظر اچي ٿو ته ڇا ليٽ آهي ۽ اڄ ڇا ڏيڻو آهي. ڪپڙا سبجي وڃن ته **تيار** دٻايو، ۽ گراهڪ کڻي وڃي ته **ڏئي ڇڏيا**.
 
 ## طريقو
 
 1. **ادائگي** تي **ڊليوري جي تاريخ** دٻايو ۽ ڏينهن چونڊيو: سڀاڻي، هڪ هفتي کانپوءِ، يا ڪئلينڊر مان ڪو به ڏينهن.
-   ![Tillo جي اسڪرين: «هڪ هفتي کانپوءِ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-day-9e1e4168.webp)
+   ![Tillo جي اسڪرين: «هڪ هفتي کانپوءِ» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-day-a782af08.webp)
 2. **وڪڻو** تي **ڊليوري** ۾ لکيل هوندو آهي ته ڪيترا آرڊر ليٽ آهن ۽ اڄ ڪيترا ڏيڻا آهن. ان کي دٻايو.
-   ![Tillo جي اسڪرين: «ڊليوري» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-sell-42ee8b34.webp)
+   ![Tillo جي اسڪرين: «ڊليوري» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-sell-04b06438.webp)
 3. **سلائي باقي** ۾ آرڊر ڏينهن جي حساب سان آهن، ليٽ وارا سڀ کان مٿي. ڪپڙا سبجي وڃن ته **تيار** دٻايو، پوءِ گراهڪ کي واٽس ايپ يا SMS تي ٻڌايو.
-   ![Tillo جي اسڪرين: ڊليوري جي تاريخ ۽ آرڊر](https://tillopro.com/help/img/sd/deliveries-05de0bae.webp)
-   ![Tillo جي اسڪرين: «✓ ڪپڙا تيار» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/deliveries-told-b957ff3f.webp)
+   ![Tillo جي اسڪرين: ڊليوري جي تاريخ ۽ آرڊر](https://tillopro.com/help/img/sd/deliveries-5c42a6db.webp)
+   ![Tillo جي اسڪرين: «✓ ڪپڙا تيار» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/deliveries-told-2e0e1e7b.webp)
 4. گراهڪ اچي ته مٿي **تيار** کوليو ۽ آرڊر تي **ڏئي ڇڏيا** دٻايو. بل تي رقم باقي هجي ته Tillo وصول ڪرڻ لاءِ پڇي ٿو.
-   ![Tillo جي اسڪرين: «ڏئي ڇڏيا» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/deliveries-ready-fc2d083d.webp)
+   ![Tillo جي اسڪرين: «ڏئي ڇڏيا» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/deliveries-ready-df1f8ab8.webp)
    ![Tillo جي اسڪرين: «Rs 2,600 وصول ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/deliveries-given-5aa996c5.webp)
 
 ## ياد رکو

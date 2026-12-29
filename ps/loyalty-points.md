@@ -1,8 +1,8 @@
 # پېرودونکو ته د وفادارۍ نمرې څنګه ورکړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/loyalty-points
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/loyalty-points
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د وفادارۍ نمرې** خلاص کړئ او **د وفادارۍ نمرې ورکړئ** چالان کړئ. بیا پېرودونکي د ورکړل شوو پیسو په بدل کې نمرې اخلي او پر راتلونکي بل پرې پیسې کموي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **نور**، بیا **د وفادارۍ نمرې** ووهئ.
    ![د Tillo سکرین: پر «د وفادارۍ نمرې» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-5bfa5e00.webp)
 2. **د وفادارۍ نمرې ورکړئ** چالان کړئ او وټاکئ چې د Rs 100 څو نمرې کېږي او 100 نمرې څومره ارزښت لري.
-   ![د Tillo سکرین: پر «د وفادارۍ نمرې ورکړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/loyalty-d207fd46.webp)
+   ![د Tillo سکرین: پر «د وفادارۍ نمرې ورکړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/loyalty-db679cbd.webp)
 3. پر بل پېرودونکی وټاکئ. چې نمرې کارول غواړي، په **تادیه** کې **نمرې وکاروئ** ووهئ.
 
 ## په یاد ولرئ

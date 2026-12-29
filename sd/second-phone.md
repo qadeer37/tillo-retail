@@ -1,8 +1,8 @@
 # Tillo Khata ٻئي فون تي ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/second-phone
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/second-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دڪان واري فون تي **وڌيڪ**، پوءِ **فون ۽ ڪمپيوٽر**، پوءِ **فون ڳنڍيو** دٻايو. نئين فون تي **دڪان سان ڳنڍيو (ٻيو فون)** دٻائي ڪوڊ اسڪين ڪريو. 5 فونن تائين هڪ ئي شين، بلن، کاتي ۽ اسٽاڪ تي مفت هلن ٿا.
 

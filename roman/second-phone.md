@@ -1,8 +1,8 @@
 # Tillo Khata doosre phone par kaise chalayen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/second-phone
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/second-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Dukan wale phone par **Aur**, phir **Phones aur computer**, phir **Phone joren** dabayen. Naye phone par **Dukan se juren (doosra phone)** daba kar code scan karen. 5 phone tak aik hi saman, bill, khata aur stock par muft chalte hain.
 

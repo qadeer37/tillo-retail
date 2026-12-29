@@ -1,19 +1,19 @@
 # Din ke aakhir mein galla (cash) kaise ginen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/count-galla
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/count-galla
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Hisaab** dabayen, phir **Galla ginen**. Jitna cash gina wo likhen. Tillo bata dega ke theek hai, ziada hai ya kam. Phir **Din band karen** dabayen.
 
 ## Tareeqa
 
 1. Subah **Hisaab** mein **Din ke shuru ka cash** daba kar galle mein rakhe khule paise likhen.
-   ![Tillo ki screen: “Din ke shuru ka cash” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/hisaab-d36a5579.webp)
+   ![Tillo ki screen: “Din ke shuru ka cash” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/hisaab-262241f1.webp)
 2. Band karte waqt **Galla ginen** dabayen. Kul raqam likhen, ya **Note ginen** daba kar har note ki tadad likhen.
-   ![Tillo ki screen: “Galla ginen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-815a847d.webp)
+   ![Tillo ki screen: “Galla ginen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/hisaab-c0a4d3ec.webp)
 3. Farq dekhen aur **Din band karen** dabayen.
-   ![Tillo ki screen: “Din band karen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/count-galla-db7401b4.webp)
+   ![Tillo ki screen: “Din band karen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/count-galla-4b795bf5.webp)
 
 ## Yaad rakhen
 

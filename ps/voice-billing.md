@@ -1,8 +1,8 @@
 # په خبرو کولو بل څنګه جوړ کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/voice-billing
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/voice-billing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې **وغږېږئ** ووهئ او توکي او شمېر یې ووایئ، د بېلګې په توګه "do kilo cheeni, ek Tapal". Tillo یې پر بل اچوي، تاسو یې وګورئ. د دې لپاره انټرنېټ پکار دی.
 

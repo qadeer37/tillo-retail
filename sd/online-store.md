@@ -1,8 +1,8 @@
 # پنهنجي دڪان جو آن لائن اسٽور ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/online-store
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/online-store
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **اضافي**، **منهنجو آن لائن اسٽور ٺاهيو** کوليو. دڪان جو نالو ۽ واٽس ايپ نمبر لکو ۽ نمبر جي تصديق ڪريو. دڪان جو پنهنجو ويب پيج ٺهي ٿو جتي گراهڪ شيون ۽ قيمتون ڏسي آرڊر ڪن ٿا.
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
    ![Tillo جي اسڪرين: «اضافي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-below-ecafed79.webp)
    ![Tillo جي اسڪرين: «منهنجو آن لائن اسٽور ٺاهيو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/extras-7024ecbd.webp)
 2. دڪان جو نالو ۽ واٽس ايپ نمبر لکو، اسٽور جا شرط مڃيو، ۽ **واٽس ايپ تي تصديق ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «منهنجو آن لائن اسٽور ٺاهيو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/online-store-32add80c.webp)
+   ![Tillo جي اسڪرين: «واٽس ايپ تي تصديق ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/online-store-8060fce6.webp)
 3. واٽس ايپ Tillo جي نالي پيغام سان کلندو. اتي موڪلڻ جو بٽڻ دٻايو، پوءِ Tillo ۾ واپس اچي پنهنجو گوگل اڪائونٽ چونڊيو. هي مفت آهي ۽ گراهڪن کي ٻڌائي ٿو ته نمبر توهان جو ئي آهي.
 4. اسٽور جو لنڪ يا QR گراهڪن کي موڪليو. آرڊر توهان جي فون تي نوٽيفڪيشن سان اچن ٿا.
 5. آرڊر کوليو ۽ **بل ٺاهيو** دٻائي وڪڻو.
@@ -35,6 +35,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### ڇا اسٽور تي هول سيل قيمتون ڏيکاري سگهجن ٿيون؟
 
 ها. اسٽور جي صفحي تي **گراهڪ ڪهڙي قيمت ڏسن** ۾ **هول سيل** چونڊيو. جنهن شيءِ جي هول سيل قيمت نه هجي اها پرچون قيمت تي ڏسجي ٿي.
+
+### گراهڪ اسٽور تي ڪهڙي ٻوليءَ ۾ ڳولي سگهن ٿا؟
+
+اردو، رومن اردو يا انگريزي ۾، ڀلي توهان شيءِ جو نالو ڪهڙي به ٻوليءَ ۾ لکيو هجي. "چینی" نالي واري شيءِ cheeni ۽ sugar لکڻ تي به ملي ٿي.
 
 ## لاڳاپيل گائيڊ
 

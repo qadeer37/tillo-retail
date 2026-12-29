@@ -1,19 +1,19 @@
 # Kya aik hi phone par Tillo mein do ya ziada dukanen rakh sakte hain?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ji haan, 9 tak. **Aur** mein dukan ke naam ke sath wala chhota button dabayen, phir **Aik aur dukan shamil karen**. Har dukan ka saman, bill, khata, stock aur backup alag rehta hai.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir dukan ke naam wale card ke aakhir mein chhota button dabayen.
-   ![Tillo ki screen: “Dukan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-426a66a3.webp)
+   ![Tillo ki screen: “Dukan” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-5d9cf6a9.webp)
 2. **Aik aur dukan shamil karen** dabayen.
-   ![Tillo ki screen: “Aik aur dukan shamil karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/your-shops-fa9a05ff.webp)
+   ![Tillo ki screen: “Aik aur dukan shamil karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/your-shops-9c5c2a2e.webp)
 3. Nayi dukan ka naam likhen. Branch ho to isi dukan ka saman le kar shuru karen. Alag karobar ho to 3 namoonon se shuru karen. Phir **Dukan banayen** dabayen.
-   ![Tillo ki screen: “Dukan banayen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/add-shop-efd62947.webp)
+   ![Tillo ki screen: “Dukan banayen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/add-shop-8ce5467d.webp)
 
 ## Yaad rakhen
 
@@ -25,9 +25,9 @@ Ji haan, 9 tak. **Aur** mein dukan ke naam ke sath wala chhota button dabayen, p
 
 Ji haan. **Aap ki dukanen** kholen aur **Sab dukanen aik saath** dabayen.
 
-### Doosri dukan kaise delete karun?
+### Apni koi dukan kaise delete karun?
 
-Pehle wo dukan kholen jo rakhni hai, phir **Aap ki dukanen** khol kar doosri dukan ke sath delete ka nishan dabayen. Us ka Google backup rehta hai, is liye baad mein wapas la sakte hain.
+**Aap ki dukanen** kholen aur us dukan ke sath delete ka nishan dabayen, pehli dukan bhi aise hi delete hoti hai. Tillo pehle poochta hai. Us ka Google backup rehta hai, is liye baad mein wapas la sakte hain.
 
 ## Milte julte guide
 

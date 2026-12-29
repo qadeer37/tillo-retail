@@ -1,8 +1,8 @@
 # Apni dukan ka backup kaise karen taake data zaya na ho?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/google-backup
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/google-backup
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur** kholen, **Backup on karen** dabayen aur apna Google account chunen. Ye muft hai. Is ke baad jab bhi kuch badle aur internet ho, Tillo har ghante khud backup karta hai.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. Apna Google account chunen aur Tillo ko wahan backup rakhne ki ijazat den.
    ![Tillo ki screen: “Google account chunen” (upar) par nishan hai](https://tillopro.com/help/img/ro/backup-off-7c1a3e4c.webp)
 3. Aik baar **Abhi backup karen** dabayen aur **Backup ho gaya.** aane ka intezar karen.
-   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-5f175381.webp)
+   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-7e786fef.webp)
 
 ## Yaad rakhen
 

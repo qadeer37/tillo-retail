@@ -1,19 +1,19 @@
 # How do I send a customer their full khata or ledger?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/full-khata-pdf
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/full-khata-pdf
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the customer in **Khata**, tap **Full khata**, choose the days, and tap **Send PDF on WhatsApp**. The PDF lists every bill and payment with the balance after each.
 
 ## Steps
 
 1. Tap **Khata**, open the customer and tap **Full khata**.
-   ![Tillo screen: “Full khata” (at the top on the left) marked](https://tillopro.com/help/img/en/customer-06bb0222.webp)
+   ![Tillo screen: “Full khata” (at the top on the left) marked](https://tillopro.com/help/img/en/customer-9a3d14a6.webp)
 2. Choose this month, last month, 3 months or all.
-   ![Tillo screen: Send a customer their full khata](https://tillopro.com/help/img/en/full-khata-b9d3fe0d.webp)
+   ![Tillo screen: Send a customer their full khata](https://tillopro.com/help/img/en/full-khata-dc605773.webp)
 3. Tap **Send PDF on WhatsApp**.
-   ![Tillo screen: “Send PDF on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/full-khata-c32bb0b5.webp)
+   ![Tillo screen: “Send PDF on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/full-khata-991e260c.webp)
 
 ## Good to know
 
@@ -24,7 +24,7 @@ Open the customer in **Khata**, tap **Full khata**, choose the days, and tap **S
 
 ### How do I show the items of each bill in the PDF?
 
-Turn on **Bill items on the khata PDF** in **More**, **Print settings**.
+Turn on **Bill items on the khata PDF**, over **Send PDF on WhatsApp** on the same page, or in **More**, **Print settings**. Every bill then shows its products, how many and the amount.
 
 ## Related guides
 

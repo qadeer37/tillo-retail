@@ -1,8 +1,8 @@
 # كيف أتابع مبيعات كل مندوب وعمولته؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **الإعدادات**، وشغّل **المندوبون**، وأضف كل مندوب مع عمولته. اختر المندوب عند استلام الدفع. ثم يعرض **التقارير** مبيعات كل منهم وعمولته.
 

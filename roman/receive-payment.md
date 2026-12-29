@@ -1,19 +1,19 @@
 # Gahak udhaar ki raqam de to kaise likhen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/receive-payment
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/receive-payment
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen, gahak par tap karen, **Wasool hue** dabayen, raqam likhen aur **Save karen** dabayen. Baqaya kam ho jata hai, aur receipt WhatsApp kar sakte hain.
 
 ## Tareeqa
 
 1. **Khata** dabayen aur gahak par tap karen.
-   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-111b92ca.webp)
+   ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-6535a1de.webp)
 2. Neeche hara button **Wasool hue** dabayen.
-   ![Tillo ki screen: “Wasool hue” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-c19a154b.webp)
+   ![Tillo ki screen: “Wasool hue” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-2793786b.webp)
 3. Raqam likhen, ya poore baqaya par tap karen. Naqad ya QR chunen, phir **Save karen** dabayen.
-   ![Tillo ki screen: “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-received-033f43ed.webp)
+   ![Tillo ki screen: “Save karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/customer-received-64d6427e.webp)
 
 ## Yaad rakhen
 
@@ -29,6 +29,10 @@ Usi page par **Riayat** mein likhen. Baqaya kam ho jayega, galle mein naqad nahi
 ### Bill ke baghair udhaar, ya naqad diya hua qarz kaise likhun?
 
 Laal button **Diye** dabayen, raqam likhen, aur batayen ke naqad diya ya nahi.
+
+### Kya gahak ki parchi par apna note likh sakte hain?
+
+Ji haan. Raqam wusool karen ya udhaar den, save karne se pehle **Note likhen** dabayen. Aap jo likhenge wohi parchi par chhapay ga, kaghaz par bhi aur WhatsApp par bhi.
 
 ## Milte julte guide
 
@@ -46,6 +50,7 @@ Laal button **Diye** dabayen, raqam likhen, aur batayen ke naqad diya ya nahi.
 | Hisaab | Hisaab |
 | Riayat | Discount |
 | Diye | Given |
+| Note likhen | Add a note |
 
 ## Support
 

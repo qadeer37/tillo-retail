@@ -1,8 +1,8 @@
 # ایک فون کے بل دوسرے پر نہیں آ رہے۔ کیا کروں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/phones-not-syncing
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/phones-not-syncing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دونوں فونز پر انٹرنیٹ چلائیں اور ٹلو کھولیں۔ **مزید**، **فونز اور کمپیوٹر** میں ہر فون کے نیچے **سنک ہوا** لکھا ہونا چاہیے۔ انٹرنیٹ کے بغیر بنے بل فون کے دوبارہ آن لائن ہوتے ہی چلے جاتے ہیں۔
 

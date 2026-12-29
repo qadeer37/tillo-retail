@@ -1,15 +1,15 @@
 # كيف أنقل محلي إلى هاتف جديد، أو أستعيده بعد ضياع هاتفي؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/new-phone
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/new-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ثبّت Tillo Khata على الهاتف الجديد، واضغط **استعد محلي من Google** في الشاشة الأولى، واختر حساب Google الذي فيه نسختك الاحتياطية. تعود المنتجات والفواتير والدفتر والمخزون.
 
 ## الخطوات
 
 1. إن كان الهاتف القديم معك فافتح عليه **المزيد**، **إعدادات النسخ الاحتياطي** واضغط **انسخ احتياطيًا الآن**.
-   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-fcc155ab.webp)
+   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-60df3177.webp)
 2. على الهاتف الجديد ثبّت Tillo Khata وافتحه واضغط **استعد محلي من Google**.
    ![شاشة Tillo: علامة على «استعد محلي من Google» (في الأسفل)](https://tillopro.com/help/img/ar/welcome-c519f647.webp)
 3. اضغط **اختر حساب Google** واختر الحساب الذي فيه النسخة.

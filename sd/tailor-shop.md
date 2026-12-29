@@ -1,24 +1,24 @@
 # درزي جي دڪان ۾ Tillo Khata ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/tailor-shop
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/tailor-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توهان ڇا ٿا وڪڻو؟** ۾ **درزي (ٽيلر)** چونڊيو. پوءِ Tillo ۾ سلائي جي تيار ريٽ لسٽ هوندي آهي، هر گراهڪ جو ماپ محفوظ رهي ٿو، بل تي ڊليوري جي تاريخ ڇپجي ٿي، ۽ نظر اچي ٿو ته ڪهڙو آرڊر ليٽ آهي يا اڄ ڏيڻو آهي.
 
 ## طريقو
 
 1. نئين دڪان: Tillo سيٽ اپ ڪندي **توهان ڇا ٿا وڪڻو؟** ۾ **درزي (ٽيلر)** چونڊيو. اڳ ۾ ئي Tillo هلائي رهيا آهيو: **وڌيڪ** دٻايو، پوءِ دڪان جو نالو، **درزي (ٽيلر)** چونڊيو ۽ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «درزي (ٽيلر)» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/setup-kinds-97a7a977.webp)
+   ![Tillo جي اسڪرين: «درزي (ٽيلر)» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/setup-kinds-8d6f8692.webp)
 2. **وڪڻو** توهان جي ريٽن تي کلي ٿو. ڪم تي + دٻايو، پوءِ **گراهڪ** دٻائي ٻڌايو ڪنهن جو آهي. ڪو ريٽ پهريون ڀيرو لڳي ته Tillo پڇي ٿو ته صحيح آهي يا نه.
-   ![Tillo جي اسڪرين: درزي جي دڪان ۾ Tillo](https://tillopro.com/help/img/sd/tailor-sell-c6d3635c.webp)
-   ![Tillo جي اسڪرين: «Ahmed Raza» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-bill-9db61323.webp)
+   ![Tillo جي اسڪرين: درزي جي دڪان ۾ Tillo](https://tillopro.com/help/img/sd/tailor-sell-6f89b219.webp)
+   ![Tillo جي اسڪرين: «Ahmed Raza» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-bill-1201cee8.webp)
 3. **پئسا وٺو** دٻايو ۽ **ڊليوري جي تاريخ** چونڊيو. ان جي هيٺان **ماپ** سان گراهڪ جو ماپ کلي ٿو.
-   ![Tillo جي اسڪرين: «ڊليوري جي تاريخ» (مٿي)، «ماپ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-payment-042c5cfc.webp)
+   ![Tillo جي اسڪرين: «ڊليوري جي تاريخ» (مٿي)، «ماپ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-payment-b30868cd.webp)
 4. گراهڪ جو ڏنل ايڊوانس لکو، پوءِ باقي لاءِ «Rs 800 بعد ۾ وٺو» دٻايو. باقي رقم ڪپڙا ڏيڻ تائين بل تي رهي ٿي.
    ![Tillo جي اسڪرين: «Rs 800 بعد ۾ وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-advance-53d5a196.webp)
 5. بل تي ڊليوري جي تاريخ ڇپجي ٿي. ڪپڙا ليٽ هجن يا اڄ ڏيڻا هجن ته **وڪڻو** تي **ڊليوري** ۾ نظر اچي ويندو.
-   ![Tillo جي اسڪرين: «ڊليوري» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-sell-facc7fea.webp)
+   ![Tillo جي اسڪرين: «ڊليوري» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/tailor-sell-5ae812d5.webp)
 
 ## ياد رکو
 

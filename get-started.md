@@ -1,8 +1,8 @@
 # How do I set up Tillo Khata for my shop?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/get-started
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/get-started
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Install Tillo Khata from Google Play, pick your language, say what you sell, and make your first bill. It takes about two minutes, it is free, and it works without internet.
 
@@ -11,7 +11,7 @@ Install Tillo Khata from Google Play, pick your language, say what you sell, and
 1. Install Tillo Khata from Google Play and open it. Tap your language, then tap **Start**.
    ![Tillo screen: “Start” (at the bottom) marked](https://tillopro.com/help/img/en/welcome-d577a331.webp)
 2. Tap what you sell, for example a kiryana store, a pharmacy or a tailor, then tap **Next**.
-   ![Tillo screen: “Kiryana & grocery” (at the top on the left), “Next” (at the bottom) marked](https://tillopro.com/help/img/en/setup-20e37c41.webp)
+   ![Tillo screen: “Kiryana & grocery” (at the top on the left), “Next” (at the bottom) marked](https://tillopro.com/help/img/en/setup-1d47aa47.webp)
 3. Type your shop's name and mobile number, or leave them empty and fill them in later. Tap **Next**.
    ![Tillo screen: “Madina General Store” (in the middle), “Next” (at the bottom) marked](https://tillopro.com/help/img/en/setup-shop-5dd0def4.webp)
 4. Watch the short videos if you like, then tap **Start selling**.

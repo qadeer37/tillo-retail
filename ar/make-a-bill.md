@@ -1,8 +1,8 @@
 # كيف أصدر فاتورة في Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/make-a-bill
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/make-a-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **بيع** امسح كل صنف أو ابحث عنه بالاسم، واضغط **الدفع**، واختر نقدًا أو آجلًا أو بطاقة، ثم اضغط **إتمام البيع**. تُحفظ الفاتورة والمخزون وحساب اليوم معًا.
 
@@ -18,7 +18,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
    ![شاشة Tillo: علامة على «المبلغ تمامًا» (في الوسط)](https://tillopro.com/help/img/ar/pay-cash-9372dea9.webp)
 5. اضغط **إتمام البيع**. تعود إلى **بيع**، حيث يمكنك طباعة الفاتورة أو إرسالها على واتساب.
    ![شاشة Tillo: علامة على «إتمام البيع» (في الأسفل)](https://tillopro.com/help/img/ar/pay-cash-fb6b7ce0.webp)
-   ![شاشة Tillo: علامة على «طباعة» (في الوسط على اليمين)، «WhatsApp» (في الوسط)](https://tillopro.com/help/img/ar/sell-saved-3a8b2498.webp)
+   ![شاشة Tillo: علامة على «طباعة» (في الوسط على اليمين)، «WhatsApp» (في الوسط)](https://tillopro.com/help/img/ar/sell-saved-5c98295c.webp)
 
 ## معلومات مفيدة
 

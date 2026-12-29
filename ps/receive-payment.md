@@ -1,19 +1,19 @@
 # پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/receive-payment
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/receive-payment
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ، پر پېرودونکي ټک وکړئ، **ترلاسه شول** ووهئ، پیسې ولیکئ او **خوندي کړئ** ووهئ. پاتې حساب کمېږي او رسید یې په واټس اپ لېږلی شئ.
 
 ## ګامونه
 
 1. **کاته** ووهئ او پر پېرودونکي ټک وکړئ.
-   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-a0533fae.webp)
+   ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-d75b45be.webp)
 2. لاندې شنه تڼۍ **ترلاسه شول** ووهئ.
-   ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-f138824d.webp)
+   ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-9a6e34bc.webp)
 3. پیسې ولیکئ، یا پر ټول پاتې حساب ټک وکړئ. نغدې یا QR وټاکئ، بیا **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/customer-received-fc625f9f.webp)
+   ![د Tillo سکرین: پر «خوندي کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/customer-received-bd078f34.webp)
 
 ## په یاد ولرئ
 
@@ -29,6 +29,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### بې بله پور، یا ورکړې نغدې پیسې څنګه ولیکم؟
 
 سره تڼۍ **ورکړل** ووهئ، پیسې ولیکئ، او ووایئ چې نغدې ورکړل شوې که نه.
+
+### ایا د پېرودونکي پر پرچه خپل یادښت لیکلی شم؟
+
+هو. پیسې ترلاسه کوئ که پور ورکوئ، تر خوندي کولو مخکې **یادښت ولیکئ** ووهئ. څه چې ولیکئ هماغه پر پرچه چاپېږي، پر کاغذ هم او په واټس اپ هم.
 
 ## اړوند لارښودونه
 
@@ -46,6 +50,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | حساب | Hisaab |
 | تخفیف | Discount |
 | ورکړل | Given |
+| یادښت ولیکئ | Add a note |
 
 ## Support
 

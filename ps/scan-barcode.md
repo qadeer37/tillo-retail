@@ -1,8 +1,8 @@
 # کمره بارکوډ نه سکین کوي. څه وکړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/scan-barcode
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/scan-barcode
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 تلیفون له 10 تر 15 سانتي متره لرې ونیسئ چې یو بشپړ بارکوډ په زرین چوکاټ کې راشي، د روښانه کولو لپاره پر انځور ټک وکړئ، او که تیاره وي څراغ بل کړئ. که کمره هېڅ نه خلاصېږي، د تلیفون په ترتیباتو کې Tillo ته د کمرې اجازه ورکړئ.
 

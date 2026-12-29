@@ -1,8 +1,8 @@
 # كيف أصنع بطاقة للمحل، أو أضعه على خرائط Google، أو أرسل عروضًا للعملاء؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إضافات**. هناك تصنع بطاقة مصوّرة لمحلك، وتضع المحل على خرائط Google خطوة بخطوة، وترسل العروض على واتساب، وتُذكَّر بفواتير الكهرباء والإيجار.
 

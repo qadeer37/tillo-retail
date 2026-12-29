@@ -1,20 +1,20 @@
 # How do I see reports, and get them as PDF or Excel?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **More**, **Reports** for sales, profit, products, stock, purchases, khata and expenses. Print a report or send it as a PDF on WhatsApp. For Excel use **More**, **Export data**.
 
 ## Steps
 
 1. Tap **More**, then **Reports**. Tap the report you want.
-   ![Tillo screen: “Reports” (in the middle) marked](https://tillopro.com/help/img/en/more-d402ad59.webp)
-   ![Tillo screen: Reports, PDF and Excel](https://tillopro.com/help/img/en/reports-a83775ec.webp)
+   ![Tillo screen: “Reports” (in the middle) marked](https://tillopro.com/help/img/en/more-3f6af591.webp)
+   ![Tillo screen: Reports, PDF and Excel](https://tillopro.com/help/img/en/reports-4a1b5378.webp)
 2. Choose the days at the top. Tap a bar to see that day.
-   ![Tillo screen: (in the middle) marked](https://tillopro.com/help/img/en/report-sales-679b71cd.webp)
+   ![Tillo screen: (in the middle) marked](https://tillopro.com/help/img/en/report-sales-899a5687.webp)
 3. To print it or send it as a PDF, tap the WhatsApp or print button at the top of the report.
-   ![Tillo screen: “WhatsApp” (at the top on the right), “Print” (at the top) marked](https://tillopro.com/help/img/en/report-sales-b8e45f3c.webp)
+   ![Tillo screen: “WhatsApp” (at the top on the right), “Print” (at the top) marked](https://tillopro.com/help/img/en/report-sales-c883166a.webp)
 4. For Excel, tap **More**, then **Export data**. Tick what you want in the file: sales, products, khata and more.
    ![Tillo screen: “Products” (in the middle) marked](https://tillopro.com/help/img/en/export-5f668e72.webp)
 5. To leave out a column, tap **All columns** beside it. The green columns go in the file.

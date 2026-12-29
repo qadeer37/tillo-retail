@@ -1,8 +1,8 @@
 # Dark theme kaise lagayen, screen ko band hone se kaise roken, ya bechne ka tareeqa kaise badlen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/settings
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Settings** kholen. **Theme** mein **Roshan**, **Gehra** ya **Phone jaisa** chunen. Is ke neeche wale button bechne ka tareeqa badalte hain, aur aakhir mein chunte hain ke screen kitni der on rahe.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. **Theme** mein **Roshan**, **Gehra** ya **Phone jaisa** chunen.
    ![Tillo ki screen: “Roshan” (upar) par nishan hai](https://tillopro.com/help/img/ro/settings-29f0f524.webp)
 3. Neeche har button ke sath likha hai ke wo kya karta hai. Jo aap ki dukan ke liye theek hon wo on kar len.
-   ![Tillo ki screen: “Har cheez alag line mein” (neeche) par nishan hai](https://tillopro.com/help/img/ro/settings-7b710fb6.webp)
+   ![Tillo ki screen: “Har cheez alag line mein” (upar) par nishan hai](https://tillopro.com/help/img/ro/settings-below-7139d8e7.webp)
 4. Bilkul neeche jayen. **Aakhri scan ya touch ke baad screen kitni der on rahe** mein minute chunen, ya **Hamesha**.
    ![Tillo ki screen: “Hamesha” (neeche) par nishan hai](https://tillopro.com/help/img/ro/settings-end-379816cd.webp)
 

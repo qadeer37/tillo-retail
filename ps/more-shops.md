@@ -1,19 +1,19 @@
 # ایا پر یوه تلیفون په Tillo کې دوه یا ډېر دوکانونه ساتلی شو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/more-shops
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 هو، تر 9 پورې. په **نور** کې د دوکان له نوم سره کوچنۍ تڼۍ ووهئ، بیا **بل دوکان ور زیات کړئ**. د هر دوکان توکي، بلونه، کاته، سټاک او بیک اپ جلا وي.
 
 ## ګامونه
 
 1. **نور** ووهئ، بیا د دوکان د نوم د کارت په پای کې کوچنۍ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «دوکان» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-1d6ce8b6.webp)
+   ![د Tillo سکرین: پر «دوکان» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/more-3b9ba027.webp)
 2. **بل دوکان ور زیات کړئ** ووهئ.
-   ![د Tillo سکرین: پر «بل دوکان ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/your-shops-102606b0.webp)
+   ![د Tillo سکرین: پر «بل دوکان ور زیات کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/your-shops-9807c505.webp)
 3. د نوي دوکان نوم ولیکئ. که څانګه وي، د همدې دوکان له توکو سره یې پیل کړئ. که بل کاروبار وي، له 3 نمونو سره یې پیل کړئ. بیا **دوکان جوړ کړئ** ووهئ.
-   ![د Tillo سکرین: پر «دوکان جوړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/add-shop-c2ab4989.webp)
+   ![د Tillo سکرین: پر «دوکان جوړ کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/add-shop-2e1441d2.webp)
 
 ## په یاد ولرئ
 
@@ -25,9 +25,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 هو. **ستاسو دوکانونه** خلاص کړئ او **ټول دوکانونه یوځای** ووهئ.
 
-### دویم دوکان څنګه ړنګ کړم؟
+### خپل یو دوکان څنګه ړنګ کړم؟
 
-لومړی هغه دوکان خلاص کړئ چې ساتل یې غواړئ، بیا **ستاسو دوکانونه** خلاص کړئ او د بل دوکان تر څنګ د ړنګولو نښه ووهئ. د هغه ګوګل بیک اپ پاتې کېږي، نو وروسته یې بېرته راوړلی شئ.
+**ستاسو دوکانونه** خلاص کړئ او د هغه دوکان تر څنګ د ړنګولو نښه ووهئ، لومړی دوکان هم همداسې ړنګېږي. Tillo لومړی پوښتنه کوي. د هغه ګوګل بیک اپ پاتې کېږي، نو وروسته یې بېرته راوړلی شئ.
 
 ## اړوند لارښودونه
 

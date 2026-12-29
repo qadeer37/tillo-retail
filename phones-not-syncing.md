@@ -1,8 +1,8 @@
 # Bills from one phone do not show on the other. What should I do?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/phones-not-syncing
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/phones-not-syncing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Connect both phones to the internet and open Tillo on both. In **More**, **Phones & computers** each phone should say **Synced**. Bills made without internet are sent when the phone is online again.
 

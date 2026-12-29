@@ -1,8 +1,8 @@
 # Dukan ka card kaise banayen, Google Maps par kaise aayen, ya gahakon ko offer kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Extras** kholen. Yahan dukan ka tasveeri card banta hai, dukan qadam ba qadam Google Maps par aati hai, WhatsApp par offers jati hain, aur bijli, gas aur kiraye ke bill yaad dilaye jate hain.
 

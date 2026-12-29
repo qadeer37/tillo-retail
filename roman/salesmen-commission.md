@@ -1,8 +1,8 @@
 # Har salesman ki sale aur commission ka hisaab kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Settings** mein **Salesman** on karen aur har aik ko commission ke sath shamil karen. Raqam lete waqt salesman chunen. Phir **Reports** mein har aik ki sale aur commission dikhti hai.
 

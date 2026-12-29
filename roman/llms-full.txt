@@ -211,9 +211,9 @@ Ji haan, 9 tak. **Aur** mein dukan ke naam ke sath wala chhota button dabayen, p
 
 Ji haan. **Aap ki dukanen** kholen aur **Sab dukanen aik saath** dabayen.
 
-#### Doosri dukan kaise delete karun?
+#### Apni koi dukan kaise delete karun?
 
-Pehle wo dukan kholen jo rakhni hai, phir **Aap ki dukanen** khol kar doosri dukan ke sath delete ka nishan dabayen. Us ka Google backup rehta hai, is liye baad mein wapas la sakte hain.
+**Aap ki dukanen** kholen aur us dukan ke sath delete ka nishan dabayen, pehli dukan bhi aise hi delete hoti hai. Tillo pehle poochta hai. Us ka Google backup rehta hai, is liye baad mein wapas la sakte hain.
 
 https://tillopro.com/help/roman/more-shops
 
@@ -250,7 +250,7 @@ https://tillopro.com/help/roman/computer
 1. **Becho** dabayen. **Barcode scan** daba kar camera cheez ke barcode par rakhen. Beep hogi aur cheez bill par aa jayegi.
 2. Barcode nahi hai? **Product talash karen** daba kar naam ke chand huroof likhen, ya **List** daba kar apne sare saman mein se chunen.
 3. Tadad + aur − se badlen. Kul raqam **Paise len** ke button par likhi hai. Bill tayyar ho jaye to use dabayen.
-4. **Naqd** pehle se chuna hua hai. Gahak ne jo note diya us par tap karen, Tillo bata dega kitne wapas karne hain.
+4. **Cash** pehle se chuna hua hai. Gahak ne jo note diya us par tap karen, Tillo bata dega kitne wapas karne hain.
 5. **Sale mukammal karen** dabayen. Aap wapas **Becho** par aa jayenge, jahan se bill print ya WhatsApp kar sakte hain.
 
 ### Yaad rakhen
@@ -417,6 +417,37 @@ Ji haan. Product kholen, **Mazeed tafseel: Urdu naam, item code, riayat** dabaye
 
 https://tillopro.com/help/roman/discount
 
+## Bill par delivery charges kaise lagayen?
+
+**Becho** par saman ke neeche **Delivery** dabayen, raqam likhen aur **Theek hai** dabayen. Ye kul raqam mein shamil ho jate hain aur bill par alag line mein chhapte hain.
+
+### Tareeqa
+
+1. Saman bill par dalen, phir neeche **Delivery** dabayen.
+2. Raqam likhen, ya dikhayi gayi raqmon mein se aik par tap karen. Ye wohi hoti hain jo aap ne pichhli baar li thin.
+3. **Theek hai** dabayen, phir **Paise len**. Raseed par delivery charges kul raqam se upar alag line mein hote hain.
+
+### Yaad rakhen
+
+- Delivery charges koi cheez nahi gine jate: cheezon ki ginti aur kul tadad wohi rehti hai.
+- **Online store** ke order ke delivery charges bill par khud aa jate hain.
+
+### Mazeed sawal
+
+#### Kya delivery charges munafe mein gine jate hain?
+
+Ji haan, ye dukan ki aamdani hain. Rider ko paise den to wo **Akhrajaat** mein likhen, taake munafa sahi rahe.
+
+#### Inhen badlun ya hataun kaise?
+
+**Delivery** phir dabayen aur doosri raqam likhen, ya **Delivery charges nahi** chunen.
+
+#### Gahak maal wapas kare to kya delivery charges bhi wapas honge?
+
+Nahi. **Sab** sirf maal chunta hai. Delivery bhi wapas karni ho to us ki line par + dabayen.
+
+https://tillopro.com/help/roman/delivery-charges
+
 ## Udhaar par kaise bechen, ya kuch raqam abhi kaise len?
 
 **Paise len** dabayen, phir **Udhaar**, gahak chunen ya naya likhen, aur **Sale mukammal karen** dabayen. Kuch raqam abhi mile to **Abhi diye (baqi khate mein)** mein likhen, baqi us ke khate mein chali jayegi.
@@ -432,11 +463,15 @@ https://tillopro.com/help/roman/discount
 
 #### Gahak ne bill se kam naqad diya.
 
-**Naqd** mein jitna diya wo likhen. Tillo batayega kitna kam hai aur aik tap se use udhaar par daal dega.
+**Cash** mein jitna diya wo likhen. Tillo batayega kitna kam hai aur aik tap se use udhaar par daal dega.
 
 #### Kya gahak ka naam likhe baghair bill ki kuch raqam baqi reh sakti hai?
 
 Ji haan, agar **Aur**, **Settings** mein **Kuch abhi, baqi baad mein** on karen. Baqi raqam usi bill par rehti hai jab tak aap **Tamam bill** se wusool na kar len.
+
+#### Gahak ne bill ki kuch raqam di. Kya baqi raqam agle bill par aati hai?
+
+Ji haan. Wo gahak ke page, us ke agle bill aur khate ki PDF mein baqi raqam mein shamil hoti hai. Wo agle bill ke sath den ya aap un ke page par **Wasool hue** se len, raqam pehle udhaar se kam hoti hai, phir un billon se jin ki kuch raqam baqi hai, sab se purana bill pehle.
 
 https://tillopro.com/help/roman/sell-on-udhaar
 
@@ -553,6 +588,39 @@ Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen,
 
 https://tillopro.com/help/roman/wholesale-price
 
+## Udhaar par alag qeemat kaise lagayen?
+
+**Aur**, **Settings** mein **Udhaar qeemat** on karen, aur har product ke page par us ki udhaar qeemat likhen. Bill udhaar par dalen to Tillo khud udhaar qeematen laga deta hai.
+
+### Tareeqa
+
+1. **Aur**, phir **Settings** dabayen, aur **Udhaar qeemat** on karen. Shuru mein ye band hoti hai.
+2. **Saman** kholen, product par tap karen, **Udhaar qeemat** likhen aur **Product save karen** dabayen.
+3. Bill banayen aur **Paise len** dabayen. Phir **Udhaar** dabayen: bill udhaar qeematon par aa jayega, aur screen batayegi ke kitne zyada bane.
+4. Gahak chunen aur **Sale mukammal karen** dabayen. Agla bill phir **Parchoon** se shuru hoga.
+
+### Yaad rakhen
+
+- Jis product ki udhaar qeemat na ho wo apni aam qeemat par bikti hai.
+- Udhaar qeematen pehle dekhni hon to bill ke upar **Thok** ke sath **Udhaar** dabayen.
+- Carton ki bhi udhaar qeemat ho sakti hai. Tillo aik piece ki qeemat se khud nikal deta hai, chahen to apni likhen.
+
+### Mazeed sawal
+
+#### Kya kisi aik gahak ko aam qeemat par udhaar de sakte hain?
+
+Ji haan. Payment ki screen par us bill ke liye **Udhaar qeematen** band kar den.
+
+#### Gahak ne baad mein naqad de diya to kya karen?
+
+**Cash** dabayen. Bill khud apni aam qeematon par wapas aa jayega.
+
+#### Kya thok wale gahak ke bill ki qeematen bhi badalti hain?
+
+Khud nahi badaltin. Badalni hon to payment ki screen par **Udhaar qeematen** on karen.
+
+https://tillopro.com/help/roman/udhaar-price
+
 ## Bol kar bill kaise banayen?
 
 **Becho** par **Bolen** dabayen aur cheezen aur tadad bolen, maslan "do kilo cheeni, aik Tapal". Tillo unhen bill par daal deta hai, aap dekh len. Is ke liye internet chahiye.
@@ -646,7 +714,7 @@ Printer charge karen aur us ka print head khushk kapre se saaf karen. Naya roll 
 
 #### Bill aik taraf se kat jata hai, ya bohat chhota aata hai.
 
-Kaghaz ki chaurai ghalat chuni hai. **Print settings** mein **Kaghaz ki chaurai** mein apne printer ke mutabiq 58 ya 80 mm chunen.
+Kaghaz ki chaurai ghalat chuni hai. **Print settings** mein **Kaghaz ki chaurai** mein apne printer ke mutabiq 58 ya 80 mm chunen. Agar 80 mm kaghaz par sirf daen taraf kat rahi ho to **Test print** dabayen, phir **Daen taraf kat rahi hai? Yahan dabayen** dabayen.
 
 #### Ajeeb huroof chhapte hain.
 
@@ -689,6 +757,18 @@ Ji haan. **Raseed par qeemat dikhayen** band kar den.
 #### Kya kisi aik bill par note likh sakta hoon?
 
 Ji haan. **Becho** par saman ke neeche **Note** dabayen. Wo usi bill par chhapega.
+
+#### Kya aik hi note har bill par aa sakta hai?
+
+Ji haan. **Aur**, **Settings** mein **Har bill par note** dabayen, note likhen aur **Save karen** dabayen. Phir wo har naye bill par khud aayega. Kisi aik bill par use badalna ya hatana ho to saman ke neeche **Note** dabayen.
+
+#### Receipt se "Shukriya! Dobara tashreef layen" kaise khatam hoga?
+
+Google Play se Tillo Khata update karen, phir ye line receipt par nahi chhapegi. Wahan apni line chahiye to **Aur** mein dukan ke naam wala card kholen aur **Raseed ke neeche ki line** mein likhen.
+
+#### Kya receipt ka design badal sakte hain?
+
+Ji haan. **Print settings** mein **Raseed ka design** ke neeche **Design 1** ya **Design 2** par tap karen. Dono mein aap ki dukan ka naam dikhta hai. Phir har receipt isi design mein chhapegi, aap ke sab phones aur computer par.
 
 https://tillopro.com/help/roman/receipt-settings
 
@@ -865,7 +945,7 @@ https://tillopro.com/help/roman/change-product-price
 
 ### Yaad rakhen
 
-- Line ki kul raqam likhen to rate Tillo khud nikal leta hai. Pharmacy mein jo dawa muft aayi ho wo **Muft** mein likhen.
+- Line ki kul raqam likhen to rate Tillo khud nikal leta hai. Company ne kuch muft diya ho, jaise 12 ke sath 1, to wo **Muft** mein likhen.
 
 ### Mazeed sawal
 
@@ -902,6 +982,10 @@ Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **P
 #### Bechne par stock kam nahi hota.
 
 Tillo sirf un products ka stock ginta hai jin ke **Abhi stock** mein tadad likhi ho. Abhi jitna hai likh den, wahin se ginti shuru ho jayegi.
+
+#### Product ka shuru ka stock aur har sale ke baad ka baqaya kahan dekhun?
+
+Product kholen aur **Product khata** dabayen. Is mein shuru ka stock, har sale mein kitna gaya, har khareedari mein kitna aaya, aur har ek ke baad ka baqaya hota hai. Isi page se print karen ya WhatsApp par bhejen.
 
 https://tillopro.com/help/roman/fix-stock
 
@@ -1006,6 +1090,10 @@ Gahak kholen aur upar pencil dabayen. Usi page ke neeche **Gahak delete karen** 
 
 File se nahi. Aik aik kar ke shamil karen, ya udhaar bechte jayen, gahak khud bante jayenge.
 
+#### Kya gahak ka pata bhi likh sakte hain?
+
+Ji haan. Gahak shamil karte waqt **Pata (ikhtiyari)** mein likhen, ya baad mein un ke page par pencil daba kar. Pata un ke bill par chhapta hai, aur use dabane se naqsha khulta hai. Supplier ka pata bhi likh sakte hain.
+
 https://tillopro.com/help/roman/add-customer
 
 ## Gahak udhaar ki raqam de to kaise likhen?
@@ -1033,7 +1121,42 @@ Usi page par **Riayat** mein likhen. Baqaya kam ho jayega, galle mein naqad nahi
 
 Laal button **Diye** dabayen, raqam likhen, aur batayen ke naqad diya ya nahi.
 
+#### Kya gahak ki parchi par apna note likh sakte hain?
+
+Ji haan. Raqam wusool karen ya udhaar den, save karne se pehle **Note likhen** dabayen. Aap jo likhenge wohi parchi par chhapay ga, kaghaz par bhi aur WhatsApp par bhi.
+
 https://tillopro.com/help/roman/receive-payment
+
+## Aik entry mein kai raqmen kaise jama karen?
+
+Raqam ke khane par tap karen. Calculator ke buttons aa jate hain: 99 + 99 + 55 likhen, Tillo sath sath jama karta jata hai. Khane mein kul raqam hoti hai, aur **Save karen** inhi buttons ke upar hai.
+
+### Tareeqa
+
+1. Entry kholen. Gahak ke page par **Diye** ya **Wasool hue** dabayen. Calculator ke buttons pehle se samne hote hain.
+2. Raqmon ke beech + laga kar likhen. Aik jaisi cheezen kai hon to × lagayen, jaise 3 × 55. Jo aap ne likha wo raqam ke neeche dikhta hai.
+3. **Save karen** dabayen. Entry mein kul raqam aa jati hai.
+
+### Yaad rakhen
+
+- Supplier, staff, wallet, zakat aur kharchon mein, aur product ke page ki qeematon mein bhi yehi tareeqa hai: raqam par tap karen, buttons aa jayenge.
+- C khana khali karta hai aur = hisaab khatam karta hai. Pehle se likhi raqam mein kuch jorna ho to + dabayen aur baqi likhen.
+
+### Mazeed sawal
+
+#### 12 wala carton 1,150 ka hai. Aik kitne ka para?
+
+Product ke page par **Khareed qeemat** par tap karen aur 1150 ÷ 12 likhen. Khane mein 95.83 aa jayega.
+
+#### Kya feesad kam kar sakte hain?
+
+Ji haan. 1200 − 10% likhen. 1,080 aa jayega.
+
+#### Kya likh sakte hain ke kya saman diya?
+
+Ji haan. **Note likhen** dabayen aur har cheez alag line mein likhen, jitni lines chahen. Khate mein, us ki PDF mein aur gahak ko bheji parchi par bhi aise hi dikhta hai.
+
+https://tillopro.com/help/roman/add-up-amounts
 
 ## Gahak ko WhatsApp par udhaar kaise yaad dilayen?
 
@@ -1083,7 +1206,7 @@ https://tillopro.com/help/roman/udhaar-reminder
 
 #### PDF mein har bill ki cheezen kaise dikhaun?
 
-**Aur**, **Print settings** mein **Khate ki PDF par bill ki cheezen** on karen.
+**Khate ki PDF par bill ki cheezen** on karen: isi page par **WhatsApp par PDF bhejen** ke oopar, ya **Aur**, **Print settings** mein. Phir har bill ke neeche product, tadad aur raqam aati hai.
 
 https://tillopro.com/help/roman/full-khata-pdf
 
@@ -1133,6 +1256,33 @@ Ji haan. Supplier ke page par **Delivery ka din** daba kar din chunen. Tillo aik
 
 https://tillopro.com/help/roman/supplier-khata
 
+## Aik supplier ke kai salesman aate hain, har aik ka khata kaise rakhen?
+
+**Khata** mein supplier kholen aur **Salesman** se har salesman shamil karen. Supplier ka khata aik hi rehta hai, aur us ke andar har salesman ka apna khata ban jata hai: us ne kitna maal diya, aap ne use kitni raqam di aur kitna baqi hai.
+
+### Tareeqa
+
+1. **Khata** dabayen, phir **Supplier**, aur supplier kholen. **Salesman** dabayen.
+2. Us ka naam aur number likhen. Us ke hisab ka pehle se kuch dena hai to **Purana udhaar (ikhtiyari)** mein likhen, aur batayen ke ye supplier ke maujooda baqaya mein shamil hai ya nahi. **Save karen** dabayen.
+3. Raqam dete waqt ya khareedari dalte waqt salesman chunen. Us ka aur supplier ka, dono khate theek ho jate hain.
+4. Supplier ke page par salesman ka naam dabayen, us ka apna khata khul jayega.
+
+### Yaad rakhen
+
+- Aik hi salesman ho to Tillo use khud chun leta hai. Raqam ya maal kisi salesman ka na ho to **Koi nahi** chunen.
+
+### Mazeed sawal
+
+#### Raqam ghalat salesman ke khate mein daal di.
+
+Wo line dabayen, **Badlen** dabayen, sahi salesman chunen aur save karen. Khareedari ho to khareedari ko badlen.
+
+#### Purane salesman ki jagah naya aa gaya hai.
+
+Purane salesman ka page kholen, pencil dabayen aur naam aur number badal den: khata chalta rahega. Us ki jagah koi na aaye to wahin **Ab nahi aate** dabayen.
+
+https://tillopro.com/help/roman/supplier-salesmen
+
 ## Mulazimon ki hazri, advance aur tankhwah ka hisaab kaise rakhen?
 
 **Khata**, **Wallet**, **Staff** kholen. Har mulazim us ki tankhwah ke sath shamil karen. Jo na aaye use ghair hazir lagayen, advance likhen, aur tankhwah ke din Tillo bata dega kitni deni hai.
@@ -1143,6 +1293,7 @@ https://tillopro.com/help/roman/supplier-khata
 2. **Haziri** dabayen. Sab pehle se hazir hote hain, is liye sirf wohi lagayen jo nahi aaya ya aadha din aaya.
 3. Mulazim par tap kar ke us ka page kholen. Wo pehle paise le to **Advance** dabayen.
 4. Tankhwah ke din **Tankhwah den** dabayen. Ghair hazri aur advance Tillo pehle hi kaat chuka hota hai. Dekh kar save karen.
+5. Mulazim ko us ka hisaab bhejna ho to us ka page kholen aur **Khata bhejen** dabayen. Us mein hota hai kitne din kaam kiya, aadhe din, ghair hazri, kitna kamaya, kitna diya aur kitna baqi hai. Din chunen, phir **WhatsApp par bhejen** dabayen.
 
 ### Yaad rakhen
 
@@ -1153,6 +1304,10 @@ https://tillopro.com/help/roman/supplier-khata
 #### Tankhwah ki parchi kaise bhejun?
 
 Tankhwah dete waqt **Tankhwah ki parchi WhatsApp par bhejen** on karen, ya baad mein us payment par tap kar ke bhej den.
+
+#### Staff add karte waqt Save nahi hota?
+
+Naam aur tankhwah dono likhen. Kuch reh jaye to **Save karen** dabayen, Tillo dikha dega kaunsa khana khali hai.
 
 https://tillopro.com/help/roman/staff-salary-attendance
 
@@ -1267,6 +1422,7 @@ https://tillopro.com/help/roman/count-galla
 
 - Chhapi hui receipt hai? **Raseed scan karen** dabayen, Tillo kul raqam parh lega, aap dekh len.
 - Kharchon ke baad ka munafa **Hisaab** mein dikhta hai.
+- **Accounts** mein voucher se likhi tankhwah ya bill bhi **Akhrajaat** mein gina jata hai, is liye har kharcha aik hi jagah likhen.
 
 ### Mazeed sawal
 
@@ -1463,6 +1619,343 @@ Is phone se haan, siwaye is ke ke Android ne copy rakhi ho. Google backup tab ta
 
 https://tillopro.com/help/roman/reset-or-delete
 
+## Easyload ki dukan mein Tillo Khata kaise chalayen?
+
+**Aap kya bechte hain?** mein **Easyload** chunen. Phir **Becho** **Load aur raqam** par khulta hai: har SIM mein kitna load hai, JazzCash aur Easypaisa mein kitni raqam hai, galle mein kitna cash hai, aur aaj kitna kamaya.
+
+### Tareeqa
+
+1. Nayi dukan: Tillo set up karte hue **Aap kya bechte hain?** mein **Easyload** chunen. Pehle se Tillo chala rahe hain: **Aur** dabayen, phir dukan ka naam, **Easyload** chunen aur **Save karen** dabayen.
+2. Pehli baar **Abhi likhen** dabayen.
+3. Har SIM ka load, har account ki raqam aur galle ka cash likhen. Jo istemal nahi karte use khali chhor den. **Save karen** dabayen.
+4. Is ke baad jis SIM ya account se kaam karen, usi par dabayen. Har ek mein kitna hai aur **Aaj ki kamai** khud badalte rehte hain.
+
+### Yaad rakhen
+
+- Cover, cable aur baqi saman **Becho** mein sab se upar **Saman** mein hai. Wo waise hi bikta hai jaise har dukan mein.
+- Koi bhi doosri dukan ye chala sakti hai. **Aur**, phir **Settings** dabayen aur **Easyload aur JazzCash** on karen.
+- Ye sahoolat filhal Pakistan ki dukanon ke liye hai.
+
+### Mazeed sawal
+
+#### Mere paas Jazz ki do SIMs hain.
+
+Aakhri account ke baad **Naya** dabayen, **Load ki SIM** chunen aur naam den, jaise Jazz 2.
+
+#### Main ek network ka load nahi bechta.
+
+Use Rs 0 par rehne den. Hatana ho to **Khata**, **Wallet**, phir wo SIM, phir upar pencil dabayen aur **Account delete karen** dabayen.
+
+https://tillopro.com/help/roman/easyload-shop
+
+## Bheja hua load ya package kaise likhen?
+
+**Becho** mein **Load aur raqam** ke neeche SIM par dabayen. Raqam chunen ya likhen, phir **Save karen** dabayen. SIM ka load kam aur galle ka cash zyada ho jata hai.
+
+### Tareeqa
+
+1. Jis SIM se bheja us par dabayen.
+2. Raqam par dabayen, ya likhen. Neeche wale button par likha hota hai ke gahak se kitne lene hain. Wo button dabayen.
+3. Package ho to pehle **Package** dabayen. Package mein kitna load laga, gahak kitne dega, aur company kuch wapas de to wo likhen. Package ka naam bhi likhen.
+4. Agli baar ye package qeemat samet maujood hoga. Us par dabayen, phir **Save karen**.
+5. Udhaar ho to **Udhaar** dabayen aur gahak chunen. Raqam us ke khate mein likhi jati hai.
+
+### Yaad rakhen
+
+- Kuch rupay upar liye hon to **Aap ke charges** par daba kar likhen. Wo aap ki kamai mein gine jate hain.
+
+### Mazeed sawal
+
+#### Ghalat likh diya.
+
+Aaj ki list mein us par dabayen, theek karen aur **Save karen** dabayen. Hatana ho to **Ye entry delete karen** dabayen.
+
+#### Load ke paise cash nahi, mere account mein aaye.
+
+Numbers ke neeche **Cash** ke sath Easypaisa par dabayen. Raqam galle mein nahi, us account mein jati hai.
+
+https://tillopro.com/help/roman/sell-load
+
+## Gahak ki bheji ya wasool ki hui raqam kaise likhen?
+
+**Becho** mein **Load aur raqam** ke neeche JazzCash ya Easypaisa par dabayen. **Bhejen** ya **Wasool karen** chunen aur raqam likhen. Tillo aap ke charges khud lagata hai aur batata hai ke kitna cash lena ya dena hai.
+
+### Tareeqa
+
+1. **Load aur raqam** ke neeche account par dabayen.
+2. **Bhejen**: gahak aap ko cash deta hai aur aap bhejte hain. Neeche wale button par jitna likha ho, charges samet, utna len aur button dabayen.
+3. **Wasool karen**: raqam aap ke account mein aati hai aur aap gahak ko cash dete hain. Button par likha hota hai kitne dene hain. Agar charges bhi account mein aa gaye hon to **Charges account mein aaye** dabayen aur poori raqam den.
+4. Aap kitna lete hain, ye upar **Aap ke charges** mein likhen: har Rs 1,000 bhejne aur wasool karne par, kam az kam kitna, aur bill par kitna.
+
+### Yaad rakhen
+
+- Gahak ka bijli ya gas ka bill jama karna ho to **Bill** chunen.
+
+### Mazeed sawal
+
+#### Company ne commission diya, ya fees kaat li.
+
+Charges ke sath **Company ki taraf se** dabayen, **Company deti hai** ya **Company kaat-ti hai** chunen aur raqam likhen.
+
+#### Gahak raqam baad mein lega.
+
+**Wasool karen** mein **Unke khate mein** dabayen aur gahak chunen. Jab tak aap nahi dete, raqam us ke khate mein usi ki rehti hai.
+
+https://tillopro.com/help/roman/send-or-receive-money
+
+## Rs 1,000 de kar Rs 1,020 ka load milta hai. Ye kaise likhen?
+
+**Load aur raqam** mein SIM par dabayen, **Load kharidein** chunen aur jitne paise diye wo likhen. Tillo extra samet milne wala load khud likh deta hai. Extra load aap ki kamai hai.
+
+### Tareeqa
+
+1. SIM par dabayen, phir **Load kharidein**.
+2. Jitne paise dete hain wo likhen. **Milne wala load** mein Tillo extra samet load likh deta hai: shuru mein Rs 1,000 par Rs 20, phir jitna pichhli baar mila tha. Kam ya zyada mila ho to us khane par daba kar likhen.
+3. Cash diye hon to neeche wala button dabayen. Baad mein dene hon to **Udhaar** dabayen aur chunen kis se liya. Ye **Supplier** mein us ke khate par likha jata hai.
+
+### Yaad rakhen
+
+- JazzCash aur Easypaisa mein bhi aise hi: **Balance dalwayen** chunen.
+
+### Mazeed sawal
+
+#### Extra load ki kamai kahan nazar aati hai?
+
+**Load aur raqam** par **Aaj ki kamai** mein, aur **Hisaab** mein **Load khareeda** ke sath.
+
+https://tillopro.com/help/roman/buy-load
+
+## Raat ko load, JazzCash aur cash kaise milayen?
+
+**Load aur raqam** par **Din band karen** dabayen. Har SIM aur account mein abhi kitna hai wo likhen, aur galle ka cash bhi. Tillo foran batata hai kya kam hai, kya zyada hai aur kitna kamaya.
+
+### Tareeqa
+
+1. **Becho** mein **Din band karen** dabayen.
+2. Har SIM aur account ka balance dekh kar likhen. Har ek ke neeche Tillo batata hai ke theek hai, ya kitna bheja ya wasool kiya magar likha nahi. Jo nahi dekha use khali chhor den.
+3. Cash gin kar likhen. **Note ginen** khud jor deta hai. Cash zyada ho to wo aksar wohi charges hote hain jo liye magar likhe nahi: **Ise aaj ki kamai mein dalen**.
+4. **Save kar ke din band karen** dabayen. Jo likha nahi tha wo ab likha jata hai, aur kal ka din theek hisaab se shuru hota hai.
+5. **Hisaab** mein nazar aata hai ke kitna kamaya aur kis cheez se: load, package, bheji aur wasool ki gayi raqam, bill aur extra load.
+
+### Yaad rakhen
+
+- Aap ka cash khud agle din par chala jata hai.
+
+### Mazeed sawal
+
+#### Cash kam nikla.
+
+**Tamam entries** se aaj ki list dekhen. Aksar koi cheez do baar likhi hoti hai, ya udhaar ko cash likh diya hota hai. Us par daba kar theek karen, phir din dobara band karen.
+
+https://tillopro.com/help/roman/close-easyload-day
+
+## Water plant, doodh supply ya gas agency Tillo mein kaise chalayen?
+
+**Aap kya bechte hain?** mein **Water plant**, **Doodh supply** ya **LPG gas** chunen. Phir **Becho** par **Delivery** khulti hai. Har gahak ko ek baar likhen: kitna leta hai aur kin dinon mein. Tillo har roz khud batata hai ke kis kis ki baari hai, aur ek tap se delivery us ke khate mein likhi jati hai.
+
+### Tareeqa
+
+1. Nayi dukan: Tillo set up karte hue **Aap kya bechte hain?** mein apna kaam chunen. Pehle se Tillo chala rahe hain: **Aur** dabayen, phir dukan ka naam, apna kaam chunen aur **Save karen** dabayen.
+2. **Becho** par **Gahak likhen** dabayen. Gahak chunen, ya naye gahak ka naam likhen, aur likhen ke wo kya leta hai.
+3. Roz **Becho** kholen aur jis jis ko pohncha diya us ke samne hara tick dabayen.
+4. Mahine ke aakhir mein **Mahine ke bill** dabayen aur har gahak ko us ka bill WhatsApp par bhejen.
+
+### Yaad rakhen
+
+- Har delivery ek aam bill hai. Stock, khata, munafa aur reports mein ye har sale ki tarah gini jati hai.
+- Counter par jo bechte hain wo **Becho** mein sab se upar **Saman** mein hai.
+- Koi bhi doosri dukan jo saman pohnchati hai, ye chala sakti hai. **Aur**, phir **Settings** dabayen aur **Gahakon ko delivery** on karen.
+
+### Mazeed sawal
+
+#### Kya rider apne phone par chala sakta hai?
+
+Ji haan. **Phones aur computer** se us ka phone joren. Use wahi list nazar aati hai, aur wo jo tick lagata hai aap ke phone par bhi aa jata hai.
+
+#### Gas ka rate badal gaya.
+
+**Saman** mein cylinder ke safhe par **Bechne ki qeemat** badal den. Agli delivery se sab ko naya rate lagega, siwaye un ke jin ka apna rate likha hai.
+
+https://tillopro.com/help/roman/delivery-shop
+
+## Kaise likhen ke gahak kitna leta hai aur kin dinon mein?
+
+**Delivery** mein **Gahak likhen** dabayen aur gahak chunen. Likhen kitna leta hai aur kin dinon mein, phir **Save karen** dabayen. Is ke baad wo un dinon ki list mein khud aa jata hai.
+
+### Tareeqa
+
+1. **Gahak likhen** dabayen, phir gahak. Naya gahak ho to us ka naam likhen.
+2. Chunen ke kya leta hai aur kitna. Pehli baar **Bechne ki qeemat** mein apni qeemat likhen, wo sab gahakon ke liye hogi. Baad mein jis ka rate alag ho, us ka **Unka rate** mein likhen.
+3. **Kin dinon mein** mein **Rozana**, **Ek din chhor kar**, hafte ke din, ya **Jab wo phone karen** dabayen.
+4. Ilaqa likhen, rider chunen aur ye ke paise kaise deta hai, phir **Save karen** dabayen.
+
+### Yaad rakhen
+
+- Doodh subah bhi aur shaam bhi: **Shaam ko bhi** dabayen aur likhen kitna. Phir din ki list mein **Subah** aur **Shaam** aa jate hain.
+- Jo bottles Tillo shuru karne se pehle us ke paas thin wo **Pehle se unke paas bottles** mein likhen, sath wo security jo us ne di thi.
+- **Har baar cash** par tick lagate hi delivery ada shuda likhi jati hai. **Khate mein, baad mein** par us ke khate mein jati hai.
+
+### Mazeed sawal
+
+#### Baad mein kahan se badlen?
+
+Khate mein gahak ke safhe par wo line dabayen jis mein likha hai ke wo kya leta hai. Ya din ki list mein us ka naam dabayen, phir **Roz ki delivery**.
+
+#### Gahak ek hafte ke liye ghar par nahi hai.
+
+Us ki roz ki delivery kholen aur **Bahar gaye hain** on karen. Jab tak wo na bataye, list mein nahi aayega. Wapsi ka din maloom hai to **Din chunen** daba kar aakhri din chunen, phir wo khud list mein aa jayega.
+
+#### Gahak ab nahi lega.
+
+Us ki roz ki delivery kholen aur **Delivery band karen** dabayen. Us ka khata, bill aur bottles waise hi rehti hain.
+
+https://tillopro.com/help/roman/regular-delivery
+
+## Aaj ki delivery kaise likhen?
+
+**Becho** kholen. Aaj jis jis ki baari hai sab likhe hote hain. Jise pohncha diya us ke naam ke samne hara tick dabayen. Bill, khata aur khali bottles khud likhi jati hain.
+
+### Tareeqa
+
+1. Jis jis ko pohncha diya us ke samne tick dabayen. Upar wala card batata hai kitne baqi hain aur sath kya le jana hai.
+2. Kuch roz jaisa nahi tha? Naam dabayen. Tadaad, khali aur raqam theek karen, phir **Pohncha diya** dabayen.
+3. Ghar par koi nahi tha? Naam dabayen, phir **Nahi pohncha**, aur wajah chunen.
+4. Baqi sab ko roz jitna de diya ho to neeche wala hara button dabayen.
+
+### Yaad rakhen
+
+- Purane udhaar ke paise bhi mile: sare **Abhi wasool** mein likhen. Jo is delivery se zyada hon wo us ke khate se kam ho jate hain.
+- **Aaj** ke dono taraf ke teer doosra din kholte hain: jo likhna reh gaya wo likhen, ya dekhen kal kis ki baari hai.
+
+### Mazeed sawal
+
+#### Gahak ne phone kar ke ek aur mangwai.
+
+**Order** dabayen, gahak chunen, likhen kitni aur **List mein dalen** dabayen.
+
+#### Ghalat naam par tick lag gaya.
+
+Use **Pohncha diya** ke neeche dabayen, phir **Ye delivery khatam karen** dabayen. Bill khatam ho jata hai aur gahak phir list mein aa jata hai.
+
+#### "Do baar likhi gayin" likha aa raha hai.
+
+Ek phone par internet nahi tha aur ek hi delivery aap ke aur rider ke, dono phones par likhi gayi. **Har ek ki ek rakhen** dabayen. Doosra bill delete ho jayega aur khata phir sahi ho jayega.
+
+https://tillopro.com/help/roman/todays-deliveries
+
+## Rider ko delivery ki list kaise den?
+
+**Delivery** mein rider ka naam dabayen taake sirf us ke gahak nazar aayen, phir **List bhejen** dabayen. List mein har naam, pata, phone, kitna dena hai aur kitne paise lene hain sab hota hai. WhatsApp par bhejen ya print karen.
+
+### Tareeqa
+
+1. List ke upar rider ka naam dabayen. Ilaqa bhi daba sakte hain.
+2. **List bhejen** dabayen, phir **WhatsApp par bhejen**.
+3. Gahakon ko us ke raste ki tarteeb mein lana ho to **Delivery ki tarteeb banayen** dabayen. Ek ke baad ek naam dabayen, phir **Save karen** dabayen.
+
+### Yaad rakhen
+
+- Printer jura ho to **Print** wahi list kaghaz par deta hai.
+- Har gahak ka rider us ki roz ki delivery mein chunen. **Naya rider** se naya rider likhen.
+
+### Mazeed sawal
+
+#### Rider kitne paise laya?
+
+List ke upar us ka naam dabayen. Upar wala card batata hai us ne kitne wasool kiye, security kitni li aur kitni khali laya.
+
+#### Kya wo khud tick laga sakta hai?
+
+Ji haan, apne phone par. **Phones aur computer** se us ka phone joren.
+
+https://tillopro.com/help/roman/riders-list
+
+## Kis ke paas meri kitni bottles hain aur kitni security hai?
+
+**Delivery** mein **Bottles** dabayen (gas agency mein **Cylinders**). Nazar aata hai har gahak ke paas kitni hain, us ne kitni security di aur kitni baqi hai. Har delivery aur har wapas aayi khali bottle khud gini jati hai.
+
+### Tareeqa
+
+1. **Bottles** dabayen. Sab se upar: gahakon ke paas kitni hain, aur aap ke paas kitni security hai.
+2. Gahak ko dabayen to di gayi aur wapas aayi har bottle nazar aati hai.
+3. Security par bottles deni hon: **Aur den** dabayen, likhen kitni, aur **Abhi di**, **Kuch abhi**, **Baad mein** ya **Muft** chunen.
+4. Gahak bottles hamesha ke liye lauta de to **Wapas len** dabayen. Kitni security lautani hai, Tillo khud likh deta hai.
+
+### Yaad rakhen
+
+- Naye gahak ki pehli bottles us ke paas reh jati hain. Wo delivery likhte waqt khali wali line ke neeche security ki hari line dabayen aur likhen us ne kitni di.
+- Security gahak ki raqam hai, is liye sale ya munafe mein kabhi nahi gini jati. Ye khate ke **Wallet** mein **Gahakon ki security** ke naam se hai.
+- Ek baar **Likhen aap ki apni kitni hain** daba kar likh den, phir Tillo ye bhi batata hai ke aap ke paas kitni honi chahiyen.
+
+### Mazeed sawal
+
+#### Bottles pehle se us ke paas hain, security ab de raha hai.
+
+Gahak ko dabayen, phir **Security wasool karen**. Sirf raqam likhi jati hai.
+
+#### Raqam ki jagah doosri company ki khali bottles din.
+
+**Aur den** mein **Doosri company ki khali bottles** dabayen aur likhen kitni aur kitne mein lin.
+
+#### Bottle toot gayi ya gum ho gayi.
+
+Gahak se: gahak ko dabayen, phir **Toot phoot ya gum**. Aap ki apni: pehle card par **Toot phoot ya gum** dabayen.
+
+#### Koi aur cheez bhi wapas aati hai, jaise dispenser. Use kaise ginen?
+
+Product kholen, **Khali wapas aati hai** on karen aur ek ki security likhen.
+
+https://tillopro.com/help/roman/bottles-and-security
+
+## Har gahak ko mahine ka bill kaise bhejen?
+
+**Delivery** mein **Mahine ke bill** dabayen. Har gahak wahan hai: kitna liya aur kitna dena hai. Naam ke samne WhatsApp ka button dabayen to bill chala jata hai, jis par mahine ka har din hota hai.
+
+### Tareeqa
+
+1. **Mahine ke bill** dabayen. Teer se mahina badalta hai.
+2. Bill dekhne ke liye naam dabayen: calendar par kis din kitna aaya, pichhla baqaya, kitna wasool hua aur kitna dena hai.
+3. Tasveer bhejni ho to **WhatsApp par bhejen** dabayen, ya **PDF bhejen**.
+
+### Yaad rakhen
+
+- Jo bottles abhi gahak ke paas hain aur us ki security bhi bill par likhi hoti hai.
+
+### Mazeed sawal
+
+#### Gahak kehta hai ek din ghalat likha hai.
+
+**Delivery** mein usi din par jayen, naam dabayen aur theek karen. Bill usi waqt theek ho jata hai.
+
+#### Gahak ne paise de diye.
+
+Khate mein us ke safhe par **Wasool hue** dabayen aur raqam likhen. Mahine ke bill par bhi aa jati hai.
+
+https://tillopro.com/help/roman/months-bills
+
+## 20 bottles ka card pehle paise le kar kaise bechen?
+
+Gahak ki roz ki delivery kholen aur **Coupon bechen** dabayen. Chunen kitne, aur likhen kitne paise mile. Har pohnchai gayi bottle par ek coupon kam hota hai, aur Tillo batata hai kitne baqi hain.
+
+### Tareeqa
+
+1. Khate mein gahak ke safhe par wo line dabayen jis mein likha hai ke wo kya leta hai.
+2. **Coupons** ke neeche **Coupon bechen** dabayen.
+3. 10, 20, 25, 50 ya 100 dabayen, ya tadaad likhen. Jitne paise mile wo likhen aur **Coupon bechen** dabayen.
+
+### Yaad rakhen
+
+- Ye raqam gahak ke khate mein advance hai. Har delivery is mein se kam hoti hai, usi rate par jis par coupon bika.
+- Purane coupon khatam hone se pehle naye bhi bech sakte hain.
+
+### Mazeed sawal
+
+#### Coupon khatam ho jayen to?
+
+Agli bottles us ke roz wale rate par khate mein jati hain.
+
+https://tillopro.com/help/roman/delivery-coupons
+
 ## Darzi ki dukan mein Tillo Khata kaise chalayen?
 
 **Aap kya bechte hain?** mein **Tailor (darzi)** chunen. Phir Tillo mein silai ki tayyar rate list hoti hai, har gahak ka naap mehfooz rehta hai, bill par delivery ki tareekh chhapti hai, aur nazar aata hai ke kaunsa order late hai ya aaj dena hai.
@@ -1496,9 +1989,9 @@ Darzi ki dukan mein **Khata**, phir gahak, phir **Naap** dabayen. **Naap shamil 
 
 1. **Khata** dabayen, gahak par dabayen, phir **Naap**. Ye **Payment** par bhi hai, delivery ki tareekh ke neeche.
 2. **Naap shamil karen** dabayen.
-3. Kapray chunen aur har naap inch mein likhen. Sarhay atharah ke liye 18.5 likhen. Jo nahi naapte wo khali chhor den.
-4. Neeche likhen kis ka naap hai, agar bete ya bhai ka ho, aur note mein ke silai kaisi pasand hai. Phir **Save karen** dabayen.
-5. **Print** se karigar ke liye English aur Urdu mein parchi nikalti hai. WhatsApp se yehi parchi bhej sakte hain.
+3. Kapray chunen aur har naap inch mein likhen. Sarhay atharah ke liye 18.5 likhen. Jo nahi naapte wo khali chhor den. Chhati, kamar aur baqi naap aakhri khane ke neeche aik tap par hain.
+4. **Izafi** mein aur jo kuch ho likhen, jaise jeb ya button. Us ke neeche likhen kis ka naap hai, agar bete ya bhai ka ho. Phir **Save karen** dabayen.
+5. **Print** se karigar ke liye English aur Urdu mein parchi nikalti hai, jis par haath se likhne ki jagah bhi hoti hai. WhatsApp se yehi parchi bhej sakte hain.
 
 ### Yaad rakhen
 
@@ -1513,6 +2006,10 @@ Us ke card par pencil dabayen. Naya number likh kar **Save karen** dabayen, ya *
 #### Mujhe naap nazar nahi aata.
 
 Ye darzi ki dukan ke liye hai. **Aur** dabayen, phir dukan ka naam, **Aap kya bechte hain?** mein **Tailor (darzi)** chunen aur **Save karen** dabayen.
+
+#### Kya parchi Sindhi ya Pashto mein nikal sakti hai?
+
+Ji haan. **Aur**, **Zaban** mein Tillo ki zaban wohi kar den. Phir parchi par English ke sath wohi zaban aati hai.
 
 https://tillopro.com/help/roman/customer-measurements
 
@@ -1597,7 +2094,43 @@ Product kholen aur **Aap ke online store par** band kar den.
 
 Ji haan. Store ke page par **Gahak kaun si qeemat dekhen** mein **Thok** chunen. Jis product ki thok qeemat na ho woh parchoon qeemat par dikhti hai.
 
+#### Gahak store par kis zaban mein talash kar sakte hain?
+
+Urdu, Roman Urdu ya English mein, chahe aap ne product ka naam kisi bhi zaban mein likha ho. "چینی" naam ki product cheeni aur sugar likhne par bhi mil jati hai.
+
 https://tillopro.com/help/roman/online-store
+
+## Gahakon ko aik category ya kuch products ka link kaise bhejen?
+
+Online store ke page par **Catalogs** dabayen, phir **Naya catalog**. Naam likhen, categories ya products chunen aur save karen. Phir us ka link WhatsApp par bhejen. Link kholne wale gahak sirf wohi products dekhte hain aur order karte hain.
+
+### Tareeqa
+
+1. **Aur**, **Extras**, **Mera online store**, phir **Catalogs** dabayen.
+2. **Naya catalog** dabayen. Naam likhen, jaise Eid offers. Poori category ya aik aik product chunen, aur **Save karen** dabayen.
+3. **Link WhatsApp par bhejen** dabayen aur chunen kise bhejna hai. Link copy bhi kar sakte hain, ya QR bhej sakte hain.
+4. Gahak link khol kar apni pasand ki cheezen dalta hai aur order karta hai. Order baqi orders ki tarah aap ke phone par aata hai.
+
+### Yaad rakhen
+
+- Har category ka apna link pehle se hota hai. Us par **Share karen** dabayen. **Products** mein har product ka link bhi hai.
+- Category mein baad mein dali hui product us ke link par khud aa jati hai.
+
+### Mazeed sawal
+
+#### Main ne catalog badal diya. Kya pehle bheja hua link chalega?
+
+Ji haan. Naam ya products badalne se link nahi badalta.
+
+#### Poori category store se kaise hataun?
+
+**Catalogs** mein us ka button band kar den. Wapas lani ho to on kar den.
+
+#### Kya koi cheez sirf kuch gahakon ko dikha sakte hain?
+
+Ji haan. **Catalogs** mein wo product band karen, aur use aik catalog mein dal den. Wo sirf unhi ko dikhegi jinhen aap ye link bhejen.
+
+https://tillopro.com/help/roman/store-catalogs
 
 ## Gahakon ko loyalty points kaise den?
 

@@ -1,8 +1,8 @@
 # د هر پلورونکي پلور او کمېشن څنګه وساتم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **ترتیبات** خلاص کړئ، **پلورونکي** چالان کړئ او هر یو له خپل کمېشن سره زیات کړئ. د پیسو د اخیستلو پر وخت پلورونکی وټاکئ. بیا **راپورونه** د هر یوه پلور او کمېشن ښیي.
 

@@ -1,8 +1,8 @@
 # پنهنجي دڪان جو بيڪ اپ ڪيئن ڪريون ته ڊيٽا ضايع نه ٿئي؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/google-backup
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/google-backup
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** کوليو، **بيڪ اپ هلايو** دٻايو ۽ پنهنجو گوگل اڪائونٽ چونڊيو. هي مفت آهي. ان کان پوءِ جڏهن به ڪجهه بدلجي ۽ انٽرنيٽ هجي، Tillo هر ڪلاڪ پاڻ بيڪ اپ ڪري ٿو.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. پنهنجو گوگل اڪائونٽ چونڊيو ۽ Tillo کي اتي بيڪ اپ رکڻ جي اجازت ڏيو.
    ![Tillo جي اسڪرين: «گوگل اڪائونٽ چونڊيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/backup-off-c6a185ac.webp)
 3. هڪ ڀيرو **هاڻي بيڪ اپ ڪريو** دٻايو ۽ **بيڪ اپ ٿي ويو.** اچڻ جو انتظار ڪريو.
-   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-46eada6c.webp)
+   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-a24c106c.webp)
 
 ## ياد رکو
 

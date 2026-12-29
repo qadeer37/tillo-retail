@@ -1,18 +1,18 @@
 # كيف أستخدم Tillo Khata في محل حلاقة أو صالون؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/barber-shop
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **حلاق وصالون** تحت **ماذا تبيع؟**. تفتح شاشة **بيع** على قائمة أسعار جاهزة: قص الشعر والحلاقة وتنظيف البشرة وغيرها. اضغط + على ما أنجزته، ثم **الدفع**.
 
 ## الخطوات
 
 1. محل جديد: اختر **حلاق وصالون** تحت **ماذا تبيع؟** أثناء إعداد Tillo. إن كنت تستخدم Tillo: اضغط **المزيد**، ثم اسم محلك، واختره واضغط **حفظ**.
-   ![شاشة Tillo: علامة على «حلاق وصالون» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/setup-kinds-789fd758.webp)
+   ![شاشة Tillo: علامة على «حلاق وصالون» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/setup-kinds-17deec54.webp)
 2. تفتح شاشة **بيع** على أسعارك. اضغط + على كل عمل أنجزته، ثم **الدفع**. عند بيع سعر لأول مرة يسألك Tillo إن كان صحيحًا.
-   ![شاشة Tillo: Tillo في صالون الحلاقة](https://tillopro.com/help/img/ar/barber-sell-384ab842.webp)
-   ![شاشة Tillo: علامة على «الدفع» (في الأسفل)](https://tillopro.com/help/img/ar/barber-bill-0d7832a3.webp)
+   ![شاشة Tillo: Tillo في صالون الحلاقة](https://tillopro.com/help/img/ar/barber-sell-557bc73d.webp)
+   ![شاشة Tillo: علامة على «الدفع» (في الأسفل)](https://tillopro.com/help/img/ar/barber-bill-ed846a0f.webp)
 3. لمعرفة من أنجز العمل اضغط **المزيد**، **الإعدادات** وشغّل **المندوبون** (في الصالون يسميهم Tillo العمال). أضف كل واحد مع عمولته.
    ![شاشة Tillo: علامة على «العمال» (في الأسفل)](https://tillopro.com/help/img/ar/barber-karigar-e9767a8c.webp)
 4. في **الدفع** اضغط اسم من أنجز العمل. يعرض **التقارير** عمل كل واحد وعمولته.

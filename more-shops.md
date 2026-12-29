@@ -1,19 +1,19 @@
 # Can I keep two or more shops in Tillo on one phone?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/more-shops
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Yes, up to 9. Tap **More**, tap the small button beside your shop's name, then **Add another shop**. Each shop has its own products, bills, khata, stock and backup.
 
 ## Steps
 
 1. Tap **More**, then the small button at the end of the card with your shop's name.
-   ![Tillo screen: “Shop” (at the top on the right) marked](https://tillopro.com/help/img/en/more-6b48d265.webp)
+   ![Tillo screen: “Shop” (at the top on the right) marked](https://tillopro.com/help/img/en/more-080544af.webp)
 2. Tap **Add another shop**.
-   ![Tillo screen: “Add another shop” (at the bottom) marked](https://tillopro.com/help/img/en/your-shops-58cabc18.webp)
+   ![Tillo screen: “Add another shop” (at the bottom) marked](https://tillopro.com/help/img/en/your-shops-4201b32a.webp)
 3. Type the new shop's name. For a branch, start with this shop's products. For a different business, start with 3 samples. Then tap **Create shop**.
-   ![Tillo screen: “Create shop” (at the bottom) marked](https://tillopro.com/help/img/en/add-shop-ae4c8826.webp)
+   ![Tillo screen: “Create shop” (at the bottom) marked](https://tillopro.com/help/img/en/add-shop-706743b3.webp)
 
 ## Good to know
 
@@ -25,9 +25,9 @@ Yes, up to 9. Tap **More**, tap the small button beside your shop's name, then *
 
 Yes. Open **Your shops** and tap **All shops together**.
 
-### How do I delete a second shop?
+### How do I delete one of my shops?
 
-Open the shop you want to keep, open **Your shops**, and tap the bin beside the other shop. Its Google backup stays, so you can bring it back.
+Open **Your shops** and tap the bin beside that shop, the first one too. Tillo asks before it goes. Its Google backup stays, so you can bring it back.
 
 ## Related guides
 

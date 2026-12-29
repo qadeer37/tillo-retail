@@ -1,8 +1,8 @@
 # ٹلو میری زکوٰۃ کا حساب کیسے لگاتا ہے؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/zakat
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/zakat
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **زکوٰۃ** کھولیں۔ ٹلو گلہ، اسٹاک، لینے والا ادھار اور بینک کی رقم جمع کرتا ہے، جو آپ نے دینا ہے وہ نکالتا ہے، اور نصاب سے اوپر ہو تو 2.5% بتاتا ہے۔ ہر لائن آپ بدل سکتے ہیں۔
 
@@ -10,11 +10,11 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 1. **مزید** دبائیں، پھر **زکوٰۃ**۔ جس دن آپ کا زکوٰۃ کا سال شروع ہوتا ہے وہ چنیں، مثلاً 1 رمضان۔
    ![ٹلو کی اسکرین: «زکوٰۃ» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/more-6848cdf5.webp)
-   ![ٹلو کی اسکرین: زکوٰۃ کا حساب](https://tillopro.com/help/img/ur/zakat-bf530e21.webp)
+   ![ٹلو کی اسکرین: زکوٰۃ کا حساب](https://tillopro.com/help/img/ur/zakat-ff06a3f7.webp)
 2. ہر لائن دیکھنے کے لیے **حساب** دبائیں۔ لائن بدلنے یا چھوڑنے کے لیے اس پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «حساب» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/zakat-6e155563.webp)
+   ![ٹلو کی اسکرین: «حساب» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/zakat-dd4ff854.webp)
 3. زکوٰۃ دیں تو **زکوٰۃ ادا کریں** دبائیں، کتنی دی اور کس کو، یہ لکھیں۔ ٹلو بتاتا رہتا ہے کتنی باقی ہے۔
-   ![ٹلو کی اسکرین: «زکوٰۃ ادا کریں» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/zakat-c95b5455.webp)
+   ![ٹلو کی اسکرین: «زکوٰۃ ادا کریں» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/zakat-dda63da4.webp)
 
 ## یاد رکھیں
 

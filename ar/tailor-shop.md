@@ -1,24 +1,24 @@
 # كيف أستخدم Tillo Khata في محل خياطة؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/tailor-shop
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/tailor-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **خياط** تحت **ماذا تبيع؟**. يصبح لدى Tillo قائمة جاهزة بأسعار التفصيل، ويحفظ مقاسات كل عميل، ويطبع تاريخ التسليم على الفاتورة، ويعرض الطلبات المتأخرة والمطلوبة اليوم.
 
 ## الخطوات
 
 1. محل جديد: اختر **خياط** تحت **ماذا تبيع؟** أثناء إعداد Tillo. إن كنت تستخدم Tillo: اضغط **المزيد**، ثم اسم محلك، واختر **خياط** واضغط **حفظ**.
-   ![شاشة Tillo: علامة على «خياط» (في الوسط)](https://tillopro.com/help/img/ar/setup-kinds-b7d1b253.webp)
+   ![شاشة Tillo: علامة على «خياط» (في الوسط)](https://tillopro.com/help/img/ar/setup-kinds-eb4039f0.webp)
 2. تفتح شاشة **بيع** على أسعارك. اضغط + على العمل، ثم **عميل** لتحدد صاحبه. عند بيع سعر لأول مرة يسألك Tillo إن كان صحيحًا.
-   ![شاشة Tillo: Tillo في محل الخياطة](https://tillopro.com/help/img/ar/tailor-sell-f362cf6b.webp)
-   ![شاشة Tillo: علامة على «أبو خالد» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/tailor-bill-c40596e6.webp)
+   ![شاشة Tillo: Tillo في محل الخياطة](https://tillopro.com/help/img/ar/tailor-sell-946d4e98.webp)
+   ![شاشة Tillo: علامة على «أبو خالد» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/tailor-bill-7fec2840.webp)
 3. اضغط **الدفع** واختر **تاريخ التسليم**. وتحته يفتح **المقاسات** مقاسات العميل.
    ![شاشة Tillo: علامة على «تاريخ التسليم» (في الأعلى)، «المقاسات» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-payment-02018930.webp)
 4. اكتب العربون الذي يدفعه العميل، ثم اضغط «استلم AED 70 لاحقًا» للباقي. يبقى الباقي على الفاتورة حتى تُسلَّم الملابس.
    ![شاشة Tillo: علامة على «استلم AED 70 لاحقًا» (في الأسفل)](https://tillopro.com/help/img/ar/tailor-advance-73f49ce6.webp)
 5. يظهر تاريخ التسليم على الفاتورة. وعندما تتأخر ملابس أو يحين موعدها اليوم تجدها في **التسليم** على شاشة **بيع**.
-   ![شاشة Tillo: علامة على «التسليم» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-sell-4d13429a.webp)
+   ![شاشة Tillo: علامة على «التسليم» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-sell-1a1dcfc6.webp)
 
 ## معلومات مفيدة
 

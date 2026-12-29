@@ -1,8 +1,8 @@
 # ڪنهن شيءِ جو اسٽاڪ غلط آهي. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ کوليو ۽ **اسٽاڪ ٺيڪ ڪريو** دٻايو. **وجهي** يا **ڪڍو** چونڊيو، تعداد ۽ سبب لکو ۽ محفوظ ڪريو. غلطي جو سبب ڏسڻو هجي ته **شيءِ جو کاتو** دٻايو.
 
@@ -11,9 +11,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **شيون** مان شيءِ کوليو. **اسٽاڪ ٺيڪ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «اسٽاڪ ٺيڪ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-below-0e6476d2.webp)
 2. توهان وٽ Tillo کان وڌيڪ آهي ته **وجهي** چونڊيو، گهٽ آهي ته **ڪڍو**.
-   ![Tillo جي اسڪرين: «وجهي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-adjust-44d770e6.webp)
+   ![Tillo جي اسڪرين: «وجهي» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-adjust-280fb3a0.webp)
 3. تعداد لکو، سبب چونڊيو، جيئن ڳڻپ، ميعاد ختم يا خراب، ۽ محفوظ ڪريو.
-   ![Tillo جي اسڪرين: (هيٺ)، «اسٽاڪ مان ڪڍو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-reduce-32bdf2de.webp)
+   ![Tillo جي اسڪرين: (هيٺ)، «اسٽاڪ مان ڪڍو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/product-reduce-445e4abc.webp)
 
 ## وڌيڪ سوال
 
@@ -28,6 +28,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### وڪڻڻ تي اسٽاڪ گهٽ نٿو ٿئي.
 
 Tillo رڳو انهن شين جو اسٽاڪ ڳڻي ٿو جن جي **هاڻي اسٽاڪ** ۾ تعداد لکيل هجي. هاڻي جيترو آهي لکو، اتان کان ڳڻپ شروع ٿي ويندي.
+
+### شيءِ جو شروعاتي اسٽاڪ ۽ هر وڪري کان پوءِ جو بقايا ڪٿي ڏسان؟
+
+شيءِ کوليو ۽ **شيءِ جو کاتو** دٻايو. ان ۾ شروعاتي اسٽاڪ، هر وڪري ۾ ڪيترو ويو، هر خريداري ۾ ڪيترو آيو، ۽ هر هڪ کان پوءِ جو بقايا هوندو آهي. ساڳئي صفحي تان پرنٽ ڪريو يا واٽس ايپ تي موڪليو.
 
 ## لاڳاپيل گائيڊ
 

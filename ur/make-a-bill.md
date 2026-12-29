@@ -1,8 +1,8 @@
 # ٹلو کھاتہ میں بل کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/make-a-bill
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/make-a-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر ہر چیز اسکین کریں یا نام سے ڈھونڈیں، **پیسے لیں** دبائیں، نقد، ادھار یا QR چنیں، اور **سیل مکمل کریں** دبا دیں۔ بل، اسٹاک اور دن کا حساب ایک ساتھ محفوظ ہو جاتا ہے۔
 
@@ -18,7 +18,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
    ![ٹلو کی اسکرین: «پورے» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-7b908b31.webp)
 5. **سیل مکمل کریں** دبائیں۔ آپ واپس **بیچیں** پر آ جائیں گے، جہاں سے بل پرنٹ یا واٹس ایپ کر سکتے ہیں۔
    ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-cash-371cb586.webp)
-   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف)، «WhatsApp» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-saved-300ed47e.webp)
+   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف)، «WhatsApp» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/sell-saved-67392187.webp)
 
 ## یاد رکھیں
 

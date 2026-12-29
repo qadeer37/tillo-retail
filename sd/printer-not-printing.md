@@ -1,8 +1,8 @@
 # منهنجو پرنٽر پرنٽ نٿو ڪري. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ڏسو ته پرنٽر آن آهي، چارج آهي، پنو سڌي پاسي آهي، ۽ فون جو بلوٽوٿ آن آهي. پوءِ **وڌيڪ**، **پرنٽ سيٽنگون** کوليو، پرنٽر ٻيهر دٻايو ۽ **ٽيسٽ پرنٽ** دٻايو.
 
@@ -26,7 +26,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### بل هڪ پاسي کان ڪٽجي وڃي ٿو، يا تمام ننڍو اچي ٿو.
 
-پني جي ويڪر غلط چونڊيل آهي. **پرنٽ سيٽنگون** ۾ **ڪاغذ جي ويڪر** ۾ پنهنجي پرنٽر مطابق 58 يا 80 ملي ميٽر چونڊيو.
+پني جي ويڪر غلط چونڊيل آهي. **پرنٽ سيٽنگون** ۾ **ڪاغذ جي ويڪر** ۾ پنهنجي پرنٽر مطابق 58 يا 80 ملي ميٽر چونڊيو. جيڪڏهن 80 ملي ميٽر پني تي رڳو ساڄو پاسو ڪٽجي ته **ٽيسٽ پرنٽ** دٻايو، پوءِ **ساڄو پاسو ڪٽجي رهيو آهي؟ هتي دٻايو** دٻايو.
 
 ### عجيب اکر ڇپجن ٿا.
 
@@ -60,6 +60,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | رسيد جي اکرن جي سائيز | Receipt text size |
 | وڏو | Large |
 | ڪاغذ جي ويڪر | Paper width |
+| ساڄو پاسو ڪٽجي رهيو آهي؟ هتي دٻايو | Right side cut off? Tap here |
 | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | Print in the printer's letters |
 | وڪڻو | Sell |
 | پرنٽ | Print |

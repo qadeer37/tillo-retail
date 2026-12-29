@@ -1,15 +1,15 @@
 # How do I change the country or the currency?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/country-and-currency
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/country-and-currency
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **More**, tap your shop's name, and under **Country** choose Pakistan (Rs) or UAE (AED). Tillo picks it by itself the first time you open it.
 
 ## Steps
 
 1. Tap **More**, then the card with your shop's name at the top.
-   ![Tillo screen: “Madina General Store” (at the top) marked](https://tillopro.com/help/img/en/more-c6c84665.webp)
+   ![Tillo screen: “Madina General Store” (at the top) marked](https://tillopro.com/help/img/en/more-091a4555.webp)
 2. Under **Country** tap Pakistan · Rs or UAE · AED.
    ![Tillo screen: “Country” (at the top on the left) marked](https://tillopro.com/help/img/en/shop-57b71ffa.webp)
 3. Check the other details and tap **Save**.

@@ -1,8 +1,8 @@
 # How do I turn on the dark theme, keep the screen on, or change how Sell works?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/settings
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Settings**. Under **Theme** choose **Light**, **Dark** or **Same as phone**. The switches below it change how you sell, and at the end you choose how long the screen stays on.
 
@@ -13,7 +13,7 @@ Open **More**, **Settings**. Under **Theme** choose **Light**, **Dark** or **Sam
 2. Under **Theme** choose **Light**, **Dark** or **Same as phone**.
    ![Tillo screen: “Light” (at the top) marked](https://tillopro.com/help/img/en/settings-d6eef671.webp)
 3. Each switch below says what it does. Turn on the ones that suit your shop.
-   ![Tillo screen: “Each item on its own row” (at the bottom) marked](https://tillopro.com/help/img/en/settings-2f1a76ca.webp)
+   ![Tillo screen: “Each item on its own row” (in the middle) marked](https://tillopro.com/help/img/en/settings-below-fbb38d00.webp)
 4. Scroll to the end. Under **Screen stays on after the last scan or touch** choose the minutes, or **Always**.
    ![Tillo screen: “Always” (at the bottom) marked](https://tillopro.com/help/img/en/settings-end-f8f5b84e.webp)
 

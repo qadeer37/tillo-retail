@@ -1,19 +1,19 @@
 # د ورځې په پای کې د صندوق نغدې څنګه وشمېرو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/count-galla
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/count-galla
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب**، بیا **صندوق وشمېرئ** ووهئ. هغه نغدې ولیکئ چې ومو شمېرلې. Tillo وایي چې برابرې دي، زیاتې دي که کمې. بیا **ورځ وتړئ** ووهئ.
 
 ## ګامونه
 
 1. سهار په **حساب** کې **د ورځې د پیل نغدې** ووهئ او هغه ماتې پیسې ولیکئ چې په صندوق کې مو ایښې دي.
-   ![د Tillo سکرین: پر «د ورځې د پیل نغدې» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/hisaab-f1a41f00.webp)
+   ![د Tillo سکرین: پر «د ورځې د پیل نغدې» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/hisaab-96438100.webp)
 2. د دوکان د تړلو پر وخت **صندوق وشمېرئ** ووهئ. ټولې پیسې ولیکئ، یا **نوټونه وشمېرئ** ووهئ او ولیکئ چې له هر نوټ څخه څو دي.
-   ![د Tillo سکرین: پر «صندوق وشمېرئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-ffa901ff.webp)
+   ![د Tillo سکرین: پر «صندوق وشمېرئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/hisaab-e391c07c.webp)
 3. توپیر وګورئ او **ورځ وتړئ** ووهئ.
-   ![د Tillo سکرین: پر «ورځ وتړئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/count-galla-816fc1b3.webp)
+   ![د Tillo سکرین: پر «ورځ وتړئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/count-galla-e3c71af3.webp)
 
 ## په یاد ولرئ
 

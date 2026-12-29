@@ -1,15 +1,15 @@
 # How do I add GST, sales tax or VAT to my bills?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/tax-on-bills
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/tax-on-bills
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Settings**, **Tax** and switch on **Add tax to bills**. Add your tax with its name and rate. It is then worked out and printed on every bill.
 
 ## Steps
 
 1. Tap **More**, **Settings**, then **Tax**.
-   ![Tillo screen: “Tax” (in the middle) marked](https://tillopro.com/help/img/en/settings-e884462a.webp)
+   ![Tillo screen: “Tax” (in the middle) marked](https://tillopro.com/help/img/en/settings-a36ce967.webp)
 2. Switch on **Add tax to bills** and tap **Add a tax**.
    ![Tillo screen: “Add tax to bills” (at the top), “Add a tax” (in the middle) marked](https://tillopro.com/help/img/en/tax-70415e8c.webp)
 3. Type the name, such as GST, and the rate, such as 18. Choose the whole bill or only chosen products, and save.

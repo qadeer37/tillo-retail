@@ -1,8 +1,8 @@
 # دڪان جو ڪارڊ ڪيئن ٺاهيون، گوگل ميپس تي ڪيئن اچون، يا گراهڪن کي آفر ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **اضافي** کوليو. هتي دڪان جو تصويري ڪارڊ ٺهي ٿو، دڪان قدم به قدم گوگل ميپس تي اچي ٿو، واٽس ايپ تي آفرون وڃن ٿيون، ۽ بجلي، گئس ۽ ڪرايي جا بل ياد ڏياريا وڃن ٿا.
 

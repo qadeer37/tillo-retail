@@ -1,8 +1,8 @@
 # ہر سیلز مین کی سیل اور کمیشن کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **سیٹنگز** میں **سیلز مین** چالو کریں اور ہر ایک کو کمیشن کے ساتھ شامل کریں۔ رقم لیتے وقت سیلز مین چنیں۔ پھر **رپورٹس** میں ہر ایک کی سیل اور کمیشن دکھتی ہے۔
 

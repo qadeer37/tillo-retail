@@ -1,19 +1,19 @@
 # پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **کاته** کې پېرودونکی خلاص کړئ، **بشپړ کاته** ووهئ، ورځې وټاکئ او **PDF په واټس اپ ولېږئ** ووهئ. په PDF کې هر بل او هره تادیه، له هغې وروسته له پاتې حساب سره، وي.
 
 ## ګامونه
 
 1. **کاته** ووهئ، پېرودونکی خلاص کړئ او **بشپړ کاته** ووهئ.
-   ![د Tillo سکرین: پر «بشپړ کاته» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-48c7c44f.webp)
+   ![د Tillo سکرین: پر «بشپړ کاته» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-f7a784ee.webp)
 2. دا میاشت، تېره میاشت، 3 میاشتې یا ټول وټاکئ.
-   ![د Tillo سکرین: پېرودونکي ته بشپړ کاته ولېږئ](https://tillopro.com/help/img/ps/full-khata-935c7bab.webp)
+   ![د Tillo سکرین: پېرودونکي ته بشپړ کاته ولېږئ](https://tillopro.com/help/img/ps/full-khata-be954c7a.webp)
 3. **PDF په واټس اپ ولېږئ** ووهئ.
-   ![د Tillo سکرین: پر «PDF په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/full-khata-b9324533.webp)
+   ![د Tillo سکرین: پر «PDF په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/full-khata-5ef9cd83.webp)
 
 ## په یاد ولرئ
 
@@ -23,7 +23,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### په PDF کې د هر بل توکي څنګه وښیم؟
 
-په **نور**، **د چاپ ترتیبات** کې **د کاته په PDF کې د بل توکي** چالان کړئ.
+**د کاته په PDF کې د بل توکي** چالان کړئ: په همدې پاڼه کې د **PDF په واټس اپ ولېږئ** پاسه، یا په **نور**، **د چاپ ترتیبات** کې. بیا د هر بل لاندې توکي، شمېر او پیسې راځي.
 
 ## اړوند لارښودونه
 
@@ -39,9 +39,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | بشپړ کاته | Full khata |
 | PDF په واټس اپ ولېږئ | Send PDF on WhatsApp |
 | راکړه ورکړه | Lena Dena |
+| د کاته په PDF کې د بل توکي | Bill items on the khata PDF |
 | نور | More |
 | د چاپ ترتیبات | Print settings |
-| د کاته په PDF کې د بل توکي | Bill items on the khata PDF |
 
 ## Support
 

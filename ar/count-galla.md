@@ -1,19 +1,19 @@
 # كيف أعدّ نقد الصندوق في نهاية اليوم؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/count-galla
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/count-galla
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الحساب**، ثم **عدّ الصندوق**. اكتب النقد الذي عددته، فيخبرك Tillo إن كان صحيحًا أو زائدًا أو ناقصًا. ثم اضغط **إغلاق اليوم**.
 
 ## الخطوات
 
 1. في الصباح اضغط **النقد في بداية اليوم** في **الحساب** واكتب الفكة التي وضعتها في الصندوق.
-   ![شاشة Tillo: علامة على «النقد في بداية اليوم» (في الوسط)](https://tillopro.com/help/img/ar/hisaab-f484188f.webp)
+   ![شاشة Tillo: علامة على «النقد في بداية اليوم» (في الوسط)](https://tillopro.com/help/img/ar/hisaab-9d4d6d48.webp)
 2. عند الإغلاق اضغط **عدّ الصندوق**. اكتب المجموع، أو اضغط **عدّ النقود** واكتب عدد كل ورقة نقدية.
-   ![شاشة Tillo: علامة على «عدّ الصندوق» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/hisaab-d868356c.webp)
+   ![شاشة Tillo: علامة على «عدّ الصندوق» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/hisaab-68267e63.webp)
 3. انظر إلى الفرق واضغط **إغلاق اليوم**.
-   ![شاشة Tillo: علامة على «إغلاق اليوم» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/count-galla-0b28b233.webp)
+   ![شاشة Tillo: علامة على «إغلاق اليوم» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/count-galla-a019e93e.webp)
 
 ## معلومات مفيدة
 

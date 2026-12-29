@@ -1,8 +1,8 @@
 # د یوه تلیفون بلونه پر بل نه ښکاري. څه وکړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/phones-not-syncing
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/phones-not-syncing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دواړه تلیفونونه له انټرنېټ سره ونښلوئ او پر دواړو Tillo خلاص کړئ. په **نور**، **تلیفونونه او کمپیوټرونه** کې باید د هر تلیفون لاندې **همغږی شو** لیکلي وي. بې انټرنېټه جوړ شوي بلونه هغه وخت ځي چې انټرنېټ راشي.
 

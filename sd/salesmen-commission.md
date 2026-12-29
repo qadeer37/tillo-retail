@@ -1,8 +1,8 @@
 # هر سيلز مين جي وڪري ۽ ڪميشن جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **سيٽنگون** ۾ **سيلز مين** آن ڪريو ۽ هر هڪ کي ڪميشن سان شامل ڪريو. رقم وٺندي سيلز مين چونڊيو. پوءِ **رپورٽون** ۾ هر هڪ جو وڪرو ۽ ڪميشن ڏسجي ٿي.
 

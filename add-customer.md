@@ -1,19 +1,19 @@
 # How do I add a customer with their old balance?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/add-customer
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/add-customer
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata** and tap **Customer**. Type the name, the mobile number, and what they already owe under **Old udhaar (optional)**, then tap **Save**.
 
 ## Steps
 
 1. Tap **Khata**, then **Customer** beside the search box.
-   ![Tillo screen: “Customer” (at the top on the right) marked](https://tillopro.com/help/img/en/khata-b54cf810.webp)
+   ![Tillo screen: “Customer” (at the top on the right) marked](https://tillopro.com/help/img/en/khata-c4ba6d8d.webp)
 2. Type the name, or tap **Contacts** to pick the person from your phone. A mobile number lets you send bills and reminders.
-   ![Tillo screen: “Contacts” (in the middle on the right) marked](https://tillopro.com/help/img/en/customer-new-c80b2a4a.webp)
+   ![Tillo screen: “Contacts” (in the middle on the right) marked](https://tillopro.com/help/img/en/customer-new-e05023da.webp)
 3. If they owe you from your old book, type the amount under **Old udhaar (optional)**. Then tap **Save**.
-   ![Tillo screen: “Old udhaar (optional)” (at the bottom on the left), “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-new-98cf026b.webp)
+   ![Tillo screen: “Old udhaar (optional)” (at the bottom on the left), “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-new-09f47c22.webp)
 
 ## Good to know
 
@@ -29,6 +29,10 @@ Open the customer and tap the pencil at the top. **Delete customer** is at the b
 ### Can I bring in all my customers at once?
 
 Not from a file. Add them one by one, or let them come in by themselves as you sell on udhaar.
+
+### Can I keep a customer's address?
+
+Yes. Type it under **Address (optional)** when you add them, or later with the pencil on their page. It is printed on their bill, and a tap on it opens the map. Suppliers have it too.
 
 ## Related guides
 
@@ -48,6 +52,7 @@ Not from a file. Add them one by one, or let them come in by themselves as you s
 | Udhaar | On credit | ادھار | Udhaar | اڌار | پور | آجل |
 | Delete customer | Delete customer | گاہک ڈیلیٹ کریں | Gahak delete karen | گراهڪ ڊليٽ ڪريو | پېرودونکی ړنګ کړئ | حذف العميل |
 | Hisaab | Summary | حساب | Hisaab | حساب | حساب | الحساب |
+| Address (optional) | Address (optional) | پتہ (اختیاری) | Pata (ikhtiyari) | پتو (اختياري) | پته (اختیاري) | العنوان (اختياري) |
 
 ## Support
 

@@ -1,22 +1,22 @@
 # Kaise dekhen kaunse kapray late hain, tayyar hain ya de diye?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-dates
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Payment** par **Delivery ki tareekh** chunen. Phir **Becho** par **Delivery** mein nazar aata hai kya late hai aur aaj kya dena hai. Kapray sil jayen to **Tayyar** dabayen, aur gahak le jaye to **De diye**.
 
 ## Tareeqa
 
 1. **Payment** par **Delivery ki tareekh** dabayen aur din chunen: kal, aik hafte baad, ya calendar se koi bhi din.
-   ![Tillo ki screen: “Aik hafte baad” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/tailor-day-34ae39c0.webp)
+   ![Tillo ki screen: “Aik hafte baad” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/tailor-day-9c36dafd.webp)
 2. **Becho** par **Delivery** mein likha hota hai kitne order late hain aur aaj kitne dene hain. Use dabayen.
-   ![Tillo ki screen: “Delivery” (upar) par nishan hai](https://tillopro.com/help/img/ro/tailor-sell-9cac7c06.webp)
+   ![Tillo ki screen: “Delivery” (upar) par nishan hai](https://tillopro.com/help/img/ro/tailor-sell-fc47e17d.webp)
 3. **Silai baqi** mein order din ke hisaab se hain, late wale sab se upar. Kapray sil jayen to **Tayyar** dabayen, phir gahak ko WhatsApp ya SMS par batayen.
-   ![Tillo ki screen: Delivery ki tareekh aur order](https://tillopro.com/help/img/ro/deliveries-eb9b2efd.webp)
-   ![Tillo ki screen: “✓ Kapray tayyar” (upar) par nishan hai](https://tillopro.com/help/img/ro/deliveries-told-b84bd682.webp)
+   ![Tillo ki screen: Delivery ki tareekh aur order](https://tillopro.com/help/img/ro/deliveries-052e4d9b.webp)
+   ![Tillo ki screen: “✓ Kapray tayyar” (upar) par nishan hai](https://tillopro.com/help/img/ro/deliveries-told-0167171c.webp)
 4. Gahak aaye to upar **Tayyar** kholen aur order par **De diye** dabayen. Bill par raqam baqi ho to Tillo wusool karne ka poochta hai.
-   ![Tillo ki screen: “De diye” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/deliveries-ready-000b6899.webp)
+   ![Tillo ki screen: “De diye” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/deliveries-ready-fcc9e66b.webp)
    ![Tillo ki screen: “Rs 2,600 wusool karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/deliveries-given-573a2073.webp)
 
 ## Yaad rakhen

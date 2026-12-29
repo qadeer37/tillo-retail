@@ -1,22 +1,22 @@
 # كيف أعرف الملابس المتأخرة والجاهزة والمسلّمة؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/delivery-dates
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/delivery-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **تاريخ التسليم** في **الدفع**. يعرض **التسليم** على شاشة **بيع** المتأخر والمطلوب اليوم. اضغط **جاهزة** عند انتهاء الملابس، و**سُلِّمت** عندما يأخذها العميل.
 
 ## الخطوات
 
 1. في **الدفع** اضغط **تاريخ التسليم** واختر يومًا: غدًا، أو بعد أسبوع، أو أي يوم من التقويم.
-   ![شاشة Tillo: علامة على «بعد أسبوع» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/tailor-day-0a9ad0af.webp)
+   ![شاشة Tillo: علامة على «بعد أسبوع» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/tailor-day-f559e04d.webp)
 2. تعرض شاشة **بيع** في **التسليم** عدد الطلبات المتأخرة والمطلوبة اليوم. اضغطها.
-   ![شاشة Tillo: علامة على «التسليم» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-sell-83a504d5.webp)
+   ![شاشة Tillo: علامة على «التسليم» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-sell-b917a0c8.webp)
 3. في **للخياطة** الطلبات مرتبة حسب اليوم، والمتأخرة في الأعلى. اضغط **جاهزة** عند انتهاء الطلب، ثم أخبر العميل على واتساب أو برسالة SMS.
-   ![شاشة Tillo: مواعيد التسليم والطلبات](https://tillopro.com/help/img/ar/deliveries-b5b0b93b.webp)
+   ![شاشة Tillo: مواعيد التسليم والطلبات](https://tillopro.com/help/img/ar/deliveries-602fe0f3.webp)
    ![شاشة Tillo: علامة على «✓ الملابس جاهزة» (في الأعلى)](https://tillopro.com/help/img/ar/deliveries-told-eeb734b4.webp)
 4. عندما يأتي العميل افتح **جاهزة** في الأعلى واضغط **سُلِّمت** على الطلب. إن بقي مبلغ على الفاتورة يسألك Tillo أن تستلمه.
-   ![شاشة Tillo: علامة على «سُلِّمت» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/deliveries-ready-a12b58a9.webp)
+   ![شاشة Tillo: علامة على «سُلِّمت» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/deliveries-ready-80872200.webp)
    ![شاشة Tillo: علامة على «استلم AED 190» (في الأسفل)](https://tillopro.com/help/img/ar/deliveries-given-791b9a08.webp)
 
 ## معلومات مفيدة

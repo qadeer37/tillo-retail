@@ -1,15 +1,15 @@
 # Dukan naye phone par kaise layen, ya phone gum hone par wapas kaise layen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/new-phone
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/new-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Naye phone par Tillo Khata install karen, pehli screen par **Google se apni dukan wapas layen** dabayen, aur wohi Google account chunen jis mein backup hai. Products, bill, khata aur stock sab wapas aa jate hain.
 
 ## Tareeqa
 
 1. Purana phone paas ho to us par **Aur**, **Backup settings** khol kar **Abhi backup karen** dabayen.
-   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-f4c515d8.webp)
+   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-76c23354.webp)
 2. Naye phone par Tillo Khata install kar ke kholen aur **Google se apni dukan wapas layen** dabayen.
    ![Tillo ki screen: “Google se apni dukan wapas layen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/welcome-227b6c5d.webp)
 3. **Google account chunen** dabayen aur backup wala account chunen.

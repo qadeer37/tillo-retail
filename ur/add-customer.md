@@ -1,19 +1,19 @@
 # پرانے ادھار کے ساتھ نیا گاہک کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/add-customer
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-customer
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** کھولیں اور **گاہک** دبائیں۔ نام اور موبائل نمبر لکھیں، پہلے سے جو ادھار ہے وہ **پرانا ادھار (اختیاری)** میں لکھیں، پھر **محفوظ کریں** دبائیں۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، پھر تلاش کے خانے کے ساتھ **گاہک**۔
-   ![ٹلو کی اسکرین: «گاہک» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/khata-18c38153.webp)
+   ![ٹلو کی اسکرین: «گاہک» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/khata-a9b2b07c.webp)
 2. نام لکھیں، یا **فون بک** دبا کر فون سے بندہ چن لیں۔ موبائل نمبر ہو تو بل اور یاد دہانی بھیج سکتے ہیں۔
-   ![ٹلو کی اسکرین: «فون بک» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-0ab48ea2.webp)
+   ![ٹلو کی اسکرین: «فون بک» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-ba34959c.webp)
 3. پرانی کاپی کا ادھار باقی ہو تو رقم **پرانا ادھار (اختیاری)** میں لکھیں۔ پھر **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «پرانا ادھار (اختیاری)» (نیچے دائیں طرف)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-b6b6b974.webp)
+   ![ٹلو کی اسکرین: «پرانا ادھار (اختیاری)» (نیچے دائیں طرف)، «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/customer-new-10458c9c.webp)
 
 ## یاد رکھیں
 
@@ -28,6 +28,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### کیا سارے گاہک ایک ساتھ لا سکتا ہوں؟
 
 فائل سے نہیں۔ ایک ایک کر کے شامل کریں، یا ادھار بیچتے جائیں، گاہک خود بنتے جائیں گے۔
+
+### کیا گاہک کا پتہ بھی لکھ سکتے ہیں؟
+
+جی ہاں۔ گاہک شامل کرتے وقت **پتہ (اختیاری)** میں لکھیں، یا بعد میں ان کے صفحے پر پنسل دبا کر۔ پتہ ان کے بل پر چھپتا ہے، اور اسے دبانے سے نقشہ کھلتا ہے۔ سپلائر کا پتہ بھی لکھ سکتے ہیں۔
 
 ## ملتے جلتے گائیڈ
 
@@ -47,6 +51,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | ادھار | Udhaar |
 | گاہک ڈیلیٹ کریں | Delete customer |
 | حساب | Hisaab |
+| پتہ (اختیاری) | Address (optional) |
 
 ## Support
 

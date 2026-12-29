@@ -1,8 +1,8 @@
 # پر بل د یوه توکي بیه یا شمېر څنګه بدل کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/change-price-on-bill
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/change-price-on-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د توکي پر کرښه پنسل ووهئ. نوې بیه یا شمېر ولیکئ، بل سمدستي بدلېږي. د توکي خپله بیه د راتلونکي بل لپاره هماغه پاتې کېږي.
 

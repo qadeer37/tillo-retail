@@ -1,15 +1,15 @@
 # کوئی چیز کارٹن، ڈبے، درجن یا پتے کے حساب سے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/cartons-and-packs
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/cartons-and-packs
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ کھولیں اور **پیکنگ** میں پیک شامل کریں: نام، اندر کتنے ہیں، اور قیمت۔ پھر بل پر ایک ٹیپ سے کھلا یا پیک چن سکتے ہیں۔
 
 ## طریقہ
 
 1. **سامان** کھولیں اور پروڈکٹ پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «30» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-0cc8793f.webp)
+   ![ٹلو کی اسکرین: «30 باقی» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-16d8069d.webp)
 2. نیچے **پیکنگ** تک جائیں اور **کارٹن** دبائیں، یا کسی دوسرے پیک کے لیے **کوئی اور**۔ لکھیں اندر کتنے ہیں جیسے 24، اور کارٹن کی قیمت۔
    ![ٹلو کی اسکرین: «پیکنگ» (درمیان میں دائیں طرف)، «اندر» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-packs-ef7b1832.webp)
 3. کارٹن کا اپنا بارکوڈ ہو تو اسے پیک میں اسکین کریں۔ پھر **پروڈکٹ محفوظ کریں** دبائیں۔

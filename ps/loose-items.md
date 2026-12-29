@@ -1,8 +1,8 @@
 # بوره، وریجې یا دال په وزن یا روپیو څنګه وپلورو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/loose-items
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/loose-items
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې پر لوز توکي ټک وکړئ. وزن ولیکئ، یا هغه روپۍ ولیکئ چې پېرودونکی یې غواړي، بل حساب Tillo پخپله کوي. بیا **بل ته ور زیات کړئ** ووهئ.
 

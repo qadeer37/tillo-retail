@@ -1,23 +1,23 @@
 # گاہک کا ناپ کیسے محفوظ کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/customer-measurements
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/customer-measurements
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 درزی کی دکان میں **کھاتہ**، پھر گاہک، پھر **ناپ** دبائیں۔ **ناپ شامل کریں** دبائیں، کپڑے چنیں، ہر ناپ انچ میں لکھیں اور **محفوظ کریں** دبائیں۔ یہ ناپ ہر آرڈر پر یہیں ملے گا۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، گاہک پر دبائیں، پھر **ناپ**۔ یہ **ادائیگی** پر بھی ہے، ڈیلیوری کی تاریخ کے نیچے۔
-   ![ٹلو کی اسکرین: «ناپ» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/tailor-customer-45ad3ce7.webp)
+   ![ٹلو کی اسکرین: «ناپ» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/tailor-customer-84ec42c4.webp)
 2. **ناپ شامل کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «ناپ شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/measures-cbeda2a4.webp)
-3. کپڑے چنیں اور ہر ناپ انچ میں لکھیں۔ ساڑھے اٹھارہ کے لیے 18.5 لکھیں۔ جو نہیں ناپتے وہ خالی چھوڑ دیں۔
-   ![ٹلو کی اسکرین: «شلوار قمیض» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/measure-form-fbb0a762.webp)
-4. نیچے لکھیں کس کا ناپ ہے، اگر بیٹے یا بھائی کا ہو، اور نوٹ میں کہ سلائی کیسی پسند ہے۔ پھر **محفوظ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/measure-form-f7045b39.webp)
-5. **پرنٹ** سے کاریگر کے لیے انگریزی اور اردو میں پرچی نکلتی ہے۔ واٹس ایپ سے یہی پرچی بھیج سکتے ہیں۔
-   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/measures-d8cc5448.webp)
+   ![ٹلو کی اسکرین: «ناپ شامل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/measures-184005a8.webp)
+3. کپڑے چنیں اور ہر ناپ انچ میں لکھیں۔ ساڑھے اٹھارہ کے لیے 18.5 لکھیں۔ جو نہیں ناپتے وہ خالی چھوڑ دیں۔ چھاتی، کمر اور باقی ناپ آخری خانے کے نیچے ایک ٹیپ پر ہیں۔
+   ![ٹلو کی اسکرین: «شلوار قمیض» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/measure-form-c27aacbe.webp)
+4. **اضافی** میں اور جو کچھ ہو لکھیں، جیسے جیب یا بٹن۔ اس کے نیچے لکھیں کس کا ناپ ہے، اگر بیٹے یا بھائی کا ہو۔ پھر **محفوظ کریں** دبائیں۔
+   ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/measure-form-630384cd.webp)
+5. **پرنٹ** سے کاریگر کے لیے انگریزی اور اردو میں پرچی نکلتی ہے، جس پر ہاتھ سے لکھنے کی جگہ بھی ہوتی ہے۔ واٹس ایپ سے یہی پرچی بھیج سکتے ہیں۔
+   ![ٹلو کی اسکرین: «پرنٹ» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/measures-d5d4d05a.webp)
 
 ## یاد رکھیں
 
@@ -32,6 +32,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### مجھے ناپ نظر نہیں آتا۔
 
 یہ درزی کی دکان کے لیے ہے۔ **مزید** دبائیں، پھر دکان کا نام، **آپ کیا بیچتے ہیں؟** میں **درزی (ٹیلر)** چنیں اور **محفوظ کریں** دبائیں۔
+
+### کیا پرچی سندھی یا پشتو میں نکل سکتی ہے؟
+
+جی ہاں۔ **مزید**، **زبان** میں ٹلو کی زبان وہی کر دیں۔ پھر پرچی پر انگریزی کے ساتھ وہی زبان آتی ہے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -48,11 +52,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | ناپ شامل کریں | Add measurements |
 | محفوظ کریں | Save |
 | ادائیگی | Payment |
+| اضافی | Extra |
 | پرنٹ | Print |
 | یہ ناپ ڈیلیٹ کریں | Delete these measurements |
 | مزید | More |
 | آپ کیا بیچتے ہیں؟ | What do you sell? |
 | درزی (ٹیلر) | Tailor |
+| زبان | Language |
 
 ## Support
 

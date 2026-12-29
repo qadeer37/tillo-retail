@@ -1,8 +1,8 @@
 # Parchoon aur thok ki alag qeematen kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen, har cheez thok qeemat par aa jayegi.
 

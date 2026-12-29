@@ -1,18 +1,18 @@
 # Hajam ki dukan ya salon mein Tillo Khata kaise chalayen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/barber-shop
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aap kya bechte hain?** mein **Barber aur salon** chunen. Phir **Becho** tayyar rate list par khulta hai: cutting, shave, facial aur mazeed. Jo kaam kiya us par + dabayen, phir **Paise len**.
 
 ## Tareeqa
 
 1. Nayi dukan: Tillo set up karte hue **Aap kya bechte hain?** mein **Barber aur salon** chunen. Pehle se Tillo chala rahe hain: **Aur** dabayen, phir dukan ka naam, yehi chunen aur **Save karen** dabayen.
-   ![Tillo ki screen: “Barber aur salon” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/setup-kinds-7faab39c.webp)
+   ![Tillo ki screen: “Barber aur salon” (darmiyan mein baen taraf) par nishan hai](https://tillopro.com/help/img/ro/setup-kinds-2469dcd7.webp)
 2. **Becho** aap ke rate par khulta hai. Jo jo kaam kiya us par + dabayen, phir **Paise len**. Koi rate pehli baar lage to Tillo poochta hai ke theek hai ya nahi.
-   ![Tillo ki screen: Hajam ki dukan ya salon mein Tillo](https://tillopro.com/help/img/ro/barber-sell-3c9c76b3.webp)
-   ![Tillo ki screen: “Paise len” (neeche) par nishan hai](https://tillopro.com/help/img/ro/barber-bill-21cdf414.webp)
+   ![Tillo ki screen: Hajam ki dukan ya salon mein Tillo](https://tillopro.com/help/img/ro/barber-sell-e56fa509.webp)
+   ![Tillo ki screen: “Paise len” (neeche) par nishan hai](https://tillopro.com/help/img/ro/barber-bill-7c19beca.webp)
 3. Kaam kis ne kiya, ye janne ke liye **Aur**, **Settings** mein **Salesman** on karen (salon mein Tillo inhen karigar kehta hai). Har aik ko commission ke sath shamil karen.
    ![Tillo ki screen: “Karigar” (neeche) par nishan hai](https://tillopro.com/help/img/ro/barber-karigar-97e960af.webp)
 4. **Payment** par jis ne kaam kiya us ka naam dabayen. **Reports** mein har aik ka kaam aur commission dikhta hai.

@@ -1,19 +1,19 @@
 # Purane udhaar ke sath naya gahak kaise shamil karen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen aur **Gahak** dabayen. Naam aur mobile number likhen, pehle se jo udhaar hai wo **Purana udhaar (ikhtiyari)** mein likhen, phir **Save karen** dabayen.
 
 ## Tareeqa
 
 1. **Khata** dabayen, phir talash ke khane ke sath **Gahak**.
-   ![Tillo ki screen: “Gahak” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-3fc03308.webp)
+   ![Tillo ki screen: “Gahak” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/khata-1b5dd668.webp)
 2. Naam likhen, ya **Contacts** daba kar phone se banda chun len. Mobile number ho to bill aur yaad dihani bhej sakte hain.
-   ![Tillo ki screen: “Contacts” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-new-8a718589.webp)
+   ![Tillo ki screen: “Contacts” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-new-92289722.webp)
 3. Purani copy ka udhaar baqi ho to raqam **Purana udhaar (ikhtiyari)** mein likhen. Phir **Save karen** dabayen.
-   ![Tillo ki screen: “Purana udhaar (ikhtiyari)” (neeche baen taraf), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-new-eeee642c.webp)
+   ![Tillo ki screen: “Purana udhaar (ikhtiyari)” (neeche baen taraf), “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/customer-new-6ab674d7.webp)
 
 ## Yaad rakhen
 
@@ -28,6 +28,10 @@ Gahak kholen aur upar pencil dabayen. Usi page ke neeche **Gahak delete karen** 
 ### Kya sare gahak aik sath la sakta hoon?
 
 File se nahi. Aik aik kar ke shamil karen, ya udhaar bechte jayen, gahak khud bante jayenge.
+
+### Kya gahak ka pata bhi likh sakte hain?
+
+Ji haan. Gahak shamil karte waqt **Pata (ikhtiyari)** mein likhen, ya baad mein un ke page par pencil daba kar. Pata un ke bill par chhapta hai, aur use dabane se naqsha khulta hai. Supplier ka pata bhi likh sakte hain.
 
 ## Milte julte guide
 
@@ -47,6 +51,7 @@ File se nahi. Aik aik kar ke shamil karen, ya udhaar bechte jayen, gahak khud ba
 | Udhaar | Udhaar |
 | Gahak delete karen | Delete customer |
 | Hisaab | Hisaab |
+| Pata (ikhtiyari) | Address (optional) |
 
 ## Support
 

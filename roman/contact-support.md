@@ -1,21 +1,21 @@
 # Tillo Khata ki madad (support) se kaise baat karen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Pehle app se poochen: **Aur**, **Madad** dabayen aur apna sawal likhen ya bolen. Hamari team se baat ke liye **WhatsApp par madad** dabayen, ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir upar **Madad** dabayen. Apna sawal likhen, ya mic daba kar bolen. Tareeqa tasveeron ke sath khul jayega.
-   ![Tillo ki screen: “Madad” (upar) par nishan hai](https://tillopro.com/help/img/ro/more-cb14f338.webp)
+   ![Tillo ki screen: “Madad” (upar) par nishan hai](https://tillopro.com/help/img/ro/more-d42834aa.webp)
    ![Tillo ki screen: “Bolen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/help-a36982eb.webp)
 2. Phir bhi masla hai? **Aur** mein neeche ja kar **WhatsApp par madad** dabayen. WhatsApp mein Tillo ki chat khul jayegi.
    ![Tillo ki screen: “WhatsApp par madad” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-below-e21aa9ec.webp)
 3. Likhen aap kya kar rahe the aur kya hua, aur screen ki tasveer (screenshot) bhejen.
 4. Tillo ka version bhi bhejen. Wo **Aur** mein sab se neeche likha hai.
-   ![Tillo ki screen: “Tillo Khata” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-end-d02488f7.webp)
+   ![Tillo ki screen: “Tillo Khata” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/more-end-14140ba9.webp)
 
 ## Yaad rakhen
 

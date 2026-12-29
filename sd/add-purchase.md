@@ -1,26 +1,26 @@
 # سپلائر کان آيل مال (خريداري) ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/add-purchase
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-purchase
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو ۽ **خريداري** دٻايو. هر شيءِ اسڪين ڪريو، تعداد ۽ ريٽ لکو، **اسٽاڪ ۾ وجهو** دٻايو، پوءِ سپلائر ۽ ادا ڪيل رقم چونڊيو. اسٽاڪ وڌي وڃي ٿو ۽ جيڪا رقم باقي هجي اها سپلائر جي کاتي ۾ هلي وڃي ٿي.
 
 ## طريقو
 
 1. **شيون** دٻايو، پوءِ هيٺ **خريداري**.
-   ![Tillo جي اسڪرين: «خريداري» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-c2f986f5.webp)
+   ![Tillo جي اسڪرين: «خريداري» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-4c782936.webp)
 2. جيڪا شيءِ آئي ان کي اسڪين ڪريو يا **شيءِ ڳوليو** سان ڳوليو. ان جي لائين دٻائي لکو ڪيتري آئي ۽ ڪهڙي ريٽ تي.
    ![Tillo جي اسڪرين: «شيءِ ڳوليو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-db90c93b.webp)
-   ![Tillo جي اسڪرين: خريد ڪيل مال لکو](https://tillopro.com/help/img/sd/purchase-line-fc161dc1.webp)
+   ![Tillo جي اسڪرين: خريد ڪيل مال لکو](https://tillopro.com/help/img/sd/purchase-line-5c45ccf8.webp)
 3. **اسٽاڪ ۾ وجهو** دٻايو.
    ![Tillo جي اسڪرين: «اسٽاڪ ۾ وجهو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-4c004302.webp)
 4. سپلائر چونڊيو، هاڻي جيترو ڏنو اهو لکو، ۽ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «سپلائر (اختياري)» (هيٺ)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-pay-baf34857.webp)
+   ![Tillo جي اسڪرين: «سپلائر (اختياري)» (هيٺ)، «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-pay-1e455ccb.webp)
 
 ## ياد رکو
 
-- لائين جي ڪل رقم لکو ته ريٽ Tillo پاڻ ڪڍي ٿو. فارميسي ۾ جيڪا دوا مفت آئي هجي اها **مفت** ۾ لکو.
+- لائين جي ڪل رقم لکو ته ريٽ Tillo پاڻ ڪڍي ٿو. ڪمپني ڪجهه مفت ڏنو هجي، جيئن 12 سان 1، ته اهو **مفت** ۾ لکو.
 
 ## وڌيڪ سوال
 

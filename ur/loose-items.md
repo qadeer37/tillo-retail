@@ -1,8 +1,8 @@
 # چینی، چاول یا دال وزن سے یا روپوں سے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/loose-items
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/loose-items
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر کھلی چیز پر ٹیپ کریں۔ وزن لکھیں، یا گاہک جتنے روپے کی مانگے وہ لکھیں، دوسرا حساب ٹلو خود لگا لے گا۔ پھر **بل میں ڈالیں** دبائیں۔
 

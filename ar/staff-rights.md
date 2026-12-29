@@ -1,8 +1,8 @@
 # كيف أحدّد ما يراه الموظف وما يفعله في Tillo؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/staff-rights
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/staff-rights
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 على الهاتف الرئيسي افتح **المزيد**، ثم **الهواتف**، واضغط **الصلاحيات** تحت هاتف الموظف. اختر مجموعة جاهزة مثل **مندوب**، أو شغّل كل صلاحية أو أوقفها.
 

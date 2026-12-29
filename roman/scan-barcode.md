@@ -1,8 +1,8 @@
 # Camera barcode scan nahi kar raha. Kya karun?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/scan-barcode
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/scan-barcode
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Phone 10 se 15 cm door rakhen taake aik poora barcode sunehri khane mein aa jaye, focus ke liye tasveer par tap karen, aur andhera ho to torch jalayen. Camera khulta hi na ho to phone ki settings mein Tillo ko camera ki ijazat den.
 

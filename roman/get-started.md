@@ -1,8 +1,8 @@
 # Tillo Khata mein apni dukan kaise shuru karen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/get-started
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/get-started
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Google Play se Tillo Khata install karen, apni zaban chunen, batayen aap kya bechte hain, aur pehla bill bana len. Taqreeban do minute lagte hain, app muft hai aur internet ke baghair bhi chalti hai.
 
@@ -11,7 +11,7 @@ Google Play se Tillo Khata install karen, apni zaban chunen, batayen aap kya bec
 1. Google Play se Tillo Khata install kar ke kholen. Apni zaban par tap karen, phir **Shuru karen** dabayen.
    ![Tillo ki screen: “Shuru karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/welcome-b3690cc2.webp)
 2. Jo aap bechte hain us par tap karen, jaise kiryana, pharmacy ya darzi, phir **Agla** dabayen.
-   ![Tillo ki screen: “Kiryana aur grocery” (upar baen taraf), “Agla” (neeche) par nishan hai](https://tillopro.com/help/img/ro/setup-887a0011.webp)
+   ![Tillo ki screen: “Kiryana aur grocery” (upar baen taraf), “Agla” (neeche) par nishan hai](https://tillopro.com/help/img/ro/setup-0068ccf6.webp)
 3. Dukan ka naam aur mobile number likhen, ya khali chhor den aur baad mein bhar len. **Agla** dabayen.
    ![Tillo ki screen: “Madina General Store” (darmiyan mein), “Agla” (neeche) par nishan hai](https://tillopro.com/help/img/ro/setup-shop-080fc784.webp)
 4. Chahen to chhoti videos dekhen, phir **Bechna shuru karen** dabayen.

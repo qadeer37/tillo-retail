@@ -1,8 +1,8 @@
 # Tillo Khata پر دویم تلیفون څنګه وکاروو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/second-phone
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/second-phone
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د دوکان پر تلیفون **نور**، بیا **تلیفونونه او کمپیوټرونه**، بیا **تلیفون ور زیات کړئ** ووهئ. پر نوي تلیفون **له دوکان سره یوځای شئ (دویم تلیفون)** ووهئ او کوډ سکین کړئ. تر 5 تلیفونونو پورې له یو شان توکو، بلونو، کاتې او سټاک سره وړیا کار کوي.
 

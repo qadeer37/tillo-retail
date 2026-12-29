@@ -1,8 +1,8 @@
 # ملازم Tillo ۾ ڇا ڏسي ۽ ڇا ڪري، اهو ڪيئن طئي ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/staff-rights
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/staff-rights
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 مکيه فون تي **وڌيڪ**، **فون ۽ ڪمپيوٽر**، پوءِ ملازم جي فون جي هيٺان **اجازتون** دٻايو. **سيلز مين** جهڙو تيار سيٽ چونڊيو، يا هر اجازت الڳ الڳ آن يا بند ڪريو.
 

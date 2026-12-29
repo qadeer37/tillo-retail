@@ -1,8 +1,8 @@
 # خوندي شوی بل څنګه بدل، لغوه یا ړنګ کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/change-or-delete-bill
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** یا **حساب** کې **ټول بلونه** ووهئ، بل خلاص کړئ، او **بدل یې کړئ** یا **ړنګ یې کړئ** ووهئ. سټاک، کاته او د ورځې حساب پخپله سمېږي.
 
@@ -10,7 +10,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 1. د **پلورل** پر سر **ټول بلونه** ووهئ او پر بل ټک وکړئ. د بل په شمېره یا د پېرودونکي په نوم یې هم لټولی شئ.
    ![د Tillo سکرین: پر «ټول بلونه» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-scan-f5da700c.webp)
-   ![د Tillo سکرین: خوندي شوی بل بدل یا ړنګ کړئ](https://tillopro.com/help/img/ps/all-bills-a9f05700.webp)
+   ![د Tillo سکرین: خوندي شوی بل بدل یا ړنګ کړئ](https://tillopro.com/help/img/ps/all-bills-5720084c.webp)
 2. د سمولو لپاره **بدل یې کړئ** ووهئ. بل په **پلورل** کې خلاصېږي: توکي واچوئ، وباسئ یا بدل کړئ، بیا **بدلونونه خوندي کړئ** ووهئ.
    ![د Tillo سکرین: پر «بدل یې کړئ» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/bill-8568b662.webp)
 3. د لغوه کولو لپاره **ړنګ یې کړئ** ووهئ او که غواړئ لامل ولیکئ.

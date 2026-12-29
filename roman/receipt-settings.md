@@ -1,8 +1,8 @@
 # Receipt ka size, simt ya likhai kaise badlen?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Print settings** kholen. Kaghaz ki chaurai, likhai ka size, left se right ya Urdu ke liye right se left, aur kaun sa QR chhape, ye sab yahin chunen. Screen par tasveer dikhati hai ke receipt kaisi lagegi.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **Aur** dabayen, phir **Print settings**.
    ![Tillo ki screen: “Print settings” (neeche) par nishan hai](https://tillopro.com/help/img/ro/more-4dc527c1.webp)
 2. **Kaghaz ki chaurai** aur **Raseed ka font size** chunen. Urdu receipt ke liye **Daen se baen (Urdu)** chunen.
-   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “Chhota” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-04e25fef.webp)
+   ![Tillo ki screen: “58 mm (chhota)” (darmiyan mein baen taraf), “Chhota” (neeche) par nishan hai](https://tillopro.com/help/img/ro/printer-receipt-4c0ee17b.webp)
 3. **Raseed par QR** mein payment ka QR, Google Maps par dukan ki jagah, ya koi QR nahi, chunen. Pehle **Aur** mein **Mera payment QR** lagayen, ya **Extras** mein Google Maps ka link.
    ![Tillo ki screen: “QR nahi” (neeche) par nishan hai](https://tillopro.com/help/img/ro/printer-below-ccfe9ef3.webp)
 
@@ -28,6 +28,18 @@ Ji haan. **Raseed par qeemat dikhayen** band kar den.
 ### Kya kisi aik bill par note likh sakta hoon?
 
 Ji haan. **Becho** par saman ke neeche **Note** dabayen. Wo usi bill par chhapega.
+
+### Kya aik hi note har bill par aa sakta hai?
+
+Ji haan. **Aur**, **Settings** mein **Har bill par note** dabayen, note likhen aur **Save karen** dabayen. Phir wo har naye bill par khud aayega. Kisi aik bill par use badalna ya hatana ho to saman ke neeche **Note** dabayen.
+
+### Receipt se "Shukriya! Dobara tashreef layen" kaise khatam hoga?
+
+Google Play se Tillo Khata update karen, phir ye line receipt par nahi chhapegi. Wahan apni line chahiye to **Aur** mein dukan ke naam wala card kholen aur **Raseed ke neeche ki line** mein likhen.
+
+### Kya receipt ka design badal sakte hain?
+
+Ji haan. **Print settings** mein **Raseed ka design** ke neeche **Design 1** ya **Design 2** par tap karen. Dono mein aap ki dukan ka naam dikhta hai. Phir har receipt isi design mein chhapegi, aap ke sab phones aur computer par.
 
 ## Milte julte guide
 
@@ -50,6 +62,13 @@ Ji haan. **Becho** par saman ke neeche **Note** dabayen. Wo usi bill par chhapeg
 | Raseed par qeemat dikhayen | Show price on receipt |
 | Becho | Sell |
 | Note | Note |
+| Settings | Settings |
+| Har bill par note | Note on every bill |
+| Save karen | Save |
+| Raseed ke neeche ki line | Line at the bottom of receipts |
+| Raseed ka design | Receipt design |
+| Design 1 | Design 1 |
+| Design 2 | Design 2 |
 
 ## Support
 

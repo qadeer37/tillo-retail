@@ -1,19 +1,19 @@
 # هل يمكنني إدارة محلين أو أكثر في Tillo على هاتف واحد؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/more-shops
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/more-shops
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نعم، حتى 9 محلات. اضغط الزر الصغير بجانب اسم المحل في **المزيد**، ثم **أضف محلًا آخر**. لكل محل منتجاته وفواتيره ودفتره ومخزونه ونسخته الاحتياطية.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم الزر الصغير في آخر البطاقة التي عليها اسم محلك.
-   ![شاشة Tillo: علامة على «محل» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/more-975cdeb4.webp)
+   ![شاشة Tillo: علامة على «محل» (في الأعلى على اليسار)](https://tillopro.com/help/img/ar/more-ef07dd42.webp)
 2. اضغط **أضف محلًا آخر**.
-   ![شاشة Tillo: علامة على «أضف محلًا آخر» (في الأسفل)](https://tillopro.com/help/img/ar/your-shops-a4d1764e.webp)
+   ![شاشة Tillo: علامة على «أضف محلًا آخر» (في الأسفل)](https://tillopro.com/help/img/ar/your-shops-2a020f35.webp)
 3. اكتب اسم المحل الجديد. ابدأه بمنتجات هذا المحل إن كان فرعًا، أو بثلاثة أمثلة إن كان عملًا آخر. ثم اضغط **أنشئ المحل**.
-   ![شاشة Tillo: علامة على «أنشئ المحل» (في الأسفل)](https://tillopro.com/help/img/ar/add-shop-b7277947.webp)
+   ![شاشة Tillo: علامة على «أنشئ المحل» (في الأسفل)](https://tillopro.com/help/img/ar/add-shop-dbf52766.webp)
 
 ## معلومات مفيدة
 
@@ -25,9 +25,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 نعم. افتح **محلاتك** واضغط **كل المحلات معًا**.
 
-### كيف أحذف المحل الثاني؟
+### كيف أحذف أحد محلاتي؟
 
-افتح أولًا المحل الذي تريد الاحتفاظ به، ثم افتح **محلاتك** واضغط علامة الحذف بجانب المحل الآخر. تبقى نسخته الاحتياطية على Google لتستعيدها لاحقًا.
+افتح **محلاتك** واضغط علامة الحذف بجانب ذلك المحل، حتى المحل الأول. يسألك Tillo قبل الحذف. تبقى نسخته الاحتياطية على Google لتستعيدها لاحقًا.
 
 ## أدلة ذات صلة
 

@@ -1,8 +1,8 @@
 # كيف أحفظ نسخة احتياطية من محلي حتى لا يضيع؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/google-backup
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/google-backup
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، واضغط **فعّل النسخ الاحتياطي**، واختر حساب Google الخاص بك. إنه مجاني. وبعد ذلك ينسخ Tillo بنفسه كل ساعة إن تغيّر شيء وكان الإنترنت متوفرًا.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. اختر حساب Google واسمح لـ Tillo بحفظ نسخته الاحتياطية فيه.
    ![شاشة Tillo: علامة على «اختر حساب Google» (في الأعلى)](https://tillopro.com/help/img/ar/backup-off-483fdcf3.webp)
 3. اضغط **انسخ احتياطيًا الآن** مرة واحدة وانتظر حتى تظهر **تم النسخ الاحتياطي.**
-   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-918bd033.webp)
+   ![شاشة Tillo: علامة على «انسخ احتياطيًا الآن» (في الوسط)](https://tillopro.com/help/img/ar/backup-ce2914d7.webp)
 
 ## معلومات مفيدة
 

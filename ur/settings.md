@@ -1,8 +1,8 @@
 # گہرا (ڈارک) تھیم کیسے لگائیں، اسکرین کو بند ہونے سے کیسے روکیں، یا بیچنے کا طریقہ کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/settings
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **سیٹنگز** کھولیں۔ **تھیم** میں **روشن**، **گہرا** یا **فون جیسا** چنیں۔ اس کے نیچے والے بٹن بیچنے کا طریقہ بدلتے ہیں، اور آخر میں چنتے ہیں کہ اسکرین کتنی دیر روشن رہے۔
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. **تھیم** میں **روشن**، **گہرا** یا **فون جیسا** چنیں۔
    ![ٹلو کی اسکرین: «روشن» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/settings-6831ce81.webp)
 3. نیچے ہر بٹن کے ساتھ لکھا ہے کہ وہ کیا کرتا ہے۔ جو آپ کی دکان کے لیے ٹھیک ہوں وہ چالو کر لیں۔
-   ![ٹلو کی اسکرین: «ہر چیز الگ لائن میں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/settings-cbaad65b.webp)
+   ![ٹلو کی اسکرین: «ہر چیز الگ لائن میں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/settings-below-db719f26.webp)
 4. بالکل نیچے جائیں۔ **آخری اسکین یا ٹچ کے بعد اسکرین کتنی دیر روشن رہے** میں منٹ چنیں، یا **ہمیشہ**۔
    ![ٹلو کی اسکرین: «ہمیشہ» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/settings-end-c5331f2a.webp)
 

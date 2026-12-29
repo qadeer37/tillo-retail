@@ -1,8 +1,8 @@
 # اپنی دکان کا آن لائن سٹور کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/online-store
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/online-store
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایکسٹرا**، **میرا آن لائن سٹور بنائیں** کھولیں۔ دکان کا نام اور واٹس ایپ نمبر لکھیں اور نمبر کی تصدیق کریں۔ دکان کا اپنا ویب پیج بن جاتا ہے جہاں گاہک سامان اور قیمتیں دیکھ کر آرڈر کرتے ہیں۔
 
@@ -35,6 +35,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### کیا سٹور پر تھوک قیمتیں دکھا سکتے ہیں؟
 
 جی ہاں۔ سٹور کے صفحے پر **گاہک کون سی قیمت دیکھیں** میں **تھوک** چنیں۔ جس پروڈکٹ کی تھوک قیمت نہ ہو وہ پرچون قیمت پر دکھتی ہے۔
+
+### گاہک سٹور پر کس زبان میں تلاش کر سکتے ہیں؟
+
+اردو، رومن اردو یا انگلش میں، چاہے آپ نے پروڈکٹ کا نام کسی بھی زبان میں لکھا ہو۔ "چینی" نام کی پروڈکٹ cheeni اور sugar لکھنے پر بھی مل جاتی ہے۔
 
 ## ملتے جلتے گائیڈ
 

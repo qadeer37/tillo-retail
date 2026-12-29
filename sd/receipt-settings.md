@@ -1,8 +1,8 @@
 # رسيد جو سائيز، رخ يا لکت ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **پرنٽ سيٽنگون** کوليو. پني جي ويڪر، لکت جو سائيز، کاٻي کان ساڄي يا اردو لاءِ ساڄي کان کاٻي، ۽ ڪهڙو QR ڇپجي، اهو سڀ هتي ئي چونڊيو. اسڪرين تي تصوير ڏيکاري ٿي ته رسيد ڪيئن لڳندي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **وڌيڪ** دٻايو، پوءِ **پرنٽ سيٽنگون**.
    ![Tillo جي اسڪرين: «پرنٽ سيٽنگون» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/more-b3ab07b3.webp)
 2. **ڪاغذ جي ويڪر** ۽ **رسيد جي اکرن جي سائيز** چونڊيو. اردو رسيد لاءِ **ساڄي کان کاٻي (اردو)** چونڊيو.
-   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «ننڍو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-89c9a9bd.webp)
+   ![Tillo جي اسڪرين: «58 ملي ميٽر (ننڍو)» (وچ ۾ ساڄي پاسي)، «ننڍو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/printer-receipt-7c132d18.webp)
 3. **رسيد تي QR** ۾ ادائگي جو QR، گوگل ميپس تي دڪان جي جاءِ، يا ڪو QR نه، چونڊيو. پهريان **وڌيڪ** ۾ **منهنجو ادائگي QR** لڳايو، يا **اضافي** ۾ گوگل ميپس جو لنڪ.
    ![Tillo جي اسڪرين: «QR ناهي» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/printer-below-32c77712.webp)
 
@@ -28,6 +28,18 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### ڇا ڪنهن هڪ بل تي نوٽ لکي سگهان ٿو؟
 
 ها. **وڪڻو** تي شين جي هيٺان **نوٽ** دٻايو. اهو ان ئي بل تي ڇپجندو.
+
+### ڇا ساڳيو نوٽ هر بل تي اچي سگهي ٿو؟
+
+ها. **وڌيڪ**، **سيٽنگون** ۾ **هر بل تي نوٽ** دٻايو، نوٽ لکو ۽ **محفوظ ڪريو** دٻايو. پوءِ اهو هر نئين بل تي پاڻ ايندو. ڪنهن هڪ بل تي ان کي بدلائڻ يا هٽائڻ لاءِ شين جي هيٺان **نوٽ** دٻايو.
+
+### رسيد تان "شکریہ! دوبارہ تشریف لائیں" ڪيئن هٽايان؟
+
+گوگل پلي مان Tillo Khata اپڊيٽ ڪريو، پوءِ اها لائين رسيد تي نه ڇپجندي. اتي پنهنجي لائين گهرجي ته **وڌيڪ** ۾ دڪان جي نالي وارو ڪارڊ کوليو ۽ **رسيد جي هيٺان واري سٽ** ۾ لکو.
+
+### ڇا رسيد جو ڊزائن بدلائي سگهون ٿا؟
+
+ها. **پرنٽ سيٽنگون** ۾ **رسيد جو ڊزائن** هيٺ **ڊزائن 1** يا **ڊزائن 2** دٻايو. ٻنهي ۾ توهان جي دڪان جو نالو ڏسجي ٿو. پوءِ هر رسيد ان ئي ڊزائن ۾ ڇپبي، توهان جي سڀني فونن ۽ ڪمپيوٽر تي.
 
 ## لاڳاپيل گائيڊ
 
@@ -50,6 +62,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | رسيد تي قيمت ڏيکاريو | Show price on receipt |
 | وڪڻو | Sell |
 | نوٽ | Note |
+| سيٽنگون | Settings |
+| هر بل تي نوٽ | Note on every bill |
+| محفوظ ڪريو | Save |
+| رسيد جي هيٺان واري سٽ | Line at the bottom of receipts |
+| رسيد جو ڊزائن | Receipt design |
+| ڊزائن 1 | Design 1 |
+| ڊزائن 2 | Design 2 |
 
 ## Support
 

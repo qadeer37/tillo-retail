@@ -1,8 +1,8 @@
 # زما پرنټر چاپ نه کوي. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 وګورئ چې پرنټر چالان او چارج دی، کاغذ یې پر سمه خوا دی، او د تلیفون بلوتوث چالان دی. بیا **نور**، **د چاپ ترتیبات** خلاص کړئ، پر پرنټر بیا ټک وکړئ او **ازمایښتي چاپ** ووهئ.
 
@@ -26,7 +26,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### بل له یوې خوا پرې کېږي، یا ډېر کوچنی راځي.
 
-د کاغذ پلنوالی غلط دی. په **د چاپ ترتیبات** کې د **د کاغذ پلنوالی** لاندې د خپل پرنټر سره سم 58 یا 80 ملي متره وټاکئ.
+د کاغذ پلنوالی غلط دی. په **د چاپ ترتیبات** کې د **د کاغذ پلنوالی** لاندې د خپل پرنټر سره سم 58 یا 80 ملي متره وټاکئ. که د 80 ملي متره کاغذ یوازې ښی اړخ پرې کېږي، **ازمایښتي چاپ** ووهئ، بیا **ښی اړخ پرې کېږي؟ دلته ووهئ** ووهئ.
 
 ### عجیب توري چاپوي.
 
@@ -60,6 +60,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | د رسید د لیکنې اندازه | Receipt text size |
 | لوی | Large |
 | د کاغذ پلنوالی | Paper width |
+| ښی اړخ پرې کېږي؟ دلته ووهئ | Right side cut off? Tap here |
 | د پرنټر په خپلو تورو چاپ | Print in the printer's letters |
 | پلورل | Sell |
 | چاپ | Print |

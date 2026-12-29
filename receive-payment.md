@@ -1,19 +1,19 @@
 # How do I enter money a customer paid on their udhaar?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/receive-payment
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/receive-payment
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata**, tap the customer, tap **Received**, type the amount and tap **Save**. The balance goes down, and you can send the receipt on WhatsApp.
 
 ## Steps
 
 1. Tap **Khata** and tap the customer.
-   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-b9fb0ffe.webp)
+   ![Tillo screen: “Asif bhai” (in the middle) marked](https://tillopro.com/help/img/en/khata-69cdfb2b.webp)
 2. Tap the green **Received** button at the bottom.
-   ![Tillo screen: “Received” (at the bottom on the left) marked](https://tillopro.com/help/img/en/customer-1e5d02dd.webp)
+   ![Tillo screen: “Received” (at the bottom on the left) marked](https://tillopro.com/help/img/en/customer-9396b5ce.webp)
 3. Type the amount, or tap the full balance. Choose cash or QR, then tap **Save**.
-   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/customer-received-f7aa8b6b.webp)
+   ![Tillo screen: “Save” (in the middle) marked](https://tillopro.com/help/img/en/customer-received-faf883f1.webp)
 
 ## Good to know
 
@@ -31,6 +31,10 @@ On the same sheet type it under **Discount**. It comes off the balance without a
 
 Tap the red **Given** button, type the amount, and say if cash was given.
 
+### Can I write a note for the customer on the slip?
+
+Yes. Before you save the amount, received or given, tap **Add a note**. What you write is printed on the slip as you wrote it, on paper and on WhatsApp.
+
 ## Related guides
 
 - [How do I remind a customer to pay on WhatsApp?](https://tillopro.com/help/udhaar-reminder.md)
@@ -47,6 +51,7 @@ Tap the red **Given** button, type the amount, and say if cash was given.
 | Hisaab | Summary | حساب | Hisaab | حساب | حساب | الحساب |
 | Discount | Discount | رعایت | Riayat | رعايت | تخفیف | خصم |
 | Given | Given | دیے | Diye | ڏنا | ورکړل | مدفوع |
+| Add a note | Add a note | نوٹ لکھیں | Note likhen | نوٽ لکو | یادښت ولیکئ | أضف ملاحظة |
 
 ## Support
 

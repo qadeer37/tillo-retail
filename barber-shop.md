@@ -1,18 +1,18 @@
 # How do I use Tillo Khata in a barber's shop or salon?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/barber-shop
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Choose **Barber & salon** under **What do you sell?**. **Sell** then opens on a ready rate list: haircut, shave, facial and more. Tap + on the work done, then **Pay**.
 
 ## Steps
 
 1. A new shop: choose **Barber & salon** under **What do you sell?** while you set up Tillo. A shop already on Tillo: tap **More**, then your shop's name, choose it and tap **Save**.
-   ![Tillo screen: “Barber & salon” (in the middle on the right) marked](https://tillopro.com/help/img/en/setup-kinds-c36a2ba6.webp)
+   ![Tillo screen: “Barber & salon” (in the middle on the left) marked](https://tillopro.com/help/img/en/setup-kinds-a07b9a06.webp)
 2. **Sell** opens on your rates. Tap + on each thing you did, then **Pay**. The first time you sell a rate, Tillo asks if it is right.
-   ![Tillo screen: Tillo in a barber's shop or salon](https://tillopro.com/help/img/en/barber-sell-c849fc99.webp)
-   ![Tillo screen: “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/barber-bill-8652a978.webp)
+   ![Tillo screen: Tillo in a barber's shop or salon](https://tillopro.com/help/img/en/barber-sell-cf54dc58.webp)
+   ![Tillo screen: “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/barber-bill-dc181849.webp)
 3. To know who did the work, tap **More**, **Settings** and switch on **Salesmen** (in a salon Tillo calls them karigar). Add each one with a commission.
    ![Tillo screen: “Karigar” (at the bottom) marked](https://tillopro.com/help/img/en/barber-karigar-a5b51cc7.webp)
 4. On **Payment**, tap who did the work. **Reports** shows each one's work and commission.

@@ -1,18 +1,18 @@
 # حجام جي دڪان يا سيلون ۾ Tillo Khata ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/barber-shop
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توهان ڇا ٿا وڪڻو؟** ۾ **حجام ۽ سيلون** چونڊيو. پوءِ **وڪڻو** تيار ريٽ لسٽ تي کلي ٿو: ڪٽنگ، شيو، فيشل ۽ وڌيڪ. جيڪو ڪم ڪيو ان تي + دٻايو، پوءِ **پئسا وٺو**.
 
 ## طريقو
 
 1. نئين دڪان: Tillo سيٽ اپ ڪندي **توهان ڇا ٿا وڪڻو؟** ۾ **حجام ۽ سيلون** چونڊيو. اڳ ۾ ئي Tillo هلائي رهيا آهيو: **وڌيڪ** دٻايو، پوءِ دڪان جو نالو، اهو ئي چونڊيو ۽ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «حجام ۽ سيلون» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/setup-kinds-f12ea556.webp)
+   ![Tillo جي اسڪرين: «حجام ۽ سيلون» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/setup-kinds-c8a5f05f.webp)
 2. **وڪڻو** توهان جي ريٽن تي کلي ٿو. جيڪو جيڪو ڪم ڪيو ان تي + دٻايو، پوءِ **پئسا وٺو**. ڪو ريٽ پهريون ڀيرو لڳي ته Tillo پڇي ٿو ته صحيح آهي يا نه.
-   ![Tillo جي اسڪرين: حجام جي دڪان يا سيلون ۾ Tillo](https://tillopro.com/help/img/sd/barber-sell-9a68cf56.webp)
-   ![Tillo جي اسڪرين: «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/barber-bill-dbf902fa.webp)
+   ![Tillo جي اسڪرين: حجام جي دڪان يا سيلون ۾ Tillo](https://tillopro.com/help/img/sd/barber-sell-9edfc7fc.webp)
+   ![Tillo جي اسڪرين: «پئسا وٺو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/barber-bill-14eb40b7.webp)
 3. ڪم ڪنهن ڪيو، اهو ڄاڻڻ لاءِ **وڌيڪ**، **سيٽنگون** ۾ **سيلز مين** آن ڪريو (سيلون ۾ Tillo انهن کي ڪاريگر چوي ٿو). هر هڪ کي ڪميشن سان شامل ڪريو.
    ![Tillo جي اسڪرين: «ڪاريگر» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/barber-karigar-a9ae3b9a.webp)
 4. **ادائگي** تي جنهن ڪم ڪيو ان جو نالو دٻايو. **رپورٽون** ۾ هر هڪ جو ڪم ۽ ڪميشن ڏسجي ٿي.

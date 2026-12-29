@@ -1,24 +1,24 @@
 # How do I use Tillo Khata in a tailor's shop?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/tailor-shop
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/tailor-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Choose **Tailor** under **What do you sell?**. Tillo then has a ready list of stitching rates, keeps each customer's measurements, prints the delivery date on the bill, and shows which orders are late or due today.
 
 ## Steps
 
 1. A new shop: choose **Tailor** under **What do you sell?** while you set up Tillo. A shop already on Tillo: tap **More**, then your shop's name, choose **Tailor** and tap **Save**.
-   ![Tillo screen: “Tailor” (in the middle) marked](https://tillopro.com/help/img/en/setup-kinds-94990e87.webp)
+   ![Tillo screen: “Tailor” (in the middle on the right) marked](https://tillopro.com/help/img/en/setup-kinds-5b19ede1.webp)
 2. **Sell** opens on your rates. Tap + on the work, then **Customer** to say whose it is. The first time you sell a rate, Tillo asks if it is right.
-   ![Tillo screen: Tillo in a tailor's shop](https://tillopro.com/help/img/en/tailor-sell-35448eca.webp)
-   ![Tillo screen: “Ahmed Raza” (at the top on the left) marked](https://tillopro.com/help/img/en/tailor-bill-73a9d0d5.webp)
+   ![Tillo screen: Tillo in a tailor's shop](https://tillopro.com/help/img/en/tailor-sell-ddf75e4a.webp)
+   ![Tillo screen: “Ahmed Raza” (at the top on the left) marked](https://tillopro.com/help/img/en/tailor-bill-4b11dfb9.webp)
 3. Tap **Pay** and pick the **Delivery date**. Under it, **Measurements** opens the customer's measurements.
    ![Tillo screen: “Delivery date” (at the top), “Measurements” (at the top) marked](https://tillopro.com/help/img/en/tailor-payment-b7418057.webp)
 4. Type the advance the customer gives, then tap "Receive Rs 800 later" for the rest. It stays on the bill until the clothes are given.
    ![Tillo screen: “Receive Rs 800 later” (at the bottom) marked](https://tillopro.com/help/img/en/tailor-advance-f470638a.webp)
 5. The bill has the delivery date on it. When clothes are late or due, **Deliveries** says so on **Sell**.
-   ![Tillo screen: “Deliveries” (at the top) marked](https://tillopro.com/help/img/en/tailor-sell-7a4fea5d.webp)
+   ![Tillo screen: “Deliveries” (at the top) marked](https://tillopro.com/help/img/en/tailor-sell-3d584881.webp)
 
 ## Good to know
 

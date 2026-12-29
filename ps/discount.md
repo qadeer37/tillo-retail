@@ -1,15 +1,15 @@
 # پر بل تخفیف څنګه ورکړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/discount
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/discount
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې د توکو لاندې **تخفیف** ووهئ، روپۍ یا سلنه ولیکئ او **سمه ده** ووهئ. تخفیف پر بل چاپېږي او له ګټې کمېږي.
 
 ## ګامونه
 
 1. توکي پر بل واچوئ، بیا لاندې **تخفیف** ووهئ.
-   ![د Tillo سکرین: پر «تخفیف» (لاندې) نښه ده](https://tillopro.com/help/img/ps/sell-tools-5f202ee3.webp)
+   ![د Tillo سکرین: پر «تخفیف» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-tools-f13237ac.webp)
 2. څومره روپۍ چې کموئ ولیکئ، یا د 5% یا 10% په څېر سلنه ووهئ. Tillo وایي چې پېرودونکی به څومره ورکړي.
    ![د Tillo سکرین: پر «5%» (لاندې ښي خوا ته)، «10%» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/sell-discount-631d6d6b.webp)
 3. **سمه ده** ووهئ، بیا **پیسې واخلئ**.

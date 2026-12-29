@@ -1,8 +1,8 @@
 # ملازم ٹلو میں کیا دیکھے اور کیا کرے، یہ کیسے طے کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/staff-rights
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/staff-rights
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 مین فون پر **مزید**، **فونز اور کمپیوٹر**، پھر ملازم کے فون کے نیچے **اجازتیں** دبائیں۔ **سیلز مین** جیسا تیار سیٹ چنیں، یا ہر اجازت الگ الگ چالو یا بند کریں۔
 

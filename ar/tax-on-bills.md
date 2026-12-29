@@ -1,15 +1,15 @@
 # كيف أضيف ضريبة القيمة المضافة (VAT) إلى فواتيري؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/tax-on-bills
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/tax-on-bills
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 عندما تكتب رقمك الضريبي TRN في إعداد المحل يضيف Tillo ضريبة VAT 5% بنفسه داخل أسعارك. ويمكنك تشغيلها أو تغييرها في **المزيد**، **الإعدادات**، **الضريبة**. تُطبع على كل فاتورة بالعربية والإنجليزية.
 
 ## الخطوات
 
 1. اضغط **المزيد**، **الإعدادات**، ثم **الضريبة**.
-   ![شاشة Tillo: علامة على «الضريبة» (في الوسط)](https://tillopro.com/help/img/ar/settings-6c24d1f6.webp)
+   ![شاشة Tillo: علامة على «الضريبة» (في الوسط)](https://tillopro.com/help/img/ar/settings-1a65d54c.webp)
 2. شغّل **أضف الضريبة إلى الفواتير**. إن لم تكن VAT 5% في القائمة فاضغط **أضف ضريبة**.
    ![شاشة Tillo: علامة على «أضف الضريبة إلى الفواتير» (في الأعلى)، «أضف ضريبة» (في الوسط)](https://tillopro.com/help/img/ar/tax-066b995d.webp)
 3. اكتب الاسم VAT والنسبة 5. اختر الفاتورة كلها أو منتجات محدّدة فقط، ثم احفظ.

@@ -1,8 +1,8 @@
 # د رسید اندازه، لوری یا لیکنه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د چاپ ترتیبات** خلاص کړئ. د کاغذ پلنوالی، د لیکنې اندازه، د اردو لپاره له ښي کیڼ ته، او دا چې کوم QR چاپ شي، وټاکئ. پر سکرین انځور ښیي چې رسید به څنګه وي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **نور**، بیا **د چاپ ترتیبات** ووهئ.
    ![د Tillo سکرین: پر «د چاپ ترتیبات» (لاندې) نښه ده](https://tillopro.com/help/img/ps/more-f616b6f2.webp)
 2. **د کاغذ پلنوالی** او **د رسید د لیکنې اندازه** وټاکئ. د اردو رسید لپاره **له ښي څخه کیڼ ته (اردو)** وټاکئ.
-   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «کوچنی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-53435230.webp)
+   ![د Tillo سکرین: پر «58 ملي متره (کوچنی)» (په منځ کې ښي خوا ته)، «کوچنی» (لاندې) نښه ده](https://tillopro.com/help/img/ps/printer-receipt-469b2393.webp)
 3. په **په رسید QR** کې د پیسو QR، پر ګوګل نقشه د دوکان ځای، یا بې QR وټاکئ. لومړی په **نور** کې **زما د تادیې QR** ولګوئ، یا په **اضافي** کې د ګوګل نقشې لینک.
    ![د Tillo سکرین: پر «QR نشته» (لاندې) نښه ده](https://tillopro.com/help/img/ps/printer-below-578c4b86.webp)
 
@@ -28,6 +28,18 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### ایا پر یوه بل یادښت لیکلی شم؟
 
 هو. په **پلورل** کې د توکو لاندې **یادښت** ووهئ. پر هماغه بل چاپېږي.
+
+### ایا یو یادښت پر هر بل راتلی شي؟
+
+هو. په **نور**، **ترتیبات** کې **په هر بل یادښت** ووهئ، یادښت ولیکئ او **خوندي کړئ** ووهئ. بیا پر هر نوي بل پخپله راځي. که یې پر یوه بل بدلول یا لرې کول غواړئ، د توکو لاندې **یادښت** ووهئ.
+
+### له رسید څخه "شکریہ! دوبارہ تشریف لائیں" څنګه لرې کړم؟
+
+Tillo Khata له ګوګل پلی څخه نوی کړئ، بیا دا کرښه پر رسید نه چاپېږي. که هلته خپله کرښه غواړئ، په **نور** کې د دوکان د نوم کارت خلاص کړئ او په **د رسید لاندې کرښه** کې یې ولیکئ.
+
+### ایا د رسید ډیزاین بدلولی شو؟
+
+هو. په **د چاپ ترتیبات** کې د **د رسید ډیزاین** لاندې پر **ډیزاین 1** یا **ډیزاین 2** ټک وکړئ. په دواړو کې ستاسو د دوکان نوم ښکاري. بیا هره رسید په همدې ډیزاین کې چاپېږي، ستاسو په ټولو تلیفونونو او کمپیوټر کې.
 
 ## اړوند لارښودونه
 
@@ -50,6 +62,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | په رسید بیه وښایاست | Show price on receipt |
 | پلورل | Sell |
 | یادښت | Note |
+| ترتیبات | Settings |
+| په هر بل یادښت | Note on every bill |
+| خوندي کړئ | Save |
+| د رسید لاندې کرښه | Line at the bottom of receipts |
+| د رسید ډیزاین | Receipt design |
+| ډیزاین 1 | Design 1 |
+| ډیزاین 2 | Design 2 |
 
 ## Support
 

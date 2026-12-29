@@ -1,8 +1,8 @@
 # میرا پرنٹر پرنٹ نہیں کر رہا۔ کیسے ٹھیک کروں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دیکھیں کہ پرنٹر آن ہے، چارج ہے، کاغذ سیدھی طرف ہے، اور فون کا بلوٹوتھ آن ہے۔ پھر **مزید**، **پرنٹ کی ترتیبات** کھولیں، پرنٹر پر دوبارہ ٹیپ کریں اور **ٹیسٹ پرنٹ** دبائیں۔
 
@@ -26,7 +26,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### بل ایک طرف سے کٹ جاتا ہے، یا بہت چھوٹا آتا ہے۔
 
-کاغذ کی چوڑائی غلط چنی ہے۔ **پرنٹ کی ترتیبات** میں **کاغذ کی چوڑائی** میں اپنے پرنٹر کے مطابق 58 یا 80 ملی میٹر چنیں۔
+کاغذ کی چوڑائی غلط چنی ہے۔ **پرنٹ کی ترتیبات** میں **کاغذ کی چوڑائی** میں اپنے پرنٹر کے مطابق 58 یا 80 ملی میٹر چنیں۔ اگر 80 ملی میٹر کاغذ پر صرف دائیں طرف کٹ رہی ہو تو **ٹیسٹ پرنٹ** دبائیں، پھر **دائیں طرف کٹ رہی ہے؟ یہاں دبائیں** دبائیں۔
 
 ### عجیب حروف چھپتے ہیں۔
 
@@ -60,6 +60,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | رسید کا فونٹ سائز | Receipt text size |
 | بڑا | Large |
 | کاغذ کی چوڑائی | Paper width |
+| دائیں طرف کٹ رہی ہے؟ یہاں دبائیں | Right side cut off? Tap here |
 | پرنٹر کے اپنے حروف میں پرنٹ | Print in the printer's letters |
 | بیچیں | Sell |
 | پرنٹ | Print |

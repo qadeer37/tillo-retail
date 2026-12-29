@@ -1,8 +1,8 @@
 # اڌار تي ڪيئن وڪڻون، يا ڪجهه رقم هاڻي ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پئسا وٺو** دٻايو، پوءِ **اڌار**، گراهڪ چونڊيو يا نئون لکو، ۽ **وڪرو مڪمل ڪريو** دٻايو. ڪجهه رقم هاڻي ملي ته **هاڻي ڏنا (باقي کاتي ۾)** ۾ لکو، باقي ان جي کاتي ۾ هلي ويندي.
 
@@ -27,6 +27,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ها، جيڪڏهن **وڌيڪ**، **سيٽنگون** ۾ **ڪجهه هاڻي، باقي بعد ۾** آن ڪريو. باقي رقم ان ئي بل تي رهي ٿي جيستائين توهان **سڀ بل** مان وصول نه ڪريو.
 
+### گراهڪ بل جي ڪجهه رقم ڏني. ڇا باقي رقم ايندڙ بل تي اچي ٿي؟
+
+ها. اها گراهڪ جي صفحي، سندس ايندڙ بل ۽ کاتي جي PDF ۾ باقي رقم ۾ شامل هوندي آهي. اهي ايندڙ بل سان گڏ ڏين يا توهان سندن صفحي تي **وصول ٿيا** سان وٺو، رقم پهريان اڌار مان گهٽجي ٿي، پوءِ انهن بلن مان جن جي ڪجهه رقم باقي آهي، سڀ کان پراڻو بل پهريان.
+
 ## لاڳاپيل گائيڊ
 
 - [گراهڪ اڌار جي رقم ڏئي ته ڪيئن لکون؟](https://tillopro.com/help/sd/receive-payment.md)
@@ -47,6 +51,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | سيٽنگون | Settings |
 | ڪجهه هاڻي، باقي بعد ۾ | Bills paid in part |
 | سڀ بل | All bills |
+| وصول ٿيا | Received |
 
 ## Support
 

@@ -1,8 +1,8 @@
 # د یوه توکي سټاک غلط دی. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/fix-stock
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/fix-stock
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکی خلاص کړئ او **سټاک سم کړئ** ووهئ. **ور زیاتول** یا **کم کړئ** وټاکئ، ولیکئ چې څومره او ولې، او خوندي یې کړئ. د دې لپاره چې پوه شئ ولې غلط شوی، **د توکي کاته** ووهئ.
 
@@ -11,9 +11,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. **توکي** ووهئ او توکی خلاص کړئ. **سټاک سم کړئ** ووهئ.
    ![د Tillo سکرین: پر «سټاک سم کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-below-8ea4e99c.webp)
 2. که د Tillo له شمېرې زیات لرئ، **ور زیاتول**، او که لږ لرئ، **کم کړئ** وټاکئ.
-   ![د Tillo سکرین: پر «ور زیاتول» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-adjust-883cd32f.webp)
+   ![د Tillo سکرین: پر «ور زیاتول» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/product-adjust-58908202.webp)
 3. ولیکئ چې څومره، لامل وټاکئ لکه شمېرنه، نېټه تېره شوې یا خراب، او خوندي یې کړئ.
-   ![د Tillo سکرین: پر (لاندې)، «له سټاک څخه لرې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-reduce-4635fbad.webp)
+   ![د Tillo سکرین: پر (لاندې)، «له سټاک څخه لرې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/product-reduce-3bc2b6f2.webp)
 
 ## نورې پوښتنې
 
@@ -28,6 +28,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### پلورم خو سټاک نه کمېږي.
 
 Tillo یوازې د هغو توکو سټاک شمېري چې په **اوس په سټاک کې** کې یې شمېره لیکلې وي. اوس چې څومره لرئ ولیکئ، له هغه ځایه شمېرل پیلېږي.
+
+### د توکي پیل سټاک او له هر پلور وروسته پاتې سټاک چېرته ووینم؟
+
+توکی خلاص کړئ او **د توکي کاته** ووهئ. پکې پیل سټاک، په هر پلور کې څومره ولاړل، په هر پېرود کې څومره راغلل، او له هر یو وروسته پاتې سټاک وي. له همدې پاڼې یې چاپ کړئ یا یې په واټس اپ ولېږئ.
 
 ## اړوند لارښودونه
 

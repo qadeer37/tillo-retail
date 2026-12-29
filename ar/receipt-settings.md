@@ -1,8 +1,8 @@
 # كيف أغيّر حجم الإيصال أو اتجاهه أو نصه؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعدادات الطباعة**. اختر عرض الورق، وحجم الخط، ولغة الإيصال، ورمز QR الذي يُطبع. وتعرض الصورة على الشاشة كيف سيبدو الإيصال.
 
@@ -11,9 +11,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. اضغط **المزيد**، ثم **إعدادات الطباعة**.
    ![شاشة Tillo: علامة على «إعدادات الطباعة» (في الأسفل)](https://tillopro.com/help/img/ar/more-398cb08e.webp)
 2. اختر **عرض الورق** و**حجم خط الإيصال**. واختر للإيصال **الإنجليزية والعربية** أو **العربية** وحدها.
-   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «صغير» (في الوسط)](https://tillopro.com/help/img/ar/printer-receipt-780f4d83.webp)
+   ![شاشة Tillo: علامة على «58 مم (صغير)» (في الوسط على اليمين)، «صغير» (في الأسفل)](https://tillopro.com/help/img/ar/printer-receipt-7cf85ab5.webp)
 3. تحت **رمز QR على الإيصال** اختر موقع محلك على خرائط Google أو بلا رمز QR. أضف أولًا رابط خرائط Google في **إضافات**.
-   ![شاشة Tillo: علامة على «رمز QR على الإيصال» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/printer-below-30b17f1a.webp)
+   ![شاشة Tillo: علامة على «رمز QR على الإيصال» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/printer-below-33f911f9.webp)
 
 ## معلومات مفيدة
 
@@ -29,6 +29,18 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### هل أستطيع كتابة ملاحظة على فاتورة واحدة؟
 
 نعم. في **بيع** اضغط **ملاحظة** تحت الأصناف. تُطبع على تلك الفاتورة.
+
+### هل يمكن أن تكون الملاحظة نفسها على كل فاتورة؟
+
+نعم. افتح **المزيد**، **الإعدادات** واضغط **ملاحظة على كل فاتورة**. اكتبها واضغط **حفظ**، فتظهر على كل فاتورة جديدة تلقائيًا. لتغييرها أو حذفها من فاتورة واحدة اضغط **ملاحظة** تحت الأصناف.
+
+### كيف أحذف عبارة "شكرًا لزيارتكم" من الإيصال؟
+
+حدّث Tillo Khata من Google Play، فلا تُطبع هذه العبارة بعد ذلك. وإن أردت سطرًا خاصًا بك مكانها فافتح البطاقة التي عليها اسم محلك في **المزيد** واكتبه تحت **سطر أسفل الإيصال**.
+
+### هل يمكن تغيير تصميم الإيصال؟
+
+نعم. في **إعدادات الطباعة** تحت **تصميم الإيصال** اضغط **التصميم 1** أو **التصميم 2**. يظهر في كل منهما اسم محلك. وبعدها يُطبع كل إيصال بهذا التصميم، على كل هواتفك وحواسيبك.
 
 ## أدلة ذات صلة
 
@@ -51,6 +63,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | اعرض السعر على الإيصال | Show price on receipt |
 | بيع | Sell |
 | ملاحظة | Note |
+| الإعدادات | Settings |
+| ملاحظة على كل فاتورة | Note on every bill |
+| حفظ | Save |
+| سطر أسفل الإيصال | Line at the bottom of receipts |
+| تصميم الإيصال | Receipt design |
+| التصميم 1 | Design 1 |
+| التصميم 2 | Design 2 |
 
 ## Support
 

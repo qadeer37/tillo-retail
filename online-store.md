@@ -1,8 +1,8 @@
 # How do I set up an online store for my shop?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/online-store
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/online-store
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Extras**, **Set up my online store**. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
 
@@ -35,6 +35,10 @@ Open the product and switch off **On your online store**.
 ### Can customers see wholesale prices on my store?
 
 Yes. On your store's page, under **Price customers see**, choose **Wholesale**. A product without a wholesale price shows its retail price.
+
+### In which language can customers search my store?
+
+In Urdu, Roman Urdu or English, whichever way you wrote the product's name. A product named "چینی" is found with cheeni and with sugar too.
 
 ## Related guides
 

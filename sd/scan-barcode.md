@@ -1,8 +1,8 @@
 # ڪئميرا بارڪوڊ اسڪين نٿو ڪري. ڇا ڪريان؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/scan-barcode
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/scan-barcode
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 فون 10 کان 15 سينٽي ميٽر پري رکو ته هڪ سڄو بارڪوڊ سونهري خاني ۾ اچي وڃي، صاف ڪرڻ لاءِ تصوير دٻايو، ۽ اونداهي هجي ته ٽارچ ٻاريو. ڪئميرا کلي ئي نٿو ته فون جي سيٽنگن ۾ Tillo کي ڪئميرا جي اجازت ڏيو.
 

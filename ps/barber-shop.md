@@ -1,18 +1,18 @@
 # د نایي په دوکان یا سیلون کې Tillo Khata څنګه وکاروم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/barber-shop
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/barber-shop
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تاسو څه پلورئ؟** کې **نایي او سیلون** وټاکئ. بیا **پلورل** د نرخونو پر چمتو لېست خلاصېږي: د وېښتانو کمول، ږیره، فېشل او نور. پر هغه کار چې وشو + ووهئ، بیا **پیسې واخلئ**.
 
 ## ګامونه
 
 1. نوی دوکان: د Tillo د چمتو کولو پر وخت په **تاسو څه پلورئ؟** کې **نایي او سیلون** وټاکئ. که Tillo لا دمخه کاروئ: **نور** ووهئ، بیا د دوکان نوم، همدا وټاکئ او **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «نایي او سیلون» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/setup-kinds-b156cb65.webp)
+   ![د Tillo سکرین: پر «نایي او سیلون» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/setup-kinds-348693ca.webp)
 2. **پلورل** ستاسو پر نرخونو خلاصېږي. پر هر هغه کار چې وشو + ووهئ، بیا **پیسې واخلئ**. کله چې یو نرخ لومړی ځل پلورئ، Tillo پوښتي چې سم دی که نه.
-   ![د Tillo سکرین: د نایي په دوکان یا سیلون کې Tillo](https://tillopro.com/help/img/ps/barber-sell-935a3bc0.webp)
-   ![د Tillo سکرین: پر «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/barber-bill-d77a80c4.webp)
+   ![د Tillo سکرین: د نایي په دوکان یا سیلون کې Tillo](https://tillopro.com/help/img/ps/barber-sell-5008601c.webp)
+   ![د Tillo سکرین: پر «پیسې واخلئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/barber-bill-392cae88.webp)
 3. د دې لپاره چې پوه شئ کار چا کړی، په **نور**، **ترتیبات** کې **پلورونکي** چالان کړئ (په سیلون کې Tillo هغوی ته کاریګر وايي). هر یو له کمېشن سره زیات کړئ.
    ![د Tillo سکرین: پر «کاریګر» (لاندې) نښه ده](https://tillopro.com/help/img/ps/barber-karigar-06bcf23f.webp)
 4. په **تادیه** کې د هغه چا نوم ووهئ چې کار یې کړی. **راپورونه** د هر یوه کار او کمېشن ښیي.

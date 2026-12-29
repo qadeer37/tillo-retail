@@ -1,22 +1,22 @@
 # How do I see which clothes are late, ready or given?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/delivery-dates
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/delivery-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Pick the **Delivery date** on **Payment**. **Deliveries** on **Sell** then shows what is late or due today. Tap **Ready** when the clothes are done, and **Given** when the customer takes them.
 
 ## Steps
 
 1. On **Payment**, tap **Delivery date** and pick a day: tomorrow, in a week, or any day on the calendar.
-   ![Tillo screen: “In a week” (in the middle) marked](https://tillopro.com/help/img/en/tailor-day-c5d88808.webp)
+   ![Tillo screen: “In a week” (in the middle) marked](https://tillopro.com/help/img/en/tailor-day-6130432f.webp)
 2. **Sell** shows **Deliveries** with how many are late or due today. Tap it.
-   ![Tillo screen: “Deliveries” (at the top) marked](https://tillopro.com/help/img/en/tailor-sell-f16386f2.webp)
+   ![Tillo screen: “Deliveries” (at the top) marked](https://tillopro.com/help/img/en/tailor-sell-c5353204.webp)
 3. **To stitch** lists the orders by day, the late ones first. Tap **Ready** when an order is done, then tell the customer on WhatsApp or by SMS.
-   ![Tillo screen: Delivery dates and orders](https://tillopro.com/help/img/en/deliveries-a839010d.webp)
-   ![Tillo screen: “✓ Clothes ready” (at the top) marked](https://tillopro.com/help/img/en/deliveries-told-a04632c4.webp)
+   ![Tillo screen: Delivery dates and orders](https://tillopro.com/help/img/en/deliveries-7fff179a.webp)
+   ![Tillo screen: “✓ Clothes ready” (at the top) marked](https://tillopro.com/help/img/en/deliveries-told-735ecb71.webp)
 4. When the customer comes, open **Ready** at the top and tap **Given** on the order. If money is left on the bill, Tillo asks you to receive it.
-   ![Tillo screen: “Given” (in the middle on the right) marked](https://tillopro.com/help/img/en/deliveries-ready-ece59857.webp)
+   ![Tillo screen: “Given” (in the middle on the right) marked](https://tillopro.com/help/img/en/deliveries-ready-561d4835.webp)
    ![Tillo screen: “Receive Rs 2,600” (at the bottom) marked](https://tillopro.com/help/img/en/deliveries-given-0c02c6e4.webp)
 
 ## Good to know

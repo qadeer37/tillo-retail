@@ -1,20 +1,20 @@
 # رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **رپورٽون** ۾ وڪري، نفعي، شين، اسٽاڪ، خريداري، کاتي ۽ خرچن جون رپورٽون آهن. رپورٽ پرنٽ ڪريو يا PDF ڪري واٽس ايپ ڪريو. ايڪسل لاءِ **وڌيڪ**، **ڊيٽا ايڪسپورٽ ڪريو** تي وڃو.
 
 ## طريقو
 
 1. **وڌيڪ** دٻايو، پوءِ **رپورٽون**. جيڪا رپورٽ گهرجي ان کي دٻايو.
-   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-e1ec83ea.webp)
-   ![Tillo جي اسڪرين: رپورٽون، PDF ۽ ايڪسل](https://tillopro.com/help/img/sd/reports-377f3331.webp)
+   ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-d762c9e2.webp)
+   ![Tillo جي اسڪرين: رپورٽون، PDF ۽ ايڪسل](https://tillopro.com/help/img/sd/reports-e145ccfc.webp)
 2. مٿي ڏينهن چونڊيو. ڪنهن ڏينهن جي ليڪ دٻايو ته ان ئي ڏينهن جو تفصيل اچي ٿو.
-   ![Tillo جي اسڪرين: (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-26221d6a.webp)
+   ![Tillo جي اسڪرين: (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-dbf2b182.webp)
 3. پرنٽ ڪرڻ يا PDF موڪلڻ لاءِ رپورٽ جي مٿان واٽس ايپ يا پرنٽ جو بٽڻ دٻايو.
-   ![Tillo جي اسڪرين: «WhatsApp» (مٿي کاٻي پاسي)، «پرنٽ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-32671aec.webp)
+   ![Tillo جي اسڪرين: «WhatsApp» (مٿي کاٻي پاسي)، «پرنٽ» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/report-sales-94612aed.webp)
 4. ايڪسل لاءِ **وڌيڪ**، پوءِ **ڊيٽا ايڪسپورٽ ڪريو** دٻايو. فائل ۾ جيڪو گهرجي ان تي ٽڪ ڪريو: وڪرو، شيون، کاتو وغيره.
    ![Tillo جي اسڪرين: «شيون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/export-b26174bb.webp)
 5. ڪو ڪالم ڪڍڻو هجي ته ان سان گڏ **سڀ ڪالم** دٻايو. سائي رنگ جا ڪالم فائل ۾ وڃن ٿا.

@@ -1,8 +1,8 @@
 # How do I keep each salesman's sales and commission?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/salesmen-commission
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/salesmen-commission
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Settings**, switch on **Salesmen** and add each one with a commission. Pick the salesman when you take payment. **Reports** then shows each one's sales and commission.
 

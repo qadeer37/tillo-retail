@@ -1,19 +1,19 @@
 # Kaise dekhun ke kya khatam ho raha hai aur stock kitne ka hai?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/low-stock-and-value
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/low-stock-and-value
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen. Kya khareedna hai ye dekhne ke liye upar **Kam stock** ya **Stock khatam** dabayen. Stock mein lagi raqam ke liye **Stock ki maliyat** dabayen.
 
 ## Tareeqa
 
 1. **Saman** dabayen, phir upar **Kam stock** ya **Stock khatam**.
-   ![Tillo ki screen: “Kam stock · 4” (upar daen taraf), “Stock khatam · 1” (upar) par nishan hai](https://tillopro.com/help/img/ro/products-f0c70f5d.webp)
+   ![Tillo ki screen: “Kam stock · 4” (upar daen taraf), “Stock khatam · 1” (upar) par nishan hai](https://tillopro.com/help/img/ro/products-d8529393.webp)
 2. Kitne par kam samjha jaye, ye tay karne ke liye product kholen aur **Kam hone par batayen** mein tadad likhen.
    ![Tillo ki screen: “Kam hone par batayen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/product-below-7fb6b2b6.webp)
 3. Khareed aur sale qeemat par kul maliyat, category ke hisaab se dekhne ke liye **Stock ki maliyat** dabayen.
-   ![Tillo ki screen: “Stock ki maliyat” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-2968f093.webp)
+   ![Tillo ki screen: “Stock ki maliyat” (upar baen taraf) par nishan hai](https://tillopro.com/help/img/ro/products-9b8ea75d.webp)
    ![Tillo ki screen: Kam stock aur stock ki maliyat](https://tillopro.com/help/img/ro/stock-value-067e3085.webp)
 
 ## Mazeed sawal

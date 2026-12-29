@@ -1,17 +1,17 @@
 # کھاتے میں غلط انٹری کیسے درست یا ڈیلیٹ کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/fix-khata-entry
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/fix-khata-entry
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گاہک یا سپلائر کھولیں اور غلط لائن پر ٹیپ کریں۔ **تبدیل کریں** دبائیں، صحیح رقم لکھیں اور **محفوظ کریں** دبائیں۔ ہٹانے کے لیے **ڈیلیٹ کریں** دبائیں۔ بقایا خود ٹھیک ہو جاتا ہے۔
 
 ## طریقہ
 
 1. **کھاتہ** سے گاہک یا سپلائر کھولیں۔
-   ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/khata-b2118db7.webp)
+   ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/khata-0cb44b12.webp)
 2. جس لائن پر پنسل بنی ہے اس پر ٹیپ کریں۔
-   ![ٹلو کی اسکرین: «تبدیل یا ڈیلیٹ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/customer-38d67ae0.webp)
+   ![ٹلو کی اسکرین: «تبدیل یا ڈیلیٹ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/customer-54ed8773.webp)
 3. **تبدیل کریں** دبائیں، صحیح رقم لکھ کر **محفوظ کریں** دبائیں۔ یا **ڈیلیٹ کریں** دبائیں۔
    ![ٹلو کی اسکرین: «تبدیل کریں» (نیچے دائیں طرف)، «ڈیلیٹ کریں» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-entry-a05fb5ac.webp)
 

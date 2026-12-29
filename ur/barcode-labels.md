@@ -1,18 +1,18 @@
 # اپنی پروڈکٹس کے بارکوڈ یا قیمت والے لیبل کیسے چھاپیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/barcode-labels
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/barcode-labels
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **اسٹاک گنیں** کے ساتھ لیبل کا بٹن دبائیں۔ پروڈکٹس اور ہر ایک کے لیبل کی تعداد چنیں، پھر پرنٹ کریں۔ جن پر بارکوڈ نہیں انہیں دکان کا اپنا بارکوڈ مل جاتا ہے۔
 
 ## طریقہ
 
 1. **سامان** کھولیں اور **اسٹاک گنیں** کے ساتھ لیبل کا بٹن دبائیں۔
-   ![ٹلو کی اسکرین: «لیبل پرنٹ کریں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-3e1f5064.webp)
+   ![ٹلو کی اسکرین: «لیبل پرنٹ کریں» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-d734db0c.webp)
 2. پہلی بار **سیٹ اپ کریں** دبائیں اور اپنا پرنٹر، لیبل کا سائز، اور کیا چھپے یہ چنیں: بارکوڈ یا QR، دکان کا نام اور قیمت۔
    ![ٹلو کی اسکرین: «سیٹ اپ کریں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/labels-f9620690.webp)
-   ![ٹلو کی اسکرین: بارکوڈ اور قیمت کے لیبل](https://tillopro.com/help/img/ur/label-printer-0528d3f6.webp)
+   ![ٹلو کی اسکرین: بارکوڈ اور قیمت کے لیبل](https://tillopro.com/help/img/ur/label-printer-0bbedac7.webp)
 3. جن پروڈکٹس پر لیبل لگانا ہے ان پر ٹیپ کریں اور تعداد لکھیں۔
    ![ٹلو کی اسکرین: «آم کا جوس» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/labels-553da914.webp)
 4. نیچے پرنٹ کا بٹن دبائیں۔

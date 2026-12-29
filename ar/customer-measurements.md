@@ -1,23 +1,23 @@
 # كيف أحفظ مقاسات عميل؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/customer-measurements
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/customer-measurements
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في محل الخياطة اضغط **الدفتر**، ثم العميل، ثم **المقاسات**. اضغط **أضف مقاسات**، واختر الملابس، واكتب كل مقاس بالبوصة، ثم اضغط **حفظ**. تجدها هنا في كل طلب.
 
 ## الخطوات
 
 1. اضغط **الدفتر**، ثم العميل، ثم **المقاسات**. وهي أيضًا في **الدفع** تحت تاريخ التسليم.
-   ![شاشة Tillo: علامة على «المقاسات» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-customer-79f25bd9.webp)
+   ![شاشة Tillo: علامة على «المقاسات» (في الأعلى)](https://tillopro.com/help/img/ar/tailor-customer-cbe0b393.webp)
 2. اضغط **أضف مقاسات**.
    ![شاشة Tillo: علامة على «أضف مقاسات» (في الأسفل)](https://tillopro.com/help/img/ar/measures-3500a66d.webp)
-3. اختر الملابس واكتب كل مقاس بالبوصة. لثمانية عشر ونصف اكتب 18.5. واترك ما لا تقيسه فارغًا.
-   ![شاشة Tillo: علامة على «كندورة» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/measure-form-6b9b5f4e.webp)
-4. في الأسفل اكتب لمن هي إن كانت لابن أو أخ، واكتب في الملاحظة كيف يفضّل التفصيل. ثم اضغط **حفظ**.
-   ![شاشة Tillo: علامة على «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/measure-form-3c0508f2.webp)
-5. يطبع **طباعة** ورقة بالإنجليزية والعربية لمن يخيط. ويمكنك إرسال الورقة نفسها على واتساب.
-   ![شاشة Tillo: علامة على «طباعة» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/measures-192059b9.webp)
+3. اختر الملابس واكتب كل مقاس بالبوصة. لثمانية عشر ونصف اكتب 18.5. واترك ما لا تقيسه فارغًا. وتجد بقية المقاسات بضغطة تحت آخر خانة.
+   ![شاشة Tillo: علامة على «كندورة» (في الأعلى على اليمين)](https://tillopro.com/help/img/ar/measure-form-dc2ad7d2.webp)
+4. اكتب تحت **إضافي** أي شيء آخر، مثل الجيوب أو الأزرار. وتحته اكتب لمن هي إن كانت لابن أو أخ. ثم اضغط **حفظ**.
+   ![شاشة Tillo: علامة على «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/measure-form-983f3871.webp)
+5. يطبع **طباعة** ورقة بالإنجليزية والعربية لمن يخيط، وفيها أسطر فارغة للكتابة باليد. ويمكنك إرسال الورقة نفسها على واتساب.
+   ![شاشة Tillo: علامة على «طباعة» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/measures-79de0059.webp)
 
 ## معلومات مفيدة
 
@@ -48,6 +48,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | أضف مقاسات | Add measurements |
 | حفظ | Save |
 | الدفع | Payment |
+| إضافي | Extra |
 | طباعة | Print |
 | حذف هذه المقاسات | Delete these measurements |
 | المزيد | More |

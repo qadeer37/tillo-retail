@@ -1,19 +1,19 @@
 # How do I see what is running low and how much my stock is worth?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/low-stock-and-value
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/low-stock-and-value
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products**. Tap **Low stock** or **Out of stock** at the top to see what to buy. Tap **Stock value** to see the money in your stock.
 
 ## Steps
 
 1. Tap **Products**, then **Low stock** or **Out of stock** at the top.
-   ![Tillo screen: “Low stock · 4” (at the top on the right), “Out of stock · 1” (at the top) marked](https://tillopro.com/help/img/en/products-1f594054.webp)
+   ![Tillo screen: “Low stock · 4” (at the top on the right), “Out of stock · 1” (at the top) marked](https://tillopro.com/help/img/en/products-55f78542.webp)
 2. To choose when a product counts as low, open it and type a number under **Warn when stock is**.
    ![Tillo screen: “Warn when stock is” (in the middle on the right) marked](https://tillopro.com/help/img/en/product-below-d6abcde4.webp)
 3. Tap **Stock value** for the total at cost and at sale price, by category.
-   ![Tillo screen: “Stock value” (at the top on the left) marked](https://tillopro.com/help/img/en/products-2a228b4d.webp)
+   ![Tillo screen: “Stock value” (at the top on the left) marked](https://tillopro.com/help/img/en/products-c6c1749a.webp)
    ![Tillo screen: Low stock and stock value](https://tillopro.com/help/img/en/stock-value-47dee282.webp)
 
 ## Good to know

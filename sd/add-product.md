@@ -1,17 +1,17 @@
 # Tillo Khata ۾ نئين شيءِ ڪيئن شامل ڪريون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/add-product
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-product
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو ۽ **شيءِ** دٻايو. بارڪوڊ اسڪين ڪريو يا لکو، نالو ۽ **وڪري جي قيمت** لکو، ۽ **محفوظ ڪريو** دٻايو. رڳو نالو ضروري آهي.
 
 ## طريقو
 
 1. **شيون** دٻايو، پوءِ هيٺ **شيءِ**.
-   ![Tillo جي اسڪرين: «شيءِ» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-ea144da6.webp)
+   ![Tillo جي اسڪرين: «شيءِ» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-01f565db.webp)
 2. **اسڪين** دٻائي بارڪوڊ اسڪين ڪريو. ڪيترين عام شين جو نالو Tillo پاڻ لکي ٿو. بارڪوڊ نه هجي ته خالي ڇڏيو.
-   ![Tillo جي اسڪرين: «اسڪين» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-new-0d69a05f.webp)
+   ![Tillo جي اسڪرين: «اسڪين» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-new-56cdbcea.webp)
 3. نالو ۽ **وڪري جي قيمت** لکو. نفعو ڏسڻ لاءِ **خريد قيمت** لکو، ۽ اسٽاڪ ڳڻڻو هجي ته **هاڻي اسٽاڪ**. اسٽاڪ لکڻ سان ان جي ميعاد جو خانو به کلي ويندو آهي.
    ![Tillo جي اسڪرين: «وڪري جي قيمت» (وچ ۾ ساڄي پاسي)، «خريد قيمت» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-new-3bffa69b.webp)
 4. **محفوظ ڪريو** دٻايو، يا هڪ ٻي شامل ڪرڻ لاءِ **محفوظ، ايندڙ**.

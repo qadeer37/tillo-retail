@@ -1,8 +1,8 @@
 # د دوکان کارت څنګه جوړ کړم، پر ګوګل نقشه یې څنګه ولګوم، یا پېرودونکو ته وړاندیز څنګه ولېږم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/shop-card-maps-and-offers
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/shop-card-maps-and-offers
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **اضافي** خلاص کړئ. هلته د خپل دوکان انځوریز کارت جوړولی شئ، دوکان ګام په ګام پر ګوګل نقشه لګولی شئ، وړاندیزونه په واټس اپ لېږلی شئ، او د برېښنا، ګاز او کرایې د بلونو یادونه اخیستلی شئ.
 

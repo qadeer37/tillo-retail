@@ -1,8 +1,8 @@
 # مال کی میعاد (ایکسپائری) کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/expiry-dates
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/expiry-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 میعاد اسٹاک کے ساتھ لکھ دیں: نئی پروڈکٹ پر، یا خریداری کی ہر چیز پر۔ پھر **سامان** میں **میعاد قریب** دبا کر دیکھیں کیا جلد ختم ہوگا یا ہو چکا ہے۔
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. جو مال دکان میں پہلے سے ہے: نئی پروڈکٹ میں **ابھی اسٹاک** کے نیچے تعداد لکھیں تو میعاد کا خانہ کھل جاتا ہے۔ پیک پر لکھا مہینہ اور سال ایسے لکھیں: 08/28۔
    ![ٹلو کی اسکرین: «08/28» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-expiry-c792295b.webp)
 2. جو مال خریدیں: **سامان** میں **خریداری** دبا کر چیز ڈالیں۔ اس کی لائن پر ٹیپ کریں اور **میعاد (اگر ہو)** میں میعاد لکھیں۔ دوا ہو تو بیچ نمبر بھی لکھیں۔
-   ![ٹلو کی اسکرین: «میعاد (اگر ہو)» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-line-b3cf707e.webp)
+   ![ٹلو کی اسکرین: «میعاد (اگر ہو)» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/purchase-line-cff2aa30.webp)
 3. **سامان** کے اوپر **میعاد قریب** دبائیں۔ جس کی میعاد پہلے ختم ہوگی وہ سب سے اوپر ہے۔
 4. میعاد ختم مال اسٹاک سے نکالیں: پروڈکٹ کھولیں، **اسٹاک ٹھیک کریں**، **نکالیں** دبائیں اور میعاد ختم چنیں۔
 

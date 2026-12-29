@@ -1,17 +1,17 @@
 # How do I add a product to Tillo Khata?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/add-product
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/add-product
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products** and tap **Product**. Scan or type the barcode, type the name and the **Sell price**, and tap **Save**. Only the name is needed.
 
 ## Steps
 
 1. Tap **Products**, then **Product** at the bottom.
-   ![Tillo screen: “Product” (at the bottom on the right) marked](https://tillopro.com/help/img/en/products-556edca0.webp)
+   ![Tillo screen: “Product” (at the bottom on the right) marked](https://tillopro.com/help/img/en/products-b3e7a822.webp)
 2. Tap **Scan** and scan the barcode. Tillo fills in the name of many common products by itself. If there is no barcode, leave it empty.
-   ![Tillo screen: “Scan” (at the top on the right) marked](https://tillopro.com/help/img/en/product-new-bf1c9a48.webp)
+   ![Tillo screen: “Scan” (at the top on the right) marked](https://tillopro.com/help/img/en/product-new-c17444bc.webp)
 3. Type the name and the **Sell price**. Add the **Cost price** to see your profit, and **In stock now** if you want Tillo to count the stock. Once the stock is typed, a box for its expiry opens too.
    ![Tillo screen: “Sell price” (in the middle on the left), “Cost price” (in the middle) marked](https://tillopro.com/help/img/en/product-new-906641a9.webp)
 4. Tap **Save**, or **Save & next** to add another.

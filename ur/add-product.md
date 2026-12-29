@@ -1,17 +1,17 @@
 # ٹلو کھاتہ میں نئی پروڈکٹ کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/add-product
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-product
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **پروڈکٹ** دبائیں۔ بارکوڈ اسکین کریں یا لکھیں، نام اور **قیمت فروخت** لکھیں، اور **محفوظ کریں** دبائیں۔ صرف نام ضروری ہے۔
 
 ## طریقہ
 
 1. **سامان** دبائیں، پھر نیچے **پروڈکٹ**۔
-   ![ٹلو کی اسکرین: «پروڈکٹ» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-f0c5f7ce.webp)
+   ![ٹلو کی اسکرین: «پروڈکٹ» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-f6621b45.webp)
 2. **اسکین** دبا کر بارکوڈ اسکین کریں۔ بہت سی عام چیزوں کا نام ٹلو خود لکھ دیتا ہے۔ بارکوڈ نہ ہو تو خالی چھوڑ دیں۔
-   ![ٹلو کی اسکرین: «اسکین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-46667464.webp)
+   ![ٹلو کی اسکرین: «اسکین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-756a822b.webp)
 3. نام اور **قیمت فروخت** لکھیں۔ منافع دیکھنے کے لیے **قیمت خرید** لکھیں، اور اسٹاک گننا ہو تو **ابھی اسٹاک**۔ اسٹاک لکھتے ہی اس کی میعاد کا خانہ بھی کھل جاتا ہے۔
    ![ٹلو کی اسکرین: «قیمت فروخت» (درمیان میں دائیں طرف)، «قیمت خرید» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-new-8bfaebd6.webp)
 4. **محفوظ کریں** دبائیں، یا ایک اور شامل کرنے کے لیے **محفوظ، اگلی**۔

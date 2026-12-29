@@ -1,21 +1,24 @@
 # How do I keep staff attendance, advances and salary?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/staff-salary-attendance
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata**, **Wallet**, **Staff**. Add each person with their pay. Mark who is absent, give advances, and Tillo works out what to pay on pay day.
 
 ## Steps
 
 1. Tap **Khata**, **Wallet**, then **Staff**. Tap **Add staff** and type the name and pay for a day, week or month.
-   ![Tillo screen: “Staff · 1” (at the top on the left) marked](https://tillopro.com/help/img/en/staff-65d02b42.webp)
+   ![Tillo screen: “Staff · 1” (at the top on the left) marked](https://tillopro.com/help/img/en/staff-c90596af.webp)
 2. Tap **Attendance**. Everyone counts as at work, so mark only who was absent or came for half a day.
    ![Tillo screen: “At work” (in the middle) marked](https://tillopro.com/help/img/en/attendance-aa555a32.webp)
 3. Tap a person to see their page. Tap **Advance** when they take money early.
-   ![Tillo screen: “Advance” (in the middle on the right) marked](https://tillopro.com/help/img/en/staff-page-cd08d154.webp)
+   ![Tillo screen: “Advance” (in the middle on the right) marked](https://tillopro.com/help/img/en/staff-page-a878fd21.webp)
 4. On pay day tap **Pay**. Tillo has already taken off absent days and advances. Check it and save.
-   ![Tillo screen: “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/staff-pay-37e6cb25.webp)
+   ![Tillo screen: “Pay” (at the bottom) marked](https://tillopro.com/help/img/en/staff-pay-c4fd82d5.webp)
+5. To send someone their days and money, open their page and tap **Share khata**. It has the days they worked, half days and absent days, what they earned, what you gave them and what is left. Choose the days, then tap **Send on WhatsApp**.
+   ![Tillo screen: “Share khata” (in the middle on the left) marked](https://tillopro.com/help/img/en/staff-page-5b9bd79d.webp)
+   ![Tillo screen: “Send on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/staff-khata-763b61d8.webp)
 
 ## Good to know
 
@@ -27,6 +30,10 @@ Open **Khata**, **Wallet**, **Staff**. Add each person with their pay. Mark who 
 ### How do I send a pay slip?
 
 Switch on **Send pay slip on WhatsApp** when you pay, or tap the payment later and send it.
+
+### Save does nothing when I add staff?
+
+Type the name and the pay. If one is missing, tap **Save** and Tillo shows you which box is empty.
 
 ## Related guides
 
@@ -45,7 +52,10 @@ Switch on **Send pay slip on WhatsApp** when you pay, or tap the payment later a
 | Attendance | Attendance | حاضری | Haziri | حاضري | حاضري | الحضور |
 | Advance | Advance | پیشگی | Advance | پيشگي | مخکینۍ ورکړه | مقدَّم |
 | Pay | Pay | تنخواہ دیں | Tankhwah den | پگهار ڏيو | معاش ورکړئ | ادفع الأجر |
+| Share khata | Share khata | کھاتہ بھیجیں | Khata bhejen | کاتو موڪليو | کاته ولېږئ | أرسل الدفتر |
+| Send on WhatsApp | Send on WhatsApp | واٹس ایپ پر بھیجیں | WhatsApp par bhejen | واٽس ايپ تي موڪليو | په واټس اپ یې ولېږئ | أرسل على واتساب |
 | Send pay slip on WhatsApp | Send pay slip on WhatsApp | تنخواہ کی پرچی واٹس ایپ پر بھیجیں | Tankhwah ki parchi WhatsApp par bhejen | پگهار جي پرچي واٽس ايپ تي موڪليو | د معاش پرچه په واټس اپ ولېږئ | أرسل قسيمة الأجر على واتساب |
+| Save | Save | محفوظ کریں | Save karen | محفوظ ڪريو | خوندي کړئ | حفظ |
 
 ## Support
 

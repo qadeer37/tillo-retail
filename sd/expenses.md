@@ -1,25 +1,26 @@
 # دڪان جا خرچ ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/expenses
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/expenses
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو، **خرچ** کوليو ۽ **خرچ** دٻايو. ڪهڙي شيءِ جو خرچ آهي چونڊيو، رقم لکو، ٻڌايو ته گلي مان ڏنو يا بينڪ مان، ۽ محفوظ ڪريو.
 
 ## طريقو
 
 1. **حساب** دٻايو، هيٺ وڃي **خرچ** دٻايو. پوءِ **خرچ** دٻايو.
-   ![Tillo جي اسڪرين: «خرچ» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-expenses-86572d85.webp)
+   ![Tillo جي اسڪرين: «خرچ» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/hisaab-expenses-e08fbc97.webp)
    ![Tillo جي اسڪرين: «خرچ» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/expenses-51cd6d57.webp)
 2. خرچ جو قسم دٻايو، جيئن **ڪرايو** يا **بجلي**، يا پنهنجو لکو. رقم لکو.
    ![Tillo جي اسڪرين: «ڪرايو» (مٿي ساڄي پاسي)، «بجلي» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/expense-new-f21d4f10.webp)
 3. **ڪٿان ڏنا** ۾ **گلو (نقد)** يا **بئنڪ / والٽ** چونڊيو، ۽ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «گلو (نقد)» (وچ ۾ ساڄي پاسي)، «بئنڪ / والٽ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/expense-new-a1d75af9.webp)
+   ![Tillo جي اسڪرين: «گلو (نقد)» (وچ ۾ ساڄي پاسي)، «بئنڪ / والٽ» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/expense-new-3751801b.webp)
 
 ## ياد رکو
 
 - ڇپيل رسيد آهي؟ **رسيد اسڪين ڪريو** دٻايو، Tillo ڪل رقم پڙهندو، توهان ڏسي وٺو.
 - خرچن کان پوءِ جو نفعو **حساب** ۾ ڏسجي ٿو.
+- **اڪائونٽس** ۾ واؤچر سان لکيل پگهار يا بل به **خرچ** ۾ ڳڻجي ٿو، تنهنڪري هر خرچ هڪ ئي هنڌ لکو.
 
 ## وڌيڪ سوال
 
@@ -47,6 +48,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | بئنڪ / والٽ | Bank / wallet |
 | محفوظ ڪريو | Save |
 | رسيد اسڪين ڪريو | Scan receipt |
+| اڪائونٽس | Accounts |
 | خرچ ڊليٽ ڪريو | Delete expense |
 
 ## Support

@@ -1,23 +1,23 @@
 # د پېرودونکي اندازې څنګه خوندي کړم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/customer-measurements
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/customer-measurements
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د خیاط په دوکان کې **کاته**، بیا پېرودونکی، بیا **اندازې** ووهئ. **اندازې ور زیاتې کړئ** ووهئ، جامې وټاکئ، هره اندازه په انچ ولیکئ او **خوندي کړئ** ووهئ. دا په هر آرډر کې دلته وي.
 
 ## ګامونه
 
 1. **کاته** ووهئ، پېرودونکی ووهئ، بیا **اندازې**. دا په **تادیه** کې هم د سپارلو تر نېټې لاندې ده.
-   ![د Tillo سکرین: پر «اندازې» (پاس) نښه ده](https://tillopro.com/help/img/ps/tailor-customer-14869d00.webp)
+   ![د Tillo سکرین: پر «اندازې» (پاس) نښه ده](https://tillopro.com/help/img/ps/tailor-customer-f1982782.webp)
 2. **اندازې ور زیاتې کړئ** ووهئ.
-   ![د Tillo سکرین: پر «اندازې ور زیاتې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/measures-3de6786a.webp)
-3. جامې وټاکئ او هره اندازه په انچ ولیکئ. د اتلس نیمو لپاره 18.5 ولیکئ. څه چې نه اندازه کوئ، تش یې پرېږدئ.
-   ![د Tillo سکرین: پر «پرتوګ کمیس» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/measure-form-6d18f7a7.webp)
-4. لاندې ولیکئ چې د چا دي، که د زوی یا ورور وي، او په یادښت کې چې څنګه ګنډل یې خوښېږي. بیا **خوندي کړئ** ووهئ.
-   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/measure-form-0ea162b6.webp)
-5. **چاپ** د کاریګر لپاره په انګلیسي او اردو پرچه چاپوي. په واټس اپ هم همدا پرچه لېږلی شئ.
-   ![د Tillo سکرین: پر «چاپ» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/measures-588ade64.webp)
+   ![د Tillo سکرین: پر «اندازې ور زیاتې کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/measures-ee02c99d.webp)
+3. جامې وټاکئ او هره اندازه په انچ ولیکئ. د اتلس نیمو لپاره 18.5 ولیکئ. څه چې نه اندازه کوئ، تش یې پرېږدئ. سینه، ملا او نورې اندازې تر وروستۍ خانې لاندې په یوه ټک راځي.
+   ![د Tillo سکرین: پر «پرتوګ کمیس» (پاس ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/measure-form-1d81e272.webp)
+4. په **اضافي** کې نور هر څه ولیکئ، لکه جېب یا تڼۍ. تر هغې لاندې ولیکئ چې د چا دي، که د زوی یا ورور وي. بیا **خوندي کړئ** ووهئ.
+   ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/measure-form-c3e207db.webp)
+5. **چاپ** د کاریګر لپاره په انګلیسي او پښتو پرچه چاپوي، چې په لاس د لیکلو ځای هم لري. په واټس اپ هم همدا پرچه لېږلی شئ.
+   ![د Tillo سکرین: پر «چاپ» (په منځ کې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/measures-27557cc5.webp)
 
 ## په یاد ولرئ
 
@@ -32,6 +32,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### زه اندازې نه وینم.
 
 دا د خیاطانو د دوکانونو لپاره دي. **نور** ووهئ، بیا د دوکان نوم، په **تاسو څه پلورئ؟** کې **خیاط** وټاکئ او **خوندي کړئ** ووهئ.
+
+### ایا پرچه په اردو یا سندي راتلای شي؟
+
+هو. په **نور**، **ژبه** کې د Tillo ژبه هماغه کړئ. بیا پر پرچه له انګلیسي سره هماغه ژبه راځي.
 
 ## اړوند لارښودونه
 
@@ -48,11 +52,13 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | اندازې ور زیاتې کړئ | Add measurements |
 | خوندي کړئ | Save |
 | تادیه | Payment |
+| اضافي | Extra |
 | چاپ | Print |
 | دا اندازې ړنګې کړئ | Delete these measurements |
 | نور | More |
 | تاسو څه پلورئ؟ | What do you sell? |
 | خیاط | Tailor |
+| ژبه | Language |
 
 ## Support
 

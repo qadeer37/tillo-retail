@@ -1,8 +1,8 @@
 # مال جي ميعاد (ايڪسپائري) جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/expiry-dates
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/expiry-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ميعاد اسٽاڪ سان گڏ لکو: نئين شيءِ تي، يا خريداري جي هر شيءِ تي. پوءِ **شيون** ۾ **ميعاد ويجهي** دٻائي ڏسو ته ڇا جلد ختم ٿيندو يا ٿي چڪو آهي.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. جيڪو مال دڪان ۾ اڳ ۾ ئي آهي: نئين شيءِ ۾ **هاڻي اسٽاڪ** هيٺ تعداد لکو ته ميعاد جو خانو کلي ويندو. پيڪ تي لکيل مهينو ۽ سال هيئن لکو: 08/28.
    ![Tillo جي اسڪرين: «08/28» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/product-expiry-1b94c48b.webp)
 2. جيڪو مال خريد ڪريو: **شيون** ۾ **خريداري** دٻائي شيءِ وجهو. ان جي لائين دٻايو ۽ **ميعاد (جيڪڏهن هجي)** ۾ ميعاد لکو. دوا هجي ته بيچ نمبر به لکو.
-   ![Tillo جي اسڪرين: «ميعاد (جيڪڏهن هجي)» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-line-2447a390.webp)
+   ![Tillo جي اسڪرين: «ميعاد (جيڪڏهن هجي)» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/purchase-line-0d0500db.webp)
 3. **شيون** جي مٿان **ميعاد ويجهي** دٻايو. جنهن جي ميعاد پهريان ختم ٿيندي اها سڀ کان مٿي آهي.
 4. ميعاد ختم مال اسٽاڪ مان ڪڍو: شيءِ کوليو، **اسٽاڪ ٺيڪ ڪريو**، **ڪڍو** دٻايو ۽ ميعاد ختم چونڊيو.
 

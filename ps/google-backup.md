@@ -1,8 +1,8 @@
 # د خپل دوکان بیک اپ څنګه وکړم چې ورک نه شي؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/google-backup
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/google-backup
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور** خلاص کړئ، **بیک اپ چالان کړئ** ووهئ او خپل ګوګل حساب وټاکئ. وړیا دی. له دې وروسته Tillo پخپله هر ساعت بیک اپ کوي، که څه بدل شوي وي او انټرنېټ وي.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. خپل ګوګل حساب وټاکئ او Tillo ته اجازه ورکړئ چې بیک اپ هلته وساتي.
    ![د Tillo سکرین: پر «ګوګل حساب وټاکئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/backup-off-0ef11178.webp)
 3. یو ځل **اوس بیک اپ وکړئ** ووهئ او تر **بیک اپ وشو.** پورې صبر وکړئ.
-   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-4161d29e.webp)
+   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-a11e7105.webp)
 
 ## په یاد ولرئ
 

@@ -1,19 +1,19 @@
 # کیسے دیکھوں کہ کیا ختم ہو رہا ہے اور اسٹاک کتنے کا ہے؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/low-stock-and-value
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/low-stock-and-value
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں۔ کیا خریدنا ہے یہ دیکھنے کے لیے اوپر **کم اسٹاک** یا **اسٹاک ختم** دبائیں۔ اسٹاک میں لگی رقم کے لیے **اسٹاک کی مالیت** دبائیں۔
 
 ## طریقہ
 
 1. **سامان** دبائیں، پھر اوپر **کم اسٹاک** یا **اسٹاک ختم**۔
-   ![ٹلو کی اسکرین: «کم اسٹاک · 4» (اوپر بائیں طرف)، «اسٹاک ختم · 1» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/products-a4d8e1f3.webp)
+   ![ٹلو کی اسکرین: «کم اسٹاک · 4» (اوپر بائیں طرف)، «اسٹاک ختم · 1» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/products-e14de570.webp)
 2. کتنے پر کم سمجھا جائے، یہ طے کرنے کے لیے پروڈکٹ کھولیں اور **کم ہونے پر بتائیں** میں تعداد لکھیں۔
    ![ٹلو کی اسکرین: «کم ہونے پر بتائیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/product-below-1bdbcd9a.webp)
 3. خریداری اور سیل قیمت پر کل مالیت، کیٹیگری کے حساب سے دیکھنے کے لیے **اسٹاک کی مالیت** دبائیں۔
-   ![ٹلو کی اسکرین: «اسٹاک کی مالیت» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-09e7b749.webp)
+   ![ٹلو کی اسکرین: «اسٹاک کی مالیت» (اوپر دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/products-f47848a0.webp)
    ![ٹلو کی اسکرین: کم اسٹاک اور اسٹاک کی مالیت](https://tillopro.com/help/img/ur/stock-value-4a91f858.webp)
 
 ## مزید سوال

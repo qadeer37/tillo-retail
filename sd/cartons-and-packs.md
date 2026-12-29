@@ -1,15 +1,15 @@
 # ڪا شيءِ ڪارٽن، دٻي، درجن يا پتي جي حساب سان ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/cartons-and-packs
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/cartons-and-packs
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ کوليو ۽ **پيڪنگ** ۾ پيڪ شامل ڪريو: نالو، اندر ڪيترا آهن، ۽ قيمت. پوءِ بل تي هڪ دٻاءَ سان کليل يا پيڪ چونڊي سگهو ٿا.
 
 ## طريقو
 
 1. **شيون** کوليو ۽ شيءِ دٻايو.
-   ![Tillo جي اسڪرين: «30» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-f2f88b9e.webp)
+   ![Tillo جي اسڪرين: «30 باقي» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/products-07c051fb.webp)
 2. هيٺ **پيڪنگ** تائين وڃو ۽ **ڪارٽن** دٻايو، يا ڪنهن ٻئي پيڪ لاءِ **ٻيو ڪجهه**. لکو اندر ڪيترا آهن جيئن 24، ۽ ڪارٽن جي قيمت.
    ![Tillo جي اسڪرين: «پيڪنگ» (وچ ۾ ساڄي پاسي)، «اندر» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/product-packs-939635c9.webp)
 3. ڪارٽن جو پنهنجو بارڪوڊ هجي ته ان کي پيڪ ۾ اسڪين ڪريو. پوءِ **شيءِ محفوظ ڪريو** دٻايو.

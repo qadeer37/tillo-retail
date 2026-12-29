@@ -1,8 +1,8 @@
 # ادھار پر کیسے بیچیں، یا کچھ رقم ابھی کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.22), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسے لیں** دبائیں، پھر **ادھار**، گاہک چنیں یا نیا لکھیں، اور **سیل مکمل کریں** دبائیں۔ کچھ رقم ابھی ملے تو **ابھی دیے (باقی کھاتے میں)** میں لکھیں، باقی اس کے کھاتے میں چلی جائے گی۔
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. گاہک پر ٹیپ کریں، یا نیا نام لکھیں۔ موبائل نمبر ضروری نہیں، مگر اس سے یاد دہانی بھیج سکتے ہیں۔
    ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-72f3536d.webp)
 3. کچھ رقم ابھی دے تو **ابھی دیے (باقی کھاتے میں)** میں لکھیں۔
-   ![ٹلو کی اسکرین: «ابھی دیے (باقی کھاتے میں)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-4990e60b.webp)
+   ![ٹلو کی اسکرین: «ابھی دیے (باقی کھاتے میں)» (درمیان میں دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-d12ff6c9.webp)
 4. **سیل مکمل کریں** دبائیں۔ بل **کھاتہ** میں گاہک کے صفحے پر آ جائے گا۔
    ![ٹلو کی اسکرین: «سیل مکمل کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/pay-udhaar-customer-3e662ed1.webp)
 
@@ -26,6 +26,10 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 ### کیا گاہک کا نام لکھے بغیر بل کی کچھ رقم باقی رہ سکتی ہے؟
 
 جی ہاں، اگر **مزید**، **سیٹنگز** میں **کچھ ابھی، باقی بعد میں** چالو کریں۔ باقی رقم اسی بل پر رہتی ہے جب تک آپ **تمام بل** سے وصول نہ کر لیں۔
+
+### گاہک نے بل کی کچھ رقم دی۔ کیا باقی رقم اگلے بل پر آتی ہے؟
+
+جی ہاں۔ وہ گاہک کے صفحے، اس کے اگلے بل اور کھاتے کی PDF میں باقی رقم میں شامل ہوتی ہے۔ وہ اگلے بل کے ساتھ دیں یا آپ ان کے صفحے پر **وصول ہوئے** سے لیں، رقم پہلے ادھار سے کم ہوتی ہے، پھر ان بلوں سے جن کی کچھ رقم باقی ہے، سب سے پرانا بل پہلے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -47,6 +51,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | سیٹنگز | Settings |
 | کچھ ابھی، باقی بعد میں | Bills paid in part |
 | تمام بل | All bills |
+| وصول ہوئے | Received |
 
 ## Support
 

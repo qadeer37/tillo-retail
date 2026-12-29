@@ -1,8 +1,8 @@
 # تیاره بڼه څنګه چالانه کړئ، سکرین له بندېدو څنګه وساتئ، یا د پلور طریقه څنګه بدله کړئ؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/settings
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/settings
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **ترتیبات** خلاص کړئ. په **بڼه** کې **روښانه**، **تیاره** یا **د تلیفون په څېر** وټاکئ. تر دې لاندې تڼۍ د پلور طریقه بدلوي، او په پای کې ټاکئ چې سکرین څومره روښانه پاتې شي.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 2. په **بڼه** کې **روښانه**، **تیاره** یا **د تلیفون په څېر** وټاکئ.
    ![د Tillo سکرین: پر «روښانه» (پاس) نښه ده](https://tillopro.com/help/img/ps/settings-51a693db.webp)
 3. لاندې له هرې تڼۍ سره لیکل شوي چې څه کوي. هغه چې ستاسو د دوکان لپاره سمې وي، چالانې یې کړئ.
-   ![د Tillo سکرین: پر «هر توکی په جلا کرښه کې» (لاندې) نښه ده](https://tillopro.com/help/img/ps/settings-52a0f273.webp)
+   ![د Tillo سکرین: پر «هر توکی په جلا کرښه کې» (پاس) نښه ده](https://tillopro.com/help/img/ps/settings-below-78ec4454.webp)
 4. تر پایه ښکته ولاړ شئ. په **له وروستي سکین یا لمس وروسته سکرین څومره روښانه پاتې شي** کې دقیقې وټاکئ، یا **تل**.
    ![د Tillo سکرین: پر «تل» (لاندې) نښه ده](https://tillopro.com/help/img/ps/settings-end-275ba003.webp)
 

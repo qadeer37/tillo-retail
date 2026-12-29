@@ -1,8 +1,8 @@
 # د مال د تېرېدو نېټې څنګه وڅارم؟
 
-Tillo Khata (Android app, version 1.0.22), Pashto. Page: https://tillopro.com/help/ps/expiry-dates
+Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/expiry-dates
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د تېرېدو نېټه له سټاک سره ولیکئ: په نوي توکي کې، یا د پېرود پر هر توکي. بیا په **توکي** کې **د تېرېدو نېټه نږدې** ووهئ چې وګورئ د څه نېټه نږدې ده یا تېره شوې.
 
@@ -11,7 +11,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 1. هغه مال چې لا دمخه په دوکان کې دی: په نوي توکي کې د **اوس په سټاک کې** لاندې شمېر ولیکئ، د نېټې خانه خلاصېږي. پر بسته لیکل شوې میاشت او کال داسې ولیکئ: 08/28.
    ![د Tillo سکرین: پر «08/28» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/product-expiry-3a9f3b36.webp)
 2. هغه مال چې پېرئ یې: په **توکي** کې **پېرود** ووهئ او توکی زیات کړئ. پر کرښه یې ټک وکړئ او په **د تېرېدو نېټه (که وي)** کې نېټه ولیکئ. د درملو لپاره بیچ هم ولیکئ.
-   ![د Tillo سکرین: پر «د تېرېدو نېټه (که وي)» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/purchase-line-08d75e67.webp)
+   ![د Tillo سکرین: پر «د تېرېدو نېټه (که وي)» (لاندې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/purchase-line-ff7fb277.webp)
 3. په **توکي** کې پاس **د تېرېدو نېټه نږدې** ووهئ. هغه چې تر ټولو مخکې تېرېږي، پاس وي.
 4. د تېرې نېټې مال له سټاک وباسئ: توکی خلاص کړئ، **سټاک سم کړئ**، **کم کړئ** ووهئ او نېټه تېره شوې وټاکئ.
 

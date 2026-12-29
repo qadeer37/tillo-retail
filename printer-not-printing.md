@@ -1,8 +1,8 @@
 # My printer does not print. How do I fix it?
 
-Tillo Khata (Android app, version 1.0.22), English. Page: https://tillopro.com/help/printer-not-printing
+Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/printer-not-printing
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Check that the printer is on, charged and has paper the right way round, and that the phone's Bluetooth is on. Then open **More**, **Print settings**, tap the printer again and tap **Print a test**.
 
@@ -26,7 +26,7 @@ Charge the printer and wipe its print head with a dry cloth. Try a fresh roll. I
 
 ### The bill is cut off at the side, or too small.
 
-The paper width is wrong. In **Print settings** choose 58 mm or 80 mm under **Paper width** to match your printer.
+The paper width is wrong. In **Print settings** choose 58 mm or 80 mm under **Paper width** to match your printer. If only the right side is cut off on 80 mm paper, tap **Print a test**, then **Right side cut off? Tap here**.
 
 ### It prints strange letters.
 
@@ -60,6 +60,7 @@ The bill is safe. Tap **Print** on **Sell**, or open the bill from **All bills**
 | Large | Large | بڑا | Bara | وڏو | لوی | كبير |
 | Receipt text size | Receipt text size | رسید کا فونٹ سائز | Raseed ka font size | رسيد جي اکرن جي سائيز | د رسید د لیکنې اندازه | حجم خط الإيصال |
 | Paper width | Paper width | کاغذ کی چوڑائی | Kaghaz ki chaurai | ڪاغذ جي ويڪر | د کاغذ پلنوالی | عرض الورق |
+| Right side cut off? Tap here | Right side cut off? Tap here | دائیں طرف کٹ رہی ہے؟ یہاں دبائیں | Daen taraf kat rahi hai? Yahan dabayen | ساڄو پاسو ڪٽجي رهيو آهي؟ هتي دٻايو | ښی اړخ پرې کېږي؟ دلته ووهئ | هل يُقطع الجانب الأيمن؟ اضغط هنا |
 | Print in the printer's letters | Print in the printer's letters | پرنٹر کے اپنے حروف میں پرنٹ | Printer ke apne huroof mein print | پرنٽر جي پنهنجن اکرن ۾ پرنٽ | د پرنټر په خپلو تورو چاپ | اطبع بحروف الطابعة |
 | Print | Print | پرنٹ | Print | پرنٽ | چاپ | طباعة |
 | Sell | Sell | بیچیں | Becho | وڪڻو | پلورل | بيع |

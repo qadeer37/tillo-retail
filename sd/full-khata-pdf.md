@@ -1,19 +1,19 @@
 # گراهڪ کي ان جو سڄو کاتو يا ليجر ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.22), Sindhi. Page: https://tillopro.com/help/sd/full-khata-pdf
+Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/full-khata-pdf
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** ۾ گراهڪ کوليو، **پورو کاتو** دٻايو، ڏينهن چونڊيو ۽ **واٽس ايپ تي PDF موڪليو** دٻايو. PDF ۾ هر بل ۽ هر ادائگي ان کان پوءِ جي باقي سان هوندي آهي.
 
 ## طريقو
 
 1. **کاتو** مان گراهڪ کوليو ۽ **پورو کاتو** دٻايو.
-   ![Tillo جي اسڪرين: «پورو کاتو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-74f48c91.webp)
+   ![Tillo جي اسڪرين: «پورو کاتو» (مٿي ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-08343f7c.webp)
 2. هي مهينو، گذريل مهينو، 3 مهينا يا سڀ چونڊيو.
-   ![Tillo جي اسڪرين: گراهڪ کي سڄو کاتو موڪليو](https://tillopro.com/help/img/sd/full-khata-2e8784b8.webp)
+   ![Tillo جي اسڪرين: گراهڪ کي سڄو کاتو موڪليو](https://tillopro.com/help/img/sd/full-khata-b7c041c2.webp)
 3. **واٽس ايپ تي PDF موڪليو** دٻايو.
-   ![Tillo جي اسڪرين: «واٽس ايپ تي PDF موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/full-khata-b5e12712.webp)
+   ![Tillo جي اسڪرين: «واٽس ايپ تي PDF موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/full-khata-c0819654.webp)
 
 ## ياد رکو
 
@@ -23,7 +23,7 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 
 ### PDF ۾ هر بل جون شيون ڪيئن ڏيکاريان؟
 
-**وڌيڪ**، **پرنٽ سيٽنگون** ۾ **کاتي جي PDF تي بل جون شيون** آن ڪريو.
+**کاتي جي PDF تي بل جون شيون** آن ڪريو: ساڳئي صفحي تي **واٽس ايپ تي PDF موڪليو** جي مٿان، يا **وڌيڪ**، **پرنٽ سيٽنگون** ۾. پوءِ هر بل هيٺ شيون، تعداد ۽ رقم اچي ٿي.
 
 ## لاڳاپيل گائيڊ
 
@@ -39,9 +39,9 @@ The steps are for version 1.0.22. If a button named here is not in the app, upda
 | پورو کاتو | Full khata |
 | واٽس ايپ تي PDF موڪليو | Send PDF on WhatsApp |
 | لين ڏين | Lena Dena |
+| کاتي جي PDF تي بل جون شيون | Bill items on the khata PDF |
 | وڌيڪ | More |
 | پرنٽ سيٽنگون | Print settings |
-| کاتي جي PDF تي بل جون شيون | Bill items on the khata PDF |
 
 ## Support
 

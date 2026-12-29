@@ -1,20 +1,20 @@
 # Reports kaise dekhen, aur PDF ya Excel mein kaise len?
 
-Tillo Khata (Android app, version 1.0.22), Roman Urdu. Page: https://tillopro.com/help/roman/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Reports** mein sale, munafa, products, stock, khareedari, khata aur kharchon ki reports hain. Report print karen ya PDF bana kar WhatsApp karen. Excel ke liye **Aur**, **Data export karen** par jayen.
 
 ## Tareeqa
 
 1. **Aur** dabayen, phir **Reports**. Jo report chahiye us par tap karen.
-   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-288e1e0f.webp)
-   ![Tillo ki screen: Reports, PDF aur Excel](https://tillopro.com/help/img/ro/reports-e2770d04.webp)
+   ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-bc9de5fd.webp)
+   ![Tillo ki screen: Reports, PDF aur Excel](https://tillopro.com/help/img/ro/reports-568c4d6b.webp)
 2. Upar din chunen. Kisi din ki lakeer par tap karen to usi din ki tafseel aa jati hai.
-   ![Tillo ki screen: (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/report-sales-747b4157.webp)
+   ![Tillo ki screen: (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/report-sales-f352e3ce.webp)
 3. Print karne ya PDF bhejne ke liye report ke upar WhatsApp ya print ka button dabayen.
-   ![Tillo ki screen: “WhatsApp” (upar daen taraf), “Print” (upar) par nishan hai](https://tillopro.com/help/img/ro/report-sales-f6b4f2cf.webp)
+   ![Tillo ki screen: “WhatsApp” (upar daen taraf), “Print” (upar) par nishan hai](https://tillopro.com/help/img/ro/report-sales-6b2a27cd.webp)
 4. Excel ke liye **Aur**, phir **Data export karen** dabayen. File mein jo chahiye us par tick karen: sale, products, khata waghera.
    ![Tillo ki screen: “Products” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/export-e4c7a0e4.webp)
 5. Koi column nikalna ho to us ke sath **Sab columns** dabayen. Sabz columns file mein jate hain.

@@ -1,20 +1,20 @@
 # كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟
 
-Tillo Khata (Android app, version 1.0.22), Arabic. Page: https://tillopro.com/help/ar/reports-and-excel
+Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/reports-and-excel
 
-The steps are for version 1.0.22. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **المزيد**، **التقارير** لتقارير المبيعات والربح والمنتجات والمخزون والمشتريات والدفتر والمصروفات. اطبع التقرير أو أرسله PDF على واتساب. ولملف Excel استخدم **المزيد**، **تصدير البيانات**.
 
 ## الخطوات
 
 1. اضغط **المزيد**، ثم **التقارير**. اضغط على التقرير الذي تريده.
-   ![شاشة Tillo: علامة على «التقارير» (في الوسط)](https://tillopro.com/help/img/ar/more-6ae964d8.webp)
-   ![شاشة Tillo: التقارير وPDF وExcel](https://tillopro.com/help/img/ar/reports-91a32264.webp)
+   ![شاشة Tillo: علامة على «التقارير» (في الوسط)](https://tillopro.com/help/img/ar/more-0b209413.webp)
+   ![شاشة Tillo: التقارير وPDF وExcel](https://tillopro.com/help/img/ar/reports-9c278f69.webp)
 2. اختر الأيام في الأعلى. اضغط على أي عمود لترى ذلك اليوم.
-   ![شاشة Tillo: علامة على (في الوسط)](https://tillopro.com/help/img/ar/report-sales-b682b3e9.webp)
+   ![شاشة Tillo: علامة على (في الوسط)](https://tillopro.com/help/img/ar/report-sales-e411a94e.webp)
 3. للطباعة أو الإرسال PDF اضغط زر الطباعة أو واتساب أعلى التقرير.
-   ![شاشة Tillo: علامة على «WhatsApp» (في الأعلى على اليسار)، «طباعة» (في الأعلى)](https://tillopro.com/help/img/ar/report-sales-9bb5fb38.webp)
+   ![شاشة Tillo: علامة على «WhatsApp» (في الأعلى على اليسار)، «طباعة» (في الأعلى)](https://tillopro.com/help/img/ar/report-sales-aa5781eb.webp)
 4. لملف Excel اضغط **المزيد**، ثم **تصدير البيانات**. ضع علامة على ما تريده في الملف: المبيعات والمنتجات والدفتر وغيرها.
    ![شاشة Tillo: علامة على «المنتجات» (في الوسط)](https://tillopro.com/help/img/ar/export-1481a5cd.webp)
 5. لإخراج عمود، اضغط **كل الأعمدة** بجانبه. الأعمدة الخضراء تدخل في الملف.

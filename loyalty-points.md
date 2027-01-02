@@ -1,8 +1,8 @@
 # How do I give customers loyalty points?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/loyalty-points
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/loyalty-points
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Loyalty points** and switch on **Give loyalty points**. Customers then earn points on what they pay and use them for money off a later bill.
 

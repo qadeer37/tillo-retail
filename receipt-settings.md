@@ -1,8 +1,8 @@
 # How do I change the size, direction or text of receipts?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/receipt-settings
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Print settings**. Choose the paper width, the text size, left to right or right to left for Urdu, and what QR to print. The picture on the screen shows how the receipt will look.
 
@@ -11,14 +11,14 @@ Open **More**, **Print settings**. Choose the paper width, the text size, left t
 1. Tap **More**, then **Print settings**.
    ![Tillo screen: “Print settings” (at the bottom) marked](https://tillopro.com/help/img/en/more-21d7ce39.webp)
 2. Choose **Paper width** and **Receipt text size**. For receipts in Urdu choose **Right to left (Urdu)**.
-   ![Tillo screen: “58 mm (small)” (in the middle on the left), “Small” (at the bottom) marked](https://tillopro.com/help/img/en/printer-receipt-ddab5fc5.webp)
+   ![Tillo screen: “58 mm (small)” (in the middle on the left), “Small” (at the bottom) marked](https://tillopro.com/help/img/en/printer-receipt-4aa6e03c.webp)
 3. Under **QR on the receipt** choose payment, your shop's place on Google Maps, or no QR. First add **My payment QR** in **More**, or your Google Maps link in **Extras**.
    ![Tillo screen: “No QR” (at the bottom) marked](https://tillopro.com/help/img/en/printer-below-42bbef44.webp)
 
 ## Good to know
 
 - Your shop's name, phone, logo and last line come from **More** and the card with your shop's name.
-- In the UAE some of these buttons have other names: “Right to left (Urdu)” is “Right to left (Arabic)”.
+- In the UAE some of these buttons have other names: “Right to left (Urdu)” is “Right to left (Arabic)”, “Khata” is “Accounts”.
 
 ## More questions
 
@@ -41,6 +41,10 @@ Update Tillo Khata from Google Play. Receipts no longer print that line. If you 
 ### Can receipts have another design?
 
 Yes. In **Print settings**, under **Receipt design**, tap **Design 1** or **Design 2**. Each is shown with your shop's name. Every receipt is in that design from then on, on all your phones and computers.
+
+### Does the bill show the customer's phone number?
+
+Yes, when their number is saved. Open the customer in **Khata**, tap the pencil at the top and type it. It prints with their name on receipts, A4 bills and quotations.
 
 ## Related guides
 
@@ -70,6 +74,7 @@ Yes. In **Print settings**, under **Receipt design**, tap **Design 1** or **Desi
 | Receipt design | Receipt design | رسید کا ڈیزائن | Raseed ka design | رسيد جو ڊزائن | د رسید ډیزاین | تصميم الإيصال |
 | Design 1 | Design 1 | ڈیزائن 1 | Design 1 | ڊزائن 1 | ډیزاین 1 | التصميم 1 |
 | Design 2 | Design 2 | ڈیزائن 2 | Design 2 | ڊزائن 2 | ډیزاین 2 | التصميم 2 |
+| Khata | Accounts | کھاتہ | Khata | کاتو | کاته | الدفتر |
 
 ## Support
 

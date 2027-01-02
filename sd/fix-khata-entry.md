@@ -1,8 +1,8 @@
 # کاتي ۾ غلط انٽري ڪيئن درست يا ڊليٽ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/fix-khata-entry
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/fix-khata-entry
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گراهڪ يا سپلائر کوليو ۽ غلط لائين دٻايو. **بدلايو** دٻايو، صحيح رقم لکو ۽ **محفوظ ڪريو** دٻايو. هٽائڻ لاءِ **ڊليٽ ڪريو** دٻايو. باقي پاڻ ٺيڪ ٿي وڃي ٿو.
 

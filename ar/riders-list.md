@@ -1,25 +1,26 @@
 # كيف أعطي عامل التوصيل قائمة التوصيلات؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/riders-list
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/riders-list
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-في **التسليم** اضغط اسم عامل التوصيل لترى عملاءه فقط، ثم اضغط **إرسال القائمة**. في القائمة كل اسم وعنوان وهاتف وكم يعطي وكم يأخذ من المال. أرسلها على واتساب أو اطبعها.
+في **التسليم** اضغط **إرسال القائمة** واختر عامل التوصيل. في القائمة كل من بقي من عملائه: الاسم والعنوان والهاتف وكم يعطي وكم يأخذ من المال. أرسلها على واتساب أو اطبعها.
 
 ## الخطوات
 
-1. اضغط اسم عامل التوصيل فوق القائمة. ويمكنك الضغط على منطقة أيضًا.
-   ![شاشة Tillo: علامة على «راشد · 3» (في الوسط على اليمين)](https://tillopro.com/help/img/ar/round-list-c8028fe0.webp)
-2. اضغط **إرسال القائمة** ثم **أرسل عبر واتساب**.
-   ![شاشة Tillo: علامة على «إرسال القائمة» (في الوسط)](https://tillopro.com/help/img/ar/round-list-30596288.webp)
-   ![شاشة Tillo: علامة على «أرسل عبر واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/round-to-rider-4b567173.webp)
-3. لترتّب العملاء حسب طريقه اضغط **رتّب الجولة**. اضغطهم واحدًا بعد آخر، ثم اضغط **حفظ**.
-   ![شاشة Tillo: علامة على «رتّب الجولة» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/round-to-rider-971b05d1.webp)
+1. اضغط **إرسال القائمة** ثم اسم عامل التوصيل. **كل العملاء** يضع الجميع في قائمة واحدة.
+   ![شاشة Tillo: علامة على «إرسال القائمة» (في الوسط)](https://tillopro.com/help/img/ar/round-list-87eea0b6.webp)
+   ![شاشة Tillo: علامة على «ر» (في الأسفل)](https://tillopro.com/help/img/ar/round-list-rider-23caea85.webp)
+2. اضغط أي عميل لا تريده في القائمة لتزيل علامته. ثم اضغط **أرسل عبر واتساب**.
+   ![شاشة Tillo: علامة على «صالون سناء» (في الأسفل)، «أرسل عبر واتساب» (في الأسفل)](https://tillopro.com/help/img/ar/round-to-rider-7dae57df.webp)
+3. لترتّب عملاءه حسب طريقه اضغط **رتّب الجولة**. اضغطهم واحدًا بعد آخر، ثم اضغط **حفظ**.
+   ![شاشة Tillo: علامة على «رتّب الجولة» (في الأسفل على اليمين)](https://tillopro.com/help/img/ar/round-to-rider-8bfd0abd.webp)
    ![شاشة Tillo: علامة على «حفظ» (في الأسفل)](https://tillopro.com/help/img/ar/round-arrange-e2403ec1.webp)
 
 ## معلومات مفيدة
 
 - إن كانت الطابعة متصلة فإن **طباعة** يطبع القائمة نفسها على الورق.
+- إذا كان رقم هاتف عامل التوصيل محفوظًا مع اسمه في **الإعدادات** فتح واتساب محادثته وحده.
 - اختر من يوصّل لكل عميل في توصيلته المعتادة. ويضيف **مندوب جديد** عامل توصيل جديدًا.
 
 ## أسئلة أخرى
@@ -44,10 +45,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 |---|---|
 | التسليم | Deliveries |
 | إرسال القائمة | Send list |
+| كل العملاء | All customers |
 | أرسل عبر واتساب | Send on WhatsApp |
 | رتّب الجولة | Put the round in order |
 | حفظ | Save |
 | طباعة | Print |
+| الإعدادات | Settings |
 | مندوب جديد | New rider |
 | الهواتف والحواسيب | Phones & computers |
 

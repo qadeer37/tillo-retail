@@ -1,8 +1,8 @@
 # كيف أعرف ما أوشك على النفاد وكم تساوي بضاعتي؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/low-stock-and-value
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/low-stock-and-value
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات**. اضغط **مخزون منخفض** أو **نفد المخزون** في الأعلى لترى ما تحتاج إلى شرائه. واضغط **قيمة المخزون** لترى قيمة بضاعتك.
 

@@ -1,8 +1,8 @@
 # سب کچھ ڈیلیٹ کر کے نئے سرے سے کیسے شروع کریں، یا اکاؤنٹ کیسے ڈیلیٹ کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/reset-or-delete
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/reset-or-delete
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **Tillo ری سیٹ کریں** کھولیں۔ بیک اپ چالو ہو تو ٹلو پہلے دکان کا بیک اپ کرتا ہے، پھر فون سے ڈیلیٹ کرتا ہے۔ آن لائن اکاؤنٹ اپنی الگ اسکرین سے ڈیلیٹ ہوتا ہے۔
 

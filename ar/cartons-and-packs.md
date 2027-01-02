@@ -1,8 +1,8 @@
 # كيف أبيع منتجًا بالكرتون أو العلبة أو الدرزن أو الشريط؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/cartons-and-packs
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/cartons-and-packs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح المنتج وأضف عبوة تحت **التعبئة**: اسمها، وكم قطعة بداخلها، وسعرها. وعلى الفاتورة تختار القطعة أو العبوة بضغطة.
 
@@ -19,6 +19,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - يُحسب المخزون بالقطع. بيع كرتون واحد فيه 24 يُنقص 24 قطعة من المخزون.
 - في الصيدلية تكون خانات الشريط والعلبة جاهزة للأدوية.
+
+## أسئلة أخرى
+
+### أبيع الزيت باللتر والأرز بالكيلو. هل أرى كم جالونًا أو كيسًا لديّ؟
+
+نعم. في صفحة المنتج أضف العبوة تحت **التعبئة**، مثل جالون، واكتب كم لترًا بداخلها: 16. بعدها يعرض Tillo الاثنين أينما ظهر المخزون: 53 لترًا، و3 جالون + 5 لتر.
 
 ## أدلة ذات صلة
 

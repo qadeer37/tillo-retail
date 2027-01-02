@@ -1,8 +1,8 @@
 # د ایزي لوډ په دوکان کې Tillo Khata څنګه وکاروم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/easyload-shop
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/easyload-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تاسو څه پلورئ؟** کې **ایزي لوډ** وټاکئ. بیا **پلورل** پر **لوډ او پیسې** خلاصېږي: په هر سیم کې څومره لوډ دی، په جاز کیش او ایزي پیسه کې څومره پیسې دي، په صندوق کې څومره نغدې دي، او نن مو څومره وګټل.
 

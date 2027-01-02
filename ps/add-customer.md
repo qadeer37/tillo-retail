@@ -1,8 +1,8 @@
 # له زوړ پور سره پېرودونکی څنګه زیات کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-customer
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/add-customer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ او **پېرودونکی** ووهئ. نوم، د موبایل شمېره، او هغه پیسې چې له مخکې پرې پور دي، د **زوړ پور (اختیاري)** لاندې ولیکئ، بیا **خوندي کړئ** ووهئ.
 

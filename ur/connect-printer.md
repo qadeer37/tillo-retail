@@ -1,8 +1,8 @@
 # ٹلو کھاتہ کے ساتھ بلوٹوتھ رسید پرنٹر کیسے جوڑیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/connect-printer
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/connect-printer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پرنٹر آن کریں، **مزید**، **پرنٹ کی ترتیبات** کھولیں اور فہرست میں اپنے پرنٹر پر ٹیپ کریں۔ 58 یا 80 ملی میٹر کاغذ چنیں اور **ٹیسٹ پرنٹ** دبائیں۔ 58 یا 80 ملی میٹر کا کوئی بھی بلوٹوتھ تھرمل پرنٹر چلتا ہے۔
 

@@ -1,8 +1,8 @@
 # درزی کی دکان میں ٹلو کھاتہ کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/tailor-shop
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/tailor-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **آپ کیا بیچتے ہیں؟** میں **درزی (ٹیلر)** چنیں۔ پھر ٹلو میں سلائی کی تیار ریٹ لسٹ ہوتی ہے، ہر گاہک کا ناپ محفوظ رہتا ہے، بل پر ڈیلیوری کی تاریخ چھپتی ہے، اور نظر آتا ہے کہ کون سا آرڈر لیٹ ہے یا آج دینا ہے۔
 

@@ -1,8 +1,8 @@
 # Raat ko load, JazzCash aur cash kaise milayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/close-easyload-day
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/close-easyload-day
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Load aur raqam** par **Din band karen** dabayen. Har SIM aur account mein abhi kitna hai wo likhen, aur galle ka cash bhi. Tillo foran batata hai kya kam hai, kya zyada hai aur kitna kamaya.
 

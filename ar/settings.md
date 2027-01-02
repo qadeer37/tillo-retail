@@ -1,8 +1,8 @@
 # كيف أشغّل المظهر الداكن، أو أُبقي الشاشة مضاءة، أو أغيّر طريقة البيع؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/settings
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **الإعدادات**. تحت **المظهر** اختر **فاتح** أو **داكن** أو **مثل الهاتف**. المفاتيح التي تحته تغيّر طريقة البيع، وفي الآخر تختار كم تبقى الشاشة مضاءة.
 

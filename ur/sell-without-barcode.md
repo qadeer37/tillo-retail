@@ -1,8 +1,8 @@
 # جس چیز پر بارکوڈ نہیں، اسے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر **پروڈکٹ تلاش کریں** دبا کر نام کا کچھ حصہ لکھیں، یا **فہرست** میں سے چنیں۔ جو چیزیں سارا دن بکتی ہیں انہیں ستارہ لگا دیں، پھر وہ سیل اسکرین پر ہی رہیں گی اور ایک ٹیپ میں بل پر آئیں گی۔
 

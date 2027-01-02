@@ -1,8 +1,8 @@
 # Aaj ki delivery kaise likhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** kholen. Aaj jis jis ki baari hai sab likhe hote hain. Jise pohncha diya us ke naam ke samne hara tick dabayen. Bill, khata aur khali bottles khud likhi jati hain.
 
@@ -28,7 +28,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### Gahak ne phone kar ke ek aur mangwai.
 
-**Order** dabayen, gahak chunen, likhen kitni aur **List mein dalen** dabayen.
+**Order** dabayen, pehle rider chunen, phir gahak. Chahen to seedha gahak ka naam likh len. Likhen kitni aur **List mein dalen** dabayen.
 
 ### Ghalat naam par tick lag gaya.
 

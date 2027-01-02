@@ -1,15 +1,15 @@
 # دڪان نئين فون تي ڪيئن آڻيون، يا فون گم ٿيڻ تي واپس ڪيئن آڻيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/new-phone
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/new-phone
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نئين فون تي Tillo Khata انسٽال ڪريو، پهرين اسڪرين تي **گوگل مان پنهنجو دڪان واپس آڻيو** دٻايو، ۽ اهو ئي گوگل اڪائونٽ چونڊيو جنهن ۾ بيڪ اپ آهي. شيون، بل، کاتو ۽ اسٽاڪ سڀ واپس اچي وڃن ٿا.
 
 ## طريقو
 
 1. پراڻو فون وٽ هجي ته ان تي **وڌيڪ**، **بيڪ اپ سيٽنگون** کولي **هاڻي بيڪ اپ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-4f081fbe.webp)
+   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-6543a964.webp)
 2. نئين فون تي Tillo Khata انسٽال ڪري کوليو ۽ **گوگل مان پنهنجو دڪان واپس آڻيو** دٻايو.
    ![Tillo جي اسڪرين: «گوگل مان پنهنجو دڪان واپس آڻيو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/welcome-6d728308.webp)
 3. **گوگل اڪائونٽ چونڊيو** دٻايو ۽ بيڪ اپ وارو اڪائونٽ چونڊيو.

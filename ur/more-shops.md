@@ -1,8 +1,8 @@
 # کیا ایک ہی فون پر ٹلو میں دو یا زیادہ دکانیں رکھ سکتے ہیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/more-shops
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/more-shops
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 جی ہاں، 9 تک۔ **مزید** میں دکان کے نام کے ساتھ والا چھوٹا بٹن دبائیں، پھر **ایک اور دکان شامل کریں**۔ ہر دکان کا سامان، بل، کھاتہ، اسٹاک اور بیک اپ الگ رہتا ہے۔
 

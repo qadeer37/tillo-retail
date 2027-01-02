@@ -1,8 +1,8 @@
 # Gahakon ko aik category ya kuch products ka link kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/store-catalogs
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/store-catalogs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Online store ke page par **Catalogs** dabayen, phir **Naya catalog**. Naam likhen, categories ya products chunen aur save karen. Phir us ka link WhatsApp par bhejen. Link kholne wale gahak sirf wohi products dekhte hain aur order karte hain.
 
@@ -13,7 +13,7 @@ Online store ke page par **Catalogs** dabayen, phir **Naya catalog**. Naam likhe
 2. **Naya catalog** dabayen. Naam likhen, jaise Eid offers. Poori category ya aik aik product chunen, aur **Save karen** dabayen.
    ![Tillo ki screen: “Save karen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/catalog-new-2807dd0c.webp)
 3. **Link WhatsApp par bhejen** dabayen aur chunen kise bhejna hai. Link copy bhi kar sakte hain, ya QR bhej sakte hain.
-   ![Tillo ki screen: “Link WhatsApp par bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/catalog-share-49d70369.webp)
+   ![Tillo ki screen: “Link WhatsApp par bhejen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/catalog-share-a421aaf9.webp)
 4. Gahak link khol kar apni pasand ki cheezen dalta hai aur order karta hai. Order baqi orders ki tarah aap ke phone par aata hai.
 
 ## Yaad rakhen
@@ -38,8 +38,8 @@ Ji haan. **Catalogs** mein wo product band karen, aur use aik catalog mein dal d
 ## Milte julte guide
 
 - [Apni dukan ka online store kaise banayen?](https://tillopro.com/help/roman/online-store.md)
+- [Apne online store ka naam ya link kaise badlen?](https://tillopro.com/help/roman/store-name-and-link.md)
 - [Gahak ko bill WhatsApp ya SMS par kaise bhejen?](https://tillopro.com/help/roman/send-bill-on-whatsapp.md)
-- [Dukan ka card kaise banayen, Google Maps par kaise aayen, ya gahakon ko offer kaise bhejen?](https://tillopro.com/help/roman/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app
 

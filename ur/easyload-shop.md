@@ -1,8 +1,8 @@
 # ایزی لوڈ کی دکان میں ٹلو کھاتہ کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/easyload-shop
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/easyload-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **آپ کیا بیچتے ہیں؟** میں **ایزی لوڈ** چنیں۔ پھر **بیچیں** **لوڈ اور رقم** پر کھلتا ہے: ہر سم میں کتنا لوڈ ہے، جاز کیش اور ایزی پیسہ میں کتنی رقم ہے، گلے میں کتنا کیش ہے، اور آج کتنا کمایا۔
 

@@ -1,8 +1,8 @@
 # Bill par apni dukan ka naam, phone number aur logo kaise lagayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/shop-details
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/shop-details
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur** mein sab se upar dukan ke naam par tap karen, tafseel bharen aur **Save karen** dabayen. Is ke baad har bill par yehi chhapega.
 

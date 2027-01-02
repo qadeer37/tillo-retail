@@ -1,8 +1,8 @@
 # ایک انٹری میں کئی رقمیں کیسے جمع کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-up-amounts
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/add-up-amounts
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 رقم کے خانے پر ٹیپ کریں۔ کیلکولیٹر کے بٹن آ جاتے ہیں: ⁦99 + 99 + 55⁩ لکھیں، ٹلو ساتھ ساتھ جمع کرتا جاتا ہے۔ خانے میں کل رقم ہوتی ہے، اور **محفوظ کریں** انہی بٹنوں کے اوپر ہے۔
 

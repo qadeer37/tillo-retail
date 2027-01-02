@@ -1,8 +1,8 @@
 # پرانے ادھار کے ساتھ نیا گاہک کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-customer
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/add-customer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** کھولیں اور **گاہک** دبائیں۔ نام اور موبائل نمبر لکھیں، پہلے سے جو ادھار ہے وہ **پرانا ادھار (اختیاری)** میں لکھیں، پھر **محفوظ کریں** دبائیں۔
 

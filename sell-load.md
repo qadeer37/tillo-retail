@@ -1,8 +1,8 @@
 # How do I write the load or package I sent?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/sell-load
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/sell-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell**, tap the SIM under **Load & money**. Tap an amount or type it, then tap **Save**. The load in the SIM goes down and the cash in your galla goes up.
 

@@ -1,8 +1,8 @@
 # مال کی میعاد (ایکسپائری) کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/expiry-dates
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/expiry-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 میعاد اسٹاک کے ساتھ لکھ دیں: نئی پروڈکٹ پر، یا خریداری کی ہر چیز پر۔ پھر **سامان** میں **میعاد قریب** دبا کر دیکھیں کیا جلد ختم ہوگا یا ہو چکا ہے۔
 

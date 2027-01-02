@@ -1,8 +1,8 @@
 # Udhaar par kaise bechen, ya kuch raqam abhi kaise len?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/sell-on-udhaar
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Paise len** dabayen, phir **Udhaar**, gahak chunen ya naya likhen, aur **Sale mukammal karen** dabayen. Kuch raqam abhi mile to **Abhi diye (baqi khate mein)** mein likhen, baqi us ke khate mein chali jayegi.
 

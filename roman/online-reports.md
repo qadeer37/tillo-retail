@@ -1,14 +1,14 @@
 # Dukan par na hon to sale kaise dekhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/online-reports
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/online-reports
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Online reports on karen, muft hain: **Aur**, **Reports**, **Online reports**. Phir kisi bhi phone ya computer par my.tillopro.com khol kar dukan ke mobile number aur apne password se sign in karen.
 
 ## Tareeqa
 
-1. **Aur**, **Reports**, phir **Online reports** dabayen.
+1. **Aur** dabayen, phir **Reports**. Page ke aakhir mein **Online reports** dabayen.
    ![Tillo ki screen: “Reports” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-bc9de5fd.webp)
 2. Dukan ka mobile number likhen, password chunen aur **Online reports on karen** dabayen.
    ![Tillo ki screen: “Online reports on karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/online-reports-fe204ae6.webp)
@@ -33,7 +33,7 @@ Usi screen par **Mera online account khatam karen** dabayen. Aap ke phone wali d
 
 - [Tillo Khata doosre phone par kaise chalayen?](https://tillopro.com/help/roman/second-phone.md)
 - [Kya Tillo Khata computer ya laptop par chal sakta hai?](https://tillopro.com/help/roman/computer.md)
-- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+- [Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?](https://tillopro.com/help/roman/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

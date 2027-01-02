@@ -1,8 +1,8 @@
 # بل پر کسی چیز کی قیمت یا تعداد کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/change-price-on-bill
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/change-price-on-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 چیز کی لائن پر پنسل دبائیں۔ نئی قیمت یا تعداد لکھیں، بل اسی وقت بدل جائے گا۔ پروڈکٹ کی اپنی قیمت اگلے بل کے لیے وہی رہتی ہے۔
 

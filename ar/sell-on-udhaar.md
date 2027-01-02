@@ -1,8 +1,8 @@
 # كيف أبيع بالآجل، أو آخذ جزءًا من المبلغ الآن؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/sell-on-udhaar
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الدفع**، ثم **آجل**، واختر العميل أو اكتب اسمًا جديدًا، ثم اضغط **إتمام البيع**. وإن دفع جزءًا الآن فاكتبه في **المدفوع الآن (الباقي إلى الدفتر)**، ويذهب الباقي إلى دفتره.
 

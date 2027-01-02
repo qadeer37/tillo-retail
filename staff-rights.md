@@ -1,8 +1,8 @@
 # How do I choose what my staff can see and do in Tillo?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/staff-rights
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/staff-rights
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On the main phone tap **More**, **Phones & computers**, then **Rights** under the staff member's phone. Pick a ready-made set such as **Salesman**, or switch each right on or off.
 

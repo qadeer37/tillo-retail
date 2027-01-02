@@ -1,8 +1,8 @@
 # Receipt ka size, simt ya likhai kaise badlen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Print settings** kholen. Kaghaz ki chaurai, likhai ka size, left se right ya Urdu ke liye right se left, aur kaun sa QR chhape, ye sab yahin chunen. Screen par tasveer dikhati hai ke receipt kaisi lagegi.
 
@@ -41,6 +41,10 @@ Google Play se Tillo Khata update karen, phir ye line receipt par nahi chhapegi.
 
 Ji haan. **Print settings** mein **Raseed ka design** ke neeche **Design 1** ya **Design 2** par tap karen. Dono mein aap ki dukan ka naam dikhta hai. Phir har receipt isi design mein chhapegi, aap ke sab phones aur computer par.
 
+### Kya bill par gahak ka phone number aata hai?
+
+Ji haan, jab us ka number likha hua ho. **Khata** mein gahak kholen, upar pencil dabayen aur number likhen. Ye receipt, A4 bill aur quotation par us ke naam ke sath chhapta hai.
+
 ## Milte julte guide
 
 - [Bill par apni dukan ka naam, phone number aur logo kaise lagayen?](https://tillopro.com/help/roman/shop-details.md)
@@ -69,6 +73,7 @@ Ji haan. **Print settings** mein **Raseed ka design** ke neeche **Design 1** ya 
 | Raseed ka design | Receipt design |
 | Design 1 | Design 1 |
 | Design 2 | Design 2 |
+| Khata | Khata |
 
 ## Support
 

@@ -1,8 +1,8 @@
 # پراڻي اڌار سان نئون گراهڪ ڪيئن شامل ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-customer
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/add-customer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو ۽ **گراهڪ** دٻايو. نالو ۽ موبائل نمبر لکو، اڳ جو جيڪو اڌار آهي اهو **پراڻو اڌار (اختياري)** ۾ لکو، پوءِ **محفوظ ڪريو** دٻايو.
 

@@ -1,25 +1,26 @@
 # How do I give my rider the list of deliveries?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/riders-list
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/riders-list
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-On **Deliveries** tap the rider's name to see only his customers, then tap **Send list**. The list has each name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
+On **Deliveries** tap **Send list** and pick the rider. His customers who are still left are on the list: name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
 
 ## Steps
 
-1. Tap the rider's name over the list. You can tap an area too.
-   ![Tillo screen: “Asif · 3” (in the middle on the left) marked](https://tillopro.com/help/img/en/round-list-04f271de.webp)
-2. Tap **Send list**, then **Send on WhatsApp**.
-   ![Tillo screen: “Send list” (in the middle) marked](https://tillopro.com/help/img/en/round-list-d57b5dee.webp)
-   ![Tillo screen: “Send on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/round-to-rider-760f4971.webp)
-3. To put the customers in the order he goes, tap **Put the round in order**. Tap them one after another, then tap **Save**.
-   ![Tillo screen: “Put the round in order” (at the bottom on the left) marked](https://tillopro.com/help/img/en/round-to-rider-fda239eb.webp)
+1. Tap **Send list**, then the rider. **All customers** puts everybody on one list.
+   ![Tillo screen: “Send list” (in the middle) marked](https://tillopro.com/help/img/en/round-list-3a8b5872.webp)
+   ![Tillo screen: “A” (at the bottom) marked](https://tillopro.com/help/img/en/round-list-rider-f690740f.webp)
+2. Tap a customer who should not be on it, to take the tick off. Then tap **Send on WhatsApp**.
+   ![Tillo screen: “Bright School” (at the bottom), “Send on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/round-to-rider-24806bfd.webp)
+3. To put his customers in the order he goes, tap **Put the round in order**. Tap them one after another, then tap **Save**.
+   ![Tillo screen: “Put the round in order” (at the bottom on the left) marked](https://tillopro.com/help/img/en/round-to-rider-9a3562bb.webp)
    ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/round-arrange-6ffe9052.webp)
 
 ## Good to know
 
 - With a printer connected, **Print** puts the same list on paper.
+- If the rider's mobile number is saved with his name in **Settings**, WhatsApp opens his chat by itself.
 - Choose each customer's rider on their regular delivery. **New rider** adds one.
 
 ## More questions
@@ -44,10 +45,12 @@ Yes, on his own phone. Join it from **Phones & computers**.
 |---|---|---|---|---|---|---|
 | Deliveries | Deliveries | ڈیلیوری | Delivery | ڊليوري | سپارل | التسليم |
 | Send list | Send list | فہرست بھیجیں | List bhejen | لسٽ موڪليو | لېست ولېږئ | إرسال القائمة |
+| All customers | All customers | سب گاہک | Sab gahak | سڀ گراهڪ | ټول پېرودونکي | كل العملاء |
 | Send on WhatsApp | Send on WhatsApp | WhatsApp پر بھیجیں | WhatsApp par bhejen | WhatsApp تي موڪليو | په WhatsApp یې ولېږئ | أرسل عبر واتساب |
 | Put the round in order | Put the round in order | ڈیلیوری کی ترتیب بنائیں | Delivery ki tarteeb banayen | ڊليوري جي ترتيب ٺاهيو | د رسونې ترتیب جوړ کړئ | رتّب الجولة |
 | Save | Save | محفوظ کریں | Save karen | محفوظ ڪريو | خوندي کړئ | حفظ |
 | Print | Print | پرنٹ | Print | پرنٽ | چاپ | طباعة |
+| Settings | Settings | سیٹنگز | Settings | سيٽنگون | ترتیبات | الإعدادات |
 | New rider | New rider | نیا رائیڈر | Naya rider | نئون رائيڊر | نوی رایډر | مندوب جديد |
 | Phones & computers | Phones & computers | فونز اور کمپیوٹر | Phones aur computer | فون ۽ ڪمپيوٽر | تلیفونونه او کمپیوټرونه | الهواتف والحواسيب |
 

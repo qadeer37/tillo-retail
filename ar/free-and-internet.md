@@ -1,8 +1,8 @@
 # هل Tillo Khata مجاني، ويعمل دون إنترنت، وبياناتي آمنة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/free-and-internet
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/free-and-internet
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tillo Khata مجاني لكل محل، بلا فترة تجربة ولا ترخيص ولا رسوم شهرية. البيع والطباعة والدفتر والمخزون والتقارير تعمل دون إنترنت. بيانات محلك على هاتفك أنت، والنسخة الاحتياطية في حساب Google الخاص بك.
 

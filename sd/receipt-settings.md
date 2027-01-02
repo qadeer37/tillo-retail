@@ -1,8 +1,8 @@
 # رسيد جو سائيز، رخ يا لکت ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **پرنٽ سيٽنگون** کوليو. پني جي ويڪر، لکت جو سائيز، کاٻي کان ساڄي يا اردو لاءِ ساڄي کان کاٻي، ۽ ڪهڙو QR ڇپجي، اهو سڀ هتي ئي چونڊيو. اسڪرين تي تصوير ڏيکاري ٿي ته رسيد ڪيئن لڳندي.
 
@@ -41,6 +41,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ها. **پرنٽ سيٽنگون** ۾ **رسيد جو ڊزائن** هيٺ **ڊزائن 1** يا **ڊزائن 2** دٻايو. ٻنهي ۾ توهان جي دڪان جو نالو ڏسجي ٿو. پوءِ هر رسيد ان ئي ڊزائن ۾ ڇپبي، توهان جي سڀني فونن ۽ ڪمپيوٽر تي.
 
+### ڇا بل تي گراهڪ جو فون نمبر اچي ٿو؟
+
+ها، جڏهن ان جو نمبر لکيل هجي. **کاتو** ۾ گراهڪ کوليو، مٿي پينسل دٻايو ۽ نمبر لکو. اهو رسيد، A4 بل ۽ ڪوٽيشن تي ان جي نالي سان گڏ ڇپجي ٿو.
+
 ## لاڳاپيل گائيڊ
 
 - [بل تي پنهنجي دڪان جو نالو، فون نمبر ۽ لوگو ڪيئن لڳايون؟](https://tillopro.com/help/sd/shop-details.md)
@@ -69,6 +73,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | رسيد جو ڊزائن | Receipt design |
 | ڊزائن 1 | Design 1 |
 | ڊزائن 2 | Design 2 |
+| کاتو | Khata |
 
 ## Support
 

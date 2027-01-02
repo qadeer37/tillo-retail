@@ -1,8 +1,8 @@
 # گاہک ادھار کی رقم دے تو کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/receive-payment
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/receive-payment
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** کھولیں، گاہک پر ٹیپ کریں، **وصول ہوئے** دبائیں، رقم لکھیں اور **محفوظ کریں** دبائیں۔ بقایا کم ہو جاتا ہے، اور رسید واٹس ایپ کر سکتے ہیں۔
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![ٹلو کی اسکرین: «Asif bhai» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/khata-0cb44b12.webp)
 2. نیچے ہرا بٹن **وصول ہوئے** دبائیں۔
    ![ٹلو کی اسکرین: «وصول ہوئے» (نیچے دائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/customer-885d7c38.webp)
-3. رقم لکھیں، یا پورے بقایا پر ٹیپ کریں۔ نقد یا QR چنیں، پھر **محفوظ کریں** دبائیں۔
+3. رقم لکھیں، یا پورے بقایا پر ٹیپ کریں۔ نقد، QR یا چیک چنیں، پھر **محفوظ کریں** دبائیں۔
    ![ٹلو کی اسکرین: «محفوظ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/customer-received-df419002.webp)
 
 ## یاد رکھیں
@@ -36,6 +36,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## ملتے جلتے گائیڈ
 
+- [گاہک نے چیک دیا، اسے کیسے لکھوں اور کلیئر کیسے کروں؟](https://tillopro.com/help/ur/cheques.md)
 - [گاہک کو واٹس ایپ پر ادھار کیسے یاد دلائیں؟](https://tillopro.com/help/ur/udhaar-reminder.md)
 - [گاہک کو اس کا پورا کھاتہ یا لیجر کیسے بھیجیں؟](https://tillopro.com/help/ur/full-khata-pdf.md)
 - [کھاتے میں غلط انٹری کیسے درست یا ڈیلیٹ کریں؟](https://tillopro.com/help/ur/fix-khata-entry.md)

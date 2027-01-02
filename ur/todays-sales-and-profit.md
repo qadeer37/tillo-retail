@@ -1,8 +1,8 @@
 # آج کی سیل اور منافع کیسے دیکھیں؟ منافع نہیں دکھ رہا یا غلط کیوں ہے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/todays-sales-and-profit
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں۔ آج، ہفتے یا مہینے کی سیل، نقد، ادھار اور منافع سب یہیں ہے۔ منافع کے لیے بکی ہوئی چیزوں کی خریداری قیمت چاہیے، اس لیے اپنی پروڈکٹس پر خریداری قیمت لکھیں۔
 
@@ -23,17 +23,21 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### منافع بہت زیادہ یا بہت کم ہے۔
 
-بکی ہوئی چیزوں کی خریداری قیمت دیکھیں: اکثر ایک دانے کی جگہ پورے کارٹن کی قیمت لکھی ہوتی ہے۔ **رپورٹس** میں **منافع** دکھاتا ہے کن پروڈکٹس اور بلوں میں فائدہ یا نقصان ہوا۔
+بکی ہوئی چیزوں کی خریداری قیمت دیکھیں: اکثر ایک دانے کی جگہ پورے کارٹن کی قیمت لکھی ہوتی ہے۔ **رپورٹس** میں **آئٹم وار منافع** اور **بل وار منافع** دکھاتی ہیں کہ کن پروڈکٹس اور بلوں میں فائدہ یا نقصان ہوا۔
 
 ### پرانی تاریخیں کہاں دیکھوں؟
 
 **مہینہ** کے ساتھ کیلنڈر کا بٹن دبائیں اور ایک یا زیادہ دن چنیں۔
 
+### QR یا نقد میری سیل سے زیادہ کیوں ہے؟
+
+کھاتے پر وصول ہوئی رقم بھی وہیں گنی جاتی ہے، جس طرح وہ آئی ہو، اور ادھار میں سے کم ہو جاتی ہے۔ تینوں خانے مل کر آپ کی سیل بنتے ہیں۔
+
 ## ملتے جلتے گائیڈ
 
 - [پروڈکٹ کی قیمت یا خریداری قیمت کیسے بدلیں؟](https://tillopro.com/help/ur/change-product-price.md)
 - [دن کے آخر میں گلہ (کیش) کیسے گنیں؟](https://tillopro.com/help/ur/count-galla.md)
-- [رپورٹس کیسے دیکھیں، اور PDF یا ایکسل میں کیسے لیں؟](https://tillopro.com/help/ur/reports-and-excel.md)
+- [مجھے کون سی رپورٹ چاہیے؟](https://tillopro.com/help/ur/which-report.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -47,7 +51,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | قیمت خرید | Cost prices |
 | خلاصہ واٹس ایپ پر بھیجیں | Send summary on WhatsApp |
 | رپورٹس | Reports |
-| منافع | Profit |
+| آئٹم وار منافع | Item-wise profit |
+| بل وار منافع | Bill-wise profit |
 
 ## Support
 

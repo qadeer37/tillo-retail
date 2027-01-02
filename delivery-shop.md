@@ -1,8 +1,8 @@
 # How do I run a water plant, a milk supply or a gas agency in Tillo?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/delivery-shop
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Choose **Water plant**, **Milk supply** or **LPG gas** under **What do you sell?**. **Sell** then opens on **Deliveries**. Write each customer once, with what they get and on which days. Every day Tillo lists who is due, and one tap writes the delivery on their khata.
 
@@ -11,13 +11,13 @@ Choose **Water plant**, **Milk supply** or **LPG gas** under **What do you sell?
 1. A new shop: choose your kind under **What do you sell?** while you set up Tillo. A shop already on Tillo: tap **More**, then your shop's name, choose it and tap **Save**.
    ![Tillo screen: “Water plant” (in the middle on the left) marked](https://tillopro.com/help/img/en/setup-kinds-919cac65.webp)
 2. On **Sell** tap **Add customer**. Pick a customer, or type a new one's name, and write what they get.
-   ![Tillo screen: “Add customer” (in the middle on the left) marked](https://tillopro.com/help/img/en/round-list-55c4387a.webp)
+   ![Tillo screen: “Add customer” (in the middle on the left) marked](https://tillopro.com/help/img/en/round-list-99a20ffc.webp)
    ![Tillo screen: Water plant, milk and LPG gas](https://tillopro.com/help/img/en/round-regular-7442476b.webp)
 3. Each day, open **Sell** and tap the green tick beside everyone you delivered to.
-   ![Tillo screen: “Delivered” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-1cc99f95.webp)
+   ![Tillo screen: “Delivered” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-e518fc8f.webp)
 4. At the end of the month, tap **Month's bills** and send each customer their bill on WhatsApp.
-   ![Tillo screen: “Month's bills” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-2061fd99.webp)
-   ![Tillo screen: “Send on WhatsApp” (at the top on the right) marked](https://tillopro.com/help/img/en/round-bills-2b24a99a.webp)
+   ![Tillo screen: “Month's bills” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-91daa402.webp)
+   ![Tillo screen: “Send on WhatsApp” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-bills-rider-c58398f7.webp)
 
 ## Good to know
 

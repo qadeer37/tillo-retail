@@ -1,8 +1,8 @@
 # Bheja hua load ya package kaise likhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/sell-load
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/sell-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** mein **Load aur raqam** ke neeche SIM par dabayen. Raqam chunen ya likhen, phir **Save karen** dabayen. SIM ka load kam aur galle ka cash zyada ho jata hai.
 

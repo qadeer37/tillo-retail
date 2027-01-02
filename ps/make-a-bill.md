@@ -1,8 +1,8 @@
 # په Tillo Khata کې بل څنګه جوړ کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/make-a-bill
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/make-a-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې هر شی سکین کړئ یا یې په نوم ولټوئ، **پیسې واخلئ** ووهئ، نغدې، پور یا QR وټاکئ، او **پلور بشپړ کړئ** ووهئ. بل، سټاک او د ورځې حساب یوځای خوندي کېږي.
 

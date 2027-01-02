@@ -1,8 +1,8 @@
 # كيف أدير محطة مياه أو محل توصيل مياه على Tillo؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/delivery-shop
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **محطة مياه** تحت **ماذا تبيع؟**. يفتح **بيع** بعدها على **التسليم**. اكتب كل عميل مرة واحدة: كم يأخذ وفي أي أيام. وكل يوم يعرض لك Tillo من عليه الدور، وبضغطة واحدة تُسجَّل التوصيلة في دفتره.
 
@@ -17,7 +17,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![شاشة Tillo: علامة على «تم التوصيل» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-list-1e282ee1.webp)
 4. في آخر الشهر اضغط **فواتير الشهر** وأرسل لكل عميل فاتورته على واتساب.
    ![شاشة Tillo: علامة على «فواتير الشهر» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-list-8ddf18a9.webp)
-   ![شاشة Tillo: علامة على «أرسل عبر واتساب» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-bills-76544707.webp)
+   ![شاشة Tillo: علامة على «أرسل عبر واتساب» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-bills-rider-901e0eb7.webp)
 
 ## معلومات مفيدة
 

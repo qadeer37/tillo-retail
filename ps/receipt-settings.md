@@ -1,8 +1,8 @@
 # د رسید اندازه، لوری یا لیکنه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د چاپ ترتیبات** خلاص کړئ. د کاغذ پلنوالی، د لیکنې اندازه، د اردو لپاره له ښي کیڼ ته، او دا چې کوم QR چاپ شي، وټاکئ. پر سکرین انځور ښیي چې رسید به څنګه وي.
 
@@ -41,6 +41,10 @@ Tillo Khata له ګوګل پلی څخه نوی کړئ، بیا دا کرښه پ�
 
 هو. په **د چاپ ترتیبات** کې د **د رسید ډیزاین** لاندې پر **ډیزاین 1** یا **ډیزاین 2** ټک وکړئ. په دواړو کې ستاسو د دوکان نوم ښکاري. بیا هره رسید په همدې ډیزاین کې چاپېږي، ستاسو په ټولو تلیفونونو او کمپیوټر کې.
 
+### ایا پر بل د پېرودونکي د تلیفون شمېره راځي؟
+
+هو، چې شمېره یې لیکل شوې وي. په **کاته** کې پېرودونکی خلاص کړئ، پورته پنسل ووهئ او شمېره ولیکئ. دا پر رسید، A4 بل او نرخ پاڼه د هغه له نوم سره چاپېږي.
+
 ## اړوند لارښودونه
 
 - [پر بل د خپل دوکان نوم، د تلیفون شمېره او لوګو څنګه ولګوو؟](https://tillopro.com/help/ps/shop-details.md)
@@ -69,6 +73,7 @@ Tillo Khata له ګوګل پلی څخه نوی کړئ، بیا دا کرښه پ�
 | د رسید ډیزاین | Receipt design |
 | ډیزاین 1 | Design 1 |
 | ډیزاین 2 | Design 2 |
+| کاته | Khata |
 
 ## Support
 

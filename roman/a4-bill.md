@@ -1,8 +1,8 @@
 # Bill A4 ya A5 kaghaz par kaise print karen ya bhejen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/a4-bill
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/a4-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Print settings** kholen aur **Bill ka size** mein parchoon ya thok bill ke liye A4 ya A5 page chunen. Phone jis printer tak pohanch sake us par chhapen, ya bill PDF bana kar save karen aur bhejen.
 

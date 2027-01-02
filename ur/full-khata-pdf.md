@@ -1,8 +1,8 @@
 # گاہک کو اس کا پورا کھاتہ یا لیجر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** میں گاہک کھولیں، **پورا کھاتہ** دبائیں، دن چنیں اور **واٹس ایپ پر PDF بھیجیں** دبائیں۔ PDF میں ہر بل اور ہر ادائیگی اس کے بعد کے بقایا کے ساتھ ہوتی ہے۔
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [گاہک کو واٹس ایپ پر ادھار کیسے یاد دلائیں؟](https://tillopro.com/help/ur/udhaar-reminder.md)
 - [گاہک ادھار کی رقم دے تو کیسے لکھیں؟](https://tillopro.com/help/ur/receive-payment.md)
-- [رپورٹس کیسے دیکھیں، اور PDF یا ایکسل میں کیسے لیں؟](https://tillopro.com/help/ur/reports-and-excel.md)
+- [رپورٹ کیسے دیکھیں، پرنٹ کریں، یا PDF اور ایکسل میں بھیجیں؟](https://tillopro.com/help/ur/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

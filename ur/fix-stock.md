@@ -1,8 +1,8 @@
 # کسی پروڈکٹ کا اسٹاک غلط ہے۔ کیسے ٹھیک کروں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/fix-stock
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ کھولیں اور **اسٹاک ٹھیک کریں** دبائیں۔ **ڈالیں** یا **نکالیں** چنیں، تعداد اور وجہ لکھیں اور محفوظ کریں۔ غلطی کی وجہ دیکھنی ہو تو **پروڈکٹ کھاتہ** دبائیں۔
 
@@ -19,7 +19,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### اسٹاک غلط یا مائنس میں کیوں ہے؟
 
-عام طور پر مال لکھنے سے پہلے بیچ دیا گیا، یا دو بار لکھ دیا گیا۔ **پروڈکٹ کھاتہ** میں اس پروڈکٹ کی ہر سیل، خریداری اور تبدیلی اس کے بعد کے اسٹاک کے ساتھ لکھی ہوتی ہے۔
+عام طور پر مال لکھنے سے پہلے بیچ دیا گیا، یا دو بار لکھ دیا گیا۔ **پروڈکٹ کھاتہ** میں اس پروڈکٹ کی ہر سیل، خریداری اور تبدیلی اس کے بعد کے اسٹاک کے ساتھ لکھی ہوتی ہے۔ مائنس سے روکنا ہو تو **مزید**، **سیٹنگز** میں **اسٹاک سے زیادہ نہ بیچیں** چالو کریں۔
 
 ### میعاد ختم یا خراب مال کیسے نکالوں؟
 
@@ -35,6 +35,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## ملتے جلتے گائیڈ
 
+- [اسٹاک کو مائنس میں جانے سے کیسے روکوں؟](https://tillopro.com/help/ur/stock-limit.md)
 - [اپنا اسٹاک گن کر ٹلو سے کیسے ملائیں؟](https://tillopro.com/help/ur/count-stock.md)
 - [سپلائر سے آیا ہوا مال (خریداری) کیسے لکھیں؟](https://tillopro.com/help/ur/add-purchase.md)
 - [کیسے دیکھوں کہ کیا ختم ہو رہا ہے اور اسٹاک کتنے کا ہے؟](https://tillopro.com/help/ur/low-stock-and-value.md)
@@ -48,6 +49,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | نکالیں | Reduce |
 | پروڈکٹ کھاتہ | Product ledger |
 | سامان | Products |
+| مزید | More |
+| سیٹنگز | Settings |
+| اسٹاک سے زیادہ نہ بیچیں | Don't sell more than the stock |
 | حساب | Hisaab |
 | ابھی اسٹاک | In stock now |
 

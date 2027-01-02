@@ -1,8 +1,8 @@
 # Bill par riayat (discount) kaise den?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/discount
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/discount
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par saman ke neeche **Riayat** dabayen, rupay ya feesad likhen aur **Theek hai** dabayen. Riayat bill par chhapti hai aur munafa mein se kam ho jati hai.
 

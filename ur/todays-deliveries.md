@@ -1,8 +1,8 @@
 # آج کی ڈیلیوری کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** کھولیں۔ آج جس جس کی باری ہے سب لکھے ہوتے ہیں۔ جسے پہنچا دیا اس کے نام کے سامنے ہرا ٹک دبائیں۔ بل، کھاتہ اور خالی بوتلیں خود لکھی جاتی ہیں۔
 
@@ -28,7 +28,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### گاہک نے فون کر کے ایک اور منگوائی۔
 
-**آرڈر** دبائیں، گاہک چنیں، لکھیں کتنی اور **فہرست میں ڈالیں** دبائیں۔
+**آرڈر** دبائیں، پہلے رائیڈر چنیں، پھر گاہک۔ چاہیں تو سیدھا گاہک کا نام لکھ لیں۔ لکھیں کتنی اور **فہرست میں ڈالیں** دبائیں۔
 
 ### غلط نام پر ٹک لگ گیا۔
 

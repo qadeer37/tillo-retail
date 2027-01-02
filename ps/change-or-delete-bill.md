@@ -1,8 +1,8 @@
 # خوندي شوی بل څنګه بدل، لغوه یا ړنګ کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/change-or-delete-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** یا **حساب** کې **ټول بلونه** ووهئ، بل خلاص کړئ، او **بدل یې کړئ** یا **ړنګ یې کړئ** ووهئ. سټاک، کاته او د ورځې حساب پخپله سمېږي.
 

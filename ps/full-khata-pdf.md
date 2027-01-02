@@ -1,8 +1,8 @@
 # پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **کاته** کې پېرودونکی خلاص کړئ، **بشپړ کاته** ووهئ، ورځې وټاکئ او **PDF په واټس اپ ولېږئ** ووهئ. په PDF کې هر بل او هره تادیه، له هغې وروسته له پاتې حساب سره، وي.
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [پېرودونکي ته په واټس اپ د پور یادونه څنګه وکړو؟](https://tillopro.com/help/ps/udhaar-reminder.md)
 - [پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟](https://tillopro.com/help/ps/receive-payment.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟](https://tillopro.com/help/ps/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

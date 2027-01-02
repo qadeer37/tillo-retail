@@ -1,8 +1,8 @@
 # گراهڪ اڌار جي رقم ڏئي ته ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/receive-payment
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** کوليو، گراهڪ دٻايو، **وصول ٿيا** دٻايو، رقم لکو ۽ **محفوظ ڪريو** دٻايو. باقي گهٽجي وڃي ٿو، ۽ رسيد واٽس ايپ ڪري سگهو ٿا.
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![Tillo جي اسڪرين: «Asif bhai» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/khata-b81cb791.webp)
 2. هيٺ سائو بٽڻ **وصول ٿيا** دٻايو.
    ![Tillo جي اسڪرين: «وصول ٿيا» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/customer-c8883b00.webp)
-3. رقم لکو، يا سڄو باقي دٻايو. نقد يا QR چونڊيو، پوءِ **محفوظ ڪريو** دٻايو.
+3. رقم لکو، يا سڄو باقي دٻايو. نقد، QR يا چيڪ چونڊيو، پوءِ **محفوظ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «محفوظ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/customer-received-47f860dd.webp)
 
 ## ياد رکو
@@ -36,6 +36,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## لاڳاپيل گائيڊ
 
+- [گراهڪ چيڪ ڏنو، ان کي ڪيئن لکان ۽ ڪليئر ڪيئن ڪريان؟](https://tillopro.com/help/sd/cheques.md)
 - [گراهڪ کي واٽس ايپ تي اڌار ڪيئن ياد ڏياريون؟](https://tillopro.com/help/sd/udhaar-reminder.md)
 - [گراهڪ کي ان جو سڄو کاتو يا ليجر ڪيئن موڪليون؟](https://tillopro.com/help/sd/full-khata-pdf.md)
 - [کاتي ۾ غلط انٽري ڪيئن درست يا ڊليٽ ڪريون؟](https://tillopro.com/help/sd/fix-khata-entry.md)

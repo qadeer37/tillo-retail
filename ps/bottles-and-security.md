@@ -1,24 +1,25 @@
 # له چا سره زما څو بوتلونه دي او څومره امانت دی؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/bottles-and-security
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/bottles-and-security
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **سپارل** کې **بوتلونه** ووهئ (په ګاز ایجنسي کې **سلنډرونه**). ښکاري چې له هر پېرودونکي سره څو دي، څومره امانت یې ورکړی او څومره پاتې دی. هره رسونه او هر بېرته راغلی تش بوتل پخپله شمېرل کېږي.
 
 ## ګامونه
 
-1. **بوتلونه** ووهئ. په سر کې: له پېرودونکو سره څو دي، او له تاسو سره څومره امانت دی.
+1. **بوتلونه** ووهئ. په سر کې: له پېرودونکو سره څو دي، او له تاسو سره څومره امانت دی. تر دې لاندې هر رایډر او د هغه له پېرودونکو سره څو دي.
    ![د Tillo سکرین: پر «بوتلونه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-list-72e47488.webp)
-   ![د Tillo سکرین: بوتلونه، سلنډرونه او امانت](https://tillopro.com/help/img/ps/round-jars-710f6094.webp)
-2. پېرودونکی ووهئ، ورکړل شوی او بېرته راغلی هر بوتل ښکاري.
-   ![د Tillo سکرین: بوتلونه، سلنډرونه او امانت](https://tillopro.com/help/img/ps/round-jar-47af5627.webp)
+   ![د Tillo سکرین: بوتلونه، سلنډرونه او امانت](https://tillopro.com/help/img/ps/round-jars-1a467193.webp)
+2. رایډر ووهئ، بیا پېرودونکی: ورکړل شوی او بېرته راغلی هر بوتل ښکاري. که غواړئ، پورته سمدلاسه د پېرودونکي نوم ولیکئ.
+   ![د Tillo سکرین: پر «Bright School» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/round-jars-rider-60a73758.webp)
+   ![د Tillo سکرین: بوتلونه، سلنډرونه او امانت](https://tillopro.com/help/img/ps/round-jar-3c72eafd.webp)
 3. که په امانت بوتلونه ورکوئ: **نور ورکړئ** ووهئ، ولیکئ څو، او **اوس ورکړل شو**، **یوه برخه**، **وروسته** یا **وړیا** وټاکئ.
    ![د Tillo سکرین: پر «نور ورکړئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/round-jar-ae75a183.webp)
-   ![د Tillo سکرین: پر «اوس ورکړل شو» (لاندې) نښه ده](https://tillopro.com/help/img/ps/round-jar-give-5324ffe6.webp)
+   ![د Tillo سکرین: پر «اوس ورکړل شو» (لاندې) نښه ده](https://tillopro.com/help/img/ps/round-jar-give-33f7944e.webp)
 4. که پېرودونکی بوتلونه د تل لپاره بېرته راوړي، **بېرته واخلئ** ووهئ. څومره امانت بېرته ورکول دي، Tillo یې پخپله لیکي.
    ![د Tillo سکرین: پر «بېرته واخلئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/round-jar-d4756dd0.webp)
-   ![د Tillo سکرین: پر «4000» (لاندې) نښه ده](https://tillopro.com/help/img/ps/round-jar-back-80884dc3.webp)
+   ![د Tillo سکرین: پر «4000» (لاندې) نښه ده](https://tillopro.com/help/img/ps/round-jar-back-ff370226.webp)
 
 ## په یاد ولرئ
 

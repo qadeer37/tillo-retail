@@ -1,22 +1,22 @@
 # ایک سپلائر کے کئی سیلز مین آتے ہیں، ہر ایک کا کھاتہ کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/supplier-salesmen
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/supplier-salesmen
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** میں سپلائر کھولیں اور **سیلز مین** سے ہر سیلز مین شامل کریں۔ سپلائر کا کھاتہ ایک ہی رہتا ہے، اور اس کے اندر ہر سیلز مین کا اپنا کھاتہ بن جاتا ہے: اس نے کتنا مال دیا، آپ نے اسے کتنی رقم دی اور کتنا باقی ہے۔
 
 ## طریقہ
 
 1. **کھاتہ** دبائیں، پھر **سپلائر**، اور سپلائر کھولیں۔ **سیلز مین** دبائیں۔
-   ![ٹلو کی اسکرین: «+ سیلز مین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-2cfb0a38.webp)
+   ![ٹلو کی اسکرین: «+ سیلز مین» (اوپر بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-4e1effd3.webp)
 2. اس کا نام اور نمبر لکھیں۔ اس کے حساب کا پہلے سے کچھ دینا ہے تو **پرانا ادھار (اختیاری)** میں لکھیں، اور بتائیں کہ یہ سپلائر کے موجودہ بقایا میں شامل ہے یا نہیں۔ **محفوظ کریں** دبائیں۔
    ![ٹلو کی اسکرین: «محفوظ کریں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/man-new-b67a1a13.webp)
 3. رقم دیتے وقت یا خریداری ڈالتے وقت سیلز مین چنیں۔ اس کا اور سپلائر کا، دونوں کھاتے ٹھیک ہو جاتے ہیں۔
    ![ٹلو کی اسکرین: «سیلز مین» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-paid-man-d64125e5.webp)
 4. سپلائر کے صفحے پر سیلز مین کا نام دبائیں، اس کا اپنا کھاتہ کھل جائے گا۔
-   ![ٹلو کی اسکرین: «سیلز مین» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-men-45e4e7e7.webp)
-   ![ٹلو کی اسکرین: سپلائر کے سیلز مین](https://tillopro.com/help/img/ur/man-khata-a4cd44a7.webp)
+   ![ٹلو کی اسکرین: «سیلز مین» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/supplier-men-3a82cf58.webp)
+   ![ٹلو کی اسکرین: سپلائر کے سیلز مین](https://tillopro.com/help/img/ur/man-khata-b88108be.webp)
 
 ## یاد رکھیں
 

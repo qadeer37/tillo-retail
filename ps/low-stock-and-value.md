@@ -1,8 +1,8 @@
 # څنګه وګورم چې څه کمېږي او زما سټاک څومره ارزښت لري؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/low-stock-and-value
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/low-stock-and-value
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ. پاس **لږ سټاک** یا **سټاک پای ته رسېدلی** ووهئ چې وګورئ څه باید واخلئ. په **د سټاک ارزښت** کې په سټاک کې ایښودل شوې پیسې وګورئ.
 

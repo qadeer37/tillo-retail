@@ -1,8 +1,8 @@
 # گاہکوں کو لائلٹی پوائنٹس کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/loyalty-points
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/loyalty-points
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **لائلٹی پوائنٹس** کھولیں اور **لائلٹی پوائنٹس دیں** چالو کریں۔ گاہک جو رقم دیتے ہیں اس پر پوائنٹس کماتے ہیں اور بعد کے بل میں ان سے رقم کم کرواتے ہیں۔
 

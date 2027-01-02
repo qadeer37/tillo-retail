@@ -1,8 +1,8 @@
 # How do I give a discount on a bill?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/discount
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/discount
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell** tap **Discount** under the items, type the rupees or the percent, and tap **Done**. The discount is printed on the bill and taken off your profit.
 

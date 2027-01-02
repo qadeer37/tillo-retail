@@ -1,8 +1,8 @@
 # كيف أعطي العميل عرض سعر؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/quotation
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/quotation
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 أضف الأصناف إلى الفاتورة واضغط **عرض سعر** بدلًا من **الدفع**. اختر العميل، ثم أرسله على واتساب أو اطبعه. لا يتغيّر المخزون ولا الدفتر حتى تحوّله إلى بيع.
 

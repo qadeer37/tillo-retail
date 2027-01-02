@@ -1,8 +1,8 @@
 # ڪارو (ڊارڪ) ٿيم ڪيئن لڳائجي، اسڪرين کي بند ٿيڻ کان ڪيئن روڪجي، يا وڪري جو طريقو ڪيئن بدلائجي؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/settings
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **سيٽنگون** کوليو. **ٿيم** ۾ **روشن**، **ڪارو** يا **فون جهڙو** چونڊيو. ان جي هيٺان بٽڻ وڪري جو طريقو بدلائين ٿا، ۽ آخر ۾ چونڊيو ته اسڪرين ڪيتري دير روشن رهي.
 

@@ -1,8 +1,8 @@
 # كيف أعرف الملابس المتأخرة والجاهزة والمسلّمة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/delivery-dates
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **تاريخ التسليم** في **الدفع**. يعرض **التسليم** على شاشة **بيع** المتأخر والمطلوب اليوم. اضغط **جاهزة** عند انتهاء الملابس، و**سُلِّمت** عندما يأخذها العميل.
 

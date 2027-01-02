@@ -1,8 +1,8 @@
 # Apna stock gin kar Tillo se kaise milayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/count-stock
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/count-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen, **Stock ginen** dabayen, aur har product ginte hue scan karen ya us par tap karen. Aakhir mein Tillo batata hai kya kam ya ziada hai aur aik tap se stock theek kar deta hai.
 

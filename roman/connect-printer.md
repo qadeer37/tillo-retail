@@ -1,8 +1,8 @@
 # Tillo Khata ke sath Bluetooth receipt printer kaise joren?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/connect-printer
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/connect-printer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Printer on karen, **Aur**, **Print settings** kholen aur list mein apne printer par tap karen. 58 ya 80 mm kaghaz chunen aur **Test print** dabayen. 58 ya 80 mm ka koi bhi Bluetooth thermal printer chalta hai.
 

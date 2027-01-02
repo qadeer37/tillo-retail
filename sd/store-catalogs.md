@@ -1,8 +1,8 @@
 # گراهڪن کي هڪ ڪيٽيگري يا ڪجهه شين جو لنڪ ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/store-catalogs
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/store-catalogs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آن لائن اسٽور جي صفحي تي **ڪيٽلاگ** دٻايو، پوءِ **نئون ڪيٽلاگ**. نالو لکو، ڪيٽيگريون يا شيون چونڊيو ۽ محفوظ ڪريو. پوءِ ان جو لنڪ واٽس ايپ تي موڪليو. لنڪ کوليندڙ گراهڪ رڳو اهي ئي شيون ڏسن ٿا ۽ آرڊر ڪن ٿا.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 2. **نئون ڪيٽلاگ** دٻايو. نالو لکو، جيئن عيد آفرون. سڄي ڪيٽيگري يا هڪ هڪ شيءِ چونڊيو، ۽ **محفوظ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/catalog-new-33a33e00.webp)
 3. **لنڪ واٽس ايپ تي موڪليو** دٻايو ۽ چونڊيو ته ڪنهن کي موڪلڻو آهي. لنڪ ڪاپي به ڪري سگهو ٿا، يا QR موڪلي سگهو ٿا.
-   ![Tillo جي اسڪرين: «لنڪ واٽس ايپ تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/catalog-share-ee53066a.webp)
+   ![Tillo جي اسڪرين: «لنڪ واٽس ايپ تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/catalog-share-60d47592.webp)
 4. گراهڪ لنڪ کولي پنهنجي پسند جون شيون وجهي ٿو ۽ آرڊر ڪري ٿو. آرڊر ٻين آرڊرن وانگر توهان جي فون تي اچي ٿو.
 
 ## ياد رکو
@@ -38,8 +38,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## لاڳاپيل گائيڊ
 
 - [پنهنجي دڪان جو آن لائن اسٽور ڪيئن ٺاهيون؟](https://tillopro.com/help/sd/online-store.md)
+- [پنهنجي آن لائن اسٽور جو نالو يا لنڪ ڪيئن بدلايان؟](https://tillopro.com/help/sd/store-name-and-link.md)
 - [گراهڪ کي بل واٽس ايپ يا SMS تي ڪيئن موڪليون؟](https://tillopro.com/help/sd/send-bill-on-whatsapp.md)
-- [دڪان جو ڪارڊ ڪيئن ٺاهيون، گوگل ميپس تي ڪيئن اچون، يا گراهڪن کي آفر ڪيئن موڪليون؟](https://tillopro.com/help/sd/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app
 

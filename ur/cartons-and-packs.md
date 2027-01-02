@@ -1,8 +1,8 @@
 # کوئی چیز کارٹن، ڈبے، درجن یا پتے کے حساب سے کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/cartons-and-packs
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/cartons-and-packs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ کھولیں اور **پیکنگ** میں پیک شامل کریں: نام، اندر کتنے ہیں، اور قیمت۔ پھر بل پر ایک ٹیپ سے کھلا یا پیک چن سکتے ہیں۔
 
@@ -19,6 +19,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - اسٹاک دانوں میں گنا جاتا ہے۔ 24 والا 1 کارٹن بیچنے سے اسٹاک میں سے 24 دانے کم ہوتے ہیں۔
 - میڈیکل اسٹور میں دوا کے لیے پتے اور ڈبے میں گولیوں کے خانے پہلے سے ہوتے ہیں۔
+
+## مزید سوال
+
+### تیل لیٹر اور چاول کلو کے حساب سے بیچتا ہوں۔ کیا پتہ چل سکتا ہے کہ کتنے کین یا بوریاں ہیں؟
+
+جی ہاں۔ پروڈکٹ کے صفحے پر **پیکنگ** میں پیک شامل کریں، جیسے کین، اور لکھیں اندر کتنے لیٹر ہیں: 16۔ پھر ٹلو جہاں بھی اسٹاک دکھاتا ہے، دونوں بتاتا ہے: 53 لیٹر، اور 3 کین + 5 لیٹر۔
 
 ## ملتے جلتے گائیڈ
 

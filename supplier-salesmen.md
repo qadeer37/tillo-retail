@@ -1,22 +1,22 @@
 # My supplier sends several salesmen. How do I keep each one's khata?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/supplier-salesmen
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/supplier-salesmen
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the supplier in **Khata** and add each man with **Salesman**. The supplier's khata stays one, and each salesman gets his own inside it: the goods he brought, what you paid him and what is left.
 
 ## Steps
 
 1. Tap **Khata**, then **Suppliers**, and open the supplier. Tap **Salesman**.
-   ![Tillo screen: “+ Salesman” (at the top on the right) marked](https://tillopro.com/help/img/en/supplier-b91172ac.webp)
-2. Type his name and number. If you owe on his account already, type it under **Old udhaar (optional)** and say if it is part of what you owe the supplier now. Tap **Save**.
-   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/man-new-7dd0aa22.webp)
+   ![Tillo screen: “+ Salesman” (at the top on the right) marked](https://tillopro.com/help/img/en/supplier-ff7f7da8.webp)
+2. Type his name and number. If you already have to pay on his account, type it under **Old udhaar (optional)** and say if it is part of what you have to pay the supplier now. Tap **Save**.
+   ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/man-new-7b2cfd71.webp)
 3. When you pay, or add a purchase, choose the salesman. His khata and the supplier's both change.
-   ![Tillo screen: “Salesman” (at the top) marked](https://tillopro.com/help/img/en/supplier-paid-man-625b087e.webp)
+   ![Tillo screen: “Salesman” (at the top) marked](https://tillopro.com/help/img/en/supplier-paid-man-24b34f81.webp)
 4. Tap a salesman on the supplier's page to see his own khata.
-   ![Tillo screen: “Salesmen” (in the middle) marked](https://tillopro.com/help/img/en/supplier-men-d0979305.webp)
-   ![Tillo screen: A supplier's salesmen](https://tillopro.com/help/img/en/man-khata-519681fd.webp)
+   ![Tillo screen: “Salesmen” (in the middle) marked](https://tillopro.com/help/img/en/supplier-men-45502775.webp)
+   ![Tillo screen: A supplier's salesmen](https://tillopro.com/help/img/en/man-khata-541918cc.webp)
 
 ## Good to know
 

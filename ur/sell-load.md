@@ -1,8 +1,8 @@
 # بھیجا ہوا لوڈ یا پیکج کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/sell-load
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/sell-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** میں **لوڈ اور رقم** کے نیچے سم پر دبائیں۔ رقم چنیں یا لکھیں، پھر **محفوظ کریں** دبائیں۔ سم کا لوڈ کم اور گلے کا کیش زیادہ ہو جاتا ہے۔
 

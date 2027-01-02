@@ -1,8 +1,8 @@
 # گاہک کو کوٹیشن کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/quotation
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/quotation
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 سامان بل پر ڈالیں اور **پیسے لیں** کی جگہ **کوٹیشن** دبائیں۔ گاہک چنیں، پھر کوٹیشن واٹس ایپ کریں یا پرنٹ کریں۔ جب تک آپ بیچیں نہیں، اسٹاک اور کھاتہ نہیں بدلتا۔
 

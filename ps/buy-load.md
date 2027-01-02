@@ -1,8 +1,8 @@
 # 1,000 روپۍ ورکوم او د 1,020 لوډ راکوي. دا څنګه ولیکم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/buy-load
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/buy-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **لوډ او پیسې** کې سیم ووهئ، **لوډ وپېرئ** وټاکئ او ولیکئ چې څومره مو ورکړل. Tillo له اضافي سره ټول لوډ پخپله لیکي. اضافي لوډ ستاسو ګټه ده.
 

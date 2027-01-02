@@ -1,8 +1,8 @@
 # Backup does not work or has stopped. How do I fix it?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/backup-not-working
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/backup-not-working
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Backup settings** and read the message there. Most often the phone has no internet, Google wants you to sign in again, or the Google account's storage is full.
 
@@ -11,10 +11,10 @@ Open **More**, **Backup settings** and read the message there. Most often the ph
 1. Check that the phone has internet, then open **More**, **Backup settings**.
    ![Tillo screen: “Backup settings” (in the middle) marked](https://tillopro.com/help/img/en/more-70e7370f.webp)
 2. If you see **Google needs you to sign in again**, tap **Sign in** and choose the same account.
-3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Use another account**.
-   ![Tillo screen: “Use another account” (in the middle) marked](https://tillopro.com/help/img/en/backup-1dc8dfa2.webp)
+3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Change Google account**.
+   ![Tillo screen: “Change Google account” (in the middle) marked](https://tillopro.com/help/img/en/backup-1c5757af.webp)
 4. Tap **Back up now** and wait for **Backed up.**
-   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-33cd9fa0.webp)
+   ![Tillo screen: “Back up now” (in the middle) marked](https://tillopro.com/help/img/en/backup-76cb1ed9.webp)
 
 ## Good to know
 
@@ -40,7 +40,7 @@ The first one sends all product photos. After that only what changed goes, and i
 | Backup settings | Backup settings | بیک اپ سیٹنگز | Backup settings | بيڪ اپ سيٽنگون | د بیک اپ ترتیبات | إعدادات النسخ الاحتياطي |
 | Google needs you to sign in again | Google needs you to sign in again | گوگل دوبارہ سائن ان مانگ رہا ہے | Google dobara sign in maang raha hai | گوگل ٻيهر سائن ان گهري رهيو آهي | ګوګل غواړي بیا ننوځئ | يطلب Google تسجيل الدخول مجددًا |
 | Sign in | Sign in | سائن ان | Sign in | سائن ان | ننوتل | تسجيل الدخول |
-| Use another account | Use another account | دوسرا اکاؤنٹ | Doosra account | ٻيو اڪائونٽ | بل حساب | حساب آخر |
+| Change Google account | Change Google account | گوگل اکاؤنٹ بدلیں | Google account badlen | گوگل اڪائونٽ بدلايو | ګوګل حساب بدل کړئ | تغيير حساب Google |
 | Back up now | Back up now | ابھی بیک اپ کریں | Abhi backup karen | هاڻي بيڪ اپ ڪريو | اوس بیک اپ وکړئ | انسخ احتياطيًا الآن |
 | Backed up. | Backed up. | بیک اپ ہو گیا۔ | Backup ho gaya. | بيڪ اپ ٿي ويو. | بیک اپ وشو. | تم النسخ الاحتياطي. |
 | Save to a file | Save to a file | فائل میں محفوظ کریں | File mein save karen | فائل ۾ محفوظ ڪريو | په فایل کې یې خوندي کړئ | احفظ في ملف |

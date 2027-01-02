@@ -1,8 +1,8 @@
 # Din ke aakhir mein galla (cash) kaise ginen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/count-galla
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/count-galla
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Hisaab** dabayen, phir **Galla ginen**. Jitna cash gina wo likhen. Tillo bata dega ke theek hai, ziada hai ya kam. Phir **Din band karen** dabayen.
 

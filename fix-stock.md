@@ -1,8 +1,8 @@
 # The stock of a product is wrong. How do I correct it?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/fix-stock
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type how many and why, and save. To see why it was wrong, tap **Product ledger**.
 
@@ -23,7 +23,7 @@ Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type ho
 
 ### Why is my stock wrong or below zero?
 
-Usually goods were sold before their purchase was entered, or were entered twice. **Product ledger** lists every sale, purchase and change of that product with the stock after it.
+Usually goods were sold before their purchase was entered, or were entered twice. **Product ledger** lists every sale, purchase and change of that product with the stock after it. To stop it from going below zero, switch on **Don't sell more than the stock** in **More**, **Settings**.
 
 ### How do I take out expired or damaged goods?
 
@@ -39,6 +39,7 @@ Open the product and tap **Product ledger**. It starts from the opening stock an
 
 ## Related guides
 
+- [How do I stop the stock from going below zero?](https://tillopro.com/help/stock-limit.md)
 - [How do I count my stock and match it with Tillo?](https://tillopro.com/help/count-stock.md)
 - [How do I enter goods I bought from a supplier (purchase)?](https://tillopro.com/help/add-purchase.md)
 - [How do I see what is running low and how much my stock is worth?](https://tillopro.com/help/low-stock-and-value.md)
@@ -52,6 +53,9 @@ Open the product and tap **Product ledger**. It starts from the opening stock an
 | Reduce | Reduce | نکالیں | Nikalen | ڪڍو | کم کړئ | إنقاص |
 | Product ledger | Product ledger | پروڈکٹ کھاتہ | Product khata | شيءِ جو کاتو | د توکي کاته | دفتر المنتج |
 | Products | Products | سامان | Saman | شيون | توکي | المنتجات |
+| Don't sell more than the stock | Don't sell more than the stock | اسٹاک سے زیادہ نہ بیچیں | Stock se zyada na bechen | اسٽاڪ کان وڌيڪ نه وڪڻو | له سټاک څخه زیات مه پلورئ | لا تبع أكثر من المخزون |
+| More | More | مزید | Aur | وڌيڪ | نور | المزيد |
+| Settings | Settings | سیٹنگز | Settings | سيٽنگون | ترتیبات | الإعدادات |
 | Hisaab | Summary | حساب | Hisaab | حساب | حساب | الحساب |
 | In stock now | In stock now | ابھی اسٹاک | Abhi stock | هاڻي اسٽاڪ | اوس په سټاک کې | في المخزون الآن |
 

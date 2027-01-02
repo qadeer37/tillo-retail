@@ -1,8 +1,8 @@
 # کھاتے میں غلط انٹری کیسے درست یا ڈیلیٹ کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/fix-khata-entry
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/fix-khata-entry
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گاہک یا سپلائر کھولیں اور غلط لائن پر ٹیپ کریں۔ **تبدیل کریں** دبائیں، صحیح رقم لکھیں اور **محفوظ کریں** دبائیں۔ ہٹانے کے لیے **ڈیلیٹ کریں** دبائیں۔ بقایا خود ٹھیک ہو جاتا ہے۔
 

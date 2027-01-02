@@ -1,8 +1,8 @@
 # Koi cheez carton, dabbe, darjan ya patte ke hisaab se kaise bechen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/cartons-and-packs
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/cartons-and-packs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product kholen aur **Packing** mein pack shamil karen: naam, andar kitne hain, aur qeemat. Phir bill par aik tap se khula ya pack chun sakte hain.
 
@@ -19,6 +19,12 @@ Product kholen aur **Packing** mein pack shamil karen: naam, andar kitne hain, a
 
 - Stock danon mein gina jata hai. 24 wala 1 carton bechne se stock mein se 24 dane kam hote hain.
 - Medical store mein dawa ke liye patte aur dabbe mein goliyon ke khane pehle se hote hain.
+
+## Mazeed sawal
+
+### Tel litre aur chawal kilo ke hisaab se bechta hun. Kya pata chal sakta hai ke kitne can ya boriyan hain?
+
+Ji haan. Product ke page par **Packing** mein pack shamil karen, jaise Can, aur likhen andar kitne litre hain: 16. Phir Tillo jahan bhi stock dikhata hai, dono batata hai: 53 L, aur 3 Can + 5 L.
 
 ## Milte julte guide
 

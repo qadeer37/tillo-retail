@@ -1,8 +1,8 @@
 # مخزون أحد المنتجات غير صحيح. كيف أصحّحه؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/fix-stock
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح المنتج واضغط **تعديل المخزون**. اختر **إضافة** أو **إنقاص**، واكتب العدد والسبب، ثم احفظ. ولمعرفة سبب الخطأ اضغط **دفتر المنتج**.
 
@@ -19,7 +19,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### لماذا مخزوني غير صحيح أو أقل من الصفر؟
 
-غالبًا لأن البضاعة بيعت قبل تسجيل شرائها، أو سُجّلت مرتين. يعرض **دفتر المنتج** كل بيع وشراء وتغيير لذلك المنتج مع المخزون بعده.
+غالبًا لأن البضاعة بيعت قبل تسجيل شرائها، أو سُجّلت مرتين. يعرض **دفتر المنتج** كل بيع وشراء وتغيير لذلك المنتج مع المخزون بعده. ولمنعه من النزول تحت الصفر شغّل **لا تبع أكثر من المخزون** في **المزيد**، **الإعدادات**.
 
 ### كيف أُخرج بضاعة منتهية الصلاحية أو تالفة؟
 
@@ -35,6 +35,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## أدلة ذات صلة
 
+- [كيف أمنع المخزون من النزول تحت الصفر؟](https://tillopro.com/help/ar/stock-limit.md)
 - [كيف أجرد مخزوني وأطابقه مع Tillo؟](https://tillopro.com/help/ar/count-stock.md)
 - [كيف أسجّل بضاعة اشتريتها من مورّد؟](https://tillopro.com/help/ar/add-purchase.md)
 - [كيف أعرف ما أوشك على النفاد وكم تساوي بضاعتي؟](https://tillopro.com/help/ar/low-stock-and-value.md)
@@ -48,6 +49,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | إنقاص | Reduce |
 | دفتر المنتج | Product ledger |
 | المنتجات | Products |
+| لا تبع أكثر من المخزون | Don't sell more than the stock |
+| المزيد | More |
+| الإعدادات | Settings |
 | الحساب | Hisaab |
 | في المخزون الآن | In stock now |
 

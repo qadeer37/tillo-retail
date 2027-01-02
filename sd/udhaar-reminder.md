@@ -1,8 +1,8 @@
 # گراهڪ کي واٽس ايپ تي اڌار ڪيئن ياد ڏياريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/udhaar-reminder
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/udhaar-reminder
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** ۾ گراهڪ سان گڏ واٽس ايپ جو بٽڻ دٻايو. Tillo دڪان جي نالي ۽ رقم واري تصوير ٺاهي ٿو ۽ تيار پيغام سان واٽس ايپ کولي ٿو. موڪلڻ جو بٽڻ توهان دٻايو ٿا.
 

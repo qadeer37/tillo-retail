@@ -1,8 +1,8 @@
 # How do I change, cancel or delete a bill I already saved?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/change-or-delete-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **All bills** on **Sell** or in **Hisaab**, open the bill, and tap **Change** or **Delete**. Stock, khata and the day's hisaab are put right by themselves.
 

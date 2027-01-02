@@ -1,8 +1,8 @@
 # كيف أستخدم Tillo Khata في محل حلاقة أو صالون؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/barber-shop
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **حلاق وصالون** تحت **ماذا تبيع؟**. تفتح شاشة **بيع** على قائمة أسعار جاهزة: قص الشعر والحلاقة وتنظيف البشرة وغيرها. اضغط + على ما أنجزته، ثم **الدفع**.
 

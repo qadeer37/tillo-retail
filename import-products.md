@@ -1,8 +1,8 @@
 # How do I bring my products into Tillo from Excel or CSV?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/import-products
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/import-products
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Import products**, and choose your Excel (.xlsx) or CSV file. Tillo finds the columns for name, price, cost, barcode and stock, and shows you the list to check before it adds anything.
 
@@ -40,7 +40,7 @@ Yes. Put each picture on its product's row in Excel, or a link to it in a Pictur
 ## Related guides
 
 - [How do I add a product to Tillo Khata?](https://tillopro.com/help/add-product.md)
-- [How do I see reports, and get them as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
+- [How do I see a report, print it, or send it as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
 - [How do I enter goods I bought from a supplier (purchase)?](https://tillopro.com/help/add-purchase.md)
 
 ## The buttons on this page in the other languages of the app

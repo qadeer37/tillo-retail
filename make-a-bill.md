@@ -1,8 +1,8 @@
 # How do I make a bill in Tillo Khata?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/make-a-bill
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/make-a-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell**, scan each item or find it by name, tap **Pay**, choose cash, udhaar or QR, and tap **Complete sale**. The bill, the stock and the day's hisaab are saved together.
 

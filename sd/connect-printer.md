@@ -1,8 +1,8 @@
 # Tillo Khata سان بلوٽوٿ رسيد پرنٽر ڪيئن ڳنڍيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/connect-printer
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/connect-printer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پرنٽر آن ڪريو، **وڌيڪ**، **پرنٽ سيٽنگون** کوليو ۽ لسٽ ۾ پنهنجو پرنٽر دٻايو. 58 يا 80 ملي ميٽر پنو چونڊيو ۽ **ٽيسٽ پرنٽ** دٻايو. 58 يا 80 ملي ميٽر جو ڪو به بلوٽوٿ ٿرمل پرنٽر هلي ٿو.
 

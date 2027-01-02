@@ -1,8 +1,8 @@
 # لېږل شوی لوډ یا پکېج څنګه ولیکم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/sell-load
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/sell-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې تر **لوډ او پیسې** لاندې سیم ووهئ. رقم وټاکئ یا یې ولیکئ، بیا **خوندي کړئ** ووهئ. د سیم لوډ کمېږي او د صندوق نغدې زیاتېږي.
 

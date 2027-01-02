@@ -1,8 +1,8 @@
 # كيف أطبع ملصقات باركود أو أسعار لمنتجاتي؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/barcode-labels
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/barcode-labels
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات** واضغط زر الملصقات بجانب **جرد المخزون**. اختر المنتجات وعدد الملصقات لكل منها، ثم اطبع. والصنف الذي ليس عليه باركود يحصل على باركود خاص بمحلك.
 

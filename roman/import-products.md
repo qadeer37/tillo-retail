@@ -1,8 +1,8 @@
 # Excel ya CSV se apni products Tillo mein kaise layen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/import-products
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/import-products
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Products import karen** kholen aur apni Excel (.xlsx) ya CSV file chunen. Naam, qeemat, khareed qeemat, barcode aur stock ke khane Tillo khud pehchan leta hai, aur kuch bhi dalne se pehle aap ko list dikhata hai.
 
@@ -40,7 +40,7 @@ Ji haan. Excel mein har tasveer us ki product ki line par rakhen, ya Picture ke 
 ## Milte julte guide
 
 - [Tillo Khata mein nayi product kaise shamil karen?](https://tillopro.com/help/roman/add-product.md)
-- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+- [Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?](https://tillopro.com/help/roman/reports-and-excel.md)
 - [Supplier se aaya hua maal (khareedari) kaise likhen?](https://tillopro.com/help/roman/add-purchase.md)
 
 ## The buttons on this page in the other languages of the app

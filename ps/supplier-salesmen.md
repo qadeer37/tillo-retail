@@ -1,22 +1,22 @@
 # زما سپلایر څو پلورونکي لېږي، د هر یوه کاته څنګه وساتم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/supplier-salesmen
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/supplier-salesmen
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **کاته** کې سپلایر خلاص کړئ او په **پلورونکی** هر پلورونکی ور زیات کړئ. د سپلایر کاته یوه پاتې کېږي، او دننه یې هر پلورونکی خپله کاته لري: هغه څومره مال راوړی، تاسو څومره پیسې ورکړې او څومره پاتې دي.
 
 ## ګامونه
 
 1. **کاته**، بیا **سپلایران** ووهئ، او سپلایر خلاص کړئ. **پلورونکی** ووهئ.
-   ![د Tillo سکرین: پر «+ پلورونکی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-ca20d8f8.webp)
+   ![د Tillo سکرین: پر «+ پلورونکی» (پاس کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/supplier-86135416.webp)
 2. نوم او شمېره یې ولیکئ. که له مخکې یې په حساب کې څه ورکول لرئ، په **زوړ پور (اختیاري)** کې یې ولیکئ، او ووایئ چې دا د سپلایر په اوسني پور کې شامل دی که نه. **خوندي کړئ** ووهئ.
    ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/man-new-c73577e2.webp)
 3. د پیسو ورکولو یا د پېرود لیکلو پر مهال پلورونکی وټاکئ. د هغه او د سپلایر دواړه کاتې سمېږي.
    ![د Tillo سکرین: پر «پلورونکی» (پاس) نښه ده](https://tillopro.com/help/img/ps/supplier-paid-man-2a4b21d4.webp)
 4. د سپلایر پر پاڼه د پلورونکي نوم ووهئ، خپله کاته یې خلاصېږي.
-   ![د Tillo سکرین: پر «پلورونکي» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/supplier-men-1969f790.webp)
-   ![د Tillo سکرین: د سپلایر پلورونکي](https://tillopro.com/help/img/ps/man-khata-1a56becd.webp)
+   ![د Tillo سکرین: پر «پلورونکي» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/supplier-men-51be84a3.webp)
+   ![د Tillo سکرین: د سپلایر پلورونکي](https://tillopro.com/help/img/ps/man-khata-dc597f57.webp)
 
 ## په یاد ولرئ
 

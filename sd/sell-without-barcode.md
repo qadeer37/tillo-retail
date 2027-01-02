@@ -1,8 +1,8 @@
 # جنهن شيءِ تي بارڪوڊ ناهي، ان کي ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي **شيءِ ڳوليو** دٻائي نالي جو ڪجهه حصو لکو، يا **لسٽ** مان چونڊيو. جيڪي شيون سڄو ڏينهن وڪامن ٿيون انهن کي تارو لڳايو، پوءِ اهي وڪري واري اسڪرين تي ئي رهنديون ۽ هڪ دٻاءَ سان بل تي اينديون.
 

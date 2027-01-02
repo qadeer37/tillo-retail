@@ -1,8 +1,8 @@
 # QR (Raast, JazzCash, Easypaisa ya bank) se raqam kaise len?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/payment-qr
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/payment-qr
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Paise len** dabayen, phir **QR / Wallet**. Pehli baar apna bank ya wallet chunen aur account number aik baar likhen. Is ke baad Tillo bill ki raqam wala QR dikhata hai aur gahak kisi bhi bank ya wallet app se ada kar deta hai.
 

@@ -1,8 +1,8 @@
 # Kaise dekhen kaunse kapray late hain, tayyar hain ya de diye?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-dates
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Payment** par **Delivery ki tareekh** chunen. Phir **Becho** par **Delivery** mein nazar aata hai kya late hai aur aaj kya dena hai. Kapray sil jayen to **Tayyar** dabayen, aur gahak le jaye to **De diye**.
 

@@ -1,8 +1,8 @@
 # پرچون ۽ هول سيل جون الڳ قيمتون ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ تي **هول سيل قيمت** لکو. **وڪڻو** تي بل جي مٿان **هول سيل** دٻايو، هر شيءِ هول سيل قيمت تي اچي ويندي.
 
@@ -17,6 +17,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## ياد رکو
 
 - جنهن شيءِ جي هول سيل قيمت نه هجي اها پنهنجي عام قيمت تي وڪامي ٿي.
+
+## وڌيڪ سوال
+
+### ڇا بل جي هڪ شيءِ هول سيل تي ۽ باقي پرچون تي ٿي سگهن ٿيون؟
+
+ها. **وڌيڪ**، پوءِ **سيٽنگون** ۾ **هر شيءِ تي پرچون يا هول سيل** آن ڪريو. پوءِ بل جي هر شيءِ تي لکيل اچي ٿو ته اها ڪهڙي قيمت تي آهي. ان کي دٻايو ته رڳو ان شيءِ جي قيمت بدلجي ٿي. هول سيل قيمت لکيل نه هجي ته Tillo پڇي محفوظ ڪري ٿو.
 
 ## لاڳاپيل گائيڊ
 
@@ -34,6 +40,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | شيون | Products |
 | شيءِ محفوظ ڪريو | Save product |
 | پرچون | Retail |
+| وڌيڪ | More |
+| سيٽنگون | Settings |
+| هر شيءِ تي پرچون يا هول سيل | Retail or wholesale on each item |
 
 ## Support
 

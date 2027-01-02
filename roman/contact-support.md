@@ -1,8 +1,8 @@
 # Tillo Khata ki madad (support) se kaise baat karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/contact-support
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Pehle app se poochen: **Aur**, **Madad** dabayen aur apna sawal likhen ya bolen. Hamari team se baat ke liye **WhatsApp par madad** dabayen, ya Tillo ko WhatsApp karen: 0312-3245056 (Pakistan se bahar +92 312 3245056).
 

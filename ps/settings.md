@@ -1,8 +1,8 @@
 # تیاره بڼه څنګه چالانه کړئ، سکرین له بندېدو څنګه وساتئ، یا د پلور طریقه څنګه بدله کړئ؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/settings
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **ترتیبات** خلاص کړئ. په **بڼه** کې **روښانه**، **تیاره** یا **د تلیفون په څېر** وټاکئ. تر دې لاندې تڼۍ د پلور طریقه بدلوي، او په پای کې ټاکئ چې سکرین څومره روښانه پاتې شي.
 

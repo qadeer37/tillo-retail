@@ -1,8 +1,8 @@
 # "له Tillo وپوښتئ" څه شی دی او څنګه یې وکاروم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/ask-tillo
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/ask-tillo
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دا ستاسو د خپل دوکان په اړه پوښتنو ته ځواب ورکوي، لکه "په دې اونۍ کې تر ټولو ډېر څه وپلورل شول؟" یا "پر آصف څومره پور دی؟". **حساب** خلاص کړئ، پاس د خبرو تڼۍ ووهئ، او خپله پوښتنه ولیکئ یا ووایئ.
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [د نن ورځې پلور او ګټه څنګه وګورم؟ ګټه ولې نه ښکاري یا غلطه ده؟](https://tillopro.com/help/ps/todays-sales-and-profit.md)
 - [په خبرو کولو بل څنګه جوړ کړو؟](https://tillopro.com/help/ps/voice-billing.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟](https://tillopro.com/help/ps/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

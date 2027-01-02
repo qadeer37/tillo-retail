@@ -1,8 +1,8 @@
 # د Tillo Khata له مرستې سره څنګه اړیکه ونیسم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/contact-support
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/contact-support
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 لومړی له اپ څخه وپوښتئ: **نور**، **مرسته** ووهئ او خپله پوښتنه ولیکئ یا ووایئ. زموږ له ټیم سره د خبرو لپاره **په واټس اپ مرسته** ووهئ، یا Tillo ته په واټس اپ پیغام ولېږئ: +92 312 3245056 (په پاکستان کې 0312-3245056).
 

@@ -1,8 +1,8 @@
 # د بلوتوث رسید پرنټر له Tillo Khata سره څنګه ونښلوو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/connect-printer
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/connect-printer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پرنټر چالان کړئ، **نور**، **د چاپ ترتیبات** خلاص کړئ او په لړلیک کې پر خپل پرنټر ټک وکړئ. 58 یا 80 ملي متره کاغذ وټاکئ او **ازمایښتي چاپ** ووهئ. د 58 یا 80 ملي مترو هر بلوتوث حرارتي پرنټر کار کوي.
 

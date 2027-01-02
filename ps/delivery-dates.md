@@ -1,8 +1,8 @@
 # څنګه وګورم چې کومې جامې ځنډېدلې، چمتو یا ورکړل شوې دي؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/delivery-dates
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تادیه** کې **د سپارلو نېټه** وټاکئ. بیا **سپارل** په **پلورل** کې ښیي چې څه ځنډېدلي یا نن ورکول کېږي. کله چې جامې وګنډل شي **چمتو** ووهئ، او کله چې پېرودونکی یې یوسي **ورکړل شوې**.
 

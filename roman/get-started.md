@@ -1,8 +1,8 @@
 # Tillo Khata mein apni dukan kaise shuru karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/get-started
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Google Play se Tillo Khata install karen, apni zaban chunen, batayen aap kya bechte hain, aur pehla bill bana len. Taqreeban do minute lagte hain, app muft hai aur internet ke baghair bhi chalti hai.
 

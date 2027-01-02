@@ -1,24 +1,26 @@
 # هر پېرودونکي ته د میاشتې بل څنګه ولېږم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/months-bills
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/months-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-په **سپارل** کې **د میاشتې بلونه** ووهئ. هر پېرودونکی هلته دی: څومره یې واخیستل او څومره ورکول دي. د نوم تر څنګ د واټس اپ تڼۍ ووهئ، بل ځي او د میاشتې هره ورځ پکې وي.
+په **سپارل** کې **د میاشتې بلونه** ووهئ او رایډر وټاکئ. د هغه هر پېرودونکی هلته دی: څومره یې واخیستل او څومره ورکول دي. د نوم تر څنګ د واټس اپ تڼۍ ووهئ، بل ځي او د میاشتې هره ورځ پکې وي.
 
 ## ګامونه
 
-1. **د میاشتې بلونه** ووهئ. غشي میاشت بدلوي.
+1. **د میاشتې بلونه** ووهئ. غشي میاشت بدلوي. رایډر ووهئ چې پېرودونکي یې ښکاره شي، یا پورته د پېرودونکي نوم ولیکئ.
    ![د Tillo سکرین: پر «د میاشتې بلونه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-list-3405df4a.webp)
-   ![د Tillo سکرین: د میاشتې بلونه ولېږئ](https://tillopro.com/help/img/ps/round-bills-ab620544.webp)
+   ![د Tillo سکرین: پر «A» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/round-bills-2fdf1435.webp)
 2. د بل د لیدلو لپاره نوم ووهئ: پر جنتري په کومه ورځ څومره راغلل، پخوانی پاتې، څومره ترلاسه شول او څومره ورکول دي.
-   ![د Tillo سکرین: د میاشتې بلونه ولېږئ](https://tillopro.com/help/img/ps/round-bill-fe5b81ef.webp)
+   ![د Tillo سکرین: پر «Ali Raza» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/round-bills-rider-0b4b8655.webp)
+   ![د Tillo سکرین: د میاشتې بلونه ولېږئ](https://tillopro.com/help/img/ps/round-bill-92879154.webp)
 3. د انځور لپاره **په WhatsApp یې ولېږئ** ووهئ، یا **PDF ولېږئ**.
    ![د Tillo سکرین: پر «په WhatsApp یې ولېږئ» (لاندې ښي خوا ته)، «PDF ولېږئ» (لاندې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-bill-15a9bf65.webp)
 
 ## په یاد ولرئ
 
 - هغه بوتلونه چې لا له پېرودونکي سره دي او امانت یې هم پر بل لیکل شوي وي.
+- په کوم دوکان کې چې رایډر نه وي، هلته ټول پېرودونکي یوځای ښکاري.
 
 ## نورې پوښتنې
 

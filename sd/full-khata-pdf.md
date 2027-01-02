@@ -1,8 +1,8 @@
 # گراهڪ کي ان جو سڄو کاتو يا ليجر ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** ۾ گراهڪ کوليو، **پورو کاتو** دٻايو، ڏينهن چونڊيو ۽ **واٽس ايپ تي PDF موڪليو** دٻايو. PDF ۾ هر بل ۽ هر ادائگي ان کان پوءِ جي باقي سان هوندي آهي.
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [گراهڪ کي واٽس ايپ تي اڌار ڪيئن ياد ڏياريون؟](https://tillopro.com/help/sd/udhaar-reminder.md)
 - [گراهڪ اڌار جي رقم ڏئي ته ڪيئن لکون؟](https://tillopro.com/help/sd/receive-payment.md)
-- [رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟](https://tillopro.com/help/sd/reports-and-excel.md)
+- [رپورٽ ڪيئن ڏسون، پرنٽ ڪريون، يا PDF ۽ ايڪسل ۾ موڪليون؟](https://tillopro.com/help/sd/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

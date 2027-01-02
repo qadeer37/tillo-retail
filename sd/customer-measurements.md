@@ -1,8 +1,8 @@
 # گراهڪ جو ماپ ڪيئن محفوظ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/customer-measurements
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/customer-measurements
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 درزي جي دڪان ۾ **کاتو**، پوءِ گراهڪ، پوءِ **ماپ** دٻايو. **ماپ شامل ڪريو** دٻايو، ڪپڙا چونڊيو، هر ماپ انچن ۾ لکو ۽ **محفوظ ڪريو** دٻايو. اهو ماپ هر آرڊر تي هتي ئي ملندو.
 

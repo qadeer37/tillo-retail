@@ -1,8 +1,8 @@
 # Khate mein ghalat entry kaise durust ya delete karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/fix-khata-entry
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/fix-khata-entry
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Gahak ya supplier kholen aur ghalat line par tap karen. **Badlen** dabayen, sahi raqam likhen aur **Save karen** dabayen. Hatane ke liye **Delete karen** dabayen. Baqaya khud theek ho jata hai.
 

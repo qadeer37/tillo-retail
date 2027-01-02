@@ -1,8 +1,8 @@
 # بل هولڊ ڪري ايندڙ گراهڪ کي ڪيئن ڏسون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/hold-bill
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/hold-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل جي لائين تي **هولڊ** دٻايو. بل انتظار ۾ هليو وڃي ٿو ۽ اسڪرين خالي ٿي وڃي ٿي. واپس آڻڻ لاءِ ڪئميرا جي هيٺان هولڊ وارو بل دٻايو.
 

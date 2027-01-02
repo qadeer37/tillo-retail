@@ -1,8 +1,8 @@
 # طابعتي لا تطبع. كيف أصلح ذلك؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/printer-not-printing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 تأكد من أن الطابعة تعمل ومشحونة وفيها ورق على الوجه الصحيح، وأن بلوتوث الهاتف يعمل. ثم افتح **المزيد**، **إعدادات الطباعة**، واضغط على الطابعة من جديد، ثم **طباعة تجريبية**.
 

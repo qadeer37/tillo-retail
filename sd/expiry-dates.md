@@ -1,8 +1,8 @@
 # مال جي ميعاد (ايڪسپائري) جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/expiry-dates
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/expiry-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ميعاد اسٽاڪ سان گڏ لکو: نئين شيءِ تي، يا خريداري جي هر شيءِ تي. پوءِ **شيون** ۾ **ميعاد ويجهي** دٻائي ڏسو ته ڇا جلد ختم ٿيندو يا ٿي چڪو آهي.
 

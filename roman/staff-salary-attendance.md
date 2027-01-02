@@ -1,8 +1,8 @@
 # Mulazimon ki hazri, advance aur tankhwah ka hisaab kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/staff-salary-attendance
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata**, **Wallet**, **Staff** kholen. Har mulazim us ki tankhwah ke sath shamil karen. Jo na aaye use ghair hazir lagayen, advance likhen, aur tankhwah ke din Tillo bata dega kitni deni hai.
 

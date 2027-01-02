@@ -1,8 +1,8 @@
 # كيف أكتب كم يأخذ العميل وفي أي أيام؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/regular-delivery
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **التسليم** اضغط **إضافة عميل** واختر العميل. اكتب كم يأخذ وفي أي أيام، واضغط **حفظ**. بعدها يظهر وحده في قائمة تلك الأيام.
 

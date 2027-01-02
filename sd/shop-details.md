@@ -1,8 +1,8 @@
 # بل تي پنهنجي دڪان جو نالو، فون نمبر ۽ لوگو ڪيئن لڳايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/shop-details
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/shop-details
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** ۾ سڀ کان مٿي دڪان جو نالو دٻايو، تفصيل ڀريو ۽ **محفوظ ڪريو** دٻايو. ان کان پوءِ هر بل تي اهو ئي ڇپجندو.
 

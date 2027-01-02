@@ -1,8 +1,8 @@
 # How do I send a bill to a customer on WhatsApp or SMS?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/send-bill-on-whatsapp
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 After the sale tap WhatsApp on the bill's card, or open any bill from **All bills** and tap the WhatsApp button. Choose a picture or a PDF, and WhatsApp opens with the bill ready to send.
 

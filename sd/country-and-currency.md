@@ -1,8 +1,8 @@
 # ملڪ يا ڪرنسي ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/country-and-currency
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/country-and-currency
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** ۾ دڪان جو نالو دٻايو ۽ **ملڪ** ۾ پاڪستان (Rs) يا امارات (AED) چونڊيو. پهريون ڀيرو کولڻ تي Tillo اهو پاڻ چونڊي وٺي ٿو.
 

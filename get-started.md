@@ -1,8 +1,8 @@
 # How do I set up Tillo Khata for my shop?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/get-started
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Install Tillo Khata from Google Play, pick your language, say what you sell, and make your first bill. It takes about two minutes, it is free, and it works without internet.
 

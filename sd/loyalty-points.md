@@ -1,8 +1,8 @@
 # گراهڪن کي لائلٽي پوائنٽس ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/loyalty-points
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/loyalty-points
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **لائلٽي پوائنٽس** کوليو ۽ **لائلٽي پوائنٽس ڏيو** آن ڪريو. گراهڪ جيڪا رقم ڏين ٿا ان تي پوائنٽس ڪمائين ٿا ۽ پوءِ جي بل ۾ انهن سان رقم گهٽ ڪرائين ٿا.
 

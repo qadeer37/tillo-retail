@@ -1,8 +1,8 @@
 # هل يمكنني إدارة محلين أو أكثر في Tillo على هاتف واحد؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/more-shops
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/more-shops
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نعم، حتى 9 محلات. اضغط الزر الصغير بجانب اسم المحل في **المزيد**، ثم **أضف محلًا آخر**. لكل محل منتجاته وفواتيره ودفتره ومخزونه ونسخته الاحتياطية.
 

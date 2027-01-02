@@ -1,8 +1,8 @@
 # Tillo Khata mein bill kaise banayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/make-a-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par har cheez scan karen ya naam se dhoonden, **Paise len** dabayen, naqad, udhaar ya QR chunen, aur **Sale mukammal karen** daba den. Bill, stock aur din ka hisaab aik sath mehfooz ho jata hai.
 

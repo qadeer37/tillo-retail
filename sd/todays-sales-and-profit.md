@@ -1,8 +1,8 @@
 # اڄ جو وڪرو ۽ نفعو ڪيئن ڏسون؟ نفعو ڏسڻ ۾ نٿو اچي يا غلط ڇو آهي؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/todays-sales-and-profit
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو. اڄ، هفتي يا مهيني جو وڪرو، نقد، اڌار ۽ نفعو سڀ هتي آهي. نفعي لاءِ وڪاميل شين جي خريد قيمت گهرجي، ان ڪري پنهنجين شين تي خريد قيمت لکو.
 
@@ -23,17 +23,21 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### نفعو تمام گهڻو يا تمام گهٽ آهي.
 
-وڪاميل شين جي خريد قيمت ڏسو: اڪثر هڪ داڻي جي جاءِ تي سڄي ڪارٽن جي قيمت لکيل هوندي آهي. **رپورٽون** ۾ **نفعو** ڏيکاري ٿو ته ڪهڙين شين ۽ بلن ۾ فائدو يا نقصان ٿيو.
+وڪاميل شين جي خريد قيمت ڏسو: اڪثر هڪ داڻي جي جاءِ تي سڄي ڪارٽن جي قيمت لکيل هوندي آهي. **رپورٽون** ۾ **آئٽم وار نفعو** ۽ **بل وار نفعو** ڏيکارين ٿيون ته ڪهڙين شين ۽ بلن ۾ فائدو يا نقصان ٿيو.
 
 ### پراڻيون تاريخون ڪٿي ڏسان؟
 
 **مهينو** سان گڏ ڪئلينڊر جو بٽڻ دٻايو ۽ هڪ يا وڌيڪ ڏينهن چونڊيو.
 
+### QR يا نقد منهنجي وڪري کان وڌيڪ ڇو آهي؟
+
+کاتي تي وصول ٿيل رقم به اتي ئي ڳڻي ويندي آهي، جهڙيءَ طرح آئي هجي، ۽ اڌار مان گهٽ ٿي ويندي آهي. ٽيئي خانا ملي توهان جو وڪرو ٿين ٿا.
+
 ## لاڳاپيل گائيڊ
 
 - [شيءِ جي قيمت يا خريد قيمت ڪيئن بدلايون؟](https://tillopro.com/help/sd/change-product-price.md)
 - [ڏينهن جي آخر ۾ گلو (نقد) ڪيئن ڳڻيون؟](https://tillopro.com/help/sd/count-galla.md)
-- [رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟](https://tillopro.com/help/sd/reports-and-excel.md)
+- [مون کي ڪهڙي رپورٽ گهرجي؟](https://tillopro.com/help/sd/which-report.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -47,7 +51,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | خريد قيمتون | Cost prices |
 | خلاصو واٽس ايپ تي موڪليو | Send summary on WhatsApp |
 | رپورٽون | Reports |
-| نفعو | Profit |
+| آئٽم وار نفعو | Item-wise profit |
+| بل وار نفعو | Bill-wise profit |
 
 ## Support
 

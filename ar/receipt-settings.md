@@ -1,8 +1,8 @@
 # كيف أغيّر حجم الإيصال أو اتجاهه أو نصه؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **إعدادات الطباعة**. اختر عرض الورق، وحجم الخط، ولغة الإيصال، ورمز QR الذي يُطبع. وتعرض الصورة على الشاشة كيف سيبدو الإيصال.
 
@@ -42,6 +42,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 نعم. في **إعدادات الطباعة** تحت **تصميم الإيصال** اضغط **التصميم 1** أو **التصميم 2**. يظهر في كل منهما اسم محلك. وبعدها يُطبع كل إيصال بهذا التصميم، على كل هواتفك وحواسيبك.
 
+### هل يظهر رقم هاتف العميل على الفاتورة؟
+
+نعم، إذا كان رقمه مسجلًا. افتح العميل في **الدفتر** واضغط القلم في الأعلى واكتب الرقم. يُطبع مع اسمه على الإيصال وفاتورة A4 وعرض السعر.
+
 ## أدلة ذات صلة
 
 - [كيف أضع اسم محلي وهاتفه وشعاره على الفاتورة؟](https://tillopro.com/help/ar/shop-details.md)
@@ -70,6 +74,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | تصميم الإيصال | Receipt design |
 | التصميم 1 | Design 1 |
 | التصميم 2 | Design 2 |
+| الدفتر | Khata |
 
 ## Support
 

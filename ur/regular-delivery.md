@@ -1,8 +1,8 @@
 # کیسے لکھیں کہ گاہک کتنا لیتا ہے اور کن دنوں میں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/regular-delivery
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ڈیلیوری** میں **گاہک لکھیں** دبائیں اور گاہک چنیں۔ لکھیں کتنا لیتا ہے اور کن دنوں میں، پھر **محفوظ کریں** دبائیں۔ اس کے بعد وہ ان دنوں کی فہرست میں خود آ جاتا ہے۔
 

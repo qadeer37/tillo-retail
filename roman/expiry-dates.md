@@ -1,8 +1,8 @@
 # Maal ki expiry ka hisaab kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/expiry-dates
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/expiry-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Expiry stock ke sath likh den: nayi product par, ya khareedari ki har cheez par. Phir **Saman** mein **Expiry qareeb** daba kar dekhen kya jald khatam hoga ya ho chuka hai.
 

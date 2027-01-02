@@ -1,8 +1,8 @@
 # ایا پر یوه تلیفون په Tillo کې دوه یا ډېر دوکانونه ساتلی شو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/more-shops
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/more-shops
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 هو، تر 9 پورې. په **نور** کې د دوکان له نوم سره کوچنۍ تڼۍ ووهئ، بیا **بل دوکان ور زیات کړئ**. د هر دوکان توکي، بلونه، کاته، سټاک او بیک اپ جلا وي.
 

@@ -1,8 +1,8 @@
 # گراهڪ کي بل واٽس ايپ يا SMS تي ڪيئن موڪليون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/send-bill-on-whatsapp
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 وڪري کان پوءِ بل جي ڪارڊ تي واٽس ايپ دٻايو، يا **سڀ بل** مان ڪو به بل کولي واٽس ايپ جو بٽڻ دٻايو. تصوير يا PDF چونڊيو، واٽس ايپ بل سان کلي ويندو.
 

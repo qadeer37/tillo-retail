@@ -1,8 +1,8 @@
 # ڪيئن ڏسون ته ڪهڙا ڪپڙا ليٽ آهن، تيار آهن يا ڏئي ڇڏيا؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/delivery-dates
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ادائگي** تي **ڊليوري جي تاريخ** چونڊيو. پوءِ **وڪڻو** تي **ڊليوري** ۾ نظر اچي ٿو ته ڇا ليٽ آهي ۽ اڄ ڇا ڏيڻو آهي. ڪپڙا سبجي وڃن ته **تيار** دٻايو، ۽ گراهڪ کڻي وڃي ته **ڏئي ڇڏيا**.
 

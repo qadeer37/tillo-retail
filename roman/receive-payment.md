@@ -1,8 +1,8 @@
 # Gahak udhaar ki raqam de to kaise likhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/receive-payment
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/receive-payment
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen, gahak par tap karen, **Wasool hue** dabayen, raqam likhen aur **Save karen** dabayen. Baqaya kam ho jata hai, aur receipt WhatsApp kar sakte hain.
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![Tillo ki screen: “Asif bhai” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/khata-6535a1de.webp)
 2. Neeche hara button **Wasool hue** dabayen.
    ![Tillo ki screen: “Wasool hue” (neeche baen taraf) par nishan hai](https://tillopro.com/help/img/ro/customer-2793786b.webp)
-3. Raqam likhen, ya poore baqaya par tap karen. Naqad ya QR chunen, phir **Save karen** dabayen.
+3. Raqam likhen, ya poore baqaya par tap karen. Naqad, QR ya cheque chunen, phir **Save karen** dabayen.
    ![Tillo ki screen: “Save karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/customer-received-64d6427e.webp)
 
 ## Yaad rakhen
@@ -36,6 +36,7 @@ Ji haan. Raqam wusool karen ya udhaar den, save karne se pehle **Note likhen** d
 
 ## Milte julte guide
 
+- [Gahak ne cheque diya, use kaise likhun aur clear kaise karun?](https://tillopro.com/help/roman/cheques.md)
 - [Gahak ko WhatsApp par udhaar kaise yaad dilayen?](https://tillopro.com/help/roman/udhaar-reminder.md)
 - [Gahak ko us ka poora khata ya ledger kaise bhejen?](https://tillopro.com/help/roman/full-khata-pdf.md)
 - [Khate mein ghalat entry kaise durust ya delete karen?](https://tillopro.com/help/roman/fix-khata-entry.md)

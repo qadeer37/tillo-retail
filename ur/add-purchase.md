@@ -1,8 +1,8 @@
 # سپلائر سے آیا ہوا مال (خریداری) کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-purchase
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **خریداری** دبائیں۔ ہر چیز اسکین کریں، تعداد اور ریٹ لکھیں، **اسٹاک میں ڈالیں** دبائیں، پھر سپلائر اور ادا کی ہوئی رقم چنیں۔ اسٹاک بڑھ جاتا ہے اور جو رقم باقی ہو وہ سپلائر کے کھاتے میں چلی جاتی ہے۔
 

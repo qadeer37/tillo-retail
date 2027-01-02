@@ -1,8 +1,8 @@
 # Backup nahi ho raha ya ruk gaya hai. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/backup-not-working
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/backup-not-working
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Backup settings** kholen aur wahan likha message parhen. Ziada tar internet nahi hota, Google dobara sign in maangta hai, ya Google account ki jagah bhar chuki hoti hai.
 
@@ -11,10 +11,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 1. Dekhen phone par internet hai, phir **Aur**, **Backup settings** kholen.
    ![Tillo ki screen: “Backup settings” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/more-9a308e0f.webp)
 2. **Google dobara sign in maang raha hai** likha ho to **Sign in** dabayen aur wohi account chunen.
-3. Google ki jagah bhar gayi ho to Google Drive, Gmail ya Google Photos se purani files ya tasveeren delete karen, ya **Doosra account** se doosra account chunen.
-   ![Tillo ki screen: “Doosra account” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-0dba5b4b.webp)
+3. Google ki jagah bhar gayi ho to Google Drive, Gmail ya Google Photos se purani files ya tasveeren delete karen, ya **Google account badlen** se doosra account chunen.
+   ![Tillo ki screen: “Google account badlen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-f514cd6e.webp)
 4. **Abhi backup karen** dabayen aur **Backup ho gaya.** aane ka intezar karen.
-   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-2d06a6ef.webp)
+   ![Tillo ki screen: “Abhi backup karen” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/backup-e8c7a105.webp)
 
 ## Yaad rakhen
 
@@ -40,7 +40,7 @@ Pehli baar sari products ki tasveeren jati hain. Is ke baad sirf wohi jata hai j
 | Backup settings | Backup settings |
 | Google dobara sign in maang raha hai | Google needs you to sign in again |
 | Sign in | Sign in |
-| Doosra account | Use another account |
+| Google account badlen | Change Google account |
 | Abhi backup karen | Back up now |
 | Backup ho gaya. | Backed up. |
 | File mein save karen | Save to a file |

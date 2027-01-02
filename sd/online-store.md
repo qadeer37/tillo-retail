@@ -1,8 +1,8 @@
 # پنهنجي دڪان جو آن لائن اسٽور ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/online-store
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/online-store
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **اضافي**، **منهنجو آن لائن اسٽور ٺاهيو** کوليو. دڪان جو نالو ۽ واٽس ايپ نمبر لکو ۽ نمبر جي تصديق ڪريو. دڪان جو پنهنجو ويب پيج ٺهي ٿو جتي گراهڪ شيون ۽ قيمتون ڏسي آرڊر ڪن ٿا.
 
@@ -42,8 +42,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## لاڳاپيل گائيڊ
 
-- [گراهڪ کي بل واٽس ايپ يا SMS تي ڪيئن موڪليون؟](https://tillopro.com/help/sd/send-bill-on-whatsapp.md)
-- [Tillo Khata ۾ نئين شيءِ ڪيئن شامل ڪريون؟](https://tillopro.com/help/sd/add-product.md)
+- [پنهنجي آن لائن اسٽور جو نالو يا لنڪ ڪيئن بدلايان؟](https://tillopro.com/help/sd/store-name-and-link.md)
+- [گراهڪن کي هڪ ڪيٽيگري يا ڪجهه شين جو لنڪ ڪيئن موڪليون؟](https://tillopro.com/help/sd/store-catalogs.md)
 - [دڪان جو ڪارڊ ڪيئن ٺاهيون، گوگل ميپس تي ڪيئن اچون، يا گراهڪن کي آفر ڪيئن موڪليون؟](https://tillopro.com/help/sd/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app

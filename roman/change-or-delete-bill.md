@@ -1,8 +1,8 @@
 # Save kiya hua bill kaise badlen, cancel karen ya delete karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/change-or-delete-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** ya **Hisaab** mein **Tamam bill** dabayen, bill kholen, aur **Badlen** ya **Delete karen** dabayen. Stock, khata aur din ka hisaab khud theek ho jata hai.
 

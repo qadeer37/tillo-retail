@@ -1,8 +1,8 @@
 # كيف أستلم بضاعة أعادها العميل؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/return-goods
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/return-goods
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح الفاتورة، واضغط **مرتجع**، واضغط + على ما أعاده العميل، ثم احفظ. يخرج المبلغ من الصندوق أو من دفتر العميل، وتعود البضاعة إلى المخزون.
 

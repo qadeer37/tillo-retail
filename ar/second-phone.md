@@ -1,8 +1,8 @@
 # كيف أستخدم Tillo Khata على هاتف ثانٍ؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/second-phone
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/second-phone
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 على هاتف المحل اضغط **المزيد**، ثم **الهواتف**، ثم **أضف هاتفًا**. وعلى الهاتف الجديد اضغط **انضم إلى محل (هاتف ثانٍ)** وامسح الرمز. يعمل ما يصل إلى 5 هواتف معًا مجانًا بالمنتجات والفواتير والدفتر والمخزون نفسها.
 

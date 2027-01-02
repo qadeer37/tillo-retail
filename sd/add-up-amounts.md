@@ -1,8 +1,8 @@
 # هڪ انٽري ۾ ڪيتريون ئي رقمون ڪيئن جمع ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-up-amounts
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/add-up-amounts
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 رقم جو خانو دٻايو. ڪيلڪيوليٽر جا بٽڻ اچي وڃن ٿا: ⁦99 + 99 + 55⁩ لکو، Tillo گڏوگڏ جمع ڪندو وڃي ٿو. خاني ۾ ڪل رقم هوندي آهي، ۽ **محفوظ ڪريو** انهن ئي بٽڻن جي مٿان آهي.
 

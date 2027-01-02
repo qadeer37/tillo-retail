@@ -1,8 +1,8 @@
 # Tillo Khata ۾ بل ڪيئن ٺاهيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/make-a-bill
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/make-a-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي هر شيءِ اسڪين ڪريو يا نالي سان ڳوليو، **پئسا وٺو** دٻايو، نقد، اڌار يا QR چونڊيو، ۽ **وڪرو مڪمل ڪريو** دٻايو. بل، اسٽاڪ ۽ ڏينهن جو حساب گڏ محفوظ ٿي وڃن ٿا.
 

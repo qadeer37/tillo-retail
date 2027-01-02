@@ -1,8 +1,8 @@
 # How do I count my stock and match it with Tillo?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/count-stock
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/count-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products**, tap **Count stock**, and scan or tap each product as you count it. At the end Tillo shows what is missing or extra and corrects the stock with one tap.
 

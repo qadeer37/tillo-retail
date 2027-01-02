@@ -1,8 +1,8 @@
 # Gahak ka naap kaise mehfooz karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/customer-measurements
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/customer-measurements
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Darzi ki dukan mein **Khata**, phir gahak, phir **Naap** dabayen. **Naap shamil karen** dabayen, kapray chunen, har naap inch mein likhen aur **Save karen** dabayen. Ye naap har order par yahin milega.
 

@@ -1,8 +1,8 @@
 # How do I write down shop expenses?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/expenses
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/expenses
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hisaab**, open **Expenses** and tap **Expense**. Choose what it was for, type the amount, say if it was paid from the galla or the bank, and save.
 

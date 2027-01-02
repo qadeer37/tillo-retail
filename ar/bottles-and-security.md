@@ -1,24 +1,25 @@
 # كيف أعرف من عنده قواريري وكم تأمينه؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/bottles-and-security
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/bottles-and-security
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **التسليم** اضغط **القوارير**. ترى كم عند كل عميل، وكم دفع من التأمين، وكم بقي عليه. كل توصيلة وكل فارغة تعود تُحسب وحدها.
 
 ## الخطوات
 
-1. اضغط **القوارير**. في الأعلى: كم عند العملاء، وكم من التأمين عندك.
+1. اضغط **القوارير**. في الأعلى: كم عند العملاء، وكم من التأمين عندك. وتحته كل عامل توصيل وكم عند عملائه.
    ![شاشة Tillo: علامة على «القوارير» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-list-10a17948.webp)
-   ![شاشة Tillo: القوارير والتأمين](https://tillopro.com/help/img/ar/round-jars-939e9e66.webp)
-2. اضغط العميل لترى كل قارورة أُعطيت أو أُعيدت.
-   ![شاشة Tillo: القوارير والتأمين](https://tillopro.com/help/img/ar/round-jar-210eda25.webp)
+   ![شاشة Tillo: القوارير والتأمين](https://tillopro.com/help/img/ar/round-jars-4229c59c.webp)
+2. اضغط عامل التوصيل ثم العميل لترى كل قارورة أُعطيت أو أُعيدت. ويمكنك كتابة اسم العميل في الأعلى.
+   ![شاشة Tillo: علامة على «مدرسة النور» (في الوسط)](https://tillopro.com/help/img/ar/round-jars-rider-32c1b561.webp)
+   ![شاشة Tillo: القوارير والتأمين](https://tillopro.com/help/img/ar/round-jar-f709c796.webp)
 3. لتعطي قوارير بتأمين: اضغط **تسليم المزيد**، واكتب العدد، واختر **دُفع الآن** أو **جزء منه** أو **لاحقًا** أو **مجاني**.
    ![شاشة Tillo: علامة على «تسليم المزيد» (في الأعلى)](https://tillopro.com/help/img/ar/round-jar-b57891b8.webp)
-   ![شاشة Tillo: علامة على «دُفع الآن» (في الأسفل)](https://tillopro.com/help/img/ar/round-jar-give-86d53e06.webp)
+   ![شاشة Tillo: علامة على «دُفع الآن» (في الأسفل)](https://tillopro.com/help/img/ar/round-jar-give-c83a49a8.webp)
 4. إذا أعادها العميل نهائيًا فاضغط **استرداد**. يكتب Tillo وحده كم تعيد من التأمين.
    ![شاشة Tillo: علامة على «استرداد» (في الأعلى)](https://tillopro.com/help/img/ar/round-jar-a275b697.webp)
-   ![شاشة Tillo: علامة على «200» (في الأسفل)](https://tillopro.com/help/img/ar/round-jar-back-b3e5f1f9.webp)
+   ![شاشة Tillo: علامة على «200» (في الأسفل)](https://tillopro.com/help/img/ar/round-jar-back-098d60cc.webp)
 
 ## معلومات مفيدة
 

@@ -1,8 +1,8 @@
 # ڪيئن ڏسان ته ڇا ختم ٿي رهيو آهي ۽ اسٽاڪ ڪيتري جو آهي؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/low-stock-and-value
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/low-stock-and-value
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو. ڇا خريد ڪرڻو آهي اهو ڏسڻ لاءِ مٿي **گهٽ اسٽاڪ** يا **اسٽاڪ ختم** دٻايو. اسٽاڪ ۾ لڳل رقم لاءِ **اسٽاڪ جي قيمت** دٻايو.
 

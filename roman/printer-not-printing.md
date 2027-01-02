@@ -1,8 +1,8 @@
 # Mera printer print nahi kar raha. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/printer-not-printing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Dekhen ke printer on hai, charge hai, kaghaz seedhi taraf hai, aur phone ka Bluetooth on hai. Phir **Aur**, **Print settings** kholen, printer par dobara tap karen aur **Test print** dabayen.
 

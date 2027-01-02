@@ -1,8 +1,8 @@
 # How do I change the price or quantity of an item on the bill?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/change-price-on-bill
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/change-price-on-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap the pencil on the item's line. Type the new price or how many, and the bill changes at once. The product's own price stays the same for the next bill.
 

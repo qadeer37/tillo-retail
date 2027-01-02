@@ -1,8 +1,8 @@
 # Tillo زما زکات څنګه حسابوي؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/zakat
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **زکات** خلاص کړئ. Tillo ستاسو صندوق، سټاک، د اخیستلو پور او د بانک پیسې جمع کوي، هغه ترې کموي چې پر تاسو پور دي، او که له نصاب پورته وي 2.5% حسابوي. هره کرښه بدلولی شئ.
 

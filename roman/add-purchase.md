@@ -1,8 +1,8 @@
 # Supplier se aaya hua maal (khareedari) kaise likhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/add-purchase
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Khareedari** dabayen. Har cheez scan karen, tadad aur rate likhen, **Stock mein dalen** dabayen, phir supplier aur ada ki hui raqam chunen. Stock barh jata hai aur jo raqam baqi ho wo supplier ke khate mein chali jati hai.
 

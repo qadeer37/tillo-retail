@@ -1,8 +1,8 @@
 # Kisi product ka stock ghalat hai. Kaise theek karun?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chunen, tadad aur wajah likhen aur save karen. Ghalti ki wajah dekhni ho to **Product khata** dabayen.
 
@@ -19,7 +19,7 @@ Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chune
 
 ### Stock ghalat ya minus mein kyun hai?
 
-Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **Product khata** mein us product ki har sale, khareedari aur tabdeeli us ke baad ke stock ke sath likhi hoti hai.
+Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **Product khata** mein us product ki har sale, khareedari aur tabdeeli us ke baad ke stock ke sath likhi hoti hai. Minus se rokna ho to **Aur**, **Settings** mein **Stock se zyada na bechen** on karen.
 
 ### Expiry wala ya kharab maal kaise nikalun?
 
@@ -35,6 +35,7 @@ Product kholen aur **Product khata** dabayen. Is mein shuru ka stock, har sale m
 
 ## Milte julte guide
 
+- [Stock ko minus mein jane se kaise rokun?](https://tillopro.com/help/roman/stock-limit.md)
 - [Apna stock gin kar Tillo se kaise milayen?](https://tillopro.com/help/roman/count-stock.md)
 - [Supplier se aaya hua maal (khareedari) kaise likhen?](https://tillopro.com/help/roman/add-purchase.md)
 - [Kaise dekhun ke kya khatam ho raha hai aur stock kitne ka hai?](https://tillopro.com/help/roman/low-stock-and-value.md)
@@ -48,6 +49,9 @@ Product kholen aur **Product khata** dabayen. Is mein shuru ka stock, har sale m
 | Nikalen | Reduce |
 | Product khata | Product ledger |
 | Saman | Products |
+| Aur | More |
+| Settings | Settings |
+| Stock se zyada na bechen | Don't sell more than the stock |
 | Hisaab | Hisaab |
 | Abhi stock | In stock now |
 

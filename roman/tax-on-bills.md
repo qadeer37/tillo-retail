@@ -1,8 +1,8 @@
 # Bill par GST, sales tax ya VAT kaise lagayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/tax-on-bills
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/tax-on-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Settings**, **Tax** kholen aur **Bills mein tax lagayen** on karen. Apna tax naam aur rate ke sath shamil karen. Phir wo har bill par khud lagta aur chhapta hai.
 
@@ -27,13 +27,13 @@ Nahi. Ye sirf tax ka hisaab lagata aur chhapta hai. FBR ko report hamara counter
 
 ### Kaise dekhun kitna tax liya?
 
-**Aur**, **Reports**, **Sale** mein **Bills par tax** dekhen.
+**Aur**, **Reports** mein **Sale par tax, har tax alag** kholen. **Sale par tax, bill wise** mein har bill aur us ka tax hai.
 
 ## Milte julte guide
 
 - [Mulk ya currency kaise badlen?](https://tillopro.com/help/roman/country-and-currency.md)
 - [Bill A4 ya A5 kaghaz par kaise print karen ya bhejen?](https://tillopro.com/help/roman/a4-bill.md)
-- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+- [Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?](https://tillopro.com/help/roman/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -45,8 +45,8 @@ Nahi. Ye sirf tax ka hisaab lagata aur chhapta hai. FBR ko report hamara counter
 | Bills mein tax lagayen | Add tax to bills |
 | Tax shamil karen | Add a tax |
 | Reports | Reports |
-| Sale | Sales |
-| Bills par tax | Tax on bills |
+| Sale par tax, har tax alag | Tax on sale, by tax |
+| Sale par tax, bill wise | Tax on sale, bill by bill |
 
 ## Support
 

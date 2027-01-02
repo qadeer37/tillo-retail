@@ -1,8 +1,8 @@
 # دن کے آخر میں گلہ (کیش) کیسے گنیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/count-galla
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/count-galla
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں، پھر **گلہ گنیں**۔ جتنا کیش گنا وہ لکھیں۔ ٹلو بتا دے گا کہ ٹھیک ہے، زیادہ ہے یا کم۔ پھر **دن بند کریں** دبائیں۔
 

@@ -1,8 +1,8 @@
 # كيف أبيع صنفًا ليس عليه باركود؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **بيع** اضغط **البحث عن منتج** واكتب جزءًا من الاسم، أو اختره من **القائمة**. وللأصناف التي تبيعها طوال اليوم أضف نجمة، فتبقى على شاشة البيع وتُضاف بضغطة واحدة.
 

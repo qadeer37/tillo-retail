@@ -1,8 +1,8 @@
 # How do I enter goods I bought from a supplier (purchase)?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/add-purchase
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products** and tap **Purchase**. Scan each product, type how many and the rate, tap **Add to stock**, choose the supplier and what you paid. Stock goes up, and what you did not pay goes on the supplier's khata.
 

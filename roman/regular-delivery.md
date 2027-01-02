@@ -1,8 +1,8 @@
 # Kaise likhen ke gahak kitna leta hai aur kin dinon mein?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/regular-delivery
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Delivery** mein **Gahak likhen** dabayen aur gahak chunen. Likhen kitna leta hai aur kin dinon mein, phir **Save karen** dabayen. Is ke baad wo un dinon ki list mein khud aa jata hai.
 

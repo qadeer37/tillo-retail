@@ -1,8 +1,8 @@
 # پر خپلو بلونو GST، د پلور مالیه یا VAT څنګه ولګوم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/tax-on-bills
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/tax-on-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **ترتیبات**، **مالیه** خلاص کړئ او **په بلونو مالیه ور زیاته کړئ** چالان کړئ. د مالیې نوم او سلنه زیاته کړئ. بیا پر هر بل حساب او چاپېږي.
 
@@ -27,13 +27,13 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### څنګه وګورم چې څومره مالیه مې اخیستې؟
 
-په **نور**، **راپورونه**، **پلور** کې **په بلونو مالیه** وګورئ.
+په **نور**، **راپورونه** کې **پر پلور مالیه، هره مالیه جلا** خلاص کړئ. په **پر پلور مالیه، بل په بل** کې هر بل او مالیه یې ده.
 
 ## اړوند لارښودونه
 
 - [هېواد یا د پیسو واحد څنګه بدل کړو؟](https://tillopro.com/help/ps/country-and-currency.md)
 - [بل پر A4 یا A5 کاغذ څنګه چاپ یا ولېږو؟](https://tillopro.com/help/ps/a4-bill.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟](https://tillopro.com/help/ps/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -45,8 +45,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | په بلونو مالیه ور زیاته کړئ | Add tax to bills |
 | مالیه ور زیاته کړئ | Add a tax |
 | راپورونه | Reports |
-| پلور | Sales |
-| په بلونو مالیه | Tax on bills |
+| پر پلور مالیه، هره مالیه جلا | Tax on sale, by tax |
+| پر پلور مالیه، بل په بل | Tax on sale, bill by bill |
 
 ## Support
 

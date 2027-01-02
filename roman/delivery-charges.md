@@ -1,8 +1,8 @@
 # Bill par delivery charges kaise lagayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-charges
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-charges
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par saman ke neeche **Delivery** dabayen, raqam likhen aur **Theek hai** dabayen. Ye kul raqam mein shamil ho jate hain aur bill par alag line mein chhapte hain.
 

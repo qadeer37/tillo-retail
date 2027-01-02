@@ -1,8 +1,8 @@
 # Can I keep two or more shops in Tillo on one phone?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/more-shops
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/more-shops
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Yes, up to 9. Tap **More**, tap the small button beside your shop's name, then **Add another shop**. Each shop has its own products, bills, khata, stock and backup.
 

@@ -1,8 +1,8 @@
 # د نایي په دوکان یا سیلون کې Tillo Khata څنګه وکاروم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/barber-shop
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تاسو څه پلورئ؟** کې **نایي او سیلون** وټاکئ. بیا **پلورل** د نرخونو پر چمتو لېست خلاصېږي: د وېښتانو کمول، ږیره، فېشل او نور. پر هغه کار چې وشو + ووهئ، بیا **پیسې واخلئ**.
 

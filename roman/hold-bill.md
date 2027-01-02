@@ -1,8 +1,8 @@
 # Bill hold kar ke agle gahak ko kaise dekhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/hold-bill
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/hold-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Bill ki line par **Hold** dabayen. Bill intezar mein chala jata hai aur screen khali ho jati hai. Wapas lane ke liye camera ke neeche hold wale bill par tap karen.
 

@@ -1,8 +1,8 @@
 # په کاته کې غلط ثبت څنګه سم یا ړنګ کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/fix-khata-entry
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/fix-khata-entry
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پېرودونکی یا سپلایر خلاص کړئ او پر غلطه کرښه ټک وکړئ. **بدل یې کړئ** ووهئ، سمې پیسې ولیکئ او **خوندي کړئ** ووهئ. د لرې کولو لپاره **ړنګ یې کړئ** ووهئ. پاتې حساب پخپله سمېږي.
 

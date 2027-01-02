@@ -1,8 +1,8 @@
 # پور، کمېټي، بانکي حسابونه یا کور ته وړل شوې پیسې څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته**، **بټوه** خلاص کړئ او **نوی** ووهئ. کس، کمېټي، بانکي یا موبایل حساب، کور یا شریک، یا نور وټاکئ. هر ځل چې پیسې راځي یا ځي، ویې لیکئ.
 

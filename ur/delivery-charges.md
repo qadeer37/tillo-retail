@@ -1,8 +1,8 @@
 # بل پر ڈیلیوری چارجز کیسے لگائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/delivery-charges
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/delivery-charges
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر سامان کے نیچے **ڈیلیوری** دبائیں، رقم لکھیں اور **ٹھیک ہے** دبائیں۔ یہ کل رقم میں شامل ہو جاتے ہیں اور بل پر الگ لائن میں چھپتے ہیں۔
 

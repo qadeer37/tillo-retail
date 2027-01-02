@@ -1,8 +1,8 @@
 # كيف أقفل Tillo برمز أو ببصمة، وماذا لو نسيت الرمز؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/app-lock
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/app-lock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **قفل التطبيق** واضغط **شغّل قفل التطبيق**. اختر رمزًا من 4 أرقام. ويمكنك فتحه أيضًا ببصمتك أو وجهك.
 

@@ -1,8 +1,8 @@
 # گاہک کو بل واٹس ایپ یا SMS پر کیسے بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/send-bill-on-whatsapp
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/send-bill-on-whatsapp
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 سیل کے بعد بل کے کارڈ پر واٹس ایپ دبائیں، یا **تمام بل** سے کوئی بھی بل کھول کر واٹس ایپ کا بٹن دبائیں۔ تصویر یا PDF چنیں، واٹس ایپ بل کے ساتھ کھل جائے گا۔
 

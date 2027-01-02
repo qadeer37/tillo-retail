@@ -1,15 +1,15 @@
 # How do I sell a card of 20 bottles paid in advance?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/delivery-coupons
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/delivery-coupons
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the customer's regular delivery and tap **Sell coupons**. Choose how many and type what they paid. One comes off with each bottle delivered, and Tillo says how many are left.
 
 ## Steps
 
 1. On the customer's page in Khata, tap the row that says what they get.
-   ![Tillo screen: “2 × 19 L water bottle · Daily” (in the middle) marked](https://tillopro.com/help/img/en/round-khata-e9dc350b.webp)
+   ![Tillo screen: “2 × 19 L water bottle · Daily” (in the middle) marked](https://tillopro.com/help/img/en/round-khata-eeeedc2a.webp)
 2. Under **Coupons**, tap **Sell coupons**.
    ![Tillo screen: “Sell coupons” (at the bottom on the right) marked](https://tillopro.com/help/img/en/round-coupons-3dec7979.webp)
 3. Tap 10, 20, 25, 50 or 100, or type the number. Type what you received and tap **Sell coupons**.

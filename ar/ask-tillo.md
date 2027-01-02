@@ -1,8 +1,8 @@
 # ما هو "اسأل Tillo" وكيف أستخدمه؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/ask-tillo
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/ask-tillo
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 يجيب عن أسئلة عن محلك، مثل "What sold most this week?" أو "How much does Khalid owe?". افتح **الحساب**، واضغط زر المحادثة في الأعلى، واكتب سؤالك أو قله بالإنجليزية.
 
@@ -30,7 +30,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [كيف أرى مبيعات اليوم وربحه؟ ولماذا لا يظهر الربح أو يظهر خطأ؟](https://tillopro.com/help/ar/todays-sales-and-profit.md)
 - [كيف أصدر فاتورة بالكلام؟](https://tillopro.com/help/ar/voice-billing.md)
-- [كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
+- [كيف أرى تقريرًا وأطبعه أو أرسله PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

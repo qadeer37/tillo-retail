@@ -1,8 +1,8 @@
 # Water plant, doodh supply ya gas agency Tillo mein kaise chalayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-shop
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aap kya bechte hain?** mein **Water plant**, **Doodh supply** ya **LPG gas** chunen. Phir **Becho** par **Delivery** khulti hai. Har gahak ko ek baar likhen: kitna leta hai aur kin dinon mein. Tillo har roz khud batata hai ke kis kis ki baari hai, aur ek tap se delivery us ke khate mein likhi jati hai.
 
@@ -17,7 +17,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![Tillo ki screen: “Pohncha diya” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-list-11237455.webp)
 4. Mahine ke aakhir mein **Mahine ke bill** dabayen aur har gahak ko us ka bill WhatsApp par bhejen.
    ![Tillo ki screen: “Mahine ke bill” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-list-244cf844.webp)
-   ![Tillo ki screen: “WhatsApp par bhejen” (upar daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-bills-ea4a83b6.webp)
+   ![Tillo ki screen: “WhatsApp par bhejen” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-bills-rider-01dd138f.webp)
 
 ## Yaad rakhen
 

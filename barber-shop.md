@@ -1,8 +1,8 @@
 # How do I use Tillo Khata in a barber's shop or salon?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/barber-shop
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Choose **Barber & salon** under **What do you sell?**. **Sell** then opens on a ready rate list: haircut, shave, facial and more. Tap + on the work done, then **Pay**.
 

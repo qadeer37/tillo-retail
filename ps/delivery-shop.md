@@ -1,8 +1,8 @@
 # د اوبو پلانټ، د شیدو سپلای یا د ګاز ایجنسي په Tillo کې څنګه وچلوم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/delivery-shop
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تاسو څه پلورئ؟** کې **د اوبو پلانټ**، **د شیدو رسونه** یا **ایل پي جي ګاز** وټاکئ. بیا **پلورل** پر **سپارل** خلاصېږي. هر پېرودونکی یو ځل ولیکئ: څومره اخلي او په کومو ورځو. Tillo هره ورځ پخپله وایي چې د چا وار دی، او په یوه ټک رسونه د هغه په کاته کې لیکل کېږي.
 
@@ -17,7 +17,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![د Tillo سکرین: پر «ورسول شو» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-list-286546b8.webp)
 4. د میاشتې په پای کې **د میاشتې بلونه** ووهئ او هر پېرودونکي ته خپل بل په واټس اپ ولېږئ.
    ![د Tillo سکرین: پر «د میاشتې بلونه» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-list-38c3459e.webp)
-   ![د Tillo سکرین: پر «په WhatsApp یې ولېږئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-bills-d64e1e06.webp)
+   ![د Tillo سکرین: پر «په WhatsApp یې ولېږئ» (په منځ کې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/round-bills-rider-ebe5778d.webp)
 
 ## په یاد ولرئ
 

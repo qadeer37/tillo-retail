@@ -1,8 +1,8 @@
 # اپنا اسٹاک گن کر ٹلو سے کیسے ملائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/count-stock
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/count-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں، **اسٹاک گنیں** دبائیں، اور ہر پروڈکٹ گنتے ہوئے اسکین کریں یا اس پر ٹیپ کریں۔ آخر میں ٹلو بتاتا ہے کیا کم یا زیادہ ہے اور ایک ٹیپ سے اسٹاک ٹھیک کر دیتا ہے۔
 

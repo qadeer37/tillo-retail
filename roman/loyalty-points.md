@@ -1,8 +1,8 @@
 # Gahakon ko loyalty points kaise den?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/loyalty-points
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/loyalty-points
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Loyalty points** kholen aur **Loyalty points den** on karen. Gahak jo raqam dete hain us par points kamate hain aur baad ke bill mein un se raqam kam karwate hain.
 

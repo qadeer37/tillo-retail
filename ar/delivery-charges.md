@@ -1,8 +1,8 @@
 # كيف أضيف رسوم التوصيل إلى الفاتورة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/delivery-charges
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/delivery-charges
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في **بيع** اضغط **التوصيل** تحت الأصناف، واكتب المبلغ، واضغط **تم**. يُضاف إلى الإجمالي ويُطبع في سطر مستقل.
 

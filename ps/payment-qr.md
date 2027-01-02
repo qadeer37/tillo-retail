@@ -1,8 +1,8 @@
 # په QR (راست، جاز کېش، ایزي پیسه یا بانک) پیسې څنګه واخلو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/payment-qr
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/payment-qr
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسې واخلئ** ووهئ، بیا **QR / بټوه**. په لومړي ځل خپل بانک یا بټوه وټاکئ او د حساب شمېره یو ځل ولیکئ. له دې وروسته Tillo هغه QR ښیي چې د بل پیسې پکې وي او پېرودونکی یې له هر بانک یا بټوې اپ څخه ورکوي.
 

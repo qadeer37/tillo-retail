@@ -1,24 +1,25 @@
 # How do I know who has my bottles, and their security?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/bottles-and-security
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/bottles-and-security
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Deliveries** tap **Bottles** (a gas agency has **Cylinders**). You see how many each customer has, the security they gave and what is still due. Every delivery and every empty taken back is counted by itself.
 
 ## Steps
 
-1. Tap **Bottles**. At the top: how many are with customers, and the security you hold.
-   ![Tillo screen: “Bottles” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-027a3b11.webp)
-   ![Tillo screen: Bottles, cylinders and security](https://tillopro.com/help/img/en/round-jars-c8b97733.webp)
-2. Tap a customer to see every bottle given and taken back.
-   ![Tillo screen: Bottles, cylinders and security](https://tillopro.com/help/img/en/round-jar-5e20b9d3.webp)
+1. Tap **Bottles**. At the top: how many are with customers, and the security you hold. Under it, each rider and how many his customers have.
+   ![Tillo screen: “Bottles” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-17e28ab9.webp)
+   ![Tillo screen: Bottles, cylinders and security](https://tillopro.com/help/img/en/round-jars-2ec7ede0.webp)
+2. Tap the rider, then a customer to see every bottle given and taken back. You can also type the customer's name at the top.
+   ![Tillo screen: “Bright School” (in the middle) marked](https://tillopro.com/help/img/en/round-jars-rider-4356c869.webp)
+   ![Tillo screen: Bottles, cylinders and security](https://tillopro.com/help/img/en/round-jar-8039af4e.webp)
 3. Giving bottles on security: tap **Give more**, type how many, and choose **Paid now**, **A part**, **Later** or **Free**.
-   ![Tillo screen: “Give more” (at the top) marked](https://tillopro.com/help/img/en/round-jar-8b8dccf8.webp)
-   ![Tillo screen: “Paid now” (at the bottom) marked](https://tillopro.com/help/img/en/round-jar-give-c55ab18c.webp)
+   ![Tillo screen: “Give more” (at the top) marked](https://tillopro.com/help/img/en/round-jar-12e42ad5.webp)
+   ![Tillo screen: “Paid now” (at the bottom) marked](https://tillopro.com/help/img/en/round-jar-give-61e319b3.webp)
 4. When they return them for good, tap **Take back**. Tillo fills in the security to give back.
-   ![Tillo screen: “Take back” (in the middle) marked](https://tillopro.com/help/img/en/round-jar-26c48fa3.webp)
-   ![Tillo screen: “4000” (at the bottom) marked](https://tillopro.com/help/img/en/round-jar-back-6633c601.webp)
+   ![Tillo screen: “Take back” (in the middle) marked](https://tillopro.com/help/img/en/round-jar-41ec8061.webp)
+   ![Tillo screen: “4000” (at the bottom) marked](https://tillopro.com/help/img/en/round-jar-back-3f5a1b06.webp)
 
 ## Good to know
 

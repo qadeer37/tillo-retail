@@ -1,8 +1,8 @@
 # كيف أسجّل مصروفات المحل؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/expenses
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/expenses
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الحساب**، وافتح **المصروفات** واضغط **مصروف**. اختر نوع المصروف، واكتب المبلغ، وحدّد إن دُفع من الصندوق أو من البنك، ثم احفظ.
 

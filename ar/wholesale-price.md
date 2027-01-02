@@ -1,8 +1,8 @@
 # كيف أحتفظ بسعر للتجزئة وسعر للجملة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/wholesale-price
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اكتب **سعر الجملة** على المنتج. وفي **بيع** اضغط **جملة** أعلى الفاتورة، فيتحوّل كل صنف إلى سعر الجملة الخاص به.
 
@@ -17,6 +17,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## معلومات مفيدة
 
 - المنتج الذي ليس له سعر جملة يُباع بسعره العادي.
+
+## أسئلة أخرى
+
+### هل يمكن أن يكون صنف واحد بسعر الجملة وباقي الفاتورة بالتجزئة؟
+
+نعم. شغّل **تجزئة أو جملة لكل منتج** في **المزيد** ثم **الإعدادات**. عندها يظهر على كل صنف في الفاتورة بأي سعر هو. اضغطه ليتغيّر سعر ذلك الصنف وحده. وإن لم يكن له سعر جملة سألك Tillo عنه وحفظه.
 
 ## أدلة ذات صلة
 
@@ -34,6 +40,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | المنتجات | Products |
 | حفظ المنتج | Save product |
 | تجزئة | Retail |
+| تجزئة أو جملة لكل منتج | Retail or wholesale on each item |
+| المزيد | More |
+| الإعدادات | Settings |
 
 ## Support
 

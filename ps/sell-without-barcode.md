@@ -1,8 +1,8 @@
 # کوم توکی چې بارکوډ نه لري، څنګه یې وپلورو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې **توکی ولټوئ** ووهئ او د نوم یوه برخه ولیکئ، یا یې له **لېست** وټاکئ. کوم توکي چې ټوله ورځ پلورل کېږي، ستوری ورته ولګوئ، بیا به د پلور پر سکرین پاتې وي او په یوه ټک به پر بل راځي.
 

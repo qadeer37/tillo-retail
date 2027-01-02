@@ -1,8 +1,8 @@
 # How do I print barcode or price labels for my products?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/barcode-labels
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/barcode-labels
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Products** and tap the label button beside **Count stock**. Pick the products and how many labels of each, then print. Items without a barcode get one of your shop's own.
 

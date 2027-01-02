@@ -1,8 +1,8 @@
 # گراهڪ مال واپس آڻي ته ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/return-goods
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/return-goods
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل کوليو، **واپسي** دٻايو، جيڪي شيون واپس آيون انهن تي + دٻايو ۽ محفوظ ڪريو. رقم گلي مان يا گراهڪ جي کاتي مان گهٽجي وڃي ٿي، ۽ مال اسٽاڪ ۾ واپس اچي ٿو.
 

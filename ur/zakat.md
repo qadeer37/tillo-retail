@@ -1,8 +1,8 @@
 # ٹلو میری زکوٰۃ کا حساب کیسے لگاتا ہے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/zakat
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **زکوٰۃ** کھولیں۔ ٹلو گلہ، اسٹاک، لینے والا ادھار اور بینک کی رقم جمع کرتا ہے، جو آپ نے دینا ہے وہ نکالتا ہے، اور نصاب سے اوپر ہو تو 2.5% بتاتا ہے۔ ہر لائن آپ بدل سکتے ہیں۔
 

@@ -1,8 +1,8 @@
 # د یوه توکي سټاک غلط دی. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/fix-stock
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکی خلاص کړئ او **سټاک سم کړئ** ووهئ. **ور زیاتول** یا **کم کړئ** وټاکئ، ولیکئ چې څومره او ولې، او خوندي یې کړئ. د دې لپاره چې پوه شئ ولې غلط شوی، **د توکي کاته** ووهئ.
 
@@ -19,7 +19,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### زما سټاک ولې غلط دی یا له صفر څخه کم دی؟
 
-ډېر ځله مال د پېرود له لیکلو مخکې پلورل شوی وي، یا دوه ځله لیکل شوی وي. په **د توکي کاته** کې د هغه توکي هر پلور، پېرود او بدلون، له هغه وروسته سټاک سره، لیکلی وي.
+ډېر ځله مال د پېرود له لیکلو مخکې پلورل شوی وي، یا دوه ځله لیکل شوی وي. په **د توکي کاته** کې د هغه توکي هر پلور، پېرود او بدلون، له هغه وروسته سټاک سره، لیکلی وي. که نه غواړئ چې له صفر څخه کم شي، په **نور**، **ترتیبات** کې **له سټاک څخه زیات مه پلورئ** چالان کړئ.
 
 ### د تېرې نېټې یا خراب مال څنګه وباسم؟
 
@@ -35,6 +35,7 @@ Tillo یوازې د هغو توکو سټاک شمېري چې په **اوس په 
 
 ## اړوند لارښودونه
 
+- [څنګه سټاک پرې نږدم چې له صفر څخه کم شي؟](https://tillopro.com/help/ps/stock-limit.md)
 - [خپل سټاک څنګه وشمېرم او له Tillo سره یې برابر کړم؟](https://tillopro.com/help/ps/count-stock.md)
 - [له سپلایر څخه پېرل شوی مال (پېرود) څنګه ولیکو؟](https://tillopro.com/help/ps/add-purchase.md)
 - [څنګه وګورم چې څه کمېږي او زما سټاک څومره ارزښت لري؟](https://tillopro.com/help/ps/low-stock-and-value.md)
@@ -48,6 +49,9 @@ Tillo یوازې د هغو توکو سټاک شمېري چې په **اوس په 
 | کم کړئ | Reduce |
 | د توکي کاته | Product ledger |
 | توکي | Products |
+| نور | More |
+| ترتیبات | Settings |
+| له سټاک څخه زیات مه پلورئ | Don't sell more than the stock |
 | حساب | Hisaab |
 | اوس په سټاک کې | In stock now |
 

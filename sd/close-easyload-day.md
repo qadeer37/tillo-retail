@@ -1,8 +1,8 @@
 # رات جو لوڊ، جاز ڪيش ۽ نقدي ڪيئن ملايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/close-easyload-day
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/close-easyload-day
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **لوڊ ۽ رقم** تي **ڏينهن بند ڪريو** دٻايو. هر سم ۽ اڪائونٽ ۾ هاڻي ڪيترو آهي اهو لکو، ۽ گلي جي نقدي به. Tillo يڪدم ٻڌائي ٿو ته ڇا گهٽ آهي، ڇا وڌيڪ آهي ۽ ڪيترو ڪمايو.
 

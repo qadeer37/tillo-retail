@@ -1,8 +1,8 @@
 # څنګه ولیکم چې پېرودونکی څومره اخلي او په کومو ورځو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/regular-delivery
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **سپارل** کې **پېرودونکی ولیکئ** ووهئ او پېرودونکی وټاکئ. ولیکئ څومره اخلي او په کومو ورځو، بیا **خوندي کړئ** ووهئ. تر دې وروسته د هغو ورځو په لېست کې پخپله راځي.
 

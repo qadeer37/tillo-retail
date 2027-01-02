@@ -1,8 +1,8 @@
 # Aik phone ke bill doosre par nahi aa rahe. Kya karun?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/phones-not-syncing
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/phones-not-syncing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Dono phones par internet chalayen aur Tillo kholen. **Aur**, **Phones aur computer** mein har phone ke neeche **Sync hua** likha hona chahiye. Internet ke baghair bane bill phone ke dobara online hote hi chale jate hain.
 

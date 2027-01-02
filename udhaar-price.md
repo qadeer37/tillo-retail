@@ -1,25 +1,27 @@
 # How do I charge a different price on udhaar?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/udhaar-price
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/udhaar-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-Switch on **Udhaar price** in **More**, **Settings**, and type each product's udhaar price on its page. When you put a bill on udhaar, Tillo uses the udhaar prices by itself.
+Switch on **Udhaar price** in **More**, **Settings**, and type each product's udhaar price on its page. To sell at those prices, tap **Udhaar** above the bill.
 
 ## Steps
 
 1. Tap **More**, then **Settings**, and switch on **Udhaar price**. It is off until you do.
-   ![Tillo screen: “Udhaar price” (at the bottom) marked](https://tillopro.com/help/img/en/udhaar-price-on-71fca205.webp)
+   ![Tillo screen: “Udhaar price” (at the bottom) marked](https://tillopro.com/help/img/en/udhaar-price-on-8322e87a.webp)
 2. Open **Products**, tap the product, type its **Udhaar price** and tap **Save product**.
    ![Tillo screen: “590” (in the middle on the right) marked](https://tillopro.com/help/img/en/product-udhaar-b84dcf55.webp)
-3. Make the bill and tap **Pay**. Tap **Udhaar**: the bill moves to its udhaar prices, and the screen says how much more it comes to.
-   ![Tillo screen: “Udhaar” (at the top), “Udhaar prices” (at the top) marked](https://tillopro.com/help/img/en/pay-udhaar-price-7333b2c0.webp)
-4. Choose the customer and tap **Complete sale**. The next bill starts on **Retail** again.
+3. When you sell, tap **Udhaar** above the bill, beside **Wholesale**. The items move to their udhaar prices.
+   ![Tillo screen: “Udhaar” (in the middle) marked](https://tillopro.com/help/img/en/sell-udhaar-42fa3379.webp)
+4. Tap **Pay**. The payment screen opens on **Udhaar** and says how much more the bill comes to.
+   ![Tillo screen: “Udhaar prices” (at the top) marked](https://tillopro.com/help/img/en/pay-udhaar-price-4aa17c5c.webp)
+5. Choose the customer and tap **Complete sale**. The next bill starts on **Retail** again.
 
 ## Good to know
 
+- Only that button above the bill changes the prices. Tapping **Udhaar** on the payment screen leaves them as they are.
 - A product with no udhaar price sells at its normal price.
-- To see the udhaar prices before you finish, tap **Udhaar** above the bill, beside **Wholesale**.
 - A carton can have an udhaar price too. Leave it as Tillo works it out from one piece, or type your own.
 - In the UAE some of these buttons have other names: “Udhaar” is “On credit”.
 
@@ -27,15 +29,15 @@ Switch on **Udhaar price** in **More**, **Settings**, and type each product's ud
 
 ### Can I give one customer udhaar at the normal price?
 
-Yes. On the payment screen switch off **Udhaar prices** for that bill.
+Yes. Leave the bill on **Retail**, tap **Pay** and choose **Udhaar** there.
 
 ### The customer paid in cash after all. What do I do?
 
-Tap **Cash**. The bill goes back to its normal prices by itself.
+Tap **Cash** and switch off **Udhaar prices**. The bill goes back to its normal prices.
 
 ### Do the prices on a wholesale customer's bill change too?
 
-Not by themselves. Switch on **Udhaar prices** on the payment screen if you want them to.
+Only when you tap **Udhaar** above the bill. An item with no udhaar price stays at its wholesale price.
 
 ## Related guides
 
@@ -50,16 +52,16 @@ Not by themselves. Switch on **Udhaar prices** on the payment screen if you want
 | Udhaar price | Udhaar price | ادھار قیمت | Udhaar qeemat | اڌار قيمت | د پور بیه | سعر الآجل |
 | More | More | مزید | Aur | وڌيڪ | نور | المزيد |
 | Settings | Settings | سیٹنگز | Settings | سيٽنگون | ترتیبات | الإعدادات |
+| Udhaar | Udhaar | ادھار | Udhaar | اڌار | پور | آجل |
 | Products | Products | سامان | Saman | شيون | توکي | المنتجات |
 | Save product | Save product | پروڈکٹ محفوظ کریں | Product save karen | شيءِ محفوظ ڪريو | توکی خوندي کړئ | حفظ المنتج |
+| Wholesale | Wholesale | تھوک | Thok | هول سيل | عمده | جملة |
 | Pay | Pay | پیسے لیں | Paise len | پئسا وٺو | پیسې واخلئ | الدفع |
 | Udhaar | On credit | ادھار | Udhaar | اڌار | پور | آجل |
 | Complete sale | Complete sale | سیل مکمل کریں | Sale mukammal karen | وڪرو مڪمل ڪريو | پلور بشپړ کړئ | إتمام البيع |
 | Retail | Retail | پرچون | Parchoon | پرچون | پرچون | تجزئة |
-| Udhaar | Udhaar | ادھار | Udhaar | اڌار | پور | آجل |
-| Wholesale | Wholesale | تھوک | Thok | هول سيل | عمده | جملة |
-| Udhaar prices | Udhaar prices | ادھار قیمتیں | Udhaar qeematen | اڌار قيمتون | د پور بیې | أسعار الآجل |
 | Cash | Cash | نقد | Cash | نقد | نغدې | نقدًا |
+| Udhaar prices | Udhaar prices | ادھار قیمتیں | Udhaar qeematen | اڌار قيمتون | د پور بیې | أسعار الآجل |
 
 ## Support
 

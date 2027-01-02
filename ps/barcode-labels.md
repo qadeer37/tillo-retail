@@ -1,8 +1,8 @@
 # د خپلو توکو لپاره د بارکوډ یا بیې لیبلونه څنګه چاپ کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/barcode-labels
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/barcode-labels
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او د **سټاک وشمېرئ** تر څنګ د لیبل تڼۍ ووهئ. توکي او د هر یوه لیبلونه وټاکئ، بیا چاپ کړئ. کوم توکی چې بارکوډ نه لري، ستاسو د دوکان خپل بارکوډ ورته جوړېږي.
 

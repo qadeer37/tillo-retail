@@ -1,8 +1,8 @@
 # Jis cheez par barcode nahi, use kaise bechen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** par **Product talash karen** daba kar naam ka kuch hissa likhen, ya **List** mein se chunen. Jo cheezen sara din bikti hain unhen star laga den, phir wo Sell screen par hi rahengi aur aik tap mein bill par aayengi.
 

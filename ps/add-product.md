@@ -1,8 +1,8 @@
 # په Tillo Khata کې نوی توکی څنګه زیات کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-product
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/add-product
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او **توکی** ووهئ. بارکوډ سکین یا ولیکئ، نوم او **د پلور بیه** ولیکئ، او **خوندي کړئ** ووهئ. یوازې نوم ضروري دی.
 

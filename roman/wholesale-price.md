@@ -1,8 +1,8 @@
 # Parchoon aur thok ki alag qeematen kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen, har cheez thok qeemat par aa jayegi.
 
@@ -17,6 +17,12 @@ Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen,
 ## Yaad rakhen
 
 - Jis product ki thok qeemat na ho wo apni aam qeemat par bikti hai.
+
+## Mazeed sawal
+
+### Kya bill ki ek cheez thok par aur baqi parchoon par ho sakti hain?
+
+Ji haan. **Aur**, phir **Settings** mein **Har cheez par parchoon ya thok** on karen. Phir bill ki har cheez par likha aata hai ke wo kis qeemat par hai. Use dabayen to sirf usi cheez ki qeemat badalti hai. Thok qeemat na likhi ho to Tillo pooch kar save kar leta hai.
 
 ## Milte julte guide
 
@@ -34,6 +40,9 @@ Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen,
 | Saman | Products |
 | Product save karen | Save product |
 | Parchoon | Retail |
+| Aur | More |
+| Settings | Settings |
+| Har cheez par parchoon ya thok | Retail or wholesale on each item |
 
 ## Support
 

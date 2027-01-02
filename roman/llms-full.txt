@@ -389,6 +389,12 @@ Product kholen aur **Packing** mein pack shamil karen: naam, andar kitne hain, a
 - Stock danon mein gina jata hai. 24 wala 1 carton bechne se stock mein se 24 dane kam hote hain.
 - Medical store mein dawa ke liye patte aur dabbe mein goliyon ke khane pehle se hote hain.
 
+### Mazeed sawal
+
+#### Tel litre aur chawal kilo ke hisaab se bechta hun. Kya pata chal sakta hai ke kitne can ya boriyan hain?
+
+Ji haan. Product ke page par **Packing** mein pack shamil karen, jaise Can, aur likhen andar kitne litre hain: 16. Phir Tillo jahan bhi stock dikhata hai, dono batata hai: 53 L, aur 3 Can + 5 L.
+
 https://tillopro.com/help/roman/cartons-and-packs
 
 ## Bill par riayat (discount) kaise den?
@@ -586,38 +592,45 @@ Product par **Thok qeemat** likhen. **Becho** par bill ke upar **Thok** dabayen,
 
 - Jis product ki thok qeemat na ho wo apni aam qeemat par bikti hai.
 
+### Mazeed sawal
+
+#### Kya bill ki ek cheez thok par aur baqi parchoon par ho sakti hain?
+
+Ji haan. **Aur**, phir **Settings** mein **Har cheez par parchoon ya thok** on karen. Phir bill ki har cheez par likha aata hai ke wo kis qeemat par hai. Use dabayen to sirf usi cheez ki qeemat badalti hai. Thok qeemat na likhi ho to Tillo pooch kar save kar leta hai.
+
 https://tillopro.com/help/roman/wholesale-price
 
 ## Udhaar par alag qeemat kaise lagayen?
 
-**Aur**, **Settings** mein **Udhaar qeemat** on karen, aur har product ke page par us ki udhaar qeemat likhen. Bill udhaar par dalen to Tillo khud udhaar qeematen laga deta hai.
+**Aur**, **Settings** mein **Udhaar qeemat** on karen, aur har product ke page par us ki udhaar qeemat likhen. In qeematon par bechne ke liye bill ke upar **Udhaar** dabayen.
 
 ### Tareeqa
 
 1. **Aur**, phir **Settings** dabayen, aur **Udhaar qeemat** on karen. Shuru mein ye band hoti hai.
 2. **Saman** kholen, product par tap karen, **Udhaar qeemat** likhen aur **Product save karen** dabayen.
-3. Bill banayen aur **Paise len** dabayen. Phir **Udhaar** dabayen: bill udhaar qeematon par aa jayega, aur screen batayegi ke kitne zyada bane.
-4. Gahak chunen aur **Sale mukammal karen** dabayen. Agla bill phir **Parchoon** se shuru hoga.
+3. Bechte waqt bill ke upar **Thok** ke sath **Udhaar** dabayen. Cheezen apni udhaar qeematon par aa jayen gi.
+4. **Paise len** dabayen. Payment ki screen **Udhaar** par khulegi aur batayegi ke kitne zyada bane.
+5. Gahak chunen aur **Sale mukammal karen** dabayen. Agla bill phir **Parchoon** se shuru hoga.
 
 ### Yaad rakhen
 
+- Qeematen sirf bill ke upar wale isi button se badalti hain. Payment ki screen par **Udhaar** dabane se qeematen wohi rehti hain.
 - Jis product ki udhaar qeemat na ho wo apni aam qeemat par bikti hai.
-- Udhaar qeematen pehle dekhni hon to bill ke upar **Thok** ke sath **Udhaar** dabayen.
 - Carton ki bhi udhaar qeemat ho sakti hai. Tillo aik piece ki qeemat se khud nikal deta hai, chahen to apni likhen.
 
 ### Mazeed sawal
 
 #### Kya kisi aik gahak ko aam qeemat par udhaar de sakte hain?
 
-Ji haan. Payment ki screen par us bill ke liye **Udhaar qeematen** band kar den.
+Ji haan. Bill ko **Parchoon** par rehne den, **Paise len** dabayen aur wahan **Udhaar** chunen.
 
 #### Gahak ne baad mein naqad de diya to kya karen?
 
-**Cash** dabayen. Bill khud apni aam qeematon par wapas aa jayega.
+**Cash** dabayen aur **Udhaar qeematen** band kar den. Bill apni aam qeematon par wapas aa jayega.
 
 #### Kya thok wale gahak ke bill ki qeematen bhi badalti hain?
 
-Khud nahi badaltin. Badalni hon to payment ki screen par **Udhaar qeematen** on karen.
+Sirf tab jab aap bill ke upar **Udhaar** dabayen. Jis cheez ki udhaar qeemat na ho wo thok qeemat par hi rehti hai.
 
 https://tillopro.com/help/roman/udhaar-price
 
@@ -770,6 +783,10 @@ Google Play se Tillo Khata update karen, phir ye line receipt par nahi chhapegi.
 
 Ji haan. **Print settings** mein **Raseed ka design** ke neeche **Design 1** ya **Design 2** par tap karen. Dono mein aap ki dukan ka naam dikhta hai. Phir har receipt isi design mein chhapegi, aap ke sab phones aur computer par.
 
+#### Kya bill par gahak ka phone number aata hai?
+
+Ji haan, jab us ka number likha hua ho. **Khata** mein gahak kholen, upar pencil dabayen aur number likhen. Ye receipt, A4 bill aur quotation par us ke naam ke sath chhapta hai.
+
 https://tillopro.com/help/roman/receipt-settings
 
 ## Bill A4 ya A5 kaghaz par kaise print karen ya bhejen?
@@ -906,6 +923,32 @@ Ji haan. Excel mein har tasveer us ki product ki line par rakhen, ya Picture ke 
 
 https://tillopro.com/help/roman/import-products
 
+## Naam ki spelling maloom na ho to product kaise dhoondun?
+
+Jaise bolte hain waise likh den, Urdu, English ya Roman mein. Spelling jaisi bhi ho, Tillo naam dhoond leta hai: namk, namak aur نمک se aik hi cheez milti hai. Gahak aur supplier bhi isi tarah milte hain.
+
+### Tareeqa
+
+1. **Saman** mein talash ke khane par tap karen, ya **Becho** par **Product talash karen**, aur naam ke chand harf likhen.
+2. Product par tap karen. Jo sab se ziada milti hai wo sab se upar hoti hai.
+3. **Khata** mein gahak ya supplier ka naam bhi isi tarah likhen.
+
+### Yaad rakhen
+
+- Product apne barcode, item code ya category se bhi mil jati hai.
+
+### Mazeed sawal
+
+#### Bohat si products aa jati hain.
+
+Aik lafz aur likhen, jaise company ka naam ya size: cooking oil 5.
+
+#### Cheez dukan mein hai magar talash mein nahi aati.
+
+Naam ka chhota hissa likhen. Phir bhi na aaye to wo kisi aur naam se save hai: use us ki category mein dhoonden, kholen aur naam theek kar den.
+
+https://tillopro.com/help/roman/search
+
 ## Product ki qeemat ya khareed qeemat kaise badlen?
 
 **Saman** kholen, product par tap karen, nayi **Bechne ki qeemat** ya **Khareed qeemat** likhen aur **Product save karen** dabayen. Purane billon mein purani qeemat hi rehti hai.
@@ -959,6 +1002,34 @@ Yehi karen aur supplier khali chhor den, ya product khol kar **Stock theek karen
 
 https://tillopro.com/help/roman/add-purchase
 
+## Dawai ke distributor ke bill se sales tax, further tax aur advance tax kaise likhen?
+
+Pharmacy mein **Khareedari** ke bill par cheez kholen, **Sales tax** dabayen aur wohi chunen jo supplier ke bill par hai: 18%, M.R.P. ka 18% ya 1%. Advance tax (236H) cheezon ke neeche lagta hai. Phir kul raqam kaghaz wale bill jitni ho jati hai.
+
+### Tareeqa
+
+1. Maal **Khareedari** ke bill par dalen aur jis cheez par tax hai use dabayen. Phir **Sales tax** dabayen.
+2. Bill wala tax chunen. M.R.P. ke 18% ke liye bill par likhi aik adad ki M.R.P. bhi likhen. Koi doosra tax ho to **Koi aur** daba kar rupay likhen.
+3. Bill par **Further tax** ho to wo bhi isi tarah chunen.
+4. Cheezon ke neeche **Advance tax (WHT)** dabayen aur filer ke liye 0.5% ya non-filer ke liye 2.5% chunen.
+5. Dekh len ke kul raqam kaghaz wale bill jitni hai, phir **Stock mein dalen** dabayen.
+
+### Yaad rakhen
+
+- Sales tax aur further tax maal ki laagat mein shamil hain, is liye munafe mein gine jate hain. Agli baar wohi cheez khareeden to us ka tax pehle se laga hoga.
+
+### Mazeed sawal
+
+#### Tillo ka 18% bill se nahi mil raha.
+
+Jin cheezon par retail price chhapi hoti hai un par tax usi price par lagta hai, aap ke rate par nahi. M.R.P. ka 18% chunen aur bill wali M.R.P. likhen.
+
+#### Kya advance tax (236H) bhi laagat mein shamil hai?
+
+Nahi. Ye aap ka apna peshgi income tax hai, is liye Tillo ise alag rakhta hai. **Reports** mein **Khareedari par diya tax** dikhati hai ke kitna ada kiya.
+
+https://tillopro.com/help/roman/supplier-bill-tax
+
 ## Kisi product ka stock ghalat hai. Kaise theek karun?
 
 Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chunen, tadad aur wajah likhen aur save karen. Ghalti ki wajah dekhni ho to **Product khata** dabayen.
@@ -973,7 +1044,7 @@ Product kholen aur **Stock theek karen** dabayen. **Dalen** ya **Nikalen** chune
 
 #### Stock ghalat ya minus mein kyun hai?
 
-Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **Product khata** mein us product ki har sale, khareedari aur tabdeeli us ke baad ke stock ke sath likhi hoti hai.
+Aam taur par maal likhne se pehle bech diya gaya, ya do baar likh diya gaya. **Product khata** mein us product ki har sale, khareedari aur tabdeeli us ke baad ke stock ke sath likhi hoti hai. Minus se rokna ho to **Aur**, **Settings** mein **Stock se zyada na bechen** on karen.
 
 #### Expiry wala ya kharab maal kaise nikalun?
 
@@ -988,6 +1059,39 @@ Tillo sirf un products ka stock ginta hai jin ke **Abhi stock** mein tadad likhi
 Product kholen aur **Product khata** dabayen. Is mein shuru ka stock, har sale mein kitna gaya, har khareedari mein kitna aaya, aur har ek ke baad ka baqaya hota hai. Isi page se print karen ya WhatsApp par bhejen.
 
 https://tillopro.com/help/roman/fix-stock
+
+## Stock ko minus mein jane se kaise rokun?
+
+**Aur**, **Settings** mein **Stock se zyada na bechen** on karen. Phir dukan ke kisi phone ya computer par koi cheez bill mein stock se ziada nahi aayegi.
+
+### Tareeqa
+
+1. Main phone par **Aur**, phir **Settings** dabayen, aur **Stock se zyada na bechen** on karen. Shuru mein ye band hoti hai.
+2. Pehle ki tarah bechen. Koi cheez stock se ziada dalenge to Tillo batayega ke kitni baqi hai, aur wo bill mein nahi aayegi.
+3. Dukan mein is se ziada maujood ho to wahin **Stock mein dalen** dabayen, jitni aur hain wo tadad likhen aur save karen. Phir wo bill mein aa jayegi.
+4. Kisi bill mein pehle se ziada ho, jaise hold wala bill, to us cheez ke neeche laal rang mein likha hoga. **Paise len** dabayen to nazar aa jayega ke kya kam hai. Us ka stock dalen, ya **Sirf wo rakhen jo stock mein hai** dabayen.
+
+### Yaad rakhen
+
+- Jin products ke **Abhi stock** mein kuch nahi likha wo pehle ki tarah bikti hain, kyunke Tillo un ka stock nahi ginta.
+- Gahak ka wapas laya maal ho ya quotation banani ho to **Wapsi ya quotation ke liye: bill mein dalen** dabayen.
+- Do phone baghair internet ke hon to aik ko doosre ki sale ka pata nahi hota. Aakhri piece dono se bik sakta hai.
+
+### Mazeed sawal
+
+#### Bohat si products par “Stock khatam” aa raha hai, magar maal maujood hai.
+
+Un ka stock likha nahi gaya, ya jitna dala us se ziada bika. **Saman** kholen, upar **Stock khatam** dabayen, aur har aik ko **Stock theek karen** se theek karen.
+
+#### Ab khareedari delete kyun nahi ho rahi?
+
+Us ka kuch maal bik chuka hai, is liye stock zero se kam ho jata. Pehle stock dalen, ya itni der ke liye ye setting band kar den.
+
+#### Ye setting mere phone par nahi hai.
+
+Ye sirf dukan ke main phone par hoti hai, aur sab phones par kaam karti hai.
+
+https://tillopro.com/help/roman/stock-limit
 
 ## Apna stock gin kar Tillo se kaise milayen?
 
@@ -1104,7 +1208,7 @@ https://tillopro.com/help/roman/add-customer
 
 1. **Khata** dabayen aur gahak par tap karen.
 2. Neeche hara button **Wasool hue** dabayen.
-3. Raqam likhen, ya poore baqaya par tap karen. Naqad ya QR chunen, phir **Save karen** dabayen.
+3. Raqam likhen, ya poore baqaya par tap karen. Naqad, QR ya cheque chunen, phir **Save karen** dabayen.
 
 ### Yaad rakhen
 
@@ -1126,6 +1230,39 @@ Laal button **Diye** dabayen, raqam likhen, aur batayen ke naqad diya ya nahi.
 Ji haan. Raqam wusool karen ya udhaar den, save karne se pehle **Note likhen** dabayen. Aap jo likhenge wohi parchi par chhapay ga, kaghaz par bhi aur WhatsApp par bhi.
 
 https://tillopro.com/help/roman/receive-payment
+
+## Gahak ne cheque diya, use kaise likhun aur clear kaise karun?
+
+Gahak ke page par **Wasool hue** dabayen, raqam likhen aur **Cheque** chunen. Baqaya usi waqt kam ho jata hai. Bank se raqam mil jaye to cheque khol kar **Clear ho gaya** dabayen.
+
+### Tareeqa
+
+1. **Khata** kholen, gahak par tap karen, phir **Wasool hue** dabayen.
+2. Raqam likhen aur **Cheque** chunen. Cheque ka number, bank aur us par likhi tareekh likhen. Tareekh aage ki bhi ho sakti hai. Phir **Save karen** dabayen.
+3. Gahak ke page par baqaya ke sath likha hota hai ke kitni raqam ke cheque abhi clear nahi hue.
+4. Bank se raqam mil jaye to cheque ki line par tap karen, **Clear ho gaya** dabayen, aur chunen ke raqam kahan aayi: galle mein ya kisi bank account mein.
+
+### Yaad rakhen
+
+- Sab cheque aik jagah hain. **Khata** mein upar **Cheque jo clear nahi hue** dabayen. Jin ki tareekh aa gayi wo sab se upar hain.
+- Gahak ke cheque ki tareekh aane par Tillo yaad dilata hai, aur aap ke diye hue cheque se aik din pehle.
+- Jab tak cheque clear na karen, us ki raqam galle ya bank mein nahi gini jati.
+
+### Mazeed sawal
+
+#### Bank ne cheque wapas kar diya, ab kya karun?
+
+Cheque kholen aur **Bounce ho gaya** dabayen. Raqam dobara gahak ke khate mein aa jayegi.
+
+#### Kya supplier ko cheque de sakta hun?
+
+Ji haan. Supplier ke page par **Ada kiye** dabayen, raqam likhen aur **Cheque** chunen. Clear ho to batayen ke raqam kis bank account se gayi.
+
+#### Ghalti se clear kar diya.
+
+Cheque dobara kholen aur **Ghalti thi: clear nahi hua** dabayen.
+
+https://tillopro.com/help/roman/cheques
 
 ## Aik entry mein kai raqmen kaise jama karen?
 
@@ -1241,7 +1378,7 @@ https://tillopro.com/help/roman/fix-khata-entry
 
 1. **Khata** dabayen, phir upar **Supplier**. Naya supplier **Supplier** se shamil karen.
 2. Supplier par tap karen, har khareedari aur payment us ke baad ke baqaya ke sath dikhegi.
-3. **Ada kiye** dabayen, raqam likhen, naqad ya bank chunen aur save karen. Naqad galle se kam ho jata hai.
+3. **Ada kiye** dabayen, raqam likhen, naqad, bank ya cheque chunen aur save karen. Naqad galle se kam ho jata hai.
 4. Us se aaya maal likhne ke liye **Khareedari karen** dabayen.
 
 ### Mazeed sawal
@@ -1374,11 +1511,15 @@ Jo cheezen bikin un mein se kisi ki khareed qeemat nahi thi. Products par kharee
 
 #### Munafa bohat ziada ya bohat kam hai.
 
-Biki hui cheezon ki khareed qeemat dekhen: aksar aik dane ki jagah poore carton ki qeemat likhi hoti hai. **Reports** mein **Munafa** dikhata hai kin products aur billon mein faida ya nuqsan hua.
+Biki hui cheezon ki khareed qeemat dekhen: aksar aik dane ki jagah poore carton ki qeemat likhi hoti hai. **Reports** mein **Item wise munafa** aur **Bill wise munafa** dikhati hain ke kin products aur billon mein faida ya nuqsan hua.
 
 #### Purani tareekhen kahan dekhun?
 
 **Mahina** ke sath calendar ka button dabayen aur aik ya ziada din chunen.
+
+#### QR ya Cash meri sale se ziada kyun hai?
+
+Khate par wasool hui raqam bhi wahin gini jati hai, jis tarah wo aayi ho, aur Udhaar mein se kam ho jati hai. Teeno khane mil kar aap ki sale bante hain.
 
 https://tillopro.com/help/roman/todays-sales-and-profit
 
@@ -1432,25 +1573,37 @@ List mein us par tap karen, badal kar save karen, ya **Kharch delete karen** dab
 
 https://tillopro.com/help/roman/expenses
 
-## Reports kaise dekhen, aur PDF ya Excel mein kaise len?
+## Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?
 
-**Aur**, **Reports** mein sale, munafa, products, stock, khareedari, khata aur kharchon ki reports hain. Report print karen ya PDF bana kar WhatsApp karen. Excel ke liye **Aur**, **Data export karen** par jayen.
+**Aur**, **Reports** mein jo report chahiye us par tap karen aur upar din chunen. Phir neeche **Print** dabayen, PDF bhejne ke liye WhatsApp, ya Excel.
 
 ### Tareeqa
 
-1. **Aur** dabayen, phir **Reports**. Jo report chahiye us par tap karen.
-2. Upar din chunen. Kisi din ki lakeer par tap karen to usi din ki tafseel aa jati hai.
-3. Print karne ya PDF bhejne ke liye report ke upar WhatsApp ya print ka button dabayen.
-4. Excel ke liye **Aur**, phir **Data export karen** dabayen. File mein jo chahiye us par tick karen: sale, products, khata waghera.
-5. Koi column nikalna ho to us ke sath **Sab columns** dabayen. Sabz columns file mein jate hain.
-6. Din chunen, phir **File mein save karen** ya **File bhejen** dabayen.
+1. **Aur** dabayen, phir **Reports**. Ziada dekhi jane wali reports upar hain, baqi sab apni surkhiyon ke neeche.
+2. Report par tap karen aur din chunen: **Aaj**, **Is mahine** ya **Tareekhen chunen**. Bohat si reports aik gahak ya aik category ki bhi nikal sakti hain.
+3. Upar ki line seedhe lafzon mein batati hai ke kul kya bana, aur total aakhir mein hai. Surkhi par tap karen to usi ke hisaab se tarteeb lagti hai, line par tap karen to us ki tafseel khulti hai.
+4. Print karne ya bhejne ke liye neeche **Print**, WhatsApp ya Excel dabayen.
 
 ### Yaad rakhen
 
-- Jis jis par tick ho, file mein us ki alag sheet banti hai. Tillo aap ka intikhab yaad rakhta hai.
+- Report ke naam ke sath star dabayen to wo list mein sab se upar rehti hai.
+- Receipt wala printer ho to **Print** poochta hai ke kis kaghaz par: poora A4 page, ya mukhtasar, chhote printer par.
+- Excel bhi poochta hai. **Kholen** se file isi phone par Excel, WPS Office ya Google Sheets mein khulti hai. **File bhejen** se WhatsApp par jati hai, ya Google Drive mein rakhi jati hai.
 - Reports aap ke phone par hi banti hain, internet nahi chahiye.
 
 ### Mazeed sawal
+
+#### Chart kahan hain?
+
+**Reports** mein upar **Ek nazar mein** dabayen. Is mahine ki sale, munafa, khata aur bohat kuch chart mein nazar aata hai.
+
+#### Sara data Excel mein kaise nikalun?
+
+**Aur**, phir **Data export karen** dabayen. File mein jo chahiye us par tick karen, din chunen, phir **File mein save karen** ya **File bhejen** dabayen. Har cheez ki alag sheet banti hai.
+
+#### Kya is file se koi column nikal sakta hun?
+
+Ji haan. **Data export karen** par jis cheez par tick kiya us ke sath **Sab columns** dabayen. Sabz columns file mein jate hain.
 
 #### Kya sirf products export ho sakti hain?
 
@@ -1458,13 +1611,58 @@ Ji haan. **Data export karen** par **Sab hatayen** dabayen, phir **Products** pa
 
 https://tillopro.com/help/roman/reports-and-excel
 
+## Mujhe kaun si report chahiye?
+
+Dukandar doosre software mein jo reports dekhte hain, Tillo mein wo unhi naamon se hain: item wise aur bill wise sale, roznamcha, rokar, har party ka khata, stock, khareedari, nafa o nuqsan. **Aur**, **Reports** kholen aur naam ka koi lafz likhen.
+
+### Tareeqa
+
+1. **Aur** dabayen, phir **Reports**, aur koi lafz likhen, jaise sale, stock, khata ya munafa.
+2. Report par tap karen, phir din chunen.
+
+### Yaad rakhen
+
+- Report tab nazar aati hai jab dukan mein us ka kaam ho: tax ki reports tab jab billon par tax lagayen, salesman ki tab jab **Salesman** on ho.
+
+### Mazeed sawal
+
+#### Main ne kya becha?
+
+**Item wise sale** mein har cheez ki tadad, raqam aur wapsi hai, phir riayat aur khalis sale. **Bill wise sale** mein har bill hai, **Rozana sale** mein har din, aur **Gahak wise sale** mein ye ke kis ne kitne ka liya.
+
+#### Kitne litre ya kilo bike?
+
+**Item wise sale** kholen aur **Litre / kilo** dabayen. Tillo cheez ke naam se size parh leta hai, jaise 5 L ya 900 g, aur sab jama kar deta hai.
+
+#### Mujhe kitna munafa hua?
+
+**Nafa o nuqsan** mein sale, maal ki lagat, har kharcha aur jo bacha, sab hai. **Item wise munafa**, **Bill wise munafa** aur **Gahak wise munafa** batati hain ke munafa kahan se aaya.
+
+#### Galle mein kya aaya aur kya gaya?
+
+**Rokar (cash book)** mein sara naqad hai, har line ke baad bachi hui raqam ke sath. **Roznamcha (day book)** mein din ka har kaam hai, aur **Din ka hisaab** mein poora din aik page par.
+
+#### Kis se lene hain, aur kab se?
+
+**Kis se kitne lene hain** mein har gahak ka baqaya hai, aur **Purana udhaar** mein ye ke wo kitna purana hai. **Aik gahak ka khata** mein aik gahak ki har line hai. **Khate par wusooli** wusooli ki report hai.
+
+#### Mere stock mein kya hai?
+
+**Mojooda stock** mein har cheez ki tadad aur maliyat hai. **Stock ki aamad o raft** batati hai ke kya aaya aur kya gaya, **Kam stock: kya khareedna hai** ke kya mangwana hai, **Jo nahi bik rahe** ke raqam kahan phansi hai, aur **Aik item ka khata** aik cheez ka poora hisaab.
+
+#### Main ne kya khareeda, aur kis se?
+
+**Item wise khareedari**, **Bill wise khareedari** aur **Supplier wise khareedari** dekhen. **Khareedari ke purane aur naye rate** batati hai ke kya mehnga hua, aur **Kis ko kitne dene hain** ke kis ko kitne dene hain.
+
+https://tillopro.com/help/roman/which-report
+
 ## Dukan par na hon to sale kaise dekhen?
 
 Online reports on karen, muft hain: **Aur**, **Reports**, **Online reports**. Phir kisi bhi phone ya computer par my.tillopro.com khol kar dukan ke mobile number aur apne password se sign in karen.
 
 ### Tareeqa
 
-1. **Aur**, **Reports**, phir **Online reports** dabayen.
+1. **Aur** dabayen, phir **Reports**. Page ke aakhir mein **Online reports** dabayen.
 2. Dukan ka mobile number likhen, password chunen aur **Online reports on karen** dabayen.
 3. Doosre phone ya computer par my.tillopro.com kholen aur usi number aur password se sign in karen.
 
@@ -1532,6 +1730,10 @@ https://tillopro.com/help/roman/ask-tillo
 #### Kya Google ke baghair copy rakh sakta hoon?
 
 Ji haan. Backup wali screen par **File mein save karen** dabayen, file computer par rakhen ya khud ko WhatsApp kar len.
+
+#### Backup ka Google account kaise badlun?
+
+**Aur** mein **Backup settings** kholen aur **Google account badlen** dabayen. Phone ki list se naya account chunen, ya wahin shamil kar len. Poori dukan usi waqt us mein chali jayegi. Purane backup purane account mein rahenge.
 
 https://tillopro.com/help/roman/google-backup
 
@@ -1701,6 +1903,14 @@ Charges ke sath **Company ki taraf se** dabayen, **Company deti hai** ya **Compa
 
 **Wasool karen** mein **Unke khate mein** dabayen aur gahak chunen. Jab tak aap nahi dete, raqam us ke khate mein usi ki rehti hai.
 
+#### Kya transaction ID, naam aur CNIC likh sakte hain?
+
+Ji haan, agar aap chahen. Save karne se pehle **Transaction ID, naam, CNIC** dabayen. TID likhen, ya poora SMS paste kar den, Tillo us mein se ID le leta hai. Phir jise raqam gayi ya jis se aayi us ka mobile, naam aur CNIC likhen, aur apne gahak ka bhi.
+
+#### Gahak purani raqam ka poochne aaya hai. Use kaise dhoondun?
+
+Din ki list ke upar **Tamam entries** dabayen, aur **Tamam dinon mein talash karen** mein naam, mobile number, CNIC ya TID likhen.
+
 https://tillopro.com/help/roman/send-or-receive-money
 
 ## Rs 1,000 de kar Rs 1,020 ka load milta hai. Ye kaise likhen?
@@ -1831,7 +2041,7 @@ https://tillopro.com/help/roman/regular-delivery
 
 #### Gahak ne phone kar ke ek aur mangwai.
 
-**Order** dabayen, gahak chunen, likhen kitni aur **List mein dalen** dabayen.
+**Order** dabayen, pehle rider chunen, phir gahak. Chahen to seedha gahak ka naam likh len. Likhen kitni aur **List mein dalen** dabayen.
 
 #### Ghalat naam par tick lag gaya.
 
@@ -1845,17 +2055,18 @@ https://tillopro.com/help/roman/todays-deliveries
 
 ## Rider ko delivery ki list kaise den?
 
-**Delivery** mein rider ka naam dabayen taake sirf us ke gahak nazar aayen, phir **List bhejen** dabayen. List mein har naam, pata, phone, kitna dena hai aur kitne paise lene hain sab hota hai. WhatsApp par bhejen ya print karen.
+**Delivery** mein **List bhejen** dabayen aur rider chunen. Us ke jo gahak baqi hain wo list mein hote hain: naam, pata, phone, kitna dena hai aur kitne paise lene hain. WhatsApp par bhejen ya print karen.
 
 ### Tareeqa
 
-1. List ke upar rider ka naam dabayen. Ilaqa bhi daba sakte hain.
-2. **List bhejen** dabayen, phir **WhatsApp par bhejen**.
-3. Gahakon ko us ke raste ki tarteeb mein lana ho to **Delivery ki tarteeb banayen** dabayen. Ek ke baad ek naam dabayen, phir **Save karen** dabayen.
+1. **List bhejen** dabayen, phir rider ka naam. **Sab gahak** se sab ek hi list mein aa jate hain.
+2. Jis gahak ko list mein na rakhna ho use daba kar tick hata den. Phir **WhatsApp par bhejen** dabayen.
+3. Us ke gahakon ko raste ki tarteeb mein lana ho to **Delivery ki tarteeb banayen** dabayen. Ek ke baad ek naam dabayen, phir **Save karen** dabayen.
 
 ### Yaad rakhen
 
 - Printer jura ho to **Print** wahi list kaghaz par deta hai.
+- **Settings** mein rider ke naam ke sath us ka mobile number likha ho to WhatsApp seedha usi ki chat kholta hai.
 - Har gahak ka rider us ki roz ki delivery mein chunen. **Naya rider** se naya rider likhen.
 
 ### Mazeed sawal
@@ -1876,8 +2087,8 @@ https://tillopro.com/help/roman/riders-list
 
 ### Tareeqa
 
-1. **Bottles** dabayen. Sab se upar: gahakon ke paas kitni hain, aur aap ke paas kitni security hai.
-2. Gahak ko dabayen to di gayi aur wapas aayi har bottle nazar aati hai.
+1. **Bottles** dabayen. Sab se upar: gahakon ke paas kitni hain, aur aap ke paas kitni security hai. Us ke neeche har rider aur us ke gahakon ke paas kitni hain.
+2. Rider ko dabayen, phir gahak ko: di gayi aur wapas aayi har bottle nazar aati hai. Chahen to upar seedha gahak ka naam likh len.
 3. Security par bottles deni hon: **Aur den** dabayen, likhen kitni, aur **Abhi di**, **Kuch abhi**, **Baad mein** ya **Muft** chunen.
 4. Gahak bottles hamesha ke liye lauta de to **Wapas len** dabayen. Kitni security lautani hai, Tillo khud likh deta hai.
 
@@ -1909,17 +2120,18 @@ https://tillopro.com/help/roman/bottles-and-security
 
 ## Har gahak ko mahine ka bill kaise bhejen?
 
-**Delivery** mein **Mahine ke bill** dabayen. Har gahak wahan hai: kitna liya aur kitna dena hai. Naam ke samne WhatsApp ka button dabayen to bill chala jata hai, jis par mahine ka har din hota hai.
+**Delivery** mein **Mahine ke bill** dabayen aur rider chunen. Us ka har gahak wahan hai: kitna liya aur kitna dena hai. Naam ke samne WhatsApp ka button dabayen to bill chala jata hai, jis par mahine ka har din hota hai.
 
 ### Tareeqa
 
-1. **Mahine ke bill** dabayen. Teer se mahina badalta hai.
+1. **Mahine ke bill** dabayen. Teer se mahina badalta hai. Rider ko dabayen to us ke gahak nazar aate hain, ya upar gahak ka naam likhen.
 2. Bill dekhne ke liye naam dabayen: calendar par kis din kitna aaya, pichhla baqaya, kitna wasool hua aur kitna dena hai.
 3. Tasveer bhejni ho to **WhatsApp par bhejen** dabayen, ya **PDF bhejen**.
 
 ### Yaad rakhen
 
 - Jo bottles abhi gahak ke paas hain aur us ki security bhi bill par likhi hoti hai.
+- Jis dukan mein rider nahi, wahan sab gahak ek sath nazar aate hain.
 
 ### Mazeed sawal
 
@@ -2132,6 +2344,38 @@ Ji haan. **Catalogs** mein wo product band karen, aur use aik catalog mein dal d
 
 https://tillopro.com/help/roman/store-catalogs
 
+## Apne online store ka naam ya link kaise badlen?
+
+Apni dukan ka naam badlen aur **Save karen** dabayen. Online store par naya naam khud aa jata hai. Phir Tillo store ke link ka poochta hai: naye naam wale link ke liye **Link badlen** dabayen, ya **Purana link rehne den**. Purana link aur QR dono sooraton mein chalte rehte hain.
+
+### Tareeqa
+
+1. **Aur** dabayen, phir sab se upar apni dukan ke naam wale card par tap karen.
+2. **Dukan ka naam** mein naya naam likhen aur **Save karen** dabayen.
+3. Tillo aap ka abhi ka link aur naye naam se bana hua link dikhata hai. Aap koi aur bhi likh sakte hain. **Link badlen** dabayen, ya **Purana link rehne den**.
+4. Naya link apne gahakon ko bhejen. Ye apne QR ke saath **Aur**, **Extras**, **Mera online store** mein hai.
+
+### Yaad rakhen
+
+- Purana link aur QR bhi aap ka store kholte rehte hain, is liye jo pehle bheja ya chhapa tha wo sab chalta hai.
+- Link badalne ke liye internet chahiye. Internet na ho to Tillo aap ke store ke page par dobara poochta hai.
+
+### Mazeed sawal
+
+#### Kya main sirf link badal sakta hun?
+
+Ji haan. **Aur**, **Extras**, **Mera online store**, phir **Aap ka store** kholen, aur **Link badlen** dabayen.
+
+#### Tillo kehta hai ye link kisi aur dukan ka hai.
+
+Har dukan ka link alag hota hai. Tillo us se milta julta aik khali link khud likh deta hai. Wohi rakh len, ya koi aur likhen.
+
+#### Tillo mein meri do dukanen hain. Doosri dukan kholun to kya mera online store badal jata hai?
+
+Nahi. Har dukan ka apna online store hai, apne naam aur apne link ke saath. Dono khule rehte hain, aur dono par order aate hain.
+
+https://tillopro.com/help/roman/store-name-and-link
+
 ## Gahakon ko loyalty points kaise den?
 
 **Aur**, **Loyalty points** kholen aur **Loyalty points den** on karen. Gahak jo raqam dete hain us par points kamate hain aur baad ke bill mein un se raqam kam karwate hain.
@@ -2171,7 +2415,7 @@ Nahi. Ye sirf tax ka hisaab lagata aur chhapta hai. FBR ko report hamara counter
 
 #### Kaise dekhun kitna tax liya?
 
-**Aur**, **Reports**, **Sale** mein **Bills par tax** dekhen.
+**Aur**, **Reports** mein **Sale par tax, har tax alag** kholen. **Sale par tax, bill wise** mein har bill aur us ka tax hai.
 
 https://tillopro.com/help/roman/tax-on-bills
 
@@ -2184,7 +2428,7 @@ https://tillopro.com/help/roman/tax-on-bills
 1. **Aur**, **Settings** mein **Salesman** on karen.
 2. **Salesman sambhalen**, phir **Salesman shamil karen** dabayen. Naam aur commission likhen: sale ka feesad, har cheez par rupay, ya munafa ka feesad.
 3. **Payment** par salesman chunen, ya use apna alag phone de den taake us phone ka har bill usi ka ho.
-4. Commission **Aur**, **Reports**, **Salesman** mein dekhen aur ada karen.
+4. Commission dekhne aur ada karne ke liye **Aur**, **Reports**, **Ek nazar mein**, phir **Salesman** dabayen.
 
 https://tillopro.com/help/roman/salesmen-commission
 
@@ -2264,7 +2508,7 @@ https://tillopro.com/help/roman/phones-not-syncing
 
 1. Dekhen phone par internet hai, phir **Aur**, **Backup settings** kholen.
 2. **Google dobara sign in maang raha hai** likha ho to **Sign in** dabayen aur wohi account chunen.
-3. Google ki jagah bhar gayi ho to Google Drive, Gmail ya Google Photos se purani files ya tasveeren delete karen, ya **Doosra account** se doosra account chunen.
+3. Google ki jagah bhar gayi ho to Google Drive, Gmail ya Google Photos se purani files ya tasveeren delete karen, ya **Google account badlen** se doosra account chunen.
 4. **Abhi backup karen** dabayen aur **Backup ho gaya.** aane ka intezar karen.
 
 ### Yaad rakhen

@@ -1,15 +1,15 @@
 # 20 بوتلوں کا کارڈ پہلے پیسے لے کر کیسے بیچیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/delivery-coupons
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/delivery-coupons
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گاہک کی روز کی ڈیلیوری کھولیں اور **کوپن بیچیں** دبائیں۔ چنیں کتنے، اور لکھیں کتنے پیسے ملے۔ ہر پہنچائی گئی بوتل پر ایک کوپن کم ہوتا ہے، اور ٹلو بتاتا ہے کتنے باقی ہیں۔
 
 ## طریقہ
 
 1. کھاتے میں گاہک کے صفحے پر وہ لائن دبائیں جس میں لکھا ہے کہ وہ کیا لیتا ہے۔
-   ![ٹلو کی اسکرین: «2 × پانی کی بوتل 19 لیٹر · روزانہ» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/round-khata-0462f1cd.webp)
+   ![ٹلو کی اسکرین: «2 × پانی کی بوتل 19 لیٹر · روزانہ» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/round-khata-5369c5ae.webp)
 2. **کوپن** کے نیچے **کوپن بیچیں** دبائیں۔
    ![ٹلو کی اسکرین: «کوپن بیچیں» (نیچے بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-coupons-6e08c84a.webp)
 3. 10، 20، 25، 50 یا 100 دبائیں، یا تعداد لکھیں۔ جتنے پیسے ملے وہ لکھیں اور **کوپن بیچیں** دبائیں۔

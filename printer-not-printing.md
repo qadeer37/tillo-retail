@@ -1,8 +1,8 @@
 # My printer does not print. How do I fix it?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/printer-not-printing
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/printer-not-printing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Check that the printer is on, charged and has paper the right way round, and that the phone's Bluetooth is on. Then open **More**, **Print settings**, tap the printer again and tap **Print a test**.
 
@@ -11,7 +11,7 @@ Check that the printer is on, charged and has paper the right way round, and tha
 1. Switch the printer off and on again. Charge it if its light is weak or blinking.
 2. Check that Bluetooth is on in the phone, and that no other phone is connected to the printer.
 3. In Tillo open **More**, **Print settings** and tap your printer in the list.
-   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-fb813da2.webp)
+   ![Tillo screen: “MPT-II” (at the top) marked](https://tillopro.com/help/img/en/printer-fbc0dbb7.webp)
 4. Tap **Print a test**.
 
 ## More questions

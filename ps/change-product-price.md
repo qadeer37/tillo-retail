@@ -1,8 +1,8 @@
 # د یوه توکي د پلور یا پېر بیه څنګه بدله کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/change-product-price
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/change-product-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ، پر توکي ټک وکړئ، نوې **د پلور بیه** یا **د پېر بیه** ولیکئ او **توکی خوندي کړئ** ووهئ. زاړه بلونه پر زړې بیې پاتې کېږي.
 

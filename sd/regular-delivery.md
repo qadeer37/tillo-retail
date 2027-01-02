@@ -1,8 +1,8 @@
 # ڪيئن لکون ته گراهڪ ڪيترو وٺي ٿو ۽ ڪهڙن ڏينهن ۾؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/regular-delivery
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ڊليوري** ۾ **گراهڪ لکو** دٻايو ۽ گراهڪ چونڊيو. لکو ڪيترو وٺي ٿو ۽ ڪهڙن ڏينهن ۾، پوءِ **محفوظ ڪريو** دٻايو. ان کان پوءِ هو انهن ڏينهن جي لسٽ ۾ پاڻ اچي ٿو.
 

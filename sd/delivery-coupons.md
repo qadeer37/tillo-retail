@@ -1,15 +1,15 @@
 # 20 بوتلن جو ڪارڊ اڳواٽ پئسا وٺي ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/delivery-coupons
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/delivery-coupons
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گراهڪ جي روز جي ڊليوري کوليو ۽ **ڪوپن وڪڻو** دٻايو. چونڊيو ڪيترا، ۽ لکو ڪيترا پئسا مليا. هر پهچايل بوتل تي هڪ ڪوپن گهٽجي ٿو، ۽ Tillo ٻڌائي ٿو ته ڪيترا باقي آهن.
 
 ## طريقو
 
 1. کاتي ۾ گراهڪ جي صفحي تي اها سٽ دٻايو جنهن ۾ لکيل آهي ته هو ڇا وٺي ٿو.
-   ![Tillo جي اسڪرين: «2 × پانی کی بوتل 19 لیٹر · روزانو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/round-khata-142a0eda.webp)
+   ![Tillo جي اسڪرين: «2 × پانی کی بوتل 19 لیٹر · روزانو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/round-khata-b2dba716.webp)
 2. **ڪوپن** جي هيٺان **ڪوپن وڪڻو** دٻايو.
    ![Tillo جي اسڪرين: «ڪوپن وڪڻو» (هيٺ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-coupons-0abfdc0a.webp)
 3. 10، 20، 25، 50 يا 100 دٻايو، يا تعداد لکو. جيترا پئسا مليا سي لکو ۽ **ڪوپن وڪڻو** دٻايو.

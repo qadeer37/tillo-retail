@@ -1,14 +1,14 @@
 # How do I remind a customer to pay on WhatsApp?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/udhaar-reminder
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/udhaar-reminder
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 In **Khata** tap the WhatsApp button beside the customer. Tillo makes a picture with your shop's name and the amount, and opens WhatsApp with the message ready. You tap Send.
 
 ## Steps
 
-1. Tap **Khata**. Tap the WhatsApp button beside a customer who owes you.
+1. Tap **Khata**. Tap the WhatsApp button beside a customer who has to pay you.
    ![Tillo screen: “WhatsApp reminder” (in the middle on the right) marked](https://tillopro.com/help/img/en/khata-27ed6724.webp)
 2. Check the picture and tap **Send on WhatsApp**, or **Send SMS**.
    ![Tillo screen: “Send on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/reminder-f7183771.webp)

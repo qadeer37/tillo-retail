@@ -1,8 +1,8 @@
 # محفوظ کیا ہوا بل کیسے بدلیں، منسوخ کریں یا ڈیلیٹ کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/change-or-delete-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** یا **حساب** میں **تمام بل** دبائیں، بل کھولیں، اور **تبدیل کریں** یا **ڈیلیٹ کریں** دبائیں۔ اسٹاک، کھاتہ اور دن کا حساب خود ٹھیک ہو جاتا ہے۔
 

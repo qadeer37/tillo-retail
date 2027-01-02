@@ -1,8 +1,8 @@
 # یو توکی د کارتن، بکس، درجن یا پټۍ په حساب څنګه وپلورو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/cartons-and-packs
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/cartons-and-packs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکی خلاص کړئ او په **بسته بندي** کې کڅوړه زیاته کړئ: نوم، دننه څو دي، او بیه. بیا پر بل په یوه ټک لوز یا کڅوړه ټاکلی شئ.
 
@@ -19,6 +19,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - سټاک په دانو شمېرل کېږي. د 24 دانو 1 کارتن پلورل له سټاک 24 دانې کموي.
 - په درملتون کې د درملو لپاره په پټۍ او بکس کې د ګولیو ځایونه له مخکې وي.
+
+## نورې پوښتنې
+
+### غوړي په لیټر او وریجې په کیلو پلورم. ایا لیدلی شم چې څو کینونه یا بوجۍ لرم؟
+
+هو. د توکي پر پاڼه په **بسته بندي** کې کڅوړه زیاته کړئ، لکه کین، او ولیکئ چې دننه څو لیټره دي: 16. بیا Tillo چې هر چېرته سټاک ښيي، دواړه وایي: 53 لیټره، او 3 کینونه + 5 لیټره.
 
 ## اړوند لارښودونه
 

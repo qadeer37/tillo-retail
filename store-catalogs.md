@@ -1,8 +1,8 @@
 # How do I send customers a link to one category or a few products?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/store-catalogs
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/store-catalogs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On your online store's page tap **Catalogs**, then **New catalog**. Give it a name, tick categories or products and save it. Then send its link on WhatsApp. Customers who open it see only those products, and order them.
 
@@ -13,7 +13,7 @@ On your online store's page tap **Catalogs**, then **New catalog**. Give it a na
 2. Tap **New catalog**. Type a name, such as Eid offers. Tick whole categories or single products, and tap **Save**.
    ![Tillo screen: “Save” (at the bottom) marked](https://tillopro.com/help/img/en/catalog-new-7e991a28.webp)
 3. Tap **Share link on WhatsApp** and choose who to send it to. You can also copy the link, or send it as a QR.
-   ![Tillo screen: “Share link on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/catalog-share-96d7c515.webp)
+   ![Tillo screen: “Share link on WhatsApp” (at the bottom) marked](https://tillopro.com/help/img/en/catalog-share-f630d1f6.webp)
 4. A customer opens the link, adds what they want and orders. The order comes to your phone like any other.
 
 ## Good to know
@@ -38,8 +38,8 @@ Yes. Switch the product off in **Catalogs**, and put it in a catalog. Only those
 ## Related guides
 
 - [How do I set up an online store for my shop?](https://tillopro.com/help/online-store.md)
+- [How do I change my online store's name or its link?](https://tillopro.com/help/store-name-and-link.md)
 - [How do I send a bill to a customer on WhatsApp or SMS?](https://tillopro.com/help/send-bill-on-whatsapp.md)
-- [How do I make a shop card, get on Google Maps, or send offers to customers?](https://tillopro.com/help/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app
 

@@ -1,8 +1,8 @@
 # Tillo Khata جي مدد (سپورٽ) سان ڪيئن ڳالهايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/contact-support
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/contact-support
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پهرين ايپ کان پڇو: **وڌيڪ**، **مدد** دٻايو ۽ پنهنجو سوال لکو يا ڳالهايو. اسان جي ٽيم سان ڳالهائڻ لاءِ **واٽس ايپ تي مدد** دٻايو، يا Tillo کي واٽس ايپ ڪريو: 0312-3245056 (پاڪستان کان ٻاهر +92 312 3245056).
 

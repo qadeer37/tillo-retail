@@ -1,8 +1,8 @@
 # د خپل دوکان لپاره آنلاین پلورنځی څنګه جوړ کړم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/online-store
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/online-store
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **اضافي**، **زما آنلاین پلورنځی جوړ کړئ** خلاص کړئ. د دوکان نوم او د واټس اپ شمېره ولیکئ او شمېره تایید کړئ. دوکان ته خپله وېب پاڼه جوړېږي چې پېرودونکي پکې توکي او بیې ګوري او فرمایش ورکوي.
 
@@ -42,8 +42,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## اړوند لارښودونه
 
-- [پېرودونکي ته بل په واټس اپ یا SMS څنګه ولېږو؟](https://tillopro.com/help/ps/send-bill-on-whatsapp.md)
-- [په Tillo Khata کې نوی توکی څنګه زیات کړو؟](https://tillopro.com/help/ps/add-product.md)
+- [د خپل آنلاین پلورنځي نوم یا لینک څنګه بدل کړم؟](https://tillopro.com/help/ps/store-name-and-link.md)
+- [پېرودونکو ته د یوې کټګورۍ یا ځینو توکو لینک څنګه ولېږم؟](https://tillopro.com/help/ps/store-catalogs.md)
 - [د دوکان کارت څنګه جوړ کړم، پر ګوګل نقشه یې څنګه ولګوم، یا پېرودونکو ته وړاندیز څنګه ولېږم؟](https://tillopro.com/help/ps/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app

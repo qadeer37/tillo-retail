@@ -1,8 +1,8 @@
 # Gahak ko us ka poora khata ya ledger kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** mein gahak kholen, **Poora khata** dabayen, din chunen aur **WhatsApp par PDF bhejen** dabayen. PDF mein har bill aur har payment us ke baad ke baqaya ke sath hoti hai.
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [Gahak ko WhatsApp par udhaar kaise yaad dilayen?](https://tillopro.com/help/roman/udhaar-reminder.md)
 - [Gahak udhaar ki raqam de to kaise likhen?](https://tillopro.com/help/roman/receive-payment.md)
-- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+- [Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?](https://tillopro.com/help/roman/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

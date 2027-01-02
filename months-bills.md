@@ -1,24 +1,26 @@
 # How do I send each customer their bill for the month?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/months-bills
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/months-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-On **Deliveries** tap **Month's bills**. Every customer is there with what they got and what they owe. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
+On **Deliveries** tap **Month's bills** and pick the rider. Each of his customers is there with what they got and what they have to pay. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
 
 ## Steps
 
-1. Tap **Month's bills**. The arrows change the month.
-   ![Tillo screen: “Month's bills” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-5cf6e8e4.webp)
-   ![Tillo screen: Send the month's bills](https://tillopro.com/help/img/en/round-bills-72dd64d9.webp)
+1. Tap **Month's bills**. The arrows change the month. Tap the rider to see his customers, or type a customer's name at the top.
+   ![Tillo screen: “Month's bills” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-bda0b73f.webp)
+   ![Tillo screen: “A” (in the middle) marked](https://tillopro.com/help/img/en/round-bills-bd17532c.webp)
 2. Tap a name to see the bill: a calendar with how many came each day, the old balance, what was received and what is to pay.
-   ![Tillo screen: Send the month's bills](https://tillopro.com/help/img/en/round-bill-adf98bcd.webp)
+   ![Tillo screen: “Ali Raza” (in the middle) marked](https://tillopro.com/help/img/en/round-bills-rider-323ebce0.webp)
+   ![Tillo screen: Send the month's bills](https://tillopro.com/help/img/en/round-bill-ae00ad24.webp)
 3. Tap **Send on WhatsApp** for a picture, or **Send as PDF**.
    ![Tillo screen: “Send on WhatsApp” (at the bottom on the left), “Send as PDF” (at the bottom on the right) marked](https://tillopro.com/help/img/en/round-bill-d5a0d889.webp)
 
 ## Good to know
 
 - The bottles still with them and their security are on the bill too.
+- A shop without riders sees all its customers at once.
 
 ## More questions
 

@@ -1,8 +1,8 @@
 # كيف أسجّل القروض أو جمعية أو الحسابات البنكية أو ما أخذته للبيت؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **الدفتر**، **المحفظة** واضغط **جديد**. اختر شخصًا أو جمعية أو حسابًا بنكيًا أو البيت أو شريكًا أو غير ذلك. وسجّل كل مبلغ يدخل أو يخرج.
 

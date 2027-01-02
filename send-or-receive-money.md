@@ -1,8 +1,8 @@
 # How do I write money I sent or received for a customer?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/send-or-receive-money
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/send-or-receive-money
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell**, tap JazzCash or Easypaisa under **Load & money**. Choose **Send** or **Receive** and type the amount. Tillo adds your charges and says how much cash to take or give.
 
@@ -32,6 +32,14 @@ Tap **From company** beside your charges, choose **Company gives** or **Company 
 
 On **Receive**, tap **On their khata** and pick the customer. It stays on their khata as theirs until you give it.
 
+### Can I keep the transaction ID, names and CNIC?
+
+Yes, if you want them. Before you save, tap **Transaction ID, names, CNIC**. Write the TID, or paste the whole SMS and Tillo takes the ID from it. Then write the mobile, name and CNIC of who it went to or came from, and of your customer.
+
+### A customer came back about an old transfer. How do I find it?
+
+Above the day's list tap **All entries**, and type a name, a mobile number, a CNIC or the TID in **Search all days**.
+
 ## Related guides
 
 - [How do I use Tillo Khata in an easyload shop?](https://tillopro.com/help/easyload-shop.md)
@@ -53,6 +61,9 @@ On **Receive**, tap **On their khata** and pick the customer. It stays on their 
 | Company gives | Company gives | کمپنی دیتی ہے | Company deti hai | ڪمپني ڏئي ٿي | شرکت ورکوي | تعطي الشركة |
 | Company cuts | Company cuts | کمپنی کاٹتی ہے | Company kaat-ti hai | ڪمپني ڪٽي ٿي | شرکت پرې کوي | تخصم الشركة |
 | On their khata | On their account | ان کے کھاتے میں | Unke khate mein | سندن کاتي ۾ | د هغوی په کاته | في دفترهم |
+| Transaction ID, names, CNIC | Transaction ID, names, CNIC | ٹرانزیکشن آئی ڈی، نام، شناختی کارڈ | Transaction ID, naam, CNIC | ٽرانزيڪشن آئي ڊي، نالا، شناختي ڪارڊ | ټرانزیکشن آی ډي، نومونه، شناختي کارډ | رقم العملية والأسماء والهوية |
+| All entries | All entries | تمام اندراج | Tamam entries | سڀ اندراج | ټول ثبتونه | كل القيود |
+| Search all days | Search all days | تمام دنوں میں تلاش کریں | Tamam dinon mein talash karen | سڀني ڏينهن ۾ ڳوليو | په ټولو ورځو کې ولټوئ | ابحث في كل الأيام |
 
 ## Support
 

@@ -1,8 +1,8 @@
 # كيف أضيف ضريبة القيمة المضافة (VAT) إلى فواتيري؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/tax-on-bills
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/tax-on-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 عندما تكتب رقمك الضريبي TRN في إعداد المحل يضيف Tillo ضريبة VAT 5% بنفسه داخل أسعارك. ويمكنك تشغيلها أو تغييرها في **المزيد**، **الإعدادات**، **الضريبة**. تُطبع على كل فاتورة بالعربية والإنجليزية.
 
@@ -28,13 +28,13 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### كيف أعرف مقدار الضريبة التي حصّلتها؟
 
-في **المزيد**، **التقارير**، **المبيعات** انظر إلى **الضريبة على الفواتير**.
+في **المزيد**، **التقارير** افتح **ضريبة البيع، كل ضريبة على حدة**. وفي **ضريبة البيع، فاتورة بفاتورة** كل فاتورة وضريبتها.
 
 ## أدلة ذات صلة
 
 - [كيف أغيّر الدولة أو العملة؟](https://tillopro.com/help/ar/country-and-currency.md)
 - [كيف أطبع فاتورة أو أرسلها بحجم A4 أو A5؟](https://tillopro.com/help/ar/a4-bill.md)
-- [كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
+- [كيف أرى تقريرًا وأطبعه أو أرسله PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -46,8 +46,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | أضف الضريبة إلى الفواتير | Add tax to bills |
 | أضف ضريبة | Add a tax |
 | التقارير | Reports |
-| المبيعات | Sales |
-| الضريبة على الفواتير | Tax on bills |
+| ضريبة البيع، كل ضريبة على حدة | Tax on sale, by tax |
+| ضريبة البيع، فاتورة بفاتورة | Tax on sale, bill by bill |
 
 ## Support
 

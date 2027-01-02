@@ -1,8 +1,8 @@
 # How do I sell a product by the carton, box, dozen or strip?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/cartons-and-packs
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/cartons-and-packs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the product, and under **Packing** add a pack with its name, how many are inside and its price. On the bill you can then switch the item between single pieces and that pack with one tap.
 
@@ -19,6 +19,12 @@ Open the product, and under **Packing** add a pack with its name, how many are i
 
 - Stock is counted in pieces. Selling 1 carton of 24 takes 24 pieces off the stock.
 - In a medical store, a medicine has tablets in a strip and in a box ready to fill in.
+
+## More questions
+
+### I sell oil by the litre and rice by the kilo. Can I see how many cans or bags I have?
+
+Yes. On the product's page add the pack under **Packing**, such as Can, and type how many litres are inside: 16. From then on Tillo shows both, wherever it shows the stock: 53 L, and 3 Can + 5 L.
 
 ## Related guides
 

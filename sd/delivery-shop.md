@@ -1,8 +1,8 @@
 # واٽر پلانٽ، کير سپلاءِ يا گيس ايجنسي Tillo ۾ ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/delivery-shop
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توهان ڇا ٿا وڪڻو؟** ۾ **واٽر پلانٽ**، **کير سپلاءِ** يا **ايل پي جي گئس** چونڊيو. پوءِ **وڪڻو** تي **ڊليوري** کلي ٿي. هر گراهڪ کي هڪ ڀيرو لکو: ڪيترو وٺي ٿو ۽ ڪهڙن ڏينهن ۾. Tillo هر روز پاڻ ٻڌائي ٿو ته ڪنهن ڪنهن جو وارو آهي، ۽ هڪ ٽيپ سان ڊليوري سندس کاتي ۾ لکجي ٿي.
 
@@ -17,7 +17,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![Tillo جي اسڪرين: «پهچائي ڇڏيو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-8ca699df.webp)
 4. مهيني جي آخر ۾ **مهيني جا بل** دٻايو ۽ هر گراهڪ کي سندس بل واٽس ايپ تي موڪليو.
    ![Tillo جي اسڪرين: «مهيني جا بل» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-6ef51629.webp)
-   ![Tillo جي اسڪرين: «WhatsApp تي موڪليو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-bills-7fd90631.webp)
+   ![Tillo جي اسڪرين: «WhatsApp تي موڪليو» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-bills-rider-9969e9d0.webp)
 
 ## ياد رکو
 

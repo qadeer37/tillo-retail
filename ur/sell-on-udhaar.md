@@ -1,8 +1,8 @@
 # ادھار پر کیسے بیچیں، یا کچھ رقم ابھی کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/sell-on-udhaar
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسے لیں** دبائیں، پھر **ادھار**، گاہک چنیں یا نیا لکھیں، اور **سیل مکمل کریں** دبائیں۔ کچھ رقم ابھی ملے تو **ابھی دیے (باقی کھاتے میں)** میں لکھیں، باقی اس کے کھاتے میں چلی جائے گی۔
 

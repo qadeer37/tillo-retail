@@ -1,33 +1,43 @@
-# راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟
+# راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/reports-and-excel
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/reports-and-excel
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-د پلور، ګټې، توکو، سټاک، پېرود، کاتې او لګښتونو لپاره **نور**، **راپورونه** ووهئ. راپور چاپ کړئ یا یې د PDF په بڼه په واټس اپ ولېږئ. د Excel لپاره **نور**، **معلومات وباسئ** ووهئ.
+په **نور**، **راپورونه** کې پر هغه راپور ټک وکړئ چې غواړئ یې، او پاس ورځې وټاکئ. بیا لاندې **چاپ** ووهئ، د PDF لېږلو لپاره WhatsApp، یا Excel.
 
 ## ګامونه
 
-1. **نور**، بیا **راپورونه** ووهئ. پر هغه راپور ټک وکړئ چې غواړئ یې.
+1. **نور**، بیا **راپورونه** ووهئ. هغه راپورونه چې ډېر کتل کېږي پاس دي، نور ټول د خپلو سرلیکونو لاندې دي.
    ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-71d2d2de.webp)
-   ![د Tillo سکرین: راپورونه، PDF او Excel](https://tillopro.com/help/img/ps/reports-b03c82b1.webp)
-2. پاس ورځې وټاکئ. د یوې ورځې د کتلو لپاره پر ستنه یې ټک وکړئ.
-   ![د Tillo سکرین: پر (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/report-sales-1cc82c0d.webp)
-3. د چاپولو یا د PDF په بڼه د لېږلو لپاره د راپور پر سر د چاپ یا واټس اپ تڼۍ ووهئ.
-   ![د Tillo سکرین: پر «WhatsApp» (پاس کیڼ خوا ته)، «چاپ» (پاس) نښه ده](https://tillopro.com/help/img/ps/report-sales-4ea3deb7.webp)
-4. د Excel لپاره **نور**، بیا **معلومات وباسئ** ووهئ. چې په فایل کې څه غواړئ، هغه په نښه کړئ: پلور، توکي، کاته او نور.
-   ![د Tillo سکرین: پر «توکي» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/export-93e4a7fa.webp)
-5. که یو ستون ونه غواړئ، ورسره **ټول ستونونه** ووهئ. شنه ستونونه په فایل کې ځي.
-   ![د Tillo سکرین: پر «لګښت» (لاندې) نښه ده](https://tillopro.com/help/img/ps/export-columns-6d4604c3.webp)
-6. ورځې وټاکئ، بیا **په فایل کې یې خوندي کړئ** یا **فایل ولېږئ** ووهئ.
-   ![د Tillo سکرین: پر «په فایل کې یې خوندي کړئ» (لاندې)، «فایل ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/export-cdffb2d8.webp)
+   ![د Tillo سکرین: راپورونه، PDF او Excel](https://tillopro.com/help/img/ps/reports-f0d1fe6a.webp)
+2. پر راپور ټک وکړئ او ورځې وټاکئ: **نن**، **دا میاشت** یا **نېټې وټاکئ**. ډېر راپورونه د یوه پېرودونکي یا یوې کټګورۍ لپاره هم وتلی شي.
+   ![د Tillo سکرین: پر «نن» (پاس)، «ټول پېرودونکي» (پاس) نښه ده](https://tillopro.com/help/img/ps/report-items-227a49c9.webp)
+3. پاس کرښه په ساده ټکو وایي چې ټول څومره شول، او ټولټال په پای کې دی. پر سرلیک ټک وکړئ چې د هغه له مخې ترتیب شي، پر کرښه ټک وکړئ چې تفصیل یې خلاص شي.
+   ![د Tillo سکرین: پر (پاس)، «توکی» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/report-items-2ca11202.webp)
+4. د چاپولو یا لېږلو لپاره لاندې **چاپ**، WhatsApp یا Excel ووهئ.
+   ![د Tillo سکرین: پر «چاپ» (لاندې ښي خوا ته)، «WhatsApp» (لاندې)، «Excel» (لاندې کیڼ خوا ته) نښه ده](https://tillopro.com/help/img/ps/report-items-506daaf5.webp)
 
 ## په یاد ولرئ
 
-- هر څه چې په نښه شوي وي، په فایل کې خپله پاڼه لري. Tillo ستاسو ټاکنه په یاد ساتي.
+- د راپور د نوم ترڅنګ ستوری ووهئ، بیا به د لړلیک پر سر پاتې وي.
+- که د رسید پرنټر ولرئ، **چاپ** پوښتي چې پر کوم کاغذ: بشپړه A4 پاڼه، یا لنډ، پر کوچني پرنټر.
+- Excel هم پوښتي. په **پرانیزئ** سره فایل پر همدې تلیفون په اکسل، WPS Office یا Google Sheets کې خلاصېږي. په **فایل ولېږئ** سره په WhatsApp کې لېږل کېږي، یا په Google Drive کې ساتل کېږي.
 - راپورونه ستاسو پر تلیفون جوړېږي او انټرنېټ نه غواړي.
 
 ## نورې پوښتنې
+
+### چارټونه چېرته دي؟
+
+په **راپورونه** کې پاس **په یوه نظر** ووهئ. د دې میاشتې پلور، ګټه، کاته او نور په چارټونو کې ښکاري.
+
+### ټول معلومات Excel ته څنګه وباسم؟
+
+**نور**، بیا **معلومات وباسئ** ووهئ. چې په فایل کې څه غواړئ په نښه یې کړئ، ورځې وټاکئ، بیا **په فایل کې یې خوندي کړئ** یا **فایل ولېږئ** ووهئ. هر شی خپله پاڼه لري.
+
+### ایا له دې فایله یو ستون لرې کولی شم؟
+
+هو. په **معلومات وباسئ** کې د هغه شي ترڅنګ چې په نښه مو کړی، **ټول ستونونه** ووهئ. شنه ستونونه په فایل کې ځي.
 
 ### ایا یوازې توکي ویستلای شم؟
 
@@ -35,6 +45,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## اړوند لارښودونه
 
+- [کوم راپور ته اړتیا لرم؟](https://tillopro.com/help/ps/which-report.md)
 - [د نن ورځې پلور او ګټه څنګه وګورم؟ ګټه ولې نه ښکاري یا غلطه ده؟](https://tillopro.com/help/ps/todays-sales-and-profit.md)
 - [پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟](https://tillopro.com/help/ps/full-khata-pdf.md)
 - [چې په دوکان کې نه یم، د دوکان پلور څنګه وګورم؟](https://tillopro.com/help/ps/online-reports.md)
@@ -45,10 +56,16 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 |---|---|
 | نور | More |
 | راپورونه | Reports |
-| معلومات وباسئ | Export data |
-| ټول ستونونه | All columns |
-| په فایل کې یې خوندي کړئ | Save to a file |
+| چاپ | Print |
+| نن | Today |
+| دا میاشت | This month |
+| نېټې وټاکئ | Pick dates |
+| پرانیزئ | Open |
 | فایل ولېږئ | Send the file |
+| په یوه نظر | At a glance |
+| معلومات وباسئ | Export data |
+| په فایل کې یې خوندي کړئ | Save to a file |
+| ټول ستونونه | All columns |
 | ټول لرې کړئ | Clear all |
 | توکي | Products |
 

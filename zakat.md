@@ -1,10 +1,10 @@
 # How does Tillo work out my zakat?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/zakat
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you owe, and works out 2.5% if it is above the nisab. You can change any line.
+Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you have to pay, and works out 2.5% if it is above the nisab. You can change any line.
 
 ## Steps
 

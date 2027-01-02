@@ -1,8 +1,8 @@
 # How do I put my shop's name, phone number and logo on bills?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/shop-details
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/shop-details
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **More**, tap your shop's name at the top, fill in the details and tap **Save**. They are on every bill from then on.
 

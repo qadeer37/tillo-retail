@@ -1,8 +1,8 @@
 # Purane udhaar ke sath naya gahak kaise shamil karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/add-customer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata** kholen aur **Gahak** dabayen. Naam aur mobile number likhen, pehle se jo udhaar hai wo **Purana udhaar (ikhtiyari)** mein likhen, phir **Save karen** dabayen.
 

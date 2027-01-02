@@ -1,8 +1,8 @@
 # موڪليل لوڊ يا پيڪيج ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/sell-load
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/sell-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** ۾ **لوڊ ۽ رقم** جي هيٺان سم تي دٻايو. رقم چونڊيو يا لکو، پوءِ **محفوظ ڪريو** دٻايو. سم جو لوڊ گهٽ ۽ گلي جي نقدي وڌيڪ ٿي وڃي ٿي.
 

@@ -1,8 +1,8 @@
 # د مال د تېرېدو نېټې څنګه وڅارم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/expiry-dates
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/expiry-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د تېرېدو نېټه له سټاک سره ولیکئ: په نوي توکي کې، یا د پېرود پر هر توکي. بیا په **توکي** کې **د تېرېدو نېټه نږدې** ووهئ چې وګورئ د څه نېټه نږدې ده یا تېره شوې.
 

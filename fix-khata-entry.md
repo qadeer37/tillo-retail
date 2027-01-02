@@ -1,8 +1,8 @@
 # How do I correct or delete a wrong entry in a khata?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/fix-khata-entry
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/fix-khata-entry
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the customer or supplier and tap the wrong line. Tap **Change**, type the right amount and tap **Save**. To remove it, tap **Delete**. The balance is put right by itself.
 

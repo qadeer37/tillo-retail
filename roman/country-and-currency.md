@@ -1,8 +1,8 @@
 # Mulk ya currency kaise badlen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/country-and-currency
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/country-and-currency
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur** mein dukan ke naam par tap karen aur **Mulk** mein Pakistan (Rs) ya UAE (AED) chunen. Pehli baar kholne par Tillo ye khud chun leta hai.
 

@@ -1,8 +1,8 @@
 # كيف أسجّل بضاعة اشتريتها من مورّد؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/add-purchase
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات** واضغط **الشراء**. امسح كل منتج، واكتب الكمية والسعر، واضغط **أضف إلى المخزون**، ثم اختر المورّد واكتب ما دفعته. يزيد المخزون، ويذهب ما لم تدفعه إلى دفتر المورّد.
 

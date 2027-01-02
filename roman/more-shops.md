@@ -1,8 +1,8 @@
 # Kya aik hi phone par Tillo mein do ya ziada dukanen rakh sakte hain?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/more-shops
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ji haan, 9 tak. **Aur** mein dukan ke naam ke sath wala chhota button dabayen, phir **Aik aur dukan shamil karen**. Har dukan ka saman, bill, khata, stock aur backup alag rehta hai.
 

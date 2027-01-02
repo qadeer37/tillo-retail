@@ -1,8 +1,8 @@
 # پېرودونکي چې د پور پیسې راکړې، څنګه یې ولیکو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/receive-payment
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/receive-payment
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته** خلاص کړئ، پر پېرودونکي ټک وکړئ، **ترلاسه شول** ووهئ، پیسې ولیکئ او **خوندي کړئ** ووهئ. پاتې حساب کمېږي او رسید یې په واټس اپ لېږلی شئ.
 
@@ -12,7 +12,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![د Tillo سکرین: پر «Asif bhai» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/khata-d75b45be.webp)
 2. لاندې شنه تڼۍ **ترلاسه شول** ووهئ.
    ![د Tillo سکرین: پر «ترلاسه شول» (لاندې ښي خوا ته) نښه ده](https://tillopro.com/help/img/ps/customer-9a6e34bc.webp)
-3. پیسې ولیکئ، یا پر ټول پاتې حساب ټک وکړئ. نغدې یا QR وټاکئ، بیا **خوندي کړئ** ووهئ.
+3. پیسې ولیکئ، یا پر ټول پاتې حساب ټک وکړئ. نغدې، QR یا چک وټاکئ، بیا **خوندي کړئ** ووهئ.
    ![د Tillo سکرین: پر «خوندي کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/customer-received-bd078f34.webp)
 
 ## په یاد ولرئ
@@ -36,6 +36,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## اړوند لارښودونه
 
+- [پېرودونکي چک راکړ، څنګه یې ولیکم او څنګه یې کلیر کړم؟](https://tillopro.com/help/ps/cheques.md)
 - [پېرودونکي ته په واټس اپ د پور یادونه څنګه وکړو؟](https://tillopro.com/help/ps/udhaar-reminder.md)
 - [پېرودونکي ته د هغه بشپړ کاته یا حساب څنګه ولېږو؟](https://tillopro.com/help/ps/full-khata-pdf.md)
 - [په کاته کې غلط ثبت څنګه سم یا ړنګ کړو؟](https://tillopro.com/help/ps/fix-khata-entry.md)

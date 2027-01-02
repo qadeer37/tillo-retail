@@ -1,8 +1,8 @@
 # پېرودونکو ته د یوې کټګورۍ یا ځینو توکو لینک څنګه ولېږم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/store-catalogs
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/store-catalogs
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د آنلاین پلورنځي پر پاڼه **کټلاګونه** ووهئ، بیا **نوی کټلاګ**. نوم ولیکئ، کټګورۍ یا توکي وټاکئ او خوندي یې کړئ. بیا یې لینک په واټس اپ ولېږئ. هغه پېرودونکي چې لینک خلاصوي یوازې همدا توکي ویني او فرمایش یې ورکوي.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 2. **نوی کټلاګ** ووهئ. نوم ولیکئ، لکه د اختر وړاندیزونه. ټوله کټګوري یا یو یو توکی وټاکئ، او **خوندي کړئ** ووهئ.
    ![د Tillo سکرین: پر «خوندي کړئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/catalog-new-02dd9c5c.webp)
 3. **لینک په واټس اپ ولېږئ** ووهئ او وټاکئ چې چا ته یې لېږئ. لینک کاپي کولی هم شئ، یا یې QR لېږلی شئ.
-   ![د Tillo سکرین: پر «لینک په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/catalog-share-e2fba82d.webp)
+   ![د Tillo سکرین: پر «لینک په واټس اپ ولېږئ» (لاندې) نښه ده](https://tillopro.com/help/img/ps/catalog-share-bcaee297.webp)
 4. پېرودونکی لینک خلاصوي، خپل خوښ توکي اچوي او فرمایش ورکوي. فرمایش د نورو په شان ستاسو تلیفون ته راځي.
 
 ## په یاد ولرئ
@@ -38,8 +38,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## اړوند لارښودونه
 
 - [د خپل دوکان لپاره آنلاین پلورنځی څنګه جوړ کړم؟](https://tillopro.com/help/ps/online-store.md)
+- [د خپل آنلاین پلورنځي نوم یا لینک څنګه بدل کړم؟](https://tillopro.com/help/ps/store-name-and-link.md)
 - [پېرودونکي ته بل په واټس اپ یا SMS څنګه ولېږو؟](https://tillopro.com/help/ps/send-bill-on-whatsapp.md)
-- [د دوکان کارت څنګه جوړ کړم، پر ګوګل نقشه یې څنګه ولګوم، یا پېرودونکو ته وړاندیز څنګه ولېږم؟](https://tillopro.com/help/ps/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app
 

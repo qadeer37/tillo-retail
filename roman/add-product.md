@@ -1,8 +1,8 @@
 # Tillo Khata mein nayi product kaise shamil karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/add-product
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/add-product
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Product** dabayen. Barcode scan karen ya likhen, naam aur **Bechne ki qeemat** likhen, aur **Save karen** dabayen. Sirf naam zaroori hai.
 

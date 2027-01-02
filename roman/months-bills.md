@@ -1,24 +1,26 @@
 # Har gahak ko mahine ka bill kaise bhejen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/months-bills
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/months-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-**Delivery** mein **Mahine ke bill** dabayen. Har gahak wahan hai: kitna liya aur kitna dena hai. Naam ke samne WhatsApp ka button dabayen to bill chala jata hai, jis par mahine ka har din hota hai.
+**Delivery** mein **Mahine ke bill** dabayen aur rider chunen. Us ka har gahak wahan hai: kitna liya aur kitna dena hai. Naam ke samne WhatsApp ka button dabayen to bill chala jata hai, jis par mahine ka har din hota hai.
 
 ## Tareeqa
 
-1. **Mahine ke bill** dabayen. Teer se mahina badalta hai.
+1. **Mahine ke bill** dabayen. Teer se mahina badalta hai. Rider ko dabayen to us ke gahak nazar aate hain, ya upar gahak ka naam likhen.
    ![Tillo ki screen: “Mahine ke bill” (darmiyan mein daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-list-04b825b4.webp)
-   ![Tillo ki screen: Mahine ke bill bhejen](https://tillopro.com/help/img/ro/round-bills-ddda8779.webp)
+   ![Tillo ki screen: “A” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/round-bills-f6010d56.webp)
 2. Bill dekhne ke liye naam dabayen: calendar par kis din kitna aaya, pichhla baqaya, kitna wasool hua aur kitna dena hai.
-   ![Tillo ki screen: Mahine ke bill bhejen](https://tillopro.com/help/img/ro/round-bill-12260dad.webp)
+   ![Tillo ki screen: “Ali Raza” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/round-bills-rider-e43203a4.webp)
+   ![Tillo ki screen: Mahine ke bill bhejen](https://tillopro.com/help/img/ro/round-bill-4cd0d580.webp)
 3. Tasveer bhejni ho to **WhatsApp par bhejen** dabayen, ya **PDF bhejen**.
    ![Tillo ki screen: “WhatsApp par bhejen” (neeche baen taraf), “PDF bhejen” (neeche daen taraf) par nishan hai](https://tillopro.com/help/img/ro/round-bill-6dafe84b.webp)
 
 ## Yaad rakhen
 
 - Jo bottles abhi gahak ke paas hain aur us ki security bhi bill par likhi hoti hai.
+- Jis dukan mein rider nahi, wahan sab gahak ek sath nazar aate hain.
 
 ## Mazeed sawal
 

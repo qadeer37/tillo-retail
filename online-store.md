@@ -1,8 +1,8 @@
 # How do I set up an online store for my shop?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/online-store
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/online-store
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **More**, **Extras**, **Set up my online store**. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
 
@@ -42,8 +42,8 @@ In Urdu, Roman Urdu or English, whichever way you wrote the product's name. A pr
 
 ## Related guides
 
-- [How do I send a bill to a customer on WhatsApp or SMS?](https://tillopro.com/help/send-bill-on-whatsapp.md)
-- [How do I add a product to Tillo Khata?](https://tillopro.com/help/add-product.md)
+- [How do I change my online store's name or its link?](https://tillopro.com/help/store-name-and-link.md)
+- [How do I send customers a link to one category or a few products?](https://tillopro.com/help/store-catalogs.md)
 - [How do I make a shop card, get on Google Maps, or send offers to customers?](https://tillopro.com/help/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app

@@ -1,8 +1,8 @@
 # دڪان جا خرچ ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/expenses
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/expenses
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو، **خرچ** کوليو ۽ **خرچ** دٻايو. ڪهڙي شيءِ جو خرچ آهي چونڊيو، رقم لکو، ٻڌايو ته گلي مان ڏنو يا بينڪ مان، ۽ محفوظ ڪريو.
 

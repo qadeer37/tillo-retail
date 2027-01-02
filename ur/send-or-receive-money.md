@@ -1,8 +1,8 @@
 # گاہک کی بھیجی یا وصول کی ہوئی رقم کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/send-or-receive-money
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/send-or-receive-money
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** میں **لوڈ اور رقم** کے نیچے JazzCash یا Easypaisa پر دبائیں۔ **بھیجیں** یا **وصول کریں** چنیں اور رقم لکھیں۔ ٹلو آپ کے چارجز خود لگاتا ہے اور بتاتا ہے کہ کتنا نقد لینا یا دینا ہے۔
 
@@ -32,6 +32,14 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 **وصول کریں** میں **ان کے کھاتے میں** دبائیں اور گاہک چنیں۔ جب تک آپ نہیں دیتے، رقم اس کے کھاتے میں اسی کی رہتی ہے۔
 
+### کیا ٹرانزیکشن آئی ڈی، نام اور شناختی کارڈ نمبر لکھ سکتے ہیں؟
+
+جی ہاں، اگر آپ چاہیں۔ محفوظ کرنے سے پہلے **ٹرانزیکشن آئی ڈی، نام، شناختی کارڈ** دبائیں۔ TID لکھیں، یا پورا ایس ایم ایس پیسٹ کر دیں، ٹلو اس میں سے آئی ڈی لے لیتا ہے۔ پھر جسے رقم گئی یا جس سے آئی اس کا موبائل، نام اور شناختی کارڈ نمبر لکھیں، اور اپنے گاہک کا بھی۔
+
+### گاہک پرانی رقم کا پوچھنے آیا ہے۔ اسے کیسے ڈھونڈوں؟
+
+دن کی فہرست کے اوپر **تمام اندراج** دبائیں، اور **تمام دنوں میں تلاش کریں** میں نام، موبائل نمبر، شناختی کارڈ نمبر یا TID لکھیں۔
+
 ## ملتے جلتے گائیڈ
 
 - [ایزی لوڈ کی دکان میں ٹلو کھاتہ کیسے چلائیں؟](https://tillopro.com/help/ur/easyload-shop.md)
@@ -53,6 +61,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | کمپنی دیتی ہے | Company gives |
 | کمپنی کاٹتی ہے | Company cuts |
 | ان کے کھاتے میں | On their khata |
+| ٹرانزیکشن آئی ڈی، نام، شناختی کارڈ | Transaction ID, names, CNIC |
+| تمام اندراج | All entries |
+| تمام دنوں میں تلاش کریں | Search all days |
 
 ## Support
 

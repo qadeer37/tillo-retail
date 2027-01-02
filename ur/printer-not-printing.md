@@ -1,8 +1,8 @@
 # میرا پرنٹر پرنٹ نہیں کر رہا۔ کیسے ٹھیک کروں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/printer-not-printing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 دیکھیں کہ پرنٹر آن ہے، چارج ہے، کاغذ سیدھی طرف ہے، اور فون کا بلوٹوتھ آن ہے۔ پھر **مزید**، **پرنٹ کی ترتیبات** کھولیں، پرنٹر پر دوبارہ ٹیپ کریں اور **ٹیسٹ پرنٹ** دبائیں۔
 

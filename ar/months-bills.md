@@ -1,24 +1,26 @@
 # كيف أرسل لكل عميل فاتورة الشهر؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/months-bills
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/months-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-في **التسليم** اضغط **فواتير الشهر**. تجد كل عميل وما أخذه وما عليه. اضغط زر واتساب بجانب الاسم لترسل الفاتورة، وفيها كل يوم من الشهر.
+في **التسليم** اضغط **فواتير الشهر** واختر عامل التوصيل. تجد كل عميل من عملائه وما أخذه وما عليه. اضغط زر واتساب بجانب الاسم لترسل الفاتورة، وفيها كل يوم من الشهر.
 
 ## الخطوات
 
-1. اضغط **فواتير الشهر**. السهمان يغيّران الشهر.
+1. اضغط **فواتير الشهر**. السهمان يغيّران الشهر. اضغط عامل التوصيل لترى عملاءه، أو اكتب اسم العميل في الأعلى.
    ![شاشة Tillo: علامة على «فواتير الشهر» (في الوسط على اليسار)](https://tillopro.com/help/img/ar/round-list-5e53f56c.webp)
-   ![شاشة Tillo: أرسل فواتير الشهر](https://tillopro.com/help/img/ar/round-bills-fe8cbbc5.webp)
+   ![شاشة Tillo: علامة على «ر» (في الوسط)](https://tillopro.com/help/img/ar/round-bills-23deed57.webp)
 2. اضغط الاسم لترى الفاتورة: تقويم فيه كم وصل كل يوم، والرصيد السابق، وما استلمته، وما بقي للدفع.
-   ![شاشة Tillo: أرسل فواتير الشهر](https://tillopro.com/help/img/ar/round-bill-ebfaa118.webp)
+   ![شاشة Tillo: علامة على «أبو خالد» (في الوسط)](https://tillopro.com/help/img/ar/round-bills-rider-9f81548c.webp)
+   ![شاشة Tillo: أرسل فواتير الشهر](https://tillopro.com/help/img/ar/round-bill-b0d157db.webp)
 3. للصورة اضغط **أرسل عبر واتساب**، أو **أرسل PDF**.
    ![شاشة Tillo: علامة على «أرسل عبر واتساب» (في الأسفل على اليمين)، «أرسل PDF» (في الأسفل على اليسار)](https://tillopro.com/help/img/ar/round-bill-65e1114a.webp)
 
 ## معلومات مفيدة
 
 - القوارير التي ما زالت عند العميل وتأمينه مكتوبة على الفاتورة أيضًا.
+- المحل الذي ليس فيه عمال توصيل يرى كل عملائه مباشرة.
 
 ## أسئلة أخرى
 

@@ -1,8 +1,8 @@
 # گاہک مال واپس لائے تو کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/return-goods
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/return-goods
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل کھولیں، **واپسی** دبائیں، جو چیزیں واپس آئیں ان پر + دبائیں اور محفوظ کریں۔ رقم گلے سے یا گاہک کے کھاتے سے کم ہو جاتی ہے، اور مال اسٹاک میں واپس آ جاتا ہے۔
 

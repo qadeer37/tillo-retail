@@ -1,14 +1,14 @@
 # دڪان تي نه هجون ته وڪرو ڪيئن ڏسون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/online-reports
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/online-reports
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آن لائن رپورٽون آن ڪريو، مفت آهن: **وڌيڪ**، **رپورٽون**، **آن لائن رپورٽون**. پوءِ ڪنهن به فون يا ڪمپيوٽر تي my.tillopro.com کولي دڪان جي موبائل نمبر ۽ پنهنجي پاسورڊ سان سائن ان ڪريو.
 
 ## طريقو
 
-1. **وڌيڪ**، **رپورٽون**، پوءِ **آن لائن رپورٽون** دٻايو.
+1. **وڌيڪ** دٻايو، پوءِ **رپورٽون**. صفحي جي آخر ۾ **آن لائن رپورٽون** دٻايو.
    ![Tillo جي اسڪرين: «رپورٽون» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/more-d762c9e2.webp)
 2. دڪان جو موبائل نمبر لکو، پاسورڊ چونڊيو ۽ **آن لائن رپورٽون هلايو** دٻايو.
    ![Tillo جي اسڪرين: «آن لائن رپورٽون هلايو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/online-reports-afc453f6.webp)
@@ -33,7 +33,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [Tillo Khata ٻئي فون تي ڪيئن هلايون؟](https://tillopro.com/help/sd/second-phone.md)
 - [ڇا Tillo Khata ڪمپيوٽر يا ليپ ٽاپ تي هلي سگهي ٿو؟](https://tillopro.com/help/sd/computer.md)
-- [رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟](https://tillopro.com/help/sd/reports-and-excel.md)
+- [رپورٽ ڪيئن ڏسون، پرنٽ ڪريون، يا PDF ۽ ايڪسل ۾ موڪليون؟](https://tillopro.com/help/sd/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

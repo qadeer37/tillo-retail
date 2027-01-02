@@ -1,8 +1,8 @@
 # ٹلو کھاتہ میں نئی پروڈکٹ کیسے شامل کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/add-product
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/add-product
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں اور **پروڈکٹ** دبائیں۔ بارکوڈ اسکین کریں یا لکھیں، نام اور **قیمت فروخت** لکھیں، اور **محفوظ کریں** دبائیں۔ صرف نام ضروری ہے۔
 

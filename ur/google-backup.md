@@ -1,8 +1,8 @@
 # اپنی دکان کا بیک اپ کیسے کریں تاکہ ڈیٹا ضائع نہ ہو؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/google-backup
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/google-backup
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید** کھولیں، **بیک اپ چالو کریں** دبائیں اور اپنا گوگل اکاؤنٹ چنیں۔ یہ مفت ہے۔ اس کے بعد جب بھی کچھ بدلے اور انٹرنیٹ ہو، ٹلو ہر گھنٹے خود بیک اپ کرتا ہے۔
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 2. اپنا گوگل اکاؤنٹ چنیں اور ٹلو کو وہاں بیک اپ رکھنے کی اجازت دیں۔
    ![ٹلو کی اسکرین: «گوگل اکاؤنٹ چنیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/backup-off-dfbdbee0.webp)
 3. ایک بار **ابھی بیک اپ کریں** دبائیں اور **بیک اپ ہو گیا۔** آنے کا انتظار کریں۔
-   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-c35edcd6.webp)
+   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-f54eb6f8.webp)
 
 ## یاد رکھیں
 
@@ -29,6 +29,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ### کیا گوگل کے بغیر کاپی رکھ سکتا ہوں؟
 
 جی ہاں۔ بیک اپ والی اسکرین پر **فائل میں محفوظ کریں** دبائیں، فائل کمپیوٹر پر رکھیں یا خود کو واٹس ایپ کر لیں۔
+
+### بیک اپ کا گوگل اکاؤنٹ کیسے بدلوں؟
+
+**مزید** میں **بیک اپ سیٹنگز** کھولیں اور **گوگل اکاؤنٹ بدلیں** دبائیں۔ فون کی فہرست سے نیا اکاؤنٹ چنیں، یا وہیں شامل کر لیں۔ پوری دکان اسی وقت اس میں چلی جائے گی۔ پرانے بیک اپ پرانے اکاؤنٹ میں رہیں گے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -46,6 +50,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | ابھی بیک اپ کریں | Back up now |
 | بیک اپ ہو گیا۔ | Backed up. |
 | فائل میں محفوظ کریں | Save to a file |
+| بیک اپ سیٹنگز | Backup settings |
+| گوگل اکاؤنٹ بدلیں | Change Google account |
 
 ## Support
 

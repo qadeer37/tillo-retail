@@ -1,14 +1,14 @@
 # How do I see my shop's sales when I am not in the shop?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/online-reports
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/online-reports
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Turn on online reports, free: **More**, **Reports**, **Online reports**. Then sign in at my.tillopro.com from any phone or computer with the shop's mobile number and the password you chose.
 
 ## Steps
 
-1. Tap **More**, **Reports**, then **Online reports**.
+1. Tap **More**, then **Reports**. At the end of the page tap **Online reports**.
    ![Tillo screen: “Reports” (in the middle) marked](https://tillopro.com/help/img/en/more-3f6af591.webp)
 2. Type the shop's mobile number, choose a password and tap **Turn on online reports**.
    ![Tillo screen: “Turn on online reports” (in the middle) marked](https://tillopro.com/help/img/en/online-reports-58aaa4c5.webp)
@@ -33,7 +33,7 @@ On the same screen tap **Delete my online account**. The shop on your phone stay
 
 - [How do I use Tillo Khata on a second phone?](https://tillopro.com/help/second-phone.md)
 - [Can I use Tillo Khata on a computer or laptop?](https://tillopro.com/help/computer.md)
-- [How do I see reports, and get them as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
+- [How do I see a report, print it, or send it as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

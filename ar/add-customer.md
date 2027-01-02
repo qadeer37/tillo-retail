@@ -1,8 +1,8 @@
 # كيف أضيف عميلًا مع رصيده القديم؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/add-customer
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/add-customer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **الدفتر** واضغط **عميل**. اكتب الاسم ورقم الهاتف وما عليه من قبل تحت **دين قديم (اختياري)**، ثم اضغط **حفظ**.
 

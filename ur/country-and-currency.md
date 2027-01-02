@@ -1,8 +1,8 @@
 # ملک یا کرنسی کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/country-and-currency
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/country-and-currency
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید** میں دکان کے نام پر ٹیپ کریں اور **ملک** میں پاکستان (Rs) یا امارات (AED) چنیں۔ پہلی بار کھولنے پر ٹلو یہ خود چن لیتا ہے۔
 

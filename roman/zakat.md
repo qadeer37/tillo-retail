@@ -1,8 +1,8 @@
 # Tillo meri zakat ka hisaab kaise lagata hai?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/zakat
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Zakat** kholen. Tillo galla, stock, lene wala udhaar aur bank ki raqam jama karta hai, jo aap ne dena hai wo nikalta hai, aur nisab se upar ho to 2.5% batata hai. Har line aap badal sakte hain.
 

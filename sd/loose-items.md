@@ -1,8 +1,8 @@
 # کنڊ، چانور يا دال وزن سان يا رپين سان ڪيئن وڪڻون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/loose-items
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/loose-items
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي کليل شيءِ دٻايو. وزن لکو، يا گراهڪ جيترن رپين جي گهري اهي لکو، ٻيو حساب Tillo پاڻ لڳائيندو. پوءِ **بل ۾ وجهو** دٻايو.
 

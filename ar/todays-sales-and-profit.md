@@ -1,8 +1,8 @@
 # كيف أرى مبيعات اليوم وربحه؟ ولماذا لا يظهر الربح أو يظهر خطأ؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/todays-sales-and-profit
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط **الحساب**. يعرض المبيعات والنقد والآجل والربح لليوم أو الأسبوع أو الشهر. يحتاج الربح إلى سعر تكلفة ما بعته، فأضف أسعار التكلفة إلى منتجاتك.
 
@@ -23,17 +23,21 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### الربح أعلى أو أقل مما يجب.
 
-راجع سعر تكلفة الأصناف المبيعة: الخطأ المعتاد هو كتابة تكلفة الكرتون كله لقطعة واحدة. في **التقارير** يعرض **الربح** أي المنتجات والفواتير ربحت أو خسرت.
+راجع سعر تكلفة الأصناف المبيعة: الخطأ المعتاد هو كتابة تكلفة الكرتون كله لقطعة واحدة. في **التقارير** يعرض **الربح حسب الصنف** و**الربح حسب الفاتورة** أي المنتجات والفواتير ربحت أو خسرت.
 
 ### أين أرى التواريخ القديمة؟
 
 اضغط زر التقويم بجانب **شهر** واختر يومًا أو عدة أيام.
 
+### لماذا QR أو النقد أكثر من مبيعاتي؟
+
+المبلغ المستلم على الدفتر يُحسب هناك أيضًا حسب طريقة وصوله، ويُخصم من الآجل. والخانات الثلاث معًا تساوي مبيعاتك.
+
 ## أدلة ذات صلة
 
 - [كيف أغيّر سعر بيع منتج أو تكلفته؟](https://tillopro.com/help/ar/change-product-price.md)
 - [كيف أعدّ نقد الصندوق في نهاية اليوم؟](https://tillopro.com/help/ar/count-galla.md)
-- [كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
+- [أي تقرير أحتاج؟](https://tillopro.com/help/ar/which-report.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -47,7 +51,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | أسعار التكلفة | Cost prices |
 | أرسل الملخص على واتساب | Send summary on WhatsApp |
 | التقارير | Reports |
-| الربح | Profit |
+| الربح حسب الصنف | Item-wise profit |
+| الربح حسب الفاتورة | Bill-wise profit |
 
 ## Support
 

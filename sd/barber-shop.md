@@ -1,8 +1,8 @@
 # حجام جي دڪان يا سيلون ۾ Tillo Khata ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/barber-shop
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توهان ڇا ٿا وڪڻو؟** ۾ **حجام ۽ سيلون** چونڊيو. پوءِ **وڪڻو** تيار ريٽ لسٽ تي کلي ٿو: ڪٽنگ، شيو، فيشل ۽ وڌيڪ. جيڪو ڪم ڪيو ان تي + دٻايو، پوءِ **پئسا وٺو**.
 

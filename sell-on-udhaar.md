@@ -1,8 +1,8 @@
 # How do I sell on udhaar, or take part of the money now?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/sell-on-udhaar
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Pay**, then **Udhaar**, choose or add the customer, and tap **Complete sale**. If they pay some of it now, type that under **Paid now (rest goes to khata)** and the rest goes on their khata.
 
@@ -33,7 +33,7 @@ Yes, if you turn on **Bills paid in part** in **More**, **Settings**. The rest s
 
 ### A customer paid part of a bill. Is the rest on their next bill?
 
-Yes. It is in what they owe on their page, on their next bill and in their khata PDF. When they pay it, with the next bill or with **Received** on their page, it comes off their udhaar first, then off the bills they paid in part, the oldest first.
+Yes. It is in their balance on their page, on their next bill and in their khata PDF. When they pay it, with the next bill or with **Received** on their page, it comes off their udhaar first, then off the bills they paid in part, the oldest first.
 
 ## Related guides
 

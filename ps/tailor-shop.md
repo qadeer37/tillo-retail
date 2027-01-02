@@ -1,8 +1,8 @@
 # د خیاط په دوکان کې Tillo Khata څنګه وکاروم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/tailor-shop
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/tailor-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **تاسو څه پلورئ؟** کې **خیاط** وټاکئ. بیا Tillo د ګنډلو د نرخونو چمتو لېست لري، د هر پېرودونکي اندازې ساتي، پر بل د سپارلو نېټه چاپوي، او ښیي چې کوم آرډر ځنډېدلی یا نن ورکول کېږي.
 

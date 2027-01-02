@@ -1,8 +1,8 @@
 # بل تي ڊليوري چارجز ڪيئن لڳايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/delivery-charges
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/delivery-charges
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** تي شين جي هيٺان **ڊليوري** دٻايو، رقم لکو ۽ **ٺيڪ آهي** دٻايو. اهي ڪل رقم ۾ شامل ٿي وڃن ٿا ۽ بل تي الڳ لائين ۾ ڇپجن ٿا.
 

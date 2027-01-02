@@ -1,8 +1,8 @@
 # كيف أغيّر الدولة أو العملة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/country-and-currency
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/country-and-currency
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، واضغط على اسم محلك، واختر الإمارات (AED) أو باكستان (Rs) تحت **الدولة**. يختارها Tillo بنفسه عند أول فتح.
 

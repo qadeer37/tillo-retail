@@ -1,8 +1,8 @@
 # د نن ورځې پلور او ګټه څنګه وګورم؟ ګټه ولې نه ښکاري یا غلطه ده؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/todays-sales-and-profit
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/todays-sales-and-profit
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** ووهئ. د نن، اونۍ یا میاشتې پلور، نغدې، پور او ګټه ښیي. د ګټې لپاره د پلورل شوي مال د پېر بیه پکار ده، نو پر توکو د پېر بیې ولیکئ.
 
@@ -23,17 +23,21 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### ګټه ډېره زیاته یا ډېره کمه ده.
 
-د پلورل شوي مال د پېر بیه وګورئ: ډېر ځله د ټول کارتن بیه د یوې دانې لپاره لیکل شوې وي. په **راپورونه** کې **ګټه** ښیي چې کومو توکو او بلونو ګټه وکړه یا تاوان.
+د پلورل شوي مال د پېر بیه وګورئ: ډېر ځله د ټول کارتن بیه د یوې دانې لپاره لیکل شوې وي. په **راپورونه** کې **د توکو له مخې ګټه** او **د بلونو له مخې ګټه** ښیي چې کومو توکو او بلونو ګټه وکړه یا تاوان.
 
 ### زړې نېټې چېرته ووینم؟
 
 د **میاشت** تر څنګ د کلیز تڼۍ ووهئ او یوه یا څو ورځې وټاکئ.
 
+### ولې QR یا نغدې زما له پلور څخه زیاتې دي؟
+
+په کاته کې ترلاسه شوې پیسې هم هلته شمېرل کېږي، په هره لار چې راغلې وي، او له پور څخه کمېږي. درې واړه خانې یو ځای ستاسو پلور جوړوي.
+
 ## اړوند لارښودونه
 
 - [د یوه توکي د پلور یا پېر بیه څنګه بدله کړو؟](https://tillopro.com/help/ps/change-product-price.md)
 - [د ورځې په پای کې د صندوق نغدې څنګه وشمېرو؟](https://tillopro.com/help/ps/count-galla.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [کوم راپور ته اړتیا لرم؟](https://tillopro.com/help/ps/which-report.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -47,7 +51,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | د پېر بیې | Cost prices |
 | لنډیز په واټس اپ ولېږئ | Send summary on WhatsApp |
 | راپورونه | Reports |
-| ګټه | Profit |
+| د توکو له مخې ګټه | Item-wise profit |
+| د بلونو له مخې ګټه | Bill-wise profit |
 
 ## Support
 

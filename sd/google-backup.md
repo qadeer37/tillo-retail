@@ -1,8 +1,8 @@
 # پنهنجي دڪان جو بيڪ اپ ڪيئن ڪريون ته ڊيٽا ضايع نه ٿئي؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/google-backup
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/google-backup
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ** کوليو، **بيڪ اپ هلايو** دٻايو ۽ پنهنجو گوگل اڪائونٽ چونڊيو. هي مفت آهي. ان کان پوءِ جڏهن به ڪجهه بدلجي ۽ انٽرنيٽ هجي، Tillo هر ڪلاڪ پاڻ بيڪ اپ ڪري ٿو.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 2. پنهنجو گوگل اڪائونٽ چونڊيو ۽ Tillo کي اتي بيڪ اپ رکڻ جي اجازت ڏيو.
    ![Tillo جي اسڪرين: «گوگل اڪائونٽ چونڊيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/backup-off-c6a185ac.webp)
 3. هڪ ڀيرو **هاڻي بيڪ اپ ڪريو** دٻايو ۽ **بيڪ اپ ٿي ويو.** اچڻ جو انتظار ڪريو.
-   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-a24c106c.webp)
+   ![Tillo جي اسڪرين: «هاڻي بيڪ اپ ڪريو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/backup-555a4d4e.webp)
 
 ## ياد رکو
 
@@ -29,6 +29,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ### ڇا گوگل کان سواءِ ڪاپي رکي سگهان ٿو؟
 
 ها. بيڪ اپ واري اسڪرين تي **فائل ۾ محفوظ ڪريو** دٻايو، فائل ڪمپيوٽر تي رکو يا پاڻ کي واٽس ايپ ڪريو.
+
+### بيڪ اپ جو گوگل اڪائونٽ ڪيئن بدلايان؟
+
+**وڌيڪ** ۾ **بيڪ اپ سيٽنگون** کوليو ۽ **گوگل اڪائونٽ بدلايو** دٻايو. فون جي فهرست مان نئون اڪائونٽ چونڊيو، يا اتي ئي شامل ڪريو. سڄو دڪان ان ئي وقت ان ۾ هليو ويندو. پراڻا بيڪ اپ پراڻي اڪائونٽ ۾ رهندا.
 
 ## لاڳاپيل گائيڊ
 
@@ -46,6 +50,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | هاڻي بيڪ اپ ڪريو | Back up now |
 | بيڪ اپ ٿي ويو. | Backed up. |
 | فائل ۾ محفوظ ڪريو | Save to a file |
+| بيڪ اپ سيٽنگون | Backup settings |
+| گوگل اڪائونٽ بدلايو | Change Google account |
 
 ## Support
 

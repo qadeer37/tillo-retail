@@ -1,8 +1,8 @@
 # قرض، کمیٹی، بینک اکاؤنٹ یا گھر لے جائے گئے پیسوں کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ**، **والیٹ** کھولیں اور **نیا** دبائیں۔ بندہ، کمیٹی، بینک یا موبائل اکاؤنٹ، گھر یا پارٹنر، یا کوئی اور چنیں۔ جب بھی پیسہ آئے یا جائے، لکھ دیں۔
 

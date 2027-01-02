@@ -1,8 +1,8 @@
 # كيف أرسل إلى العميل كشف حسابه كاملًا؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح العميل في **الدفتر**، واضغط **الدفتر كاملًا**، واختر الأيام، ثم اضغط **أرسل PDF على واتساب**. يعرض ملف PDF كل فاتورة ودفعة مع الرصيد بعدها.
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [كيف أذكّر عميلًا بالدفع على واتساب؟](https://tillopro.com/help/ar/udhaar-reminder.md)
 - [كيف أسجّل مبلغًا دفعه العميل من دينه؟](https://tillopro.com/help/ar/receive-payment.md)
-- [كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
+- [كيف أرى تقريرًا وأطبعه أو أرسله PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

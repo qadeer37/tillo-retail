@@ -1,8 +1,8 @@
 # ٹلو کھاتہ کی مدد (سپورٹ) سے کیسے بات کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/contact-support
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/contact-support
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پہلے ایپ سے پوچھیں: **مزید**، **مدد** دبائیں اور اپنا سوال لکھیں یا بولیں۔ ہماری ٹیم سے بات کے لیے **واٹس ایپ پر مدد** دبائیں، یا ٹلو کو واٹس ایپ کریں: 0312-3245056 (پاکستان سے باہر +92 312 3245056)۔
 

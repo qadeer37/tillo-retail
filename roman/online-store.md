@@ -1,8 +1,8 @@
 # Apni dukan ka online store kaise banayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/online-store
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aur**, **Extras**, **Mera online store banayen** kholen. Dukan ka naam aur WhatsApp number likhen aur number verify karen. Dukan ka apna web page ban jata hai jahan gahak saman aur qeematen dekh kar order karte hain.
 
@@ -42,8 +42,8 @@ Urdu, Roman Urdu ya English mein, chahe aap ne product ka naam kisi bhi zaban me
 
 ## Milte julte guide
 
-- [Gahak ko bill WhatsApp ya SMS par kaise bhejen?](https://tillopro.com/help/roman/send-bill-on-whatsapp.md)
-- [Tillo Khata mein nayi product kaise shamil karen?](https://tillopro.com/help/roman/add-product.md)
+- [Apne online store ka naam ya link kaise badlen?](https://tillopro.com/help/roman/store-name-and-link.md)
+- [Gahakon ko aik category ya kuch products ka link kaise bhejen?](https://tillopro.com/help/roman/store-catalogs.md)
 - [Dukan ka card kaise banayen, Google Maps par kaise aayen, ya gahakon ko offer kaise bhejen?](https://tillopro.com/help/roman/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app

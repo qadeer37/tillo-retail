@@ -1,8 +1,8 @@
 # اڌار تي ڪيئن وڪڻون، يا ڪجهه رقم هاڻي ڪيئن وٺون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/sell-on-udhaar
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پئسا وٺو** دٻايو، پوءِ **اڌار**، گراهڪ چونڊيو يا نئون لکو، ۽ **وڪرو مڪمل ڪريو** دٻايو. ڪجهه رقم هاڻي ملي ته **هاڻي ڏنا (باقي کاتي ۾)** ۾ لکو، باقي ان جي کاتي ۾ هلي ويندي.
 

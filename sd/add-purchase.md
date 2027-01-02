@@ -1,8 +1,8 @@
 # سپلائر کان آيل مال (خريداري) ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/add-purchase
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو ۽ **خريداري** دٻايو. هر شيءِ اسڪين ڪريو، تعداد ۽ ريٽ لکو، **اسٽاڪ ۾ وجهو** دٻايو، پوءِ سپلائر ۽ ادا ڪيل رقم چونڊيو. اسٽاڪ وڌي وڃي ٿو ۽ جيڪا رقم باقي هجي اها سپلائر جي کاتي ۾ هلي وڃي ٿي.
 

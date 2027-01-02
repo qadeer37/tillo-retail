@@ -1,8 +1,8 @@
 # واٹر پلانٹ، دودھ سپلائی یا گیس ایجنسی ٹلو میں کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/delivery-shop
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/delivery-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **آپ کیا بیچتے ہیں؟** میں **واٹر پلانٹ**، **دودھ سپلائی** یا **ایل پی جی گیس** چنیں۔ پھر **بیچیں** پر **ڈیلیوری** کھلتی ہے۔ ہر گاہک کو ایک بار لکھیں: کتنا لیتا ہے اور کن دنوں میں۔ ٹلو ہر روز خود بتاتا ہے کہ کس کس کی باری ہے، اور ایک ٹیپ سے ڈیلیوری اس کے کھاتے میں لکھی جاتی ہے۔
 
@@ -17,7 +17,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
    ![ٹلو کی اسکرین: «پہنچا دیا» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-list-2da907d3.webp)
 4. مہینے کے آخر میں **مہینے کے بل** دبائیں اور ہر گاہک کو اس کا بل واٹس ایپ پر بھیجیں۔
    ![ٹلو کی اسکرین: «مہینے کے بل» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-list-570abeeb.webp)
-   ![ٹلو کی اسکرین: «WhatsApp پر بھیجیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-bills-8b987274.webp)
+   ![ٹلو کی اسکرین: «WhatsApp پر بھیجیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-bills-rider-463d707d.webp)
 
 ## یاد رکھیں
 

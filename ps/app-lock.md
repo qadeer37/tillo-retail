@@ -1,8 +1,8 @@
 # Tillo په پن یا د ګوتې په نښه څنګه وتړم، او که پن هېر شي؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/app-lock
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/app-lock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د اپ قفل** خلاص کړئ او **د اپ قفل چالان کړئ** ووهئ. 4 رقمي پن وټاکئ. د ګوتې په نښه یا مخ یې هم خلاصولی شئ.
 

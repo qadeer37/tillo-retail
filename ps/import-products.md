@@ -1,8 +1,8 @@
 # له Excel یا CSV څخه خپل توکي Tillo ته څنګه راوړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/import-products
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/import-products
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **توکي راوړئ** خلاص کړئ او خپل Excel (.xlsx) یا CSV فایل وټاکئ. Tillo د نوم، بیې، د پېر د بیې، بارکوډ او سټاک ستنې پخپله پیدا کوي، او د زیاتولو نه مخکې یې درښیي چې وګورئ.
 
@@ -40,7 +40,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## اړوند لارښودونه
 
 - [په Tillo Khata کې نوی توکی څنګه زیات کړو؟](https://tillopro.com/help/ps/add-product.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟](https://tillopro.com/help/ps/reports-and-excel.md)
 - [له سپلایر څخه پېرل شوی مال (پېرود) څنګه ولیکو؟](https://tillopro.com/help/ps/add-purchase.md)
 
 ## The buttons on this page in the other languages of the app

@@ -1,23 +1,23 @@
 # How do I write today's deliveries?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Sell**. Everyone who gets a delivery today is listed. Tap the green tick beside a name when it is delivered. The bill, the khata and the empties are written by themselves.
 
 ## Steps
 
 1. Tap the tick beside each customer you delivered to. The card at the top says how many are left and what to take along.
-   ![Tillo screen: “Delivered” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-e08310b9.webp)
+   ![Tillo screen: “Delivered” (in the middle on the right) marked](https://tillopro.com/help/img/en/round-list-76cbfd63.webp)
    ![Tillo screen: “4” (at the top) marked](https://tillopro.com/help/img/en/round-tick-8c847f5d.webp)
 2. Something was not as usual? Tap the name. Put the number, the empties and the money right, then tap **Delivered**.
-   ![Tillo screen: “Delivered” (at the bottom) marked](https://tillopro.com/help/img/en/round-sheet-changed-f302b523.webp)
+   ![Tillo screen: “Delivered” (at the bottom) marked](https://tillopro.com/help/img/en/round-sheet-changed-0a766b65.webp)
 3. Nobody home? Tap the name, then **Not delivered**, and choose why.
-   ![Tillo screen: “Nobody home” (at the bottom on the left) marked](https://tillopro.com/help/img/en/round-missed-d703176c.webp)
+   ![Tillo screen: “Nobody home” (at the bottom on the left) marked](https://tillopro.com/help/img/en/round-missed-eb8e0d0c.webp)
 4. To give everyone who is left what they usually get, tap the green button at the bottom.
-   ![Tillo screen: “All 5 delivered as usual” (at the bottom) marked](https://tillopro.com/help/img/en/round-list-5cf71eba.webp)
-   ![Tillo screen: Mark today's deliveries](https://tillopro.com/help/img/en/round-all-97dddb63.webp)
+   ![Tillo screen: “All 5 delivered as usual” (at the bottom) marked](https://tillopro.com/help/img/en/round-list-cb85116d.webp)
+   ![Tillo screen: Mark today's deliveries](https://tillopro.com/help/img/en/round-all-11298ce8.webp)
 
 ## Good to know
 
@@ -28,7 +28,7 @@ Open **Sell**. Everyone who gets a delivery today is listed. Tap the green tick 
 
 ### A customer called and wants an extra one.
 
-Tap **Order**, pick the customer, type how many and tap **Put on the list**.
+Tap **Order** and pick the rider, then the customer. You can also type the customer's name straight away. Type how many and tap **Put on the list**.
 
 ### I ticked the wrong name.
 

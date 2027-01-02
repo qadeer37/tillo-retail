@@ -1,8 +1,8 @@
 # How do I see which clothes are late, ready or given?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/delivery-dates
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Pick the **Delivery date** on **Payment**. **Deliveries** on **Sell** then shows what is late or due today. Tap **Ready** when the clothes are done, and **Given** when the customer takes them.
 

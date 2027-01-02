@@ -1,8 +1,8 @@
 # Apni products ke barcode ya qeemat wale label kaise chhapen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/barcode-labels
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/barcode-labels
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen aur **Stock ginen** ke sath label ka button dabayen. Products aur har aik ke label ki tadad chunen, phir print karen. Jin par barcode nahi unhen dukan ka apna barcode mil jata hai.
 

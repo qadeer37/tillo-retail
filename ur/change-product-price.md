@@ -1,8 +1,8 @@
 # پروڈکٹ کی قیمت یا خریداری قیمت کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/change-product-price
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/change-product-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں، پروڈکٹ پر ٹیپ کریں، نئی **قیمت فروخت** یا **قیمت خرید** لکھیں اور **پروڈکٹ محفوظ کریں** دبائیں۔ پرانے بلوں میں پرانی قیمت ہی رہتی ہے۔
 

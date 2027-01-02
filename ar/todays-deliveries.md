@@ -1,8 +1,8 @@
 # كيف أسجّل توصيلات اليوم؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **بيع**. تجد كل من عليه توصيلة اليوم. اضغط علامة الصح الخضراء بجانب من أوصلت إليه. الفاتورة والدفتر والقوارير الفارغة تُسجَّل وحدها.
 
@@ -28,7 +28,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### اتصل عميل وطلب واحدة إضافية.
 
-اضغط **طلب**، واختر العميل، واكتب العدد واضغط **أضف إلى القائمة**.
+اضغط **طلب** واختر عامل التوصيل ثم العميل. ويمكنك كتابة اسم العميل مباشرة. اكتب العدد واضغط **أضف إلى القائمة**.
 
 ### وضعت العلامة على الاسم الخطأ.
 

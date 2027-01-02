@@ -1,8 +1,8 @@
 # ايڪسل يا CSV مان پنهنجون شيون Tillo ۾ ڪيئن آڻيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/import-products
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/import-products
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **شيون امپورٽ ڪريو** کوليو ۽ پنهنجي ايڪسل (.xlsx) يا CSV فائل چونڊيو. نالو، قيمت، خريد قيمت، بارڪوڊ ۽ اسٽاڪ جا خانا Tillo پاڻ سڃاڻي ٿو، ۽ ڪجهه به وجهڻ کان اڳ توهان کي لسٽ ڏيکاري ٿو.
 
@@ -40,7 +40,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## لاڳاپيل گائيڊ
 
 - [Tillo Khata ۾ نئين شيءِ ڪيئن شامل ڪريون؟](https://tillopro.com/help/sd/add-product.md)
-- [رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟](https://tillopro.com/help/sd/reports-and-excel.md)
+- [رپورٽ ڪيئن ڏسون، پرنٽ ڪريون، يا PDF ۽ ايڪسل ۾ موڪليون؟](https://tillopro.com/help/sd/reports-and-excel.md)
 - [سپلائر کان آيل مال (خريداري) ڪيئن لکون؟](https://tillopro.com/help/sd/add-purchase.md)
 
 ## The buttons on this page in the other languages of the app

@@ -1,8 +1,8 @@
 # How do I count the galla (cash) at the end of the day?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/count-galla
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/count-galla
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap **Hisaab**, then **Count galla**. Type the cash you counted. Tillo says if it is right, extra or short. Tap **Close day**.
 

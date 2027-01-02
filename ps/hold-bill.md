@@ -1,8 +1,8 @@
 # بل څنګه وځنډوو او بل پېرودونکی وګورو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/hold-bill
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/hold-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د بل پر کرښه **تمه** ووهئ. بل په تمه کېږي او سکرین تشېږي. د بېرته راوستلو لپاره د کمرې لاندې پر ځنډېدلي بل ټک وکړئ.
 

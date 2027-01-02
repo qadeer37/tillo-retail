@@ -1,8 +1,8 @@
 # کیسے دیکھیں کون سے کپڑے لیٹ ہیں، تیار ہیں یا دے دیے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/delivery-dates
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/delivery-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ادائیگی** پر **ڈیلیوری کی تاریخ** چنیں۔ پھر **بیچیں** پر **ڈیلیوری** میں نظر آتا ہے کیا لیٹ ہے اور آج کیا دینا ہے۔ کپڑے سل جائیں تو **تیار** دبائیں، اور گاہک لے جائے تو **دے دیے**۔
 

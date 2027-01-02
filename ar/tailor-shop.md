@@ -1,8 +1,8 @@
 # كيف أستخدم Tillo Khata في محل خياطة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/tailor-shop
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/tailor-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اختر **خياط** تحت **ماذا تبيع؟**. يصبح لدى Tillo قائمة جاهزة بأسعار التفصيل، ويحفظ مقاسات كل عميل، ويطبع تاريخ التسليم على الفاتورة، ويعرض الطلبات المتأخرة والمطلوبة اليوم.
 

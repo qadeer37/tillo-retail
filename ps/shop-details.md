@@ -1,8 +1,8 @@
 # پر بل د خپل دوکان نوم، د تلیفون شمېره او لوګو څنګه ولګوو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/shop-details
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/shop-details
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **نور** کې تر ټولو پاس د دوکان پر نوم ټک وکړئ، معلومات ډک کړئ او **خوندي کړئ** ووهئ. له دې وروسته به پر هر بل همدا چاپېږي.
 

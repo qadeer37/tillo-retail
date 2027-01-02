@@ -1,15 +1,15 @@
 # 20 bottles ka card pehle paise le kar kaise bechen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-coupons
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/delivery-coupons
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Gahak ki roz ki delivery kholen aur **Coupon bechen** dabayen. Chunen kitne, aur likhen kitne paise mile. Har pohnchai gayi bottle par ek coupon kam hota hai, aur Tillo batata hai kitne baqi hain.
 
 ## Tareeqa
 
 1. Khate mein gahak ke safhe par wo line dabayen jis mein likha hai ke wo kya leta hai.
-   ![Tillo ki screen: “2 × 19 L water bottle · Rozana” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/round-khata-c6480a01.webp)
+   ![Tillo ki screen: “2 × 19 L water bottle · Rozana” (darmiyan mein) par nishan hai](https://tillopro.com/help/img/ro/round-khata-bf9acb8d.webp)
 2. **Coupons** ke neeche **Coupon bechen** dabayen.
    ![Tillo ki screen: “Coupon bechen” (neeche) par nishan hai](https://tillopro.com/help/img/ro/round-coupons-6f5e5836.webp)
 3. 10, 20, 25, 50 ya 100 dabayen, ya tadaad likhen. Jitne paise mile wo likhen aur **Coupon bechen** dabayen.

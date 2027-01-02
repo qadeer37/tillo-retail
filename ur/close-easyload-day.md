@@ -1,8 +1,8 @@
 # رات کو لوڈ، جاز کیش اور کیش کیسے ملائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/close-easyload-day
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/close-easyload-day
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **لوڈ اور رقم** پر **دن بند کریں** دبائیں۔ ہر سم اور اکاؤنٹ میں ابھی کتنا ہے وہ لکھیں، اور گلے کا کیش بھی۔ ٹلو فوراً بتاتا ہے کیا کم ہے، کیا زیادہ ہے اور کتنا کمایا۔
 

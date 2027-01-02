@@ -1,8 +1,8 @@
 # "ٹلو سے پوچھیں" کیا ہے اور کیسے استعمال کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/ask-tillo
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/ask-tillo
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 یہ آپ کی اپنی دکان کے سوالوں کے جواب دیتا ہے، جیسے "اس ہفتے سب سے زیادہ کیا بکا؟" یا "آصف پر کتنا ادھار ہے؟"۔ **حساب** کھولیں، اوپر چیٹ کا بٹن دبائیں، اور سوال لکھیں یا بولیں۔
 
@@ -29,7 +29,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [آج کی سیل اور منافع کیسے دیکھیں؟ منافع نہیں دکھ رہا یا غلط کیوں ہے؟](https://tillopro.com/help/ur/todays-sales-and-profit.md)
 - [بول کر بل کیسے بنائیں؟](https://tillopro.com/help/ur/voice-billing.md)
-- [رپورٹس کیسے دیکھیں، اور PDF یا ایکسل میں کیسے لیں؟](https://tillopro.com/help/ur/reports-and-excel.md)
+- [رپورٹ کیسے دیکھیں، پرنٹ کریں، یا PDF اور ایکسل میں بھیجیں؟](https://tillopro.com/help/ur/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

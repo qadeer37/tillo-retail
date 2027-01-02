@@ -1,8 +1,8 @@
 # The camera does not scan the barcode. What should I do?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/scan-barcode
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/scan-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Hold the phone 10 to 15 cm away so that one whole barcode is inside the gold frame, tap the picture to focus, and switch on the torch if it is dark. If the camera does not open at all, allow Tillo to use it in the phone's settings.
 

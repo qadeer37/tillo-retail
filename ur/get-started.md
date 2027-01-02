@@ -1,8 +1,8 @@
 # ٹلو کھاتہ میں اپنی دکان کیسے شروع کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/get-started
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلے سے ٹلو کھاتہ انسٹال کریں، اپنی زبان چنیں، بتائیں آپ کیا بیچتے ہیں، اور پہلا بل بنا لیں۔ تقریباً دو منٹ لگتے ہیں، ایپ مفت ہے اور انٹرنیٹ کے بغیر بھی چلتی ہے۔
 

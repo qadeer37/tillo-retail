@@ -1,8 +1,8 @@
 # د کارکوونکو حاضري، مخکینۍ ورکړې او معاش څنګه وساتو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/staff-salary-attendance
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاته**، **بټوه**، **کارکوونکي** خلاص کړئ. هر کس له خپل معاش سره زیات کړئ. ووایئ چې څوک غیر حاضر و، مخکینۍ پیسې ولیکئ، او د معاش پر ورځ Tillo وایي چې څومره ورکړئ.
 

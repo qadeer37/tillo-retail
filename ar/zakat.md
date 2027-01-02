@@ -1,8 +1,8 @@
 # كيف يحسب Tillo زكاتي؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/zakat
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **الزكاة**. يجمع Tillo الصندوق والمخزون والديون التي لك وأموال البنك، ويطرح ما عليك، ويحسب 2.5% إن بلغ النصاب. ويمكنك تغيير أي سطر.
 

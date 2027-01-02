@@ -1,8 +1,8 @@
 # كيف أبدأ محلي في Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/get-started
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ثبّت Tillo Khata من Google Play، واختر لغتك، وحدّد ماذا تبيع، ثم أصدر أول فاتورة. يستغرق ذلك نحو دقيقتين، والتطبيق مجاني ويعمل دون إنترنت.
 

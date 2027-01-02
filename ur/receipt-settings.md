@@ -1,8 +1,8 @@
 # رسید کا سائز، سمت یا لکھائی کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/receipt-settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **پرنٹ کی ترتیبات** کھولیں۔ کاغذ کی چوڑائی، لکھائی کا سائز، بائیں سے دائیں یا اردو کے لیے دائیں سے بائیں، اور کون سا QR چھپے، یہ سب یہیں چنیں۔ اسکرین پر تصویر دکھاتی ہے کہ رسید کیسی لگے گی۔
 
@@ -41,6 +41,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 جی ہاں۔ **پرنٹ کی ترتیبات** میں **رسید کا ڈیزائن** کے نیچے **ڈیزائن 1** یا **ڈیزائن 2** پر ٹیپ کریں۔ دونوں میں آپ کی دکان کا نام دکھتا ہے۔ پھر ہر رسید اسی ڈیزائن میں چھپے گی، آپ کے سب فونز اور کمپیوٹر پر۔
 
+### کیا بل پر گاہک کا فون نمبر آتا ہے؟
+
+جی ہاں، جب اس کا نمبر لکھا ہوا ہو۔ **کھاتہ** میں گاہک کھولیں، اوپر پنسل دبائیں اور نمبر لکھیں۔ یہ رسید، A4 بل اور کوٹیشن پر اس کے نام کے ساتھ چھپتا ہے۔
+
 ## ملتے جلتے گائیڈ
 
 - [بل پر اپنی دکان کا نام، فون نمبر اور لوگو کیسے لگائیں؟](https://tillopro.com/help/ur/shop-details.md)
@@ -69,6 +73,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | رسید کا ڈیزائن | Receipt design |
 | ڈیزائن 1 | Design 1 |
 | ڈیزائن 2 | Design 2 |
+| کھاتہ | Khata |
 
 ## Support
 

@@ -1,8 +1,8 @@
 # اڄ جي ڊليوري ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** کوليو. اڄ جنهن جنهن جو وارو آهي سڀ لکيل آهن. جنهن کي پهچايو ان جي نالي سامهون سائو ٽڪ دٻايو. بل، کاتو ۽ خالي بوتلون پاڻ لکجن ٿيون.
 
@@ -28,7 +28,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### گراهڪ فون ڪري هڪ وڌيڪ گهرائي.
 
-**آرڊر** دٻايو، گراهڪ چونڊيو، لکو ڪيتري ۽ **فهرست ۾ وجهو** دٻايو.
+**آرڊر** دٻايو، پهريان رائيڊر چونڊيو، پوءِ گراهڪ. چاهيو ته سڌو گراهڪ جو نالو لکو. لکو ڪيتري ۽ **فهرست ۾ وجهو** دٻايو.
 
 ### غلط نالي تي ٽڪ لڳي ويو.
 

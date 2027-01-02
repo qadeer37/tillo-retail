@@ -1,8 +1,8 @@
 # Darzi ki dukan mein Tillo Khata kaise chalayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/tailor-shop
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/tailor-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aap kya bechte hain?** mein **Tailor (darzi)** chunen. Phir Tillo mein silai ki tayyar rate list hoti hai, har gahak ka naap mehfooz rehta hai, bill par delivery ki tareekh chhapti hai, aur nazar aata hai ke kaunsa order late hai ya aaj dena hai.
 

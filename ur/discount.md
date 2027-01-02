@@ -1,8 +1,8 @@
 # بل پر رعایت (ڈسکاؤنٹ) کیسے دیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/discount
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/discount
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **بیچیں** پر سامان کے نیچے **رعایت** دبائیں، روپے یا فیصد لکھیں اور **ٹھیک ہے** دبائیں۔ رعایت بل پر چھپتی ہے اور منافع میں سے کم ہو جاتی ہے۔
 

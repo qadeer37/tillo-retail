@@ -1,8 +1,8 @@
 # گراهڪ جي موڪليل يا وصول ڪيل رقم ڪيئن لکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/send-or-receive-money
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/send-or-receive-money
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڪڻو** ۾ **لوڊ ۽ رقم** جي هيٺان JazzCash يا Easypaisa تي دٻايو. **موڪليو** يا **وصول ڪريو** چونڊيو ۽ رقم لکو. Tillo توهان جا چارجز پاڻ لڳائي ٿو ۽ ٻڌائي ٿو ته ڪيتري نقدي وٺڻي يا ڏيڻي آهي.
 
@@ -32,6 +32,14 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 **وصول ڪريو** ۾ **سندن کاتي ۾** دٻايو ۽ گراهڪ چونڊيو. جيستائين توهان نه ڏيو، رقم ان جي کاتي ۾ ان جي ئي رهي ٿي.
 
+### ڇا ٽرانزيڪشن آئي ڊي، نالو ۽ شناختي ڪارڊ نمبر لکي سگهون ٿا؟
+
+ها، جيڪڏهن توهان چاهيو. محفوظ ڪرڻ کان اڳ **ٽرانزيڪشن آئي ڊي، نالا، شناختي ڪارڊ** دٻايو. TID لکو، يا سڄو ايس ايم ايس پيسٽ ڪريو، Tillo ان مان آئي ڊي وٺي ٿو. پوءِ جنهن کي رقم وئي يا جنهن کان آئي ان جو موبائل، نالو ۽ شناختي ڪارڊ نمبر لکو، ۽ پنهنجي گراهڪ جو به.
+
+### گراهڪ پراڻي رقم جو پڇڻ آيو آهي. ان کي ڪيئن ڳوليان؟
+
+ڏينهن جي لسٽ جي مٿان **سڀ اندراج** دٻايو، ۽ **سڀني ڏينهن ۾ ڳوليو** ۾ نالو، موبائل نمبر، شناختي ڪارڊ نمبر يا TID لکو.
+
 ## لاڳاپيل گائيڊ
 
 - [ايزي لوڊ جي دڪان ۾ Tillo Khata ڪيئن هلايون؟](https://tillopro.com/help/sd/easyload-shop.md)
@@ -53,6 +61,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | ڪمپني ڏئي ٿي | Company gives |
 | ڪمپني ڪٽي ٿي | Company cuts |
 | سندن کاتي ۾ | On their khata |
+| ٽرانزيڪشن آئي ڊي، نالا، شناختي ڪارڊ | Transaction ID, names, CNIC |
+| سڀ اندراج | All entries |
+| سڀني ڏينهن ۾ ڳوليو | Search all days |
 
 ## Support
 

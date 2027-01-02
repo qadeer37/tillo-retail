@@ -1,24 +1,25 @@
 # ڪنهن وٽ منهنجون ڪيتريون بوتلون آهن ۽ ڪيتري سيڪيورٽي آهي؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/bottles-and-security
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/bottles-and-security
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ڊليوري** ۾ **بوتلون** دٻايو (گيس ايجنسي ۾ **سلينڊر**). نظر اچي ٿو ته هر گراهڪ وٽ ڪيتريون آهن، هن ڪيتري سيڪيورٽي ڏني ۽ ڪيتري باقي آهي. هر ڊليوري ۽ هر واپس آيل خالي بوتل پاڻ ڳڻجي ٿي.
 
 ## طريقو
 
-1. **بوتلون** دٻايو. سڀ کان مٿي: گراهڪن وٽ ڪيتريون آهن، ۽ توهان وٽ ڪيتري سيڪيورٽي آهي.
+1. **بوتلون** دٻايو. سڀ کان مٿي: گراهڪن وٽ ڪيتريون آهن، ۽ توهان وٽ ڪيتري سيڪيورٽي آهي. ان جي هيٺان هر رائيڊر ۽ سندس گراهڪن وٽ ڪيتريون آهن.
    ![Tillo جي اسڪرين: «بوتلون» (وچ ۾ کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-8abd11be.webp)
-   ![Tillo جي اسڪرين: بوتلون، سلينڊر ۽ سيڪيورٽي](https://tillopro.com/help/img/sd/round-jars-d82190a1.webp)
-2. گراهڪ کي دٻايو ته ڏنل ۽ واپس آيل هر بوتل نظر اچي ٿي.
-   ![Tillo جي اسڪرين: بوتلون، سلينڊر ۽ سيڪيورٽي](https://tillopro.com/help/img/sd/round-jar-906f4c8c.webp)
+   ![Tillo جي اسڪرين: بوتلون، سلينڊر ۽ سيڪيورٽي](https://tillopro.com/help/img/sd/round-jars-8412b34a.webp)
+2. رائيڊر کي دٻايو، پوءِ گراهڪ کي: ڏنل ۽ واپس آيل هر بوتل نظر اچي ٿي. چاهيو ته مٿي سڌو گراهڪ جو نالو لکو.
+   ![Tillo جي اسڪرين: «Bright School» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/round-jars-rider-ae55ee42.webp)
+   ![Tillo جي اسڪرين: بوتلون، سلينڊر ۽ سيڪيورٽي](https://tillopro.com/help/img/sd/round-jar-a2f71ca5.webp)
 3. سيڪيورٽي تي بوتلون ڏيڻيون هجن: **وڌيڪ ڏيو** دٻايو، لکو ڪيتريون، ۽ **هاڻي ڏني**، **ڪجهه هاڻي**، **پوءِ** يا **مفت** چونڊيو.
    ![Tillo جي اسڪرين: «وڌيڪ ڏيو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-ad0c03de.webp)
-   ![Tillo جي اسڪرين: «هاڻي ڏني» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-give-7dbf861a.webp)
+   ![Tillo جي اسڪرين: «هاڻي ڏني» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-give-99d7397f.webp)
 4. گراهڪ بوتلون هميشه لاءِ موٽائي ته **واپس وٺو** دٻايو. ڪيتري سيڪيورٽي موٽائڻي آهي، Tillo پاڻ لکي ڏئي ٿو.
    ![Tillo جي اسڪرين: «واپس وٺو» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-f782c7ce.webp)
-   ![Tillo جي اسڪرين: «4000» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-back-a153fba5.webp)
+   ![Tillo جي اسڪرين: «4000» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-jar-back-e914d899.webp)
 
 ## ياد رکو
 

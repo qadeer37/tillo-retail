@@ -1,8 +1,8 @@
 # Gahak maal wapas laye to kaise len?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/return-goods
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/return-goods
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Bill kholen, **Wapsi** dabayen, jo cheezen wapas aayin un par + dabayen aur save karen. Raqam galle se ya gahak ke khate se kam ho jati hai, aur maal stock mein wapas aa jata hai.
 

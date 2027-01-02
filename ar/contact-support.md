@@ -1,8 +1,8 @@
 # كيف أتواصل مع دعم Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/contact-support
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/contact-support
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اسأل التطبيق أولًا: اضغط **المزيد**، **المساعدة** واكتب سؤالك أو قله. وللحديث مع فريقنا اضغط **المساعدة عبر واتساب**، أو راسل Tillo على واتساب على الرقم +92 312 3245056.
 

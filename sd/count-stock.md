@@ -1,8 +1,8 @@
 # پنهنجو اسٽاڪ ڳڻي Tillo سان ڪيئن ملايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/count-stock
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/count-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو، **اسٽاڪ ڳڻيو** دٻايو، ۽ هر شيءِ ڳڻيندي اسڪين ڪريو يا ان کي دٻايو. آخر ۾ Tillo ٻڌائي ٿو ته ڇا گهٽ يا وڌيڪ آهي ۽ هڪ دٻاءَ سان اسٽاڪ ٺيڪ ڪري ٿو.
 

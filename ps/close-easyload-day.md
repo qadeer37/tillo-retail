@@ -1,8 +1,8 @@
 # د شپې لوډ، جاز کیش او نغدې څنګه برابرې کړم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/close-easyload-day
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/close-easyload-day
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **لوډ او پیسې** کې **ورځ وتړئ** ووهئ. ولیکئ چې اوس په هر سیم او حساب کې څومره دي، او د صندوق نغدې هم. Tillo سمدستي ښیي چې څه کم دي، څه زیات دي او څومره مو وګټل.
 

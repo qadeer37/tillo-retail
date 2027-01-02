@@ -1,8 +1,8 @@
 # How do I check my load, JazzCash and cash at night?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/close-easyload-day
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/close-easyload-day
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Load & money**, tap **Close the day**. Type what is in each SIM and account now, and the cash in the galla. Tillo shows at once what is short, what is extra and what you earned.
 

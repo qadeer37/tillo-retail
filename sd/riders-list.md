@@ -1,25 +1,26 @@
 # رائيڊر کي ڊليوري جي لسٽ ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/riders-list
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/riders-list
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
-**ڊليوري** ۾ رائيڊر جو نالو دٻايو ته جيئن رڳو سندس گراهڪ نظر اچن، پوءِ **لسٽ موڪليو** دٻايو. لسٽ ۾ هر نالو، پتو، فون، ڪيترو ڏيڻو آهي ۽ ڪيترا پئسا وٺڻا آهن سڀ هوندو آهي. واٽس ايپ تي موڪليو يا پرنٽ ڪريو.
+**ڊليوري** ۾ **لسٽ موڪليو** دٻايو ۽ رائيڊر چونڊيو. سندس جيڪي گراهڪ باقي آهن سي لسٽ ۾ هوندا آهن: نالو، پتو، فون، ڪيترو ڏيڻو آهي ۽ ڪيترا پئسا وٺڻا آهن. واٽس ايپ تي موڪليو يا پرنٽ ڪريو.
 
 ## طريقو
 
-1. لسٽ جي مٿان رائيڊر جو نالو دٻايو. علائقو به دٻائي سگهو ٿا.
-   ![Tillo جي اسڪرين: «Asif · 3» (وچ ۾ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-45e094d4.webp)
-2. **لسٽ موڪليو** دٻايو، پوءِ **WhatsApp تي موڪليو**.
-   ![Tillo جي اسڪرين: «لسٽ موڪليو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-09947a6d.webp)
-   ![Tillo جي اسڪرين: «WhatsApp تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-to-rider-8e0da646.webp)
-3. گراهڪن کي سندس رستي جي ترتيب ۾ آڻڻو هجي ته **ڊليوري جي ترتيب ٺاهيو** دٻايو. هڪ کان پوءِ هڪ نالو دٻايو، پوءِ **محفوظ ڪريو** دٻايو.
-   ![Tillo جي اسڪرين: «ڊليوري جي ترتيب ٺاهيو» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-to-rider-d82ad0fd.webp)
+1. **لسٽ موڪليو** دٻايو، پوءِ رائيڊر جو نالو. **سڀ گراهڪ** سان سڀ هڪ ئي لسٽ ۾ اچي وڃن ٿا.
+   ![Tillo جي اسڪرين: «لسٽ موڪليو» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-398d63bb.webp)
+   ![Tillo جي اسڪرين: «A» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-list-rider-a592628f.webp)
+2. جنهن گراهڪ کي لسٽ ۾ نه رکڻو هجي ان کي دٻائي ٽڪ هٽايو. پوءِ **WhatsApp تي موڪليو** دٻايو.
+   ![Tillo جي اسڪرين: «Bright School» (هيٺ)، «WhatsApp تي موڪليو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-to-rider-08c9f998.webp)
+3. سندس گراهڪن کي رستي جي ترتيب ۾ آڻڻو هجي ته **ڊليوري جي ترتيب ٺاهيو** دٻايو. هڪ کان پوءِ هڪ نالو دٻايو، پوءِ **محفوظ ڪريو** دٻايو.
+   ![Tillo جي اسڪرين: «ڊليوري جي ترتيب ٺاهيو» (هيٺ ساڄي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/round-to-rider-4c8fd186.webp)
    ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/round-arrange-1d03f8bc.webp)
 
 ## ياد رکو
 
 - پرنٽر ڳنڍيل هجي ته **پرنٽ** اها ئي لسٽ ڪاغذ تي ڏئي ٿو.
+- **سيٽنگون** ۾ رائيڊر جي نالي سان گڏ سندس موبائل نمبر لکيل هجي ته واٽس ايپ سڌو سندس چيٽ کولي ٿو.
 - هر گراهڪ جو رائيڊر سندس روز جي ڊليوري ۾ چونڊيو. **نئون رائيڊر** سان نئون رائيڊر لکو.
 
 ## وڌيڪ سوال
@@ -44,10 +45,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 |---|---|
 | ڊليوري | Deliveries |
 | لسٽ موڪليو | Send list |
+| سڀ گراهڪ | All customers |
 | WhatsApp تي موڪليو | Send on WhatsApp |
 | ڊليوري جي ترتيب ٺاهيو | Put the round in order |
 | محفوظ ڪريو | Save |
 | پرنٽ | Print |
+| سيٽنگون | Settings |
 | نئون رائيڊر | New rider |
 | فون ۽ ڪمپيوٽر | Phones & computers |
 

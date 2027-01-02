@@ -1,8 +1,8 @@
 # كيف أتابع تواريخ انتهاء الصلاحية؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/expiry-dates
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/expiry-dates
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اكتب تاريخ الانتهاء مع المخزون: عند إضافة منتج جديد، أو على كل صنف في الشراء. ثم اضغط **قرب انتهاء الصلاحية** في **المنتجات** لترى ما سينتهي قريبًا أو انتهى.
 

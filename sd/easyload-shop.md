@@ -1,8 +1,8 @@
 # ايزي لوڊ جي دڪان ۾ Tillo Khata ڪيئن هلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/easyload-shop
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/easyload-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توهان ڇا ٿا وڪڻو؟** ۾ **ايزي لوڊ** چونڊيو. پوءِ **وڪڻو** **لوڊ ۽ رقم** تي کلي ٿو: هر سم ۾ ڪيترو لوڊ آهي، جاز ڪيش ۽ ايزي پيسا ۾ ڪيتري رقم آهي، گلي ۾ ڪيتري نقدي آهي، ۽ اڄ ڪيترو ڪمايو.
 

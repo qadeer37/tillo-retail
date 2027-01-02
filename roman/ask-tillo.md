@@ -1,8 +1,8 @@
 # "Tillo se poochen" kya hai aur kaise istemal karen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/ask-tillo
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/ask-tillo
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Ye aap ki apni dukan ke sawalon ke jawab deta hai, jaise "Is hafte sab se ziada kya bika?" ya "Asif par kitna udhaar hai?". **Hisaab** kholen, upar chat ka button dabayen, aur sawal likhen ya bolen.
 
@@ -29,7 +29,7 @@ Nahi. Ye sirf sawalon ke jawab deta hai.
 
 - [Aaj ki sale aur munafa kaise dekhen? Munafa nahi dikh raha ya ghalat kyun hai?](https://tillopro.com/help/roman/todays-sales-and-profit.md)
 - [Bol kar bill kaise banayen?](https://tillopro.com/help/roman/voice-billing.md)
-- [Reports kaise dekhen, aur PDF ya Excel mein kaise len?](https://tillopro.com/help/roman/reports-and-excel.md)
+- [Report kaise dekhen, print karen, ya PDF aur Excel mein bhejen?](https://tillopro.com/help/roman/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

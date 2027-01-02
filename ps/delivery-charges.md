@@ -1,8 +1,8 @@
 # پر بل د رسونې لګښت څنګه ورزیات کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/delivery-charges
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/delivery-charges
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې د توکو لاندې **رسونه** ووهئ، اندازه یې ولیکئ او **سمه ده** ووهئ. دا په ټوله کې شاملېږي او پر بل په جلا کرښه کې چاپېږي.
 

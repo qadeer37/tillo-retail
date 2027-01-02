@@ -1,8 +1,8 @@
 # كيف أغيّر سعر صنف أو كميته على الفاتورة؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/change-price-on-bill
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/change-price-on-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط القلم في سطر الصنف، واكتب السعر أو الكمية الجديدة، فتتغيّر الفاتورة فورًا. ويبقى سعر المنتج نفسه كما هو للفاتورة القادمة.
 

@@ -1,8 +1,8 @@
 # پرچون او عمده جلا بیې څنګه وساتو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پر توکي **د عمده بیه** ولیکئ. په **پلورل** کې د بل پر سر **عمده** ووهئ، هر توکی خپلې عمده بیې ته ځي.
 
@@ -17,6 +17,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## په یاد ولرئ
 
 - کوم توکی چې عمده بیه نه لري، په خپله عادي بیه پلورل کېږي.
+
+## نورې پوښتنې
+
+### ایا د بل یو توکی په عمده او پاتې په پرچون کېدای شي؟
+
+هو. په **نور**، بیا **ترتیبات** کې **په هر توکي پرچون یا عمده** چالان کړئ. بیا د بل پر هر توکي لیکل کېږي چې په کومه بیه دی. ویې وهئ، یوازې د هماغه توکي بیه بدلېږي. که عمده بیه نه وي لیکل شوې، Tillo یې پوښتي او خوندي کوي یې.
 
 ## اړوند لارښودونه
 
@@ -34,6 +40,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | توکي | Products |
 | توکی خوندي کړئ | Save product |
 | پرچون | Retail |
+| نور | More |
+| ترتیبات | Settings |
+| په هر توکي پرچون یا عمده | Retail or wholesale on each item |
 
 ## Support
 

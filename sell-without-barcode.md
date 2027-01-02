@@ -1,8 +1,8 @@
 # How do I sell an item that has no barcode?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/sell-without-barcode
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/sell-without-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Sell** tap **Search product** and type part of its name, or tap **List** and pick it. Give the items you sell all day a star, and they stay on the Sell screen for one tap.
 

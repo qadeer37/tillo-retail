@@ -1,24 +1,25 @@
 # کس کے پاس میری کتنی بوتلیں ہیں اور کتنی سیکیورٹی ہے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/bottles-and-security
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/bottles-and-security
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **ڈیلیوری** میں **بوتلیں** دبائیں (گیس ایجنسی میں **سلنڈر**)۔ نظر آتا ہے ہر گاہک کے پاس کتنی ہیں، اس نے کتنی سیکیورٹی دی اور کتنی باقی ہے۔ ہر ڈیلیوری اور ہر واپس آئی خالی بوتل خود گنی جاتی ہے۔
 
 ## طریقہ
 
-1. **بوتلیں** دبائیں۔ سب سے اوپر: گاہکوں کے پاس کتنی ہیں، اور آپ کے پاس کتنی سیکیورٹی ہے۔
+1. **بوتلیں** دبائیں۔ سب سے اوپر: گاہکوں کے پاس کتنی ہیں، اور آپ کے پاس کتنی سیکیورٹی ہے۔ اس کے نیچے ہر رائیڈر اور اس کے گاہکوں کے پاس کتنی ہیں۔
    ![ٹلو کی اسکرین: «بوتلیں» (درمیان میں بائیں طرف) پر نشان ہے](https://tillopro.com/help/img/ur/round-list-8da60bba.webp)
-   ![ٹلو کی اسکرین: بوتلیں، سلنڈر اور سیکیورٹی](https://tillopro.com/help/img/ur/round-jars-76a44b17.webp)
-2. گاہک کو دبائیں تو دی گئی اور واپس آئی ہر بوتل نظر آتی ہے۔
-   ![ٹلو کی اسکرین: بوتلیں، سلنڈر اور سیکیورٹی](https://tillopro.com/help/img/ur/round-jar-0eb487eb.webp)
+   ![ٹلو کی اسکرین: بوتلیں، سلنڈر اور سیکیورٹی](https://tillopro.com/help/img/ur/round-jars-2c75aa98.webp)
+2. رائیڈر کو دبائیں، پھر گاہک کو: دی گئی اور واپس آئی ہر بوتل نظر آتی ہے۔ چاہیں تو اوپر سیدھا گاہک کا نام لکھ لیں۔
+   ![ٹلو کی اسکرین: «Bright School» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/round-jars-rider-4d1f1572.webp)
+   ![ٹلو کی اسکرین: بوتلیں، سلنڈر اور سیکیورٹی](https://tillopro.com/help/img/ur/round-jar-b03b13f5.webp)
 3. سیکیورٹی پر بوتلیں دینی ہوں: **اور دیں** دبائیں، لکھیں کتنی، اور **ابھی دی**، **کچھ ابھی**، **بعد میں** یا **مفت** چنیں۔
    ![ٹلو کی اسکرین: «اور دیں» (اوپر) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-684aedd1.webp)
-   ![ٹلو کی اسکرین: «ابھی دی» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-give-58468f01.webp)
+   ![ٹلو کی اسکرین: «ابھی دی» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-give-1b02ae2c.webp)
 4. گاہک بوتلیں ہمیشہ کے لیے لوٹا دے تو **واپس لیں** دبائیں۔ کتنی سیکیورٹی لوٹانی ہے، ٹلو خود لکھ دیتا ہے۔
    ![ٹلو کی اسکرین: «واپس لیں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-c2e12911.webp)
-   ![ٹلو کی اسکرین: «4000» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-back-2e76eb83.webp)
+   ![ٹلو کی اسکرین: «4000» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/round-jar-back-3e64c925.webp)
 
 ## یاد رکھیں
 

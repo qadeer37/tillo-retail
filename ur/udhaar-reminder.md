@@ -1,8 +1,8 @@
 # گاہک کو واٹس ایپ پر ادھار کیسے یاد دلائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/udhaar-reminder
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/udhaar-reminder
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ** میں گاہک کے ساتھ واٹس ایپ کا بٹن دبائیں۔ ٹلو دکان کے نام اور رقم والی تصویر بناتا ہے اور تیار پیغام کے ساتھ واٹس ایپ کھول دیتا ہے۔ بھیجنے کا بٹن آپ دباتے ہیں۔
 

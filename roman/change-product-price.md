@@ -1,8 +1,8 @@
 # Product ki qeemat ya khareed qeemat kaise badlen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/change-product-price
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/change-product-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen, product par tap karen, nayi **Bechne ki qeemat** ya **Khareed qeemat** likhen aur **Product save karen** dabayen. Purane billon mein purani qeemat hi rehti hai.
 

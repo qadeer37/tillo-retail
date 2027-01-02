@@ -1,8 +1,8 @@
 # زما پرنټر چاپ نه کوي. څنګه یې سم کړم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/printer-not-printing
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 وګورئ چې پرنټر چالان او چارج دی، کاغذ یې پر سمه خوا دی، او د تلیفون بلوتوث چالان دی. بیا **نور**، **د چاپ ترتیبات** خلاص کړئ، پر پرنټر بیا ټک وکړئ او **ازمایښتي چاپ** ووهئ.
 

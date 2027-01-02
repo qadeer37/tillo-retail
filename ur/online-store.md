@@ -1,8 +1,8 @@
 # اپنی دکان کا آن لائن سٹور کیسے بنائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/online-store
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/online-store
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **ایکسٹرا**، **میرا آن لائن سٹور بنائیں** کھولیں۔ دکان کا نام اور واٹس ایپ نمبر لکھیں اور نمبر کی تصدیق کریں۔ دکان کا اپنا ویب پیج بن جاتا ہے جہاں گاہک سامان اور قیمتیں دیکھ کر آرڈر کرتے ہیں۔
 
@@ -42,8 +42,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ## ملتے جلتے گائیڈ
 
-- [گاہک کو بل واٹس ایپ یا SMS پر کیسے بھیجیں؟](https://tillopro.com/help/ur/send-bill-on-whatsapp.md)
-- [ٹلو کھاتہ میں نئی پروڈکٹ کیسے شامل کریں؟](https://tillopro.com/help/ur/add-product.md)
+- [اپنے آن لائن سٹور کا نام یا لنک کیسے بدلیں؟](https://tillopro.com/help/ur/store-name-and-link.md)
+- [گاہکوں کو ایک کیٹیگری یا کچھ پروڈکٹس کا لنک کیسے بھیجیں؟](https://tillopro.com/help/ur/store-catalogs.md)
 - [دکان کا کارڈ کیسے بنائیں، گوگل میپس پر کیسے آئیں، یا گاہکوں کو آفر کیسے بھیجیں؟](https://tillopro.com/help/ur/shop-card-maps-and-offers.md)
 
 ## The buttons on this page in the other languages of the app

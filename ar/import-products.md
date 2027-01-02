@@ -1,8 +1,8 @@
 # كيف أنقل منتجاتي إلى Tillo من Excel أو CSV؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/import-products
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/import-products
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المزيد**، **استيراد المنتجات**، واختر ملف Excel (.xlsx) أو CSV. يجد Tillo أعمدة الاسم والسعر والتكلفة والباركود والمخزون بنفسه، ويعرض لك القائمة لتراجعها قبل أن يضيف أي شيء.
 
@@ -40,7 +40,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## أدلة ذات صلة
 
 - [كيف أضيف منتجًا إلى Tillo Khata؟](https://tillopro.com/help/ar/add-product.md)
-- [كيف أرى التقارير وأحصل عليها بصيغة PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
+- [كيف أرى تقريرًا وأطبعه أو أرسله PDF أو Excel؟](https://tillopro.com/help/ar/reports-and-excel.md)
 - [كيف أسجّل بضاعة اشتريتها من مورّد؟](https://tillopro.com/help/ar/add-purchase.md)
 
 ## The buttons on this page in the other languages of the app

@@ -1,15 +1,15 @@
 # دکان نئے فون پر کیسے لائیں، یا فون گم ہونے پر واپس کیسے لائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/new-phone
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/new-phone
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 نئے فون پر ٹلو کھاتہ انسٹال کریں، پہلی اسکرین پر **گوگل سے اپنی دکان واپس لائیں** دبائیں، اور وہی گوگل اکاؤنٹ چنیں جس میں بیک اپ ہے۔ پروڈکٹس، بل، کھاتہ اور اسٹاک سب واپس آ جاتے ہیں۔
 
 ## طریقہ
 
 1. پرانا فون پاس ہو تو اس پر **مزید**، **بیک اپ سیٹنگز** کھول کر **ابھی بیک اپ کریں** دبائیں۔
-   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-6dd9ef55.webp)
+   ![ٹلو کی اسکرین: «ابھی بیک اپ کریں» (درمیان میں) پر نشان ہے](https://tillopro.com/help/img/ur/backup-87d29e99.webp)
 2. نئے فون پر ٹلو کھاتہ انسٹال کر کے کھولیں اور **گوگل سے اپنی دکان واپس لائیں** دبائیں۔
    ![ٹلو کی اسکرین: «گوگل سے اپنی دکان واپس لائیں» (نیچے) پر نشان ہے](https://tillopro.com/help/img/ur/welcome-d69f6308.webp)
 3. **گوگل اکاؤنٹ چنیں** دبائیں اور بیک اپ والا اکاؤنٹ چنیں۔

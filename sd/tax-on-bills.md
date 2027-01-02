@@ -1,8 +1,8 @@
 # بل تي GST، سيلز ٽيڪس يا VAT ڪيئن لڳايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/tax-on-bills
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/tax-on-bills
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **سيٽنگون**، **ٽيڪس** کوليو ۽ **بلن ۾ ٽيڪس لڳايو** آن ڪريو. پنهنجو ٽيڪس نالي ۽ شرح سان شامل ڪريو. پوءِ اهو هر بل تي پاڻ لڳي ۽ ڇپجي ٿو.
 
@@ -27,13 +27,13 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### ڪيئن ڏسان ته ڪيترو ٽيڪس ورتو؟
 
-**وڌيڪ**، **رپورٽون**، **وڪرو** ۾ **بلن تي ٽيڪس** ڏسو.
+**وڌيڪ**، **رپورٽون** ۾ **وڪري تي ٽيڪس، هر ٽيڪس الڳ** کوليو. **وڪري تي ٽيڪس، بل وار** ۾ هر بل ۽ ان جو ٽيڪس آهي.
 
 ## لاڳاپيل گائيڊ
 
 - [ملڪ يا ڪرنسي ڪيئن بدلايون؟](https://tillopro.com/help/sd/country-and-currency.md)
 - [بل A4 يا A5 پني تي ڪيئن پرنٽ ڪريون يا موڪليون؟](https://tillopro.com/help/sd/a4-bill.md)
-- [رپورٽون ڪيئن ڏسون، ۽ PDF يا ايڪسل ۾ ڪيئن وٺون؟](https://tillopro.com/help/sd/reports-and-excel.md)
+- [رپورٽ ڪيئن ڏسون، پرنٽ ڪريون، يا PDF ۽ ايڪسل ۾ موڪليون؟](https://tillopro.com/help/sd/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 
@@ -45,8 +45,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | بلن ۾ ٽيڪس لڳايو | Add tax to bills |
 | ٽيڪس شامل ڪريو | Add a tax |
 | رپورٽون | Reports |
-| وڪرو | Sales |
-| بلن تي ٽيڪس | Tax on bills |
+| وڪري تي ٽيڪس، هر ٽيڪس الڳ | Tax on sale, by tax |
+| وڪري تي ٽيڪس، بل وار | Tax on sale, bill by bill |
 
 ## Support
 

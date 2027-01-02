@@ -1,8 +1,8 @@
 # How do I use retail and wholesale prices?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/wholesale-price
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above the bill, and every item moves to its wholesale price.
 
@@ -17,6 +17,12 @@ Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above t
 ## Good to know
 
 - A product with no wholesale price sells at its normal price.
+
+## More questions
+
+### Can one item be at wholesale and the rest of the bill at retail?
+
+Yes. Switch on **Retail or wholesale on each item** in **More**, **Settings**. Then each item on the bill says which price it is at. Tap it to switch that item only. If it has no wholesale price yet, Tillo asks for it and keeps it.
 
 ## Related guides
 
@@ -34,6 +40,9 @@ Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above t
 | Products | Products | سامان | Saman | شيون | توکي | المنتجات |
 | Save product | Save product | پروڈکٹ محفوظ کریں | Product save karen | شيءِ محفوظ ڪريو | توکی خوندي کړئ | حفظ المنتج |
 | Retail | Retail | پرچون | Parchoon | پرچون | پرچون | تجزئة |
+| Retail or wholesale on each item | Retail or wholesale on each item | ہر چیز پر پرچون یا تھوک | Har cheez par parchoon ya thok | هر شيءِ تي پرچون يا هول سيل | په هر توکي پرچون یا عمده | تجزئة أو جملة لكل منتج |
+| More | More | مزید | Aur | وڌيڪ | نور | المزيد |
+| Settings | Settings | سیٹنگز | Settings | سيٽنگون | ترتیبات | الإعدادات |
 
 ## Support
 

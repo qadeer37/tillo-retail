@@ -1,8 +1,8 @@
 # ڪنهن شيءِ جو اسٽاڪ غلط آهي. ڪيئن ٺيڪ ڪريان؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/fix-stock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيءِ کوليو ۽ **اسٽاڪ ٺيڪ ڪريو** دٻايو. **وجهي** يا **ڪڍو** چونڊيو، تعداد ۽ سبب لکو ۽ محفوظ ڪريو. غلطي جو سبب ڏسڻو هجي ته **شيءِ جو کاتو** دٻايو.
 
@@ -19,7 +19,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### اسٽاڪ غلط يا مائنس ۾ ڇو آهي؟
 
-عام طور تي مال لکڻ کان اڳ وڪڻيو ويو، يا ٻه ڀيرا لکيو ويو. **شيءِ جو کاتو** ۾ ان شيءِ جو هر وڪرو، خريداري ۽ تبديلي ان کان پوءِ جي اسٽاڪ سان لکيل هوندي آهي.
+عام طور تي مال لکڻ کان اڳ وڪڻيو ويو، يا ٻه ڀيرا لکيو ويو. **شيءِ جو کاتو** ۾ ان شيءِ جو هر وڪرو، خريداري ۽ تبديلي ان کان پوءِ جي اسٽاڪ سان لکيل هوندي آهي. مائنس کان روڪڻو هجي ته **وڌيڪ**، **سيٽنگون** ۾ **اسٽاڪ کان وڌيڪ نه وڪڻو** آن ڪريو.
 
 ### ميعاد ختم يا خراب مال ڪيئن ڪڍان؟
 
@@ -35,6 +35,7 @@ Tillo رڳو انهن شين جو اسٽاڪ ڳڻي ٿو جن جي **هاڻي ا
 
 ## لاڳاپيل گائيڊ
 
+- [اسٽاڪ کي مائنس ۾ وڃڻ کان ڪيئن روڪيان؟](https://tillopro.com/help/sd/stock-limit.md)
 - [پنهنجو اسٽاڪ ڳڻي Tillo سان ڪيئن ملايون؟](https://tillopro.com/help/sd/count-stock.md)
 - [سپلائر کان آيل مال (خريداري) ڪيئن لکون؟](https://tillopro.com/help/sd/add-purchase.md)
 - [ڪيئن ڏسان ته ڇا ختم ٿي رهيو آهي ۽ اسٽاڪ ڪيتري جو آهي؟](https://tillopro.com/help/sd/low-stock-and-value.md)
@@ -48,6 +49,9 @@ Tillo رڳو انهن شين جو اسٽاڪ ڳڻي ٿو جن جي **هاڻي ا
 | ڪڍو | Reduce |
 | شيءِ جو کاتو | Product ledger |
 | شيون | Products |
+| وڌيڪ | More |
+| سيٽنگون | Settings |
+| اسٽاڪ کان وڌيڪ نه وڪڻو | Don't sell more than the stock |
 | حساب | Hisaab |
 | هاڻي اسٽاڪ | In stock now |
 

@@ -1,8 +1,8 @@
 # ڏينهن جي آخر ۾ گلو (نقد) ڪيئن ڳڻيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/count-galla
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/count-galla
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دٻايو، پوءِ **گلو ڳڻيو**. جيترو نقد ڳڻيو اهو لکو. Tillo ٻڌائيندو ته ٺيڪ آهي، وڌيڪ آهي يا گهٽ. پوءِ **ڏينهن بند ڪريو** دٻايو.
 

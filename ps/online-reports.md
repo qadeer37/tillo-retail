@@ -1,14 +1,14 @@
 # چې په دوکان کې نه یم، د دوکان پلور څنګه وګورم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/online-reports
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/online-reports
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 آنلاین راپورونه وړیا چالان کړئ: **نور**، **راپورونه**، **آنلاین راپورونه**. بیا له هر تلیفون یا کمپیوټر څخه په my.tillopro.com کې د دوکان د موبایل په شمېره او خپل پاسورډ ننوځئ.
 
 ## ګامونه
 
-1. **نور**، **راپورونه**، بیا **آنلاین راپورونه** ووهئ.
+1. **نور**، بیا **راپورونه** ووهئ. د پاڼې په پای کې **آنلاین راپورونه** ووهئ.
    ![د Tillo سکرین: پر «راپورونه» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/more-71d2d2de.webp)
 2. د دوکان د موبایل شمېره ولیکئ، پاسورډ وټاکئ او **آنلاین راپورونه چالان کړئ** ووهئ.
    ![د Tillo سکرین: پر «آنلاین راپورونه چالان کړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/online-reports-53e67909.webp)
@@ -33,7 +33,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 - [Tillo Khata پر دویم تلیفون څنګه وکاروو؟](https://tillopro.com/help/ps/second-phone.md)
 - [ایا Tillo Khata پر کمپیوټر یا لپټاپ کار کوي؟](https://tillopro.com/help/ps/computer.md)
-- [راپورونه څنګه وګورم، او د PDF یا Excel په بڼه یې څنګه واخلم؟](https://tillopro.com/help/ps/reports-and-excel.md)
+- [راپور څنګه وګورم، چاپ یې کړم، یا یې د PDF او Excel په بڼه ولېږم؟](https://tillopro.com/help/ps/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

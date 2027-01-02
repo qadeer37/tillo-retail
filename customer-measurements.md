@@ -1,8 +1,8 @@
 # How do I save a customer's measurements?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/customer-measurements
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/customer-measurements
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 In a tailor's shop, tap **Khata**, the customer, and **Measurements**. Tap **Add measurements**, choose the clothes, type each measure in inches and tap **Save**. They are there for every order.
 

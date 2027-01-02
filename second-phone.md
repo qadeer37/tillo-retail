@@ -1,8 +1,8 @@
 # How do I use Tillo Khata on a second phone?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/second-phone
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/second-phone
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On the shop's phone tap **More**, **Phones & computers**, **Add a phone**. On the new phone tap **Join a shop (second phone)** and scan the code. Up to 5 phones share the same products, bills, khata and stock, free.
 

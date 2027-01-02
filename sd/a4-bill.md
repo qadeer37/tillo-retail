@@ -1,8 +1,8 @@
 # بل A4 يا A5 پني تي ڪيئن پرنٽ ڪريون يا موڪليون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/a4-bill
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/a4-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **پرنٽ سيٽنگون** کوليو ۽ **بل جي سائيز** ۾ پرچون يا هول سيل بل لاءِ A4 يا A5 صفحو چونڊيو. فون جنهن پرنٽر تائين پهچي سگهي ان تي ڇاپيو، يا بل PDF ڪري محفوظ ڪريو ۽ موڪليو.
 

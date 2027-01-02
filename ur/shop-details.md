@@ -1,8 +1,8 @@
 # بل پر اپنی دکان کا نام، فون نمبر اور لوگو کیسے لگائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/shop-details
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/shop-details
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید** میں سب سے اوپر دکان کے نام پر ٹیپ کریں، تفصیل بھریں اور **محفوظ کریں** دبائیں۔ اس کے بعد ہر بل پر یہی چھپے گا۔
 

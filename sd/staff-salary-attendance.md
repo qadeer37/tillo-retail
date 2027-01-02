@@ -1,8 +1,8 @@
 # ملازمن جي حاضري، پيشگي ۽ پگهار جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/staff-salary-attendance
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو**، **والٽ**، **عملو** کوليو. هر ملازم ان جي پگهار سان شامل ڪريو. جيڪو نه اچي ان کي غير حاضر لڳايو، پيشگي لکو، ۽ پگهار جي ڏينهن Tillo ٻڌائيندو ته ڪيتري ڏيڻي آهي.
 

@@ -1,8 +1,8 @@
 # How do I use Tillo Khata in an easyload shop?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/easyload-shop
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/easyload-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Choose **Easyload** under **What do you sell?**. **Sell** then opens on **Load & money**: the load in each SIM, the money in JazzCash and Easypaisa, the cash in the galla, and what you earned today.
 

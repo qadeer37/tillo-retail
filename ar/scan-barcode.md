@@ -1,8 +1,8 @@
 # الكاميرا لا تمسح الباركود. ماذا أفعل؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/scan-barcode
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/scan-barcode
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 أبعد الهاتف 10 إلى 15 سم بحيث يظهر باركود واحد كامل داخل الإطار الذهبي، واضغط على الصورة لتوضيحها، وشغّل الضوء إن كان المكان مظلمًا. وإن لم تفتح الكاميرا أبدًا فاسمح لـ Tillo باستخدامها من إعدادات الهاتف.
 

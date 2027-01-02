@@ -1,8 +1,8 @@
 # Tillo Khata ۾ پنهنجو دڪان ڪيئن شروع ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/get-started
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 گوگل پلي مان Tillo Khata انسٽال ڪريو، پنهنجي ٻولي چونڊيو، ٻڌايو ته توهان ڇا وڪڻو ٿا، ۽ پهريون بل ٺاهيو. لڳ ڀڳ ٻه منٽ لڳن ٿا، ايپ مفت آهي ۽ انٽرنيٽ کان سواءِ به هلي ٿي.
 

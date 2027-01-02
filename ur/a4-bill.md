@@ -1,8 +1,8 @@
 # بل A4 یا A5 کاغذ پر کیسے پرنٹ کریں یا بھیجیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/a4-bill
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/a4-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **پرنٹ کی ترتیبات** کھولیں اور **بل کا سائز** میں پرچون یا تھوک بل کے لیے A4 یا A5 صفحہ چنیں۔ فون جس پرنٹر تک پہنچ سکے اس پر چھاپیں، یا بل PDF بنا کر محفوظ کریں اور بھیجیں۔
 

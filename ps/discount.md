@@ -1,8 +1,8 @@
 # پر بل تخفیف څنګه ورکړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/discount
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/discount
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې د توکو لاندې **تخفیف** ووهئ، روپۍ یا سلنه ولیکئ او **سمه ده** ووهئ. تخفیف پر بل چاپېږي او له ګټې کمېږي.
 

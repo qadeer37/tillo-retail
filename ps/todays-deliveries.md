@@ -1,8 +1,8 @@
 # د نن رسونې څنګه ولیکم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/todays-deliveries
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/todays-deliveries
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پلورل** خلاص کړئ. نن چې د چا وار دی، ټول لیکل شوي دي. چاته مو چې ورسول، د هغه د نوم تر څنګ شین ټیک ووهئ. بل، کاته او تش بوتلونه پخپله لیکل کېږي.
 
@@ -28,7 +28,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 ### پېرودونکي تلیفون وکړ او یو بل یې وغوښت.
 
-**امر** ووهئ، پېرودونکی وټاکئ، ولیکئ څو او **په لېست کې یې واچوئ** ووهئ.
+**امر** ووهئ، لومړی رایډر وټاکئ، بیا پېرودونکی. که غواړئ، سمدلاسه د پېرودونکي نوم ولیکئ. ولیکئ څو او **په لېست کې یې واچوئ** ووهئ.
 
 ### پر غلط نوم مې ټیک ووهه.
 

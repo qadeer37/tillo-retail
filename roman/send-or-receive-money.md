@@ -1,8 +1,8 @@
 # Gahak ki bheji ya wasool ki hui raqam kaise likhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/send-or-receive-money
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/send-or-receive-money
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Becho** mein **Load aur raqam** ke neeche JazzCash ya Easypaisa par dabayen. **Bhejen** ya **Wasool karen** chunen aur raqam likhen. Tillo aap ke charges khud lagata hai aur batata hai ke kitna cash lena ya dena hai.
 
@@ -32,6 +32,14 @@ Charges ke sath **Company ki taraf se** dabayen, **Company deti hai** ya **Compa
 
 **Wasool karen** mein **Unke khate mein** dabayen aur gahak chunen. Jab tak aap nahi dete, raqam us ke khate mein usi ki rehti hai.
 
+### Kya transaction ID, naam aur CNIC likh sakte hain?
+
+Ji haan, agar aap chahen. Save karne se pehle **Transaction ID, naam, CNIC** dabayen. TID likhen, ya poora SMS paste kar den, Tillo us mein se ID le leta hai. Phir jise raqam gayi ya jis se aayi us ka mobile, naam aur CNIC likhen, aur apne gahak ka bhi.
+
+### Gahak purani raqam ka poochne aaya hai. Use kaise dhoondun?
+
+Din ki list ke upar **Tamam entries** dabayen, aur **Tamam dinon mein talash karen** mein naam, mobile number, CNIC ya TID likhen.
+
 ## Milte julte guide
 
 - [Easyload ki dukan mein Tillo Khata kaise chalayen?](https://tillopro.com/help/roman/easyload-shop.md)
@@ -53,6 +61,9 @@ Charges ke sath **Company ki taraf se** dabayen, **Company deti hai** ya **Compa
 | Company deti hai | Company gives |
 | Company kaat-ti hai | Company cuts |
 | Unke khate mein | On their khata |
+| Transaction ID, naam, CNIC | Transaction ID, names, CNIC |
+| Tamam entries | All entries |
+| Tamam dinon mein talash karen | Search all days |
 
 ## Support
 

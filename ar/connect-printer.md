@@ -1,8 +1,8 @@
 # كيف أوصّل طابعة إيصالات بلوتوث بـ Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/connect-printer
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/connect-printer
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شغّل الطابعة، وافتح **المزيد**، ثم **إعدادات الطباعة**، واضغط على طابعتك في القائمة. اختر ورق 58 أو 80 مم واضغط **طباعة تجريبية**. تعمل أي طابعة حرارية بلوتوث بعرض 58 أو 80 مم.
 

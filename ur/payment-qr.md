@@ -1,8 +1,8 @@
 # QR (راست، جاز کیش، ایزی پیسہ یا بینک) سے رقم کیسے لیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/payment-qr
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/payment-qr
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **پیسے لیں** دبائیں، پھر **QR / والیٹ**۔ پہلی بار اپنا بینک یا والیٹ چنیں اور اکاؤنٹ نمبر ایک بار لکھیں۔ اس کے بعد ٹلو بل کی رقم والا QR دکھاتا ہے اور گاہک کسی بھی بینک یا والیٹ ایپ سے ادا کر دیتا ہے۔
 

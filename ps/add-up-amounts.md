@@ -1,8 +1,8 @@
 # په یوه ثبت کې څو رقمونه څنګه جمع کړم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-up-amounts
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/add-up-amounts
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 د پیسو پر خانه ټک وکړئ. د حسابګر تڼۍ راځي: ⁦99 + 99 + 55⁩ ولیکئ، Tillo یې ورسره جمع کوي. په خانه کې ټولې پیسې وي، او **خوندي کړئ** د همدې تڼیو پورته ده.
 

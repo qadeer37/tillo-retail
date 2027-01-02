@@ -1,8 +1,8 @@
 # کیا ٹلو کھاتہ مفت ہے، انٹرنیٹ کے بغیر چلتا ہے، اور کیا میرا ڈیٹا محفوظ ہے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/free-and-internet
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/free-and-internet
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 ٹلو کھاتہ ہر دکان کے لیے مفت ہے، نہ آزمائشی مدت، نہ لائسنس، نہ ماہانہ فیس۔ بیچنا، پرنٹ، کھاتہ، اسٹاک اور رپورٹس انٹرنیٹ کے بغیر چلتے ہیں۔ دکان کا ڈیٹا آپ کے اپنے فون پر ہے اور بیک اپ آپ کے اپنے گوگل اکاؤنٹ میں۔
 

@@ -1,8 +1,8 @@
 # گراهڪ کي ڪوٽيشن ڪيئن ڏيون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/quotation
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/quotation
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 شيون بل تي وجهو ۽ **پئسا وٺو** جي بدران **ڪوٽيشن** دٻايو. گراهڪ چونڊيو، پوءِ ڪوٽيشن واٽس ايپ ڪريو يا پرنٽ ڪريو. جيستائين توهان نه وڪڻو، اسٽاڪ ۽ کاتو نٿو بدلجي.
 

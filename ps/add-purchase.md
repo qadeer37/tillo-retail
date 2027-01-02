@@ -1,8 +1,8 @@
 # له سپلایر څخه پېرل شوی مال (پېرود) څنګه ولیکو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/add-purchase
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/add-purchase
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **توکي** خلاص کړئ او **پېرود** ووهئ. هر توکی سکین کړئ، شمېر او نرخ یې ولیکئ، **سټاک ته ور زیات کړئ** ووهئ، سپلایر وټاکئ او ورکړې پیسې ولیکئ. سټاک زیاتېږي او پاتې پیسې د سپلایر په کاته کې راځي.
 

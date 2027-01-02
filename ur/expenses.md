@@ -1,8 +1,8 @@
 # دکان کے خرچے کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/expenses
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/expenses
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **حساب** دبائیں، **اخراجات** کھولیں اور **خرچ** دبائیں۔ کس چیز کا خرچہ ہے چنیں، رقم لکھیں، بتائیں گلے سے دیا یا بینک سے، اور محفوظ کریں۔
 

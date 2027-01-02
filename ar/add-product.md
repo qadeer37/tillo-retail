@@ -1,8 +1,8 @@
 # كيف أضيف منتجًا إلى Tillo Khata؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/add-product
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/add-product
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **المنتجات** واضغط **منتج**. امسح الباركود أو اكتبه، واكتب الاسم و**سعر البيع**، ثم اضغط **حفظ**. الاسم وحده مطلوب.
 

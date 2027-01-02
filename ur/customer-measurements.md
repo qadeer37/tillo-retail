@@ -1,8 +1,8 @@
 # گاہک کا ناپ کیسے محفوظ کریں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/customer-measurements
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/customer-measurements
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 درزی کی دکان میں **کھاتہ**، پھر گاہک، پھر **ناپ** دبائیں۔ **ناپ شامل کریں** دبائیں، کپڑے چنیں، ہر ناپ انچ میں لکھیں اور **محفوظ کریں** دبائیں۔ یہ ناپ ہر آرڈر پر یہیں ملے گا۔
 

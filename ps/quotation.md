@@ -1,8 +1,8 @@
 # پېرودونکي ته نرخ پاڼه (کوټېشن) څنګه ورکړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/quotation
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/quotation
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 توکي پر بل واچوئ او د **پیسې واخلئ** پر ځای **نرخنامه** ووهئ. پېرودونکی وټاکئ، بیا یې واټس اپ یا چاپ کړئ. تر څو چې یې ونه پلورئ، سټاک او کاته نه بدلېږي.
 

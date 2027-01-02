@@ -1,8 +1,8 @@
 # بل پر A4 یا A5 کاغذ څنګه چاپ یا ولېږو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/a4-bill
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/a4-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور**، **د چاپ ترتیبات** خلاص کړئ او په **د بل اندازه** کې د پرچون یا عمده بلونو لپاره A4 یا A5 پاڼه وټاکئ. پر هر هغه پرنټر چاپ کېږي چې تلیفون ورته رسېږي، یا یې د PDF په بڼه خوندي او ولېږئ.
 

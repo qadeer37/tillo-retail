@@ -1,8 +1,8 @@
 # پرچون اور تھوک کی الگ قیمتیں کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/wholesale-price
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/wholesale-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 پروڈکٹ پر **تھوک قیمت** لکھیں۔ **بیچیں** پر بل کے اوپر **تھوک** دبائیں، ہر چیز تھوک قیمت پر آ جائے گی۔
 
@@ -17,6 +17,12 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ## یاد رکھیں
 
 - جس پروڈکٹ کی تھوک قیمت نہ ہو وہ اپنی عام قیمت پر بکتی ہے۔
+
+## مزید سوال
+
+### کیا بل کی ایک چیز تھوک پر اور باقی پرچون پر ہو سکتی ہیں؟
+
+جی ہاں۔ **مزید**، پھر **سیٹنگز** میں **ہر چیز پر پرچون یا تھوک** آن کریں۔ پھر بل کی ہر چیز پر لکھا آتا ہے کہ وہ کس قیمت پر ہے۔ اسے دبائیں تو صرف اسی چیز کی قیمت بدلتی ہے۔ تھوک قیمت نہ لکھی ہو تو ٹلو پوچھ کر محفوظ کر لیتا ہے۔
 
 ## ملتے جلتے گائیڈ
 
@@ -34,6 +40,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | سامان | Products |
 | پروڈکٹ محفوظ کریں | Save product |
 | پرچون | Retail |
+| مزید | More |
+| سیٹنگز | Settings |
+| ہر چیز پر پرچون یا تھوک | Retail or wholesale on each item |
 
 ## Support
 

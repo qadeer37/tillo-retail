@@ -1,8 +1,8 @@
 # په Tillo Khata کې خپل دوکان څنګه پیل کړو؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/get-started
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/get-started
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 له ګوګل پلی څخه Tillo Khata نصب کړئ، خپله ژبه وټاکئ، ووایئ چې څه پلورئ، او لومړی بل جوړ کړئ. شاوخوا دوه دقیقې وخت نیسي، اپ وړیا دی او له انټرنېټ پرته هم کار کوي.
 

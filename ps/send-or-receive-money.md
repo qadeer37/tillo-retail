@@ -1,8 +1,8 @@
 # د پېرودونکي لپاره لېږل شوې یا ترلاسه شوې پیسې څنګه ولیکم؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/send-or-receive-money
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/send-or-receive-money
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 په **پلورل** کې تر **لوډ او پیسې** لاندې JazzCash یا Easypaisa ووهئ. **ولېږئ** یا **ترلاسه کړئ** وټاکئ او رقم ولیکئ. Tillo ستاسو چارجز پخپله اچوي او وايي چې څومره نغدې واخلئ یا ورکړئ.
 
@@ -32,6 +32,14 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 
 په **ترلاسه کړئ** کې **د هغوی په کاته** ووهئ او پېرودونکی وټاکئ. تر څو چې یې نه ورکوئ، پیسې د هغه په کاته کې د هغه پاتې کېږي.
 
+### ایا د لېږد شمېره (TID)، نوم او د تذکرې شمېره ساتلی شم؟
+
+هو، که یې غواړئ. تر خوندي کولو مخکې **ټرانزیکشن آی ډي، نومونه، شناختي کارډ** ووهئ. TID ولیکئ، یا ټول SMS پکې پېسټ کړئ، Tillo شمېره ترې اخلي. بیا د هغه چا موبایل، نوم او د تذکرې شمېره ولیکئ چې پیسې ورته لاړې یا ترې راغلې، او د خپل پېرودونکي هم.
+
+### پېرودونکی د زړو پیسو پوښتنه کوي. څنګه یې ومومم؟
+
+د ورځې د لړلیک پر سر **ټول ثبتونه** ووهئ، او په **په ټولو ورځو کې ولټوئ** کې نوم، د موبایل شمېره، د تذکرې شمېره یا TID ولیکئ.
+
 ## اړوند لارښودونه
 
 - [د ایزي لوډ په دوکان کې Tillo Khata څنګه وکاروم؟](https://tillopro.com/help/ps/easyload-shop.md)
@@ -53,6 +61,9 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | شرکت ورکوي | Company gives |
 | شرکت پرې کوي | Company cuts |
 | د هغوی په کاته | On their khata |
+| ټرانزیکشن آی ډي، نومونه، شناختي کارډ | Transaction ID, names, CNIC |
+| ټول ثبتونه | All entries |
+| په ټولو ورځو کې ولټوئ | Search all days |
 
 ## Support
 

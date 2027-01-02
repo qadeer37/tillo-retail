@@ -1,8 +1,8 @@
 # كيف أحفظ مقاسات عميل؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/customer-measurements
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/customer-measurements
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 في محل الخياطة اضغط **الدفتر**، ثم العميل، ثم **المقاسات**. اضغط **أضف مقاسات**، واختر الملابس، واكتب كل مقاس بالبوصة، ثم اضغط **حفظ**. تجدها هنا في كل طلب.
 

@@ -1,8 +1,8 @@
 # ملازموں کی حاضری، ایڈوانس اور تنخواہ کا حساب کیسے رکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/staff-salary-attendance
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کھاتہ**، **والیٹ**، **عملہ** کھولیں۔ ہر ملازم اس کی تنخواہ کے ساتھ شامل کریں۔ جو نہ آئے اسے غیر حاضر لگائیں، ایڈوانس لکھیں، اور تنخواہ کے دن ٹلو بتا دے گا کتنی دینی ہے۔
 

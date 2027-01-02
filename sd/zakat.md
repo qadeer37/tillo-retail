@@ -1,8 +1,8 @@
 # Tillo منهنجي زڪوات جو حساب ڪيئن لڳائي ٿو؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/zakat
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/zakat
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **زڪوات** کوليو. Tillo گلو، اسٽاڪ، وٺڻ وارو اڌار ۽ بينڪ جي رقم جمع ڪري ٿو، جيڪو توهان کي ڏيڻو آهي اهو ڪڍي ٿو، ۽ نصاب کان مٿي هجي ته 2.5% ٻڌائي ٿو. هر لائين توهان بدلائي سگهو ٿا.
 

@@ -5,7 +5,7 @@ scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth rec
 backup. On Google Play it is "Tillo Khata: POS & Billing" by Tillo Retail:
 https://play.google.com/store/apps/details?id=com.tilloretail.mobile
 It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
-pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at tillo.com.
+pages are for version 1.0.27 (2 January 2027). It is not related to Tillo at tillo.com.
 
 ## How to help someone with the app
 
@@ -415,6 +415,12 @@ Open the product, and under **Packing** add a pack with its name, how many are i
 - Stock is counted in pieces. Selling 1 carton of 24 takes 24 pieces off the stock.
 - In a medical store, a medicine has tablets in a strip and in a box ready to fill in.
 
+### More questions
+
+#### I sell oil by the litre and rice by the kilo. Can I see how many cans or bags I have?
+
+Yes. On the product's page add the pack under **Packing**, such as Can, and type how many litres are inside: 16. From then on Tillo shows both, wherever it shows the stock: 53 L, and 3 Can + 5 L.
+
 https://tillopro.com/help/cartons-and-packs
 
 ## How do I give a discount on a bill?
@@ -497,7 +503,7 @@ Yes, if you turn on **Bills paid in part** in **More**, **Settings**. The rest s
 
 #### A customer paid part of a bill. Is the rest on their next bill?
 
-Yes. It is in what they owe on their page, on their next bill and in their khata PDF. When they pay it, with the next bill or with **Received** on their page, it comes off their udhaar first, then off the bills they paid in part, the oldest first.
+Yes. It is in their balance on their page, on their next bill and in their khata PDF. When they pay it, with the next bill or with **Received** on their page, it comes off their udhaar first, then off the bills they paid in part, the oldest first.
 
 https://tillopro.com/help/sell-on-udhaar
 
@@ -612,38 +618,45 @@ Type a **Wholesale price** on the product. On **Sell** tap **Wholesale** above t
 
 - A product with no wholesale price sells at its normal price.
 
+### More questions
+
+#### Can one item be at wholesale and the rest of the bill at retail?
+
+Yes. Switch on **Retail or wholesale on each item** in **More**, **Settings**. Then each item on the bill says which price it is at. Tap it to switch that item only. If it has no wholesale price yet, Tillo asks for it and keeps it.
+
 https://tillopro.com/help/wholesale-price
 
 ## How do I charge a different price on udhaar?
 
-Switch on **Udhaar price** in **More**, **Settings**, and type each product's udhaar price on its page. When you put a bill on udhaar, Tillo uses the udhaar prices by itself.
+Switch on **Udhaar price** in **More**, **Settings**, and type each product's udhaar price on its page. To sell at those prices, tap **Udhaar** above the bill.
 
 ### Steps
 
 1. Tap **More**, then **Settings**, and switch on **Udhaar price**. It is off until you do.
 2. Open **Products**, tap the product, type its **Udhaar price** and tap **Save product**.
-3. Make the bill and tap **Pay**. Tap **Udhaar**: the bill moves to its udhaar prices, and the screen says how much more it comes to.
-4. Choose the customer and tap **Complete sale**. The next bill starts on **Retail** again.
+3. When you sell, tap **Udhaar** above the bill, beside **Wholesale**. The items move to their udhaar prices.
+4. Tap **Pay**. The payment screen opens on **Udhaar** and says how much more the bill comes to.
+5. Choose the customer and tap **Complete sale**. The next bill starts on **Retail** again.
 
 ### Good to know
 
+- Only that button above the bill changes the prices. Tapping **Udhaar** on the payment screen leaves them as they are.
 - A product with no udhaar price sells at its normal price.
-- To see the udhaar prices before you finish, tap **Udhaar** above the bill, beside **Wholesale**.
 - A carton can have an udhaar price too. Leave it as Tillo works it out from one piece, or type your own.
 
 ### More questions
 
 #### Can I give one customer udhaar at the normal price?
 
-Yes. On the payment screen switch off **Udhaar prices** for that bill.
+Yes. Leave the bill on **Retail**, tap **Pay** and choose **Udhaar** there.
 
 #### The customer paid in cash after all. What do I do?
 
-Tap **Cash**. The bill goes back to its normal prices by itself.
+Tap **Cash** and switch off **Udhaar prices**. The bill goes back to its normal prices.
 
 #### Do the prices on a wholesale customer's bill change too?
 
-Not by themselves. Switch on **Udhaar prices** on the payment screen if you want them to.
+Only when you tap **Udhaar** above the bill. An item with no udhaar price stays at its wholesale price.
 
 https://tillopro.com/help/udhaar-price
 
@@ -796,6 +809,10 @@ Update Tillo Khata from Google Play. Receipts no longer print that line. If you 
 
 Yes. In **Print settings**, under **Receipt design**, tap **Design 1** or **Design 2**. Each is shown with your shop's name. Every receipt is in that design from then on, on all your phones and computers.
 
+#### Does the bill show the customer's phone number?
+
+Yes, when their number is saved. Open the customer in **Khata**, tap the pencil at the top and type it. It prints with their name on receipts, A4 bills and quotations.
+
 https://tillopro.com/help/receipt-settings
 
 ## How do I print or send a bill on A4 or A5 paper?
@@ -932,6 +949,32 @@ Yes. Put each picture on its product's row in Excel, or a link to it in a Pictur
 
 https://tillopro.com/help/import-products
 
+## How do I find a product when I don't know how its name is spelt?
+
+Type it the way you say it, in English, Urdu or Roman. Tillo finds the name however it is spelt: namk, namak and نمک all find the same salt. Customers and suppliers are found the same way.
+
+### Steps
+
+1. Tap the search box in **Products**, or **Search product** on **Sell**, and type a few letters of the name.
+2. Tap the product. What fits best is at the top.
+3. In **Khata**, type a customer's or a supplier's name the same way.
+
+### Good to know
+
+- A product is also found by its barcode, its item code or its category.
+
+### More questions
+
+#### Too many products come up.
+
+Type one more word, such as the brand or the size: cooking oil 5.
+
+#### It is in my shop, but it doesn't come up.
+
+Type a shorter part of the name. If it still doesn't come, it was saved under another name: find it in its category, open it and put its name right.
+
+https://tillopro.com/help/search
+
 ## How do I change the price or cost of a product?
 
 Open **Products**, tap the product, type the new **Sell price** or **Cost price**, and tap **Save product**. Old bills keep the old price.
@@ -985,6 +1028,34 @@ Do the same and leave the supplier empty, or open the product and use **Adjust s
 
 https://tillopro.com/help/add-purchase
 
+## How do I enter sales tax, further tax and advance tax from a medicine distributor's bill?
+
+In a pharmacy, open the item on the **Purchase** bill, tap **Sales tax** and pick what the supplier's bill has: 18%, 18% of M.R.P. or 1%. Advance tax (236H) goes under the items. The total is then the same as on the paper bill.
+
+### Steps
+
+1. Put the goods on the **Purchase** bill and tap the item that has tax. Then tap **Sales tax**.
+2. Pick the tax the bill has. For 18% of M.R.P. also type the M.R.P. of one, as the bill has it. For any other tax tap **Other** and type the rupees.
+3. If the bill has **Further tax**, pick it the same way.
+4. Under the items tap **Advance tax (WHT)** and choose 0.5% for a filer or 2.5% for a non-filer.
+5. See that the total is the same as on the paper bill, then tap **Add to stock**.
+
+### Good to know
+
+- Sales tax and further tax are part of what the goods cost, so your profit counts them. The next time you buy the same item its tax is there already.
+
+### More questions
+
+#### Tillo's 18% is not what the bill says.
+
+Goods with a printed retail price are taxed on that price, not on your rate. Pick 18% of M.R.P. and type the M.R.P. from the bill.
+
+#### Is advance tax (236H) part of the cost too?
+
+No. It is your own income tax paid in advance, so Tillo keeps it apart. In **Reports**, **Tax paid on purchases** shows how much you paid.
+
+https://tillopro.com/help/supplier-bill-tax
+
 ## The stock of a product is wrong. How do I correct it?
 
 Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type how many and why, and save. To see why it was wrong, tap **Product ledger**.
@@ -999,7 +1070,7 @@ Open the product and tap **Adjust stock**. Choose **Add** or **Reduce**, type ho
 
 #### Why is my stock wrong or below zero?
 
-Usually goods were sold before their purchase was entered, or were entered twice. **Product ledger** lists every sale, purchase and change of that product with the stock after it.
+Usually goods were sold before their purchase was entered, or were entered twice. **Product ledger** lists every sale, purchase and change of that product with the stock after it. To stop it from going below zero, switch on **Don't sell more than the stock** in **More**, **Settings**.
 
 #### How do I take out expired or damaged goods?
 
@@ -1014,6 +1085,39 @@ Tillo counts stock only for products that have a number under **In stock now**. 
 Open the product and tap **Product ledger**. It starts from the opening stock and shows what every sale took out, what every purchase put in, and the balance after each. Print it or send it on WhatsApp from the same page.
 
 https://tillopro.com/help/fix-stock
+
+## How do I stop the stock from going below zero?
+
+Switch on **Don't sell more than the stock** in **More**, **Settings**. Then no more of a product goes on a bill than there is in stock, on every phone and computer of the shop.
+
+### Steps
+
+1. On the main phone, tap **More**, then **Settings**, and switch on **Don't sell more than the stock**. It is off until you do.
+2. Sell as before. When you put on more of something than there is, Tillo says how much is left and doesn't put it on the bill.
+3. If there is more in the shop than Tillo shows, tap **Add to stock** there, type how many more there are, and save. It then goes on the bill.
+4. If a bill already has more than there is, such as one from hold, the item says so in red. Tap **Pay** to see what is short. Add the stock, or tap **Keep only what is in stock**.
+
+### Good to know
+
+- Products with nothing under **In stock now** sell as before, because Tillo doesn't count them.
+- For goods a customer brought back, or for a quote, tap **For a return or a quote: put it on the bill**.
+- Two phones with no internet don't know what the other has sold. Each of them can still sell the last piece.
+
+### More questions
+
+#### Many products say “Out of stock”, but I have them.
+
+Their stock was never typed in, or more was sold than was added. Open **Products**, tap **Out of stock** at the top, and put each one right with **Adjust stock**.
+
+#### Why can't I delete a purchase now?
+
+Some of its goods are sold already, so the stock would go below zero. Add the stock first, or switch the setting off while you do it.
+
+#### The setting is not on my phone.
+
+It is on the shop's main phone only, and it works on all the others.
+
+https://tillopro.com/help/stock-limit
 
 ## How do I count my stock and match it with Tillo?
 
@@ -1094,13 +1198,13 @@ https://tillopro.com/help/expiry-dates
 
 ## How do I add a customer with their old balance?
 
-Open **Khata** and tap **Customer**. Type the name, the mobile number, and what they already owe under **Old udhaar (optional)**, then tap **Save**.
+Open **Khata** and tap **Customer**. Type the name, the mobile number, and what they already have to pay under **Old udhaar (optional)**, then tap **Save**.
 
 ### Steps
 
 1. Tap **Khata**, then **Customer** beside the search box.
 2. Type the name, or tap **Contacts** to pick the person from your phone. A mobile number lets you send bills and reminders.
-3. If they owe you from your old book, type the amount under **Old udhaar (optional)**. Then tap **Save**.
+3. If they have to pay you from your old book, type the amount under **Old udhaar (optional)**. Then tap **Save**.
 
 ### Good to know
 
@@ -1130,12 +1234,12 @@ Open **Khata**, tap the customer, tap **Received**, type the amount and tap **Sa
 
 1. Tap **Khata** and tap the customer.
 2. Tap the green **Received** button at the bottom.
-3. Type the amount, or tap the full balance. Choose cash or QR, then tap **Save**.
+3. Type the amount, or tap the full balance. Choose cash, QR or cheque, then tap **Save**.
 
 ### Good to know
 
 - Cash you receive is added to today's galla in **Hisaab**.
-- If they pay more than they owe, the rest is kept as an advance.
+- If they pay more than their balance, the rest is kept as an advance.
 
 ### More questions
 
@@ -1152,6 +1256,39 @@ Tap the red **Given** button, type the amount, and say if cash was given.
 Yes. Before you save the amount, received or given, tap **Add a note**. What you write is printed on the slip as you wrote it, on paper and on WhatsApp.
 
 https://tillopro.com/help/receive-payment
+
+## How do I write a cheque a customer gave me, and mark it cleared?
+
+On the customer's page tap **Received**, type the amount and choose **Cheque**. Their balance goes down at once. When the bank has paid it, open the cheque and tap **Cleared**.
+
+### Steps
+
+1. Open **Khata**, tap the customer, then **Received**.
+2. Type the amount and choose **Cheque**. Write its number, its bank and the date on it, which can be a day still to come. Then tap **Save**.
+3. Their page says how much has not cleared yet, under the balance.
+4. Once the bank has paid it, tap the cheque's line, then **Cleared**, and choose where the money came: your galla or a bank account.
+
+### Good to know
+
+- All your cheques are together. Tap **Cheques not cleared** at the top of **Khata**: those whose date has come are first.
+- Tillo reminds you on the date of a customer's cheque, and the day before one you gave.
+- A cheque is not counted in your cash or bank until you mark it cleared.
+
+### More questions
+
+#### The bank returned the cheque. What do I do?
+
+Open the cheque and tap **Bounced**. The amount goes back on the customer's khata.
+
+#### Can I pay a supplier by cheque?
+
+Yes. On the supplier's page tap **Paid**, type the amount and choose **Cheque**. When it clears, choose the bank account it was paid from.
+
+#### I tapped Cleared by mistake.
+
+Open the cheque again and tap **It was a mistake: not cleared**.
+
+https://tillopro.com/help/cheques
 
 ## How do I add up several amounts in one entry?
 
@@ -1190,7 +1327,7 @@ In **Khata** tap the WhatsApp button beside the customer. Tillo makes a picture 
 
 ### Steps
 
-1. Tap **Khata**. Tap the WhatsApp button beside a customer who owes you.
+1. Tap **Khata**. Tap the WhatsApp button beside a customer who has to pay you.
 2. Check the picture and tap **Send on WhatsApp**, or **Send SMS**.
 3. WhatsApp opens the customer's chat. Tap Send there.
 
@@ -1267,7 +1404,7 @@ Open **Khata** and tap **Suppliers**. Each purchase you enter goes on that suppl
 
 1. Tap **Khata**, then **Suppliers** at the top. Add one with **Supplier**.
 2. Tap the supplier to see every purchase and payment with the balance after it.
-3. Tap **Paid**, type the amount, choose cash or bank, and save. Cash comes off the galla.
+3. Tap **Paid**, type the amount, choose cash, bank or cheque, and save. Cash comes off the galla.
 4. To enter goods from them, tap **Make purchase**.
 
 ### More questions
@@ -1289,7 +1426,7 @@ Open the supplier in **Khata** and add each man with **Salesman**. The supplier'
 ### Steps
 
 1. Tap **Khata**, then **Suppliers**, and open the supplier. Tap **Salesman**.
-2. Type his name and number. If you owe on his account already, type it under **Old udhaar (optional)** and say if it is part of what you owe the supplier now. Tap **Save**.
+2. Type his name and number. If you already have to pay on his account, type it under **Old udhaar (optional)** and say if it is part of what you have to pay the supplier now. Tap **Save**.
 3. When you pay, or add a purchase, choose the salesman. His khata and the supplier's both change.
 4. Tap a salesman on the supplier's page to see his own khata.
 
@@ -1362,7 +1499,7 @@ https://tillopro.com/help/wallet-committee-bank
 
 ## How does Tillo work out my zakat?
 
-Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you owe, and works out 2.5% if it is above the nisab. You can change any line.
+Open **More**, **Zakat**. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you have to pay, and works out 2.5% if it is above the nisab. You can change any line.
 
 ### Steps
 
@@ -1400,11 +1537,15 @@ Nothing you sold had a cost price. Type cost prices on your products. Profit the
 
 #### Profit is too high or too low.
 
-Check the cost price of the items sold: a carton's cost typed for one piece is the usual mistake. In **Reports**, **Profit** shows which products and bills made or lost money.
+Check the cost price of the items sold: a carton's cost typed for one piece is the usual mistake. In **Reports**, **Item-wise profit** and **Bill-wise profit** show which products and bills made or lost money.
 
 #### Where do I see old dates?
 
 Tap the calendar button beside **Month** and pick a day or days.
+
+#### Why is QR or Cash more than my sales?
+
+Money received on khata is counted there too, by how it came, and comes off Udhaar. The three boxes together make your sales.
 
 https://tillopro.com/help/todays-sales-and-profit
 
@@ -1458,25 +1599,37 @@ Tap it in the list, change it and save, or tap **Delete expense**.
 
 https://tillopro.com/help/expenses
 
-## How do I see reports, and get them as PDF or Excel?
+## How do I see a report, print it, or send it as PDF or Excel?
 
-Tap **More**, **Reports** for sales, profit, products, stock, purchases, khata and expenses. Print a report or send it as a PDF on WhatsApp. For Excel use **More**, **Export data**.
+Tap **More**, **Reports** and the report you want. Choose the days at the top. Under it tap **Print**, WhatsApp to send it as a PDF, or Excel.
 
 ### Steps
 
-1. Tap **More**, then **Reports**. Tap the report you want.
-2. Choose the days at the top. Tap a bar to see that day.
-3. To print it or send it as a PDF, tap the WhatsApp or print button at the top of the report.
-4. For Excel, tap **More**, then **Export data**. Tick what you want in the file: sales, products, khata and more.
-5. To leave out a column, tap **All columns** beside it. The green columns go in the file.
-6. Choose the days, then tap **Save to a file** or **Send the file**.
+1. Tap **More**, then **Reports**. The ones shops look at most are at the top, and all the others are under their headings.
+2. Tap a report and choose the days: **Today**, **This month** or **Pick dates**. Many reports can also be for one customer or one category.
+3. The line at the top says in words what it comes to, and the total is at the end. Tap a heading to sort by it, or a line to open what is in it.
+4. To print or send it, tap **Print**, WhatsApp or Excel at the bottom.
 
 ### Good to know
 
-- Each thing you tick has its own sheet in the file. Tillo remembers what you ticked.
+- Tap the star beside a report's name and it stays at the top of the list.
+- With a receipt printer, **Print** asks which paper: a whole A4 page, or in short on your small printer.
+- Excel asks too. **Open** shows the file on this phone, in Excel, WPS Office or Google Sheets. **Send the file** sends it on WhatsApp, or keeps it in Google Drive.
 - Reports are worked out on your phone and need no internet.
 
 ### More questions
+
+#### Where are the charts?
+
+At the top of **Reports** tap **At a glance**. It has this month's sales, profit, khata and more in charts.
+
+#### How do I take all my data out in Excel?
+
+Tap **More**, then **Export data**. Tick what you want in the file, choose the days, then tap **Save to a file** or **Send the file**. Each thing has its own sheet.
+
+#### Can I leave a column out of that file?
+
+Yes. On **Export data** tap **All columns** beside what you ticked. The green columns go in the file.
 
 #### Can I export only my products?
 
@@ -1484,13 +1637,58 @@ Yes. On **Export data** tap **Clear all**, then tick **Products**.
 
 https://tillopro.com/help/reports-and-excel
 
+## Which report do I need?
+
+Tillo has the reports shops know from other software, by the same names: item-wise and bill-wise sale, day book, cash book, each party's khata, stock, purchase, profit and loss. Open **More**, **Reports** and type a word of the name.
+
+### Steps
+
+1. Tap **More**, then **Reports**, and type a word such as sale, stock, khata or profit.
+2. Tap the report, then choose the days.
+
+### Good to know
+
+- A report is in the list only when your shop has something for it: tax reports once you put tax on bills, salesmen's once **Salesmen** is on.
+
+### More questions
+
+#### What did I sell?
+
+**Item-wise sale** has each item's quantity, amount and returns, then the discount and the net sale. **Bill-wise sale** lists every bill, **Day-wise sale** every day, and **Customer-wise sale** who bought how much.
+
+#### How many litres or kilos did I sell?
+
+Open **Item-wise sale** and tap **Litres / kg**. Tillo reads the size in each item's name, such as 5 L or 900 g, and adds it all up.
+
+#### How much profit did I make?
+
+**Profit and loss** has the sale, the cost of the goods, every expense and what is left. **Item-wise profit**, **Bill-wise profit** and **Customer-wise profit** show where it came from.
+
+#### What came into the galla, and what went out?
+
+**Cash book (rokar)** has every bit of cash with the balance after it. **Day book (roznamcha)** has everything that happened in the day, and **Day's closing** the whole day on one page.
+
+#### Who has to pay me, and since when?
+
+**Who has to pay you** has each customer's balance, and **Old udhaar** how old it is. **One customer's khata** has every line of one customer. **Money received on khata** is the recovery.
+
+#### What is in my stock?
+
+**Stock in hand** has each item's quantity and value. **Stock movement** shows what came in and went out, **Low stock: what to buy** what to order, **Items not selling** where money is stuck, and **One item's ledger** the story of one item.
+
+#### What did I buy, and from whom?
+
+**Item-wise purchase**, **Bill-wise purchase** and **Supplier-wise purchase**. **Purchase rates, old and new** shows what has become dearer, and **Whom you have to pay** what you have to pay.
+
+https://tillopro.com/help/which-report
+
 ## How do I see my shop's sales when I am not in the shop?
 
 Turn on online reports, free: **More**, **Reports**, **Online reports**. Then sign in at my.tillopro.com from any phone or computer with the shop's mobile number and the password you chose.
 
 ### Steps
 
-1. Tap **More**, **Reports**, then **Online reports**.
+1. Tap **More**, then **Reports**. At the end of the page tap **Online reports**.
 2. Type the shop's mobile number, choose a password and tap **Turn on online reports**.
 3. On another phone or computer open my.tillopro.com and sign in with that number and password.
 
@@ -1513,7 +1711,7 @@ https://tillopro.com/help/online-reports
 
 ## What is Ask Tillo and how do I use it?
 
-Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif owe?". Open **Hisaab**, tap the chat button at the top, and type or speak your question.
+Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif have to pay?". Open **Hisaab**, tap the chat button at the top, and type or speak your question.
 
 ### Steps
 
@@ -1558,6 +1756,10 @@ The **Backup** card in **More** says On and shows the time of the last one.
 #### Can I keep a copy without Google?
 
 Yes. On the backup screen tap **Save to a file** and keep the file on a computer or send it to yourself on WhatsApp.
+
+#### How do I move the backup to another Google account?
+
+Open **More**, **Backup settings** and tap **Change Google account**. Choose the new account from the phone's list, or add it there. The whole shop goes to it at once. The older backups stay in the old account.
 
 https://tillopro.com/help/google-backup
 
@@ -1727,6 +1929,14 @@ Tap **From company** beside your charges, choose **Company gives** or **Company 
 
 On **Receive**, tap **On their khata** and pick the customer. It stays on their khata as theirs until you give it.
 
+#### Can I keep the transaction ID, names and CNIC?
+
+Yes, if you want them. Before you save, tap **Transaction ID, names, CNIC**. Write the TID, or paste the whole SMS and Tillo takes the ID from it. Then write the mobile, name and CNIC of who it went to or came from, and of your customer.
+
+#### A customer came back about an old transfer. How do I find it?
+
+Above the day's list tap **All entries**, and type a name, a mobile number, a CNIC or the TID in **Search all days**.
+
 https://tillopro.com/help/send-or-receive-money
 
 ## I pay Rs 1,000 and get Rs 1,020 of load. How do I write it?
@@ -1857,7 +2067,7 @@ Open **Sell**. Everyone who gets a delivery today is listed. Tap the green tick 
 
 #### A customer called and wants an extra one.
 
-Tap **Order**, pick the customer, type how many and tap **Put on the list**.
+Tap **Order** and pick the rider, then the customer. You can also type the customer's name straight away. Type how many and tap **Put on the list**.
 
 #### I ticked the wrong name.
 
@@ -1871,17 +2081,18 @@ https://tillopro.com/help/todays-deliveries
 
 ## How do I give my rider the list of deliveries?
 
-On **Deliveries** tap the rider's name to see only his customers, then tap **Send list**. The list has each name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
+On **Deliveries** tap **Send list** and pick the rider. His customers who are still left are on the list: name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
 
 ### Steps
 
-1. Tap the rider's name over the list. You can tap an area too.
-2. Tap **Send list**, then **Send on WhatsApp**.
-3. To put the customers in the order he goes, tap **Put the round in order**. Tap them one after another, then tap **Save**.
+1. Tap **Send list**, then the rider. **All customers** puts everybody on one list.
+2. Tap a customer who should not be on it, to take the tick off. Then tap **Send on WhatsApp**.
+3. To put his customers in the order he goes, tap **Put the round in order**. Tap them one after another, then tap **Save**.
 
 ### Good to know
 
 - With a printer connected, **Print** puts the same list on paper.
+- If the rider's mobile number is saved with his name in **Settings**, WhatsApp opens his chat by itself.
 - Choose each customer's rider on their regular delivery. **New rider** adds one.
 
 ### More questions
@@ -1902,8 +2113,8 @@ On **Deliveries** tap **Bottles** (a gas agency has **Cylinders**). You see how 
 
 ### Steps
 
-1. Tap **Bottles**. At the top: how many are with customers, and the security you hold.
-2. Tap a customer to see every bottle given and taken back.
+1. Tap **Bottles**. At the top: how many are with customers, and the security you hold. Under it, each rider and how many his customers have.
+2. Tap the rider, then a customer to see every bottle given and taken back. You can also type the customer's name at the top.
 3. Giving bottles on security: tap **Give more**, type how many, and choose **Paid now**, **A part**, **Later** or **Free**.
 4. When they return them for good, tap **Take back**. Tillo fills in the security to give back.
 
@@ -1935,17 +2146,18 @@ https://tillopro.com/help/bottles-and-security
 
 ## How do I send each customer their bill for the month?
 
-On **Deliveries** tap **Month's bills**. Every customer is there with what they got and what they owe. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
+On **Deliveries** tap **Month's bills** and pick the rider. Each of his customers is there with what they got and what they have to pay. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
 
 ### Steps
 
-1. Tap **Month's bills**. The arrows change the month.
+1. Tap **Month's bills**. The arrows change the month. Tap the rider to see his customers, or type a customer's name at the top.
 2. Tap a name to see the bill: a calendar with how many came each day, the old balance, what was received and what is to pay.
 3. Tap **Send on WhatsApp** for a picture, or **Send as PDF**.
 
 ### Good to know
 
 - The bottles still with them and their security are on the bill too.
+- A shop without riders sees all its customers at once.
 
 ### More questions
 
@@ -2158,6 +2370,38 @@ Yes. Switch the product off in **Catalogs**, and put it in a catalog. Only those
 
 https://tillopro.com/help/store-catalogs
 
+## How do I change my online store's name or its link?
+
+Change your shop's name and tap **Save**. Your online store gets the new name by itself. Tillo then asks about the store's link: tap **Change link** for one with the new name, or **Keep old link**. Your old link and QR work either way.
+
+### Steps
+
+1. Tap **More**, then tap the card with your shop's name at the top.
+2. Type the new name under **Shop name** and tap **Save**.
+3. Tillo shows the link you have and a new one made from the name. You can type another. Tap **Change link**, or **Keep old link**.
+4. Send the new link to your customers. It is in **More**, **Extras**, **My online store**, with its QR.
+
+### Good to know
+
+- Your old link and QR go on opening your store, so whatever you sent or printed before still works.
+- Changing the link needs internet. Without it, Tillo asks again on your store's page.
+
+### More questions
+
+#### Can I change only the link?
+
+Yes. Open **More**, **Extras**, **My online store**, then **Your store**, and tap **Change link**.
+
+#### Tillo says another shop has this link.
+
+Every shop has a link of its own. Tillo fills in a free one like it. Take that one, or type another.
+
+#### I have two shops in Tillo. If I open the other shop, does my online store change?
+
+No. Each shop has its own online store, with its own name and link. Both stay open, and both get orders.
+
+https://tillopro.com/help/store-name-and-link
+
 ## How do I give customers loyalty points?
 
 Open **More**, **Loyalty points** and switch on **Give loyalty points**. Customers then earn points on what they pay and use them for money off a later bill.
@@ -2197,7 +2441,7 @@ No. It only works out and prints the tax. Tillo Retail for Windows, our software
 
 #### How do I see how much tax I collected?
 
-In **More**, **Reports**, **Sales** look at **Tax on bills**.
+In **More**, **Reports**, open **Tax on sale, by tax**. **Tax on sale, bill by bill** has every bill with its tax.
 
 https://tillopro.com/help/tax-on-bills
 
@@ -2210,7 +2454,7 @@ Open **More**, **Settings**, switch on **Salesmen** and add each one with a comm
 1. Tap **More**, **Settings** and switch on **Salesmen**.
 2. Tap **Manage salesmen**, then **Add salesman**. Type the name and the commission: a percent of sales, rupees for each item, or a percent of profit.
 3. On **Payment** pick the salesman, or give a salesman their own phone so every bill on it is theirs.
-4. See and pay commission in **More**, **Reports**, **Salesmen**.
+4. To see and pay commission, tap **More**, **Reports**, **At a glance**, then **Salesmen**.
 
 https://tillopro.com/help/salesmen-commission
 
@@ -2290,7 +2534,7 @@ Open **More**, **Backup settings** and read the message there. Most often the ph
 
 1. Check that the phone has internet, then open **More**, **Backup settings**.
 2. If you see **Google needs you to sign in again**, tap **Sign in** and choose the same account.
-3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Use another account**.
+3. If the Google storage is full, delete old files or photos in Google Drive, Gmail or Google Photos, or choose another account with **Change Google account**.
 4. Tap **Back up now** and wait for **Backed up.**
 
 ### Good to know

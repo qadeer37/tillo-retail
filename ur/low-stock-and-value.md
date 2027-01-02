@@ -1,8 +1,8 @@
 # کیسے دیکھوں کہ کیا ختم ہو رہا ہے اور اسٹاک کتنے کا ہے؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/low-stock-and-value
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/low-stock-and-value
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **سامان** کھولیں۔ کیا خریدنا ہے یہ دیکھنے کے لیے اوپر **کم اسٹاک** یا **اسٹاک ختم** دبائیں۔ اسٹاک میں لگی رقم کے لیے **اسٹاک کی مالیت** دبائیں۔
 

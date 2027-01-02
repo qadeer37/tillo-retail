@@ -1,8 +1,8 @@
 # گہرا (ڈارک) تھیم کیسے لگائیں، اسکرین کو بند ہونے سے کیسے روکیں، یا بیچنے کا طریقہ کیسے بدلیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/settings
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/settings
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **مزید**، **سیٹنگز** کھولیں۔ **تھیم** میں **روشن**، **گہرا** یا **فون جیسا** چنیں۔ اس کے نیچے والے بٹن بیچنے کا طریقہ بدلتے ہیں، اور آخر میں چنتے ہیں کہ اسکرین کتنی دیر روشن رہے۔
 

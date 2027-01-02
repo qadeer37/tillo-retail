@@ -1,13 +1,13 @@
 # Tillo Khata Help
 
-> Step-by-step help for Tillo Khata, the free shop app for Android, in six languages: 88 guides with short answers and pictures.
+> Step-by-step help for Tillo Khata, the free shop app for Android, in six languages: 94 guides with short answers and pictures.
 
 Tillo Khata is a free Android app for shops, made by Tillo Retail (tillopro.com): billing with the phone's camera as a barcode
 scanner, khata (customer and supplier accounts), stock, purchases, Bluetooth receipt printing, daily hisaab, reports and
 backup. On Google Play it is "Tillo Khata: POS & Billing" by Tillo Retail:
 https://play.google.com/store/apps/details?id=com.tilloretail.mobile
 It was called Tillo Retail, and Tillo Mobile, before. It is for shops in Pakistan and the United Arab Emirates. These
-pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at tillo.com.
+pages are for version 1.0.27 (2 January 2027). It is not related to Tillo at tillo.com.
 
 ## How to help someone with the app
 
@@ -69,7 +69,7 @@ pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at t
 - [How do I change, cancel or delete a bill I already saved?](https://tillopro.com/help/change-or-delete-bill.md): Tap “All bills” on “Sell” or in “Hisaab”, open the bill, and tap “Change” or “Delete”. Stock, khata and the day's hisaab are put right by themselves.
 - [How do I take back goods a customer returns?](https://tillopro.com/help/return-goods.md): Open the bill, tap “Return”, tap + on the items that came back and save. The money comes off the galla or the customer's khata, and the goods go back in stock.
 - [How do I use retail and wholesale prices?](https://tillopro.com/help/wholesale-price.md): Type a “Wholesale price” on the product. On “Sell” tap “Wholesale” above the bill, and every item moves to its wholesale price.
-- [How do I charge a different price on udhaar?](https://tillopro.com/help/udhaar-price.md): Switch on “Udhaar price” in “More”, “Settings”, and type each product's udhaar price on its page. When you put a bill on udhaar, Tillo uses the udhaar prices by itself.
+- [How do I charge a different price on udhaar?](https://tillopro.com/help/udhaar-price.md): Switch on “Udhaar price” in “More”, “Settings”, and type each product's udhaar price on its page. To sell at those prices, tap “Udhaar” above the bill.
 - [How do I make a bill by speaking?](https://tillopro.com/help/voice-billing.md): On “Sell” tap “Speak” and say the items and how many, for example "do kilo cheeni, ek Tapal". Tillo puts them on the bill for you to check. It needs internet.
 - [How do I give a customer a quotation?](https://tillopro.com/help/quotation.md): Put the items on the bill and tap “Quote” instead of “Pay”. Choose the customer, then send the quotation on WhatsApp or print it. Stock and khata do not change until you sell.
 
@@ -86,17 +86,21 @@ pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at t
 
 - [How do I add a product to Tillo Khata?](https://tillopro.com/help/add-product.md): Open “Products” and tap “Product”. Scan or type the barcode, type the name and the “Sell price”, and tap “Save”. Only the name is needed.
 - [How do I bring my products into Tillo from Excel or CSV?](https://tillopro.com/help/import-products.md): Open “More”, “Import products”, and choose your Excel (.xlsx) or CSV file. Tillo finds the columns for name, price, cost, barcode and stock, and shows you the list to check before it adds anything.
+- [How do I find a product when I don't know how its name is spelt?](https://tillopro.com/help/search.md): Type it the way you say it, in English, Urdu or Roman. Tillo finds the name however it is spelt: namk, namak and نمک all find the same salt. Customers and suppliers are found the same way.
 - [How do I change the price or cost of a product?](https://tillopro.com/help/change-product-price.md): Open “Products”, tap the product, type the new “Sell price” or “Cost price”, and tap “Save product”. Old bills keep the old price.
 - [How do I enter goods I bought from a supplier (purchase)?](https://tillopro.com/help/add-purchase.md): Open “Products” and tap “Purchase”. Scan each product, type how many and the rate, tap “Add to stock”, choose the supplier and what you paid. Stock goes up, and what you did not pay goes on the supplier's khata.
+- [How do I enter sales tax, further tax and advance tax from a medicine distributor's bill?](https://tillopro.com/help/supplier-bill-tax.md): In a pharmacy, open the item on the “Purchase” bill, tap “Sales tax” and pick what the supplier's bill has: 18%, 18% of M.R.P. or 1%. Advance tax (236H) goes under the items. The total is then the same as on the paper bill.
 - [The stock of a product is wrong. How do I correct it?](https://tillopro.com/help/fix-stock.md): Open the product and tap “Adjust stock”. Choose “Add” or “Reduce”, type how many and why, and save. To see why it was wrong, tap “Product ledger”.
+- [How do I stop the stock from going below zero?](https://tillopro.com/help/stock-limit.md): Switch on “Don't sell more than the stock” in “More”, “Settings”. Then no more of a product goes on a bill than there is in stock, on every phone and computer of the shop.
 - [How do I count my stock and match it with Tillo?](https://tillopro.com/help/count-stock.md): Open “Products”, tap “Count stock”, and scan or tap each product as you count it. At the end Tillo shows what is missing or extra and corrects the stock with one tap.
 - [How do I see what is running low and how much my stock is worth?](https://tillopro.com/help/low-stock-and-value.md): Open “Products”. Tap “Low stock” or “Out of stock” at the top to see what to buy. Tap “Stock value” to see the money in your stock.
 - [How do I keep track of expiry dates?](https://tillopro.com/help/expiry-dates.md): Type the expiry with the stock: on a new product, or on each item of a purchase. Then tap “Near expiry” in “Products” to see what expires soon or has expired.
 
 ### Khata, suppliers and staff
 
-- [How do I add a customer with their old balance?](https://tillopro.com/help/add-customer.md): Open “Khata” and tap “Customer”. Type the name, the mobile number, and what they already owe under “Old udhaar (optional)”, then tap “Save”.
+- [How do I add a customer with their old balance?](https://tillopro.com/help/add-customer.md): Open “Khata” and tap “Customer”. Type the name, the mobile number, and what they already have to pay under “Old udhaar (optional)”, then tap “Save”.
 - [How do I enter money a customer paid on their udhaar?](https://tillopro.com/help/receive-payment.md): Open “Khata”, tap the customer, tap “Received”, type the amount and tap “Save”. The balance goes down, and you can send the receipt on WhatsApp.
+- [How do I write a cheque a customer gave me, and mark it cleared?](https://tillopro.com/help/cheques.md): On the customer's page tap “Received”, type the amount and choose “Cheque”. Their balance goes down at once. When the bank has paid it, open the cheque and tap “Cleared”.
 - [How do I add up several amounts in one entry?](https://tillopro.com/help/add-up-amounts.md): Tap the box for the amount. The calculator's keys come up: type 99 + 99 + 55 and Tillo adds it up as you go. The box has the total, and “Save” is right over the keys.
 - [How do I remind a customer to pay on WhatsApp?](https://tillopro.com/help/udhaar-reminder.md): In “Khata” tap the WhatsApp button beside the customer. Tillo makes a picture with your shop's name and the amount, and opens WhatsApp with the message ready. You tap Send.
 - [How do I send a customer their full khata or ledger?](https://tillopro.com/help/full-khata-pdf.md): Open the customer in “Khata”, tap “Full khata”, choose the days, and tap “Send PDF on WhatsApp”. The PDF lists every bill and payment with the balance after each.
@@ -105,16 +109,17 @@ pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at t
 - [My supplier sends several salesmen. How do I keep each one's khata?](https://tillopro.com/help/supplier-salesmen.md): Open the supplier in “Khata” and add each man with “Salesman”. The supplier's khata stays one, and each salesman gets his own inside it: the goods he brought, what you paid him and what is left.
 - [How do I keep staff attendance, advances and salary?](https://tillopro.com/help/staff-salary-attendance.md): Open “Khata”, “Wallet”, “Staff”. Add each person with their pay. Mark who is absent, give advances, and Tillo works out what to pay on pay day.
 - [How do I keep loans, a committee, bank accounts or money taken home?](https://tillopro.com/help/wallet-committee-bank.md): Open “Khata”, “Wallet” and tap “New”. Choose a person, a committee, a bank or mobile account, home or a partner, or other. Write each time money goes in or out.
-- [How does Tillo work out my zakat?](https://tillopro.com/help/zakat.md): Open “More”, “Zakat”. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you owe, and works out 2.5% if it is above the nisab. You can change any line.
+- [How does Tillo work out my zakat?](https://tillopro.com/help/zakat.md): Open “More”, “Zakat”. Tillo adds up your galla, stock, udhaar to receive and bank money, takes off what you have to pay, and works out 2.5% if it is above the nisab. You can change any line.
 
 ### Hisaab and reports
 
 - [How do I see today's sales and profit? Why is the profit missing or wrong?](https://tillopro.com/help/todays-sales-and-profit.md): Tap “Hisaab”. It shows sales, cash, udhaar and profit for today, the week or the month. Profit needs the cost price of what you sold, so add cost prices to your products.
 - [How do I count the galla (cash) at the end of the day?](https://tillopro.com/help/count-galla.md): Tap “Hisaab”, then “Count galla”. Type the cash you counted. Tillo says if it is right, extra or short. Tap “Close day”.
 - [How do I write down shop expenses?](https://tillopro.com/help/expenses.md): Tap “Hisaab”, open “Expenses” and tap “Expense”. Choose what it was for, type the amount, say if it was paid from the galla or the bank, and save.
-- [How do I see reports, and get them as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md): Tap “More”, “Reports” for sales, profit, products, stock, purchases, khata and expenses. Print a report or send it as a PDF on WhatsApp. For Excel use “More”, “Export data”.
+- [How do I see a report, print it, or send it as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md): Tap “More”, “Reports” and the report you want. Choose the days at the top. Under it tap “Print”, WhatsApp to send it as a PDF, or Excel.
+- [Which report do I need?](https://tillopro.com/help/which-report.md): Tillo has the reports shops know from other software, by the same names: item-wise and bill-wise sale, day book, cash book, each party's khata, stock, purchase, profit and loss. Open “More”, “Reports” and type a word of the name.
 - [How do I see my shop's sales when I am not in the shop?](https://tillopro.com/help/online-reports.md): Turn on online reports, free: “More”, “Reports”, “Online reports”. Then sign in at my.tillopro.com from any phone or computer with the shop's mobile number and the password you chose.
-- [What is Ask Tillo and how do I use it?](https://tillopro.com/help/ask-tillo.md): Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif owe?". Open “Hisaab”, tap the chat button at the top, and type or speak your question.
+- [What is Ask Tillo and how do I use it?](https://tillopro.com/help/ask-tillo.md): Ask Tillo answers questions about your own shop, such as "What sold most this week?" or "How much does Asif have to pay?". Open “Hisaab”, tap the chat button at the top, and type or speak your question.
 
 ### Backup, lock and new phone
 
@@ -136,9 +141,9 @@ pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at t
 - [How do I run a water plant, a milk supply or a gas agency in Tillo?](https://tillopro.com/help/delivery-shop.md): Choose “Water plant”, “Milk supply” or “LPG gas” under “What do you sell?”. “Sell” then opens on “Deliveries”. Write each customer once, with what they get and on which days. Every day Tillo lists who is due, and one tap writes the delivery on their khata.
 - [How do I write what a customer gets and on which days?](https://tillopro.com/help/regular-delivery.md): On “Deliveries” tap “Add customer” and pick the customer. Write how many they get and on which days, and tap “Save”. From then on they are on the list of those days by themselves.
 - [How do I write today's deliveries?](https://tillopro.com/help/todays-deliveries.md): Open “Sell”. Everyone who gets a delivery today is listed. Tap the green tick beside a name when it is delivered. The bill, the khata and the empties are written by themselves.
-- [How do I give my rider the list of deliveries?](https://tillopro.com/help/riders-list.md): On “Deliveries” tap the rider's name to see only his customers, then tap “Send list”. The list has each name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
+- [How do I give my rider the list of deliveries?](https://tillopro.com/help/riders-list.md): On “Deliveries” tap “Send list” and pick the rider. His customers who are still left are on the list: name, address, phone, how many to give and how much to take. Send it on WhatsApp or print it.
 - [How do I know who has my bottles, and their security?](https://tillopro.com/help/bottles-and-security.md): On “Deliveries” tap “Bottles” (a gas agency has “Cylinders”). You see how many each customer has, the security they gave and what is still due. Every delivery and every empty taken back is counted by itself.
-- [How do I send each customer their bill for the month?](https://tillopro.com/help/months-bills.md): On “Deliveries” tap “Month's bills”. Every customer is there with what they got and what they owe. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
+- [How do I send each customer their bill for the month?](https://tillopro.com/help/months-bills.md): On “Deliveries” tap “Month's bills” and pick the rider. Each of his customers is there with what they got and what they have to pay. Tap the WhatsApp button beside a name to send the bill, with every day of the month on it.
 - [How do I sell a card of 20 bottles paid in advance?](https://tillopro.com/help/delivery-coupons.md): Open the customer's regular delivery and tap “Sell coupons”. Choose how many and type what they paid. One comes off with each bottle delivered, and Tillo says how many are left.
 
 ### More for your shop
@@ -149,6 +154,7 @@ pages are for version 1.0.26 (29 December 2026). It is not related to Tillo at t
 - [How do I use Tillo Khata in a barber's shop or salon?](https://tillopro.com/help/barber-shop.md): Choose “Barber & salon” under “What do you sell?”. “Sell” then opens on a ready rate list: haircut, shave, facial and more. Tap + on the work done, then “Pay”.
 - [How do I set up an online store for my shop?](https://tillopro.com/help/online-store.md): Open “More”, “Extras”, “Set up my online store”. Type your shop's name and WhatsApp number and verify the number. Your shop gets its own web page where customers see your products and prices and order.
 - [How do I send customers a link to one category or a few products?](https://tillopro.com/help/store-catalogs.md): On your online store's page tap “Catalogs”, then “New catalog”. Give it a name, tick categories or products and save it. Then send its link on WhatsApp. Customers who open it see only those products, and order them.
+- [How do I change my online store's name or its link?](https://tillopro.com/help/store-name-and-link.md): Change your shop's name and tap “Save”. Your online store gets the new name by itself. Tillo then asks about the store's link: tap “Change link” for one with the new name, or “Keep old link”. Your old link and QR work either way.
 - [How do I give customers loyalty points?](https://tillopro.com/help/loyalty-points.md): Open “More”, “Loyalty points” and switch on “Give loyalty points”. Customers then earn points on what they pay and use them for money off a later bill.
 - [How do I add GST, sales tax or VAT to my bills?](https://tillopro.com/help/tax-on-bills.md): Open “More”, “Settings”, “Tax” and switch on “Add tax to bills”. Add your tax with its name and rate. It is then worked out and printed on every bill.
 - [How do I keep each salesman's sales and commission?](https://tillopro.com/help/salesmen-commission.md): Open “More”, “Settings”, switch on “Salesmen” and add each one with a commission. Pick the salesman when you take payment. “Reports” then shows each one's sales and commission.

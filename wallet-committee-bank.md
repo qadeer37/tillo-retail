@@ -1,20 +1,20 @@
 # How do I keep loans, a committee, bank accounts or money taken home?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open **Khata**, **Wallet** and tap **New**. Choose a person, a committee, a bank or mobile account, home or a partner, or other. Write each time money goes in or out.
 
 ## Steps
 
 1. Tap **Khata**, then **Wallet** at the top.
-   ![Tillo screen: “Wallet” (at the top on the right) marked](https://tillopro.com/help/img/en/wallet-26b50d38.webp)
+   ![Tillo screen: “Wallet” (at the top on the right) marked](https://tillopro.com/help/img/en/wallet-47aa4b0c.webp)
 2. Tap **New** and choose what kind of account it is. Type its name and any money already in it.
-   ![Tillo screen: “New” (at the top on the right) marked](https://tillopro.com/help/img/en/wallet-33d2bb0f.webp)
+   ![Tillo screen: “New” (at the top on the right) marked](https://tillopro.com/help/img/en/wallet-28cb7f91.webp)
    ![Tillo screen: Loans, committee and bank accounts](https://tillopro.com/help/img/en/wallet-new-fa98833d.webp)
 3. Open the account and tap the green or the red button to write money received or given. Say if it came from the galla.
-   ![Tillo screen: “Received” (in the middle on the left), “Given” (in the middle on the right) marked](https://tillopro.com/help/img/en/wallet-account-14449110.webp)
+   ![Tillo screen: “Received” (in the middle on the left), “Given” (in the middle on the right) marked](https://tillopro.com/help/img/en/wallet-account-6a38a4cd.webp)
 
 ## Good to know
 

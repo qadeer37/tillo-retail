@@ -1,8 +1,8 @@
 # How do I send a customer their full khata or ledger?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/full-khata-pdf
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/full-khata-pdf
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Open the customer in **Khata**, tap **Full khata**, choose the days, and tap **Send PDF on WhatsApp**. The PDF lists every bill and payment with the balance after each.
 
@@ -30,7 +30,7 @@ Turn on **Bill items on the khata PDF**, over **Send PDF on WhatsApp** on the sa
 
 - [How do I remind a customer to pay on WhatsApp?](https://tillopro.com/help/udhaar-reminder.md)
 - [How do I enter money a customer paid on their udhaar?](https://tillopro.com/help/receive-payment.md)
-- [How do I see reports, and get them as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
+- [How do I see a report, print it, or send it as PDF or Excel?](https://tillopro.com/help/reports-and-excel.md)
 
 ## The buttons on this page in the other languages of the app
 

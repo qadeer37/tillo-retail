@@ -1,8 +1,8 @@
 # قرض، ڪميٽي، بينڪ اڪائونٽ يا گهر کنيل پئسن جو حساب ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو**، **والٽ** کوليو ۽ **نئون** دٻايو. ماڻهو، ڪميٽي، بينڪ يا موبائل اڪائونٽ، گهر يا پارٽنر، يا ڪو ٻيو چونڊيو. جڏهن به پئسو اچي يا وڃي، لکو.
 

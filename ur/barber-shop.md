@@ -1,8 +1,8 @@
 # حجام کی دکان یا سیلون میں ٹلو کھاتہ کیسے چلائیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/barber-shop
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **آپ کیا بیچتے ہیں؟** میں **حجام و سیلون** چنیں۔ پھر **بیچیں** تیار ریٹ لسٹ پر کھلتا ہے: کٹنگ، شیو، فیشل اور مزید۔ جو کام کیا اس پر + دبائیں، پھر **پیسے لیں**۔
 

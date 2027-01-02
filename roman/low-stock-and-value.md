@@ -1,8 +1,8 @@
 # Kaise dekhun ke kya khatam ho raha hai aur stock kitne ka hai?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/low-stock-and-value
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/low-stock-and-value
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Saman** kholen. Kya khareedna hai ye dekhne ke liye upar **Kam stock** ya **Stock khatam** dabayen. Stock mein lagi raqam ke liye **Stock ki maliyat** dabayen.
 

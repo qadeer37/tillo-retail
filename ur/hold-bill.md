@@ -1,8 +1,8 @@
 # بل ہولڈ کر کے اگلے گاہک کو کیسے دیکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/hold-bill
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/hold-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 بل کی لائن پر **ہولڈ** دبائیں۔ بل انتظار میں چلا جاتا ہے اور اسکرین خالی ہو جاتی ہے۔ واپس لانے کے لیے کیمرے کے نیچے ہولڈ والے بل پر ٹیپ کریں۔
 

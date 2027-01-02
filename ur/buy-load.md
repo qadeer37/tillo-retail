@@ -1,8 +1,8 @@
 # 1,000 روپے دے کر 1,020 کا لوڈ ملتا ہے۔ یہ کیسے لکھیں؟
 
-Tillo Khata (Android app, version 1.0.26), Urdu. Page: https://tillopro.com/help/ur/buy-load
+Tillo Khata (Android app, version 1.0.27), Urdu. Page: https://tillopro.com/help/ur/buy-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **لوڈ اور رقم** میں سم پر دبائیں، **لوڈ خریدیں** چنیں اور جتنے پیسے دیے وہ لکھیں۔ ٹلو اضافی سمیت ملنے والا لوڈ خود لکھ دیتا ہے۔ اضافی لوڈ آپ کی کمائی ہے۔
 

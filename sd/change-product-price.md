@@ -1,8 +1,8 @@
 # شيءِ جي قيمت يا خريد قيمت ڪيئن بدلايون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/change-product-price
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/change-product-price
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **شيون** کوليو، شيءِ دٻايو، نئين **وڪري جي قيمت** يا **خريد قيمت** لکو ۽ **شيءِ محفوظ ڪريو** دٻايو. پراڻن بلن ۾ پراڻي قيمت ئي رهي ٿي.
 

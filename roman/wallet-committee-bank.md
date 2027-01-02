@@ -1,8 +1,8 @@
 # Qarz, committee, bank account ya ghar le jaye gaye paison ka hisaab kaise rakhen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/wallet-committee-bank
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/wallet-committee-bank
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Khata**, **Wallet** kholen aur **Naya** dabayen. Banda, committee, bank ya mobile account, ghar ya partner, ya koi aur chunen. Jab bhi paisa aaye ya jaye, likh den.
 

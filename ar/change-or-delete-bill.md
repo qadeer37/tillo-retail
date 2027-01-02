@@ -1,8 +1,8 @@
 # كيف أعدّل فاتورة محفوظة أو ألغيها أو أحذفها؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/change-or-delete-bill
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/change-or-delete-bill
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 افتح **كل الفواتير** من **بيع** أو **الحساب**، وافتح الفاتورة، واضغط **تغيير** أو **حذف**. يُصحَّح المخزون والدفتر وحساب اليوم من تلقاء نفسها.
 

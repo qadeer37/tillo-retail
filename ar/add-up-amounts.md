@@ -1,8 +1,8 @@
 # كيف أجمع عدة مبالغ في قيد واحد؟
 
-Tillo Khata (Android app, version 1.0.26), Arabic. Page: https://tillopro.com/help/ar/add-up-amounts
+Tillo Khata (Android app, version 1.0.27), Arabic. Page: https://tillopro.com/help/ar/add-up-amounts
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 اضغط خانة المبلغ فتظهر أزرار الآلة الحاسبة. اكتب ⁦12 + 8.50 + 6⁩ ويجمعها Tillo وأنت تكتب. تجد المجموع في الخانة، وزر **حفظ** فوق الأزرار مباشرة.
 

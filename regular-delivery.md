@@ -1,15 +1,15 @@
 # How do I write what a customer gets and on which days?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/regular-delivery
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/regular-delivery
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 On **Deliveries** tap **Add customer** and pick the customer. Write how many they get and on which days, and tap **Save**. From then on they are on the list of those days by themselves.
 
 ## Steps
 
 1. Tap **Add customer**, then the customer. For a new one, type the name.
-   ![Tillo screen: “Add customer” (in the middle on the left) marked](https://tillopro.com/help/img/en/round-list-fe3eebaa.webp)
+   ![Tillo screen: “Add customer” (in the middle on the left) marked](https://tillopro.com/help/img/en/round-list-644e2091.webp)
    ![Tillo screen: What each customer gets](https://tillopro.com/help/img/en/round-customer-7cff5f67.webp)
 2. Choose what they get and how many. The first time, type your price under **Sell price**. It is for every customer. Later, one who pays another rate has it under **Their rate**.
    ![Tillo screen: “1” (at the top on the right), (in the middle) marked](https://tillopro.com/help/img/en/round-regular-8f0c3f89.webp)

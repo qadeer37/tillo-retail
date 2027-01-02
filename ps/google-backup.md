@@ -1,8 +1,8 @@
 # د خپل دوکان بیک اپ څنګه وکړم چې ورک نه شي؟
 
-Tillo Khata (Android app, version 1.0.26), Pashto. Page: https://tillopro.com/help/ps/google-backup
+Tillo Khata (Android app, version 1.0.27), Pashto. Page: https://tillopro.com/help/ps/google-backup
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **نور** خلاص کړئ، **بیک اپ چالان کړئ** ووهئ او خپل ګوګل حساب وټاکئ. وړیا دی. له دې وروسته Tillo پخپله هر ساعت بیک اپ کوي، که څه بدل شوي وي او انټرنېټ وي.
 
@@ -13,7 +13,7 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 2. خپل ګوګل حساب وټاکئ او Tillo ته اجازه ورکړئ چې بیک اپ هلته وساتي.
    ![د Tillo سکرین: پر «ګوګل حساب وټاکئ» (پاس) نښه ده](https://tillopro.com/help/img/ps/backup-off-0ef11178.webp)
 3. یو ځل **اوس بیک اپ وکړئ** ووهئ او تر **بیک اپ وشو.** پورې صبر وکړئ.
-   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-a11e7105.webp)
+   ![د Tillo سکرین: پر «اوس بیک اپ وکړئ» (په منځ کې) نښه ده](https://tillopro.com/help/img/ps/backup-349e6279.webp)
 
 ## په یاد ولرئ
 
@@ -29,6 +29,10 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 ### ایا له ګوګل پرته کاپي ساتلی شم؟
 
 هو. د بیک اپ پر سکرین **په فایل کې یې خوندي کړئ** ووهئ او فایل پر کمپیوټر وساتئ یا یې په واټس اپ ځان ته ولېږئ.
+
+### د بیک اپ ګوګل حساب څنګه بدل کړم؟
+
+په **نور** کې **د بیک اپ ترتیبات** خلاص کړئ او **ګوګل حساب بدل کړئ** ووهئ. د تلیفون له لېست څخه نوی حساب وټاکئ، یا یې همالته زیات کړئ. ټول دوکان سمدستي هغه ته ځي. پخواني بیک اپونه په زوړ حساب کې پاتې کېږي.
 
 ## اړوند لارښودونه
 
@@ -46,6 +50,8 @@ The steps are for version 1.0.26. If a button named here is not in the app, upda
 | اوس بیک اپ وکړئ | Back up now |
 | بیک اپ وشو. | Backed up. |
 | په فایل کې یې خوندي کړئ | Save to a file |
+| د بیک اپ ترتیبات | Backup settings |
+| ګوګل حساب بدل کړئ | Change Google account |
 
 ## Support
 

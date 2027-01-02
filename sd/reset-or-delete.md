@@ -1,8 +1,8 @@
 # سڀ ڪجهه ڊليٽ ڪري نئين سر ڪيئن شروع ڪريون، يا اڪائونٽ ڪيئن ڊليٽ ڪريون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/reset-or-delete
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/reset-or-delete
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **Tillo ري سيٽ ڪريو** کوليو. بيڪ اپ آن هجي ته Tillo پهريان دڪان جو بيڪ اپ ڪري ٿو، پوءِ فون مان ڊليٽ ڪري ٿو. آن لائن اڪائونٽ پنهنجي الڳ اسڪرين مان ڊليٽ ٿئي ٿو.
 

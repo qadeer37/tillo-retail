@@ -1,8 +1,8 @@
 # Hajam ki dukan ya salon mein Tillo Khata kaise chalayen?
 
-Tillo Khata (Android app, version 1.0.26), Roman Urdu. Page: https://tillopro.com/help/roman/barber-shop
+Tillo Khata (Android app, version 1.0.27), Roman Urdu. Page: https://tillopro.com/help/roman/barber-shop
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **Aap kya bechte hain?** mein **Barber aur salon** chunen. Phir **Becho** tayyar rate list par khulta hai: cutting, shave, facial aur mazeed. Jo kaam kiya us par + dabayen, phir **Paise len**.
 

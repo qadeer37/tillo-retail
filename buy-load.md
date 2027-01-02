@@ -1,8 +1,8 @@
 # I pay Rs 1,000 and get Rs 1,020 of load. How do I write it?
 
-Tillo Khata (Android app, version 1.0.26), English. Page: https://tillopro.com/help/buy-load
+Tillo Khata (Android app, version 1.0.27), English. Page: https://tillopro.com/help/buy-load
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 Tap the SIM under **Load & money**, choose **Buy load** and type what you paid. Tillo fills in the load you get, with the extra. The extra is your earning.
 

@@ -1,8 +1,8 @@
 # Tillo تي PIN يا فنگر پرنٽ جو لاڪ ڪيئن لڳايون، ۽ PIN وسري وڃي ته؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/app-lock
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/app-lock
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **وڌيڪ**، **ايپ لاڪ** کوليو ۽ **ايپ لاڪ هلايو** دٻايو. 4 انگن جو PIN چونڊيو. فنگر پرنٽ يا چهري سان به کولي سگهو ٿا.
 

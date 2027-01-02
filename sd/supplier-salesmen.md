@@ -1,22 +1,22 @@
 # هڪ سپلائر جا ڪيترائي سيلز مين اچن ٿا، هر هڪ جو کاتو ڪيئن رکون؟
 
-Tillo Khata (Android app, version 1.0.26), Sindhi. Page: https://tillopro.com/help/sd/supplier-salesmen
+Tillo Khata (Android app, version 1.0.27), Sindhi. Page: https://tillopro.com/help/sd/supplier-salesmen
 
-The steps are for version 1.0.26. If a button named here is not in the app, update Tillo Khata from Google Play.
+The steps are for version 1.0.27. If a button named here is not in the app, update Tillo Khata from Google Play.
 
 **کاتو** ۾ سپلائر کوليو ۽ **سيلز مين** سان هر سيلز مين شامل ڪريو. سپلائر جو کاتو هڪ ئي رهي ٿو، ۽ ان جي اندر هر سيلز مين جو پنهنجو کاتو ٺهي وڃي ٿو: هن ڪيترو مال ڏنو، توهان کيس ڪيتري رقم ڏني ۽ ڪيترو باقي آهي.
 
 ## طريقو
 
 1. **کاتو** دٻايو، پوءِ **سپلائر**، ۽ سپلائر کوليو. **سيلز مين** دٻايو.
-   ![Tillo جي اسڪرين: «+ سيلز مين» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-06829ed6.webp)
+   ![Tillo جي اسڪرين: «+ سيلز مين» (مٿي کاٻي پاسي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-fb601d76.webp)
 2. سندس نالو ۽ نمبر لکو. سندس حساب جو اڳ کان ڪجهه ڏيڻو هجي ته **پراڻو اڌار (اختياري)** ۾ لکو، ۽ ٻڌايو ته اهو سپلائر جي هاڻوڪي باقي ۾ شامل آهي يا نه. **محفوظ ڪريو** دٻايو.
    ![Tillo جي اسڪرين: «محفوظ ڪريو» (هيٺ) تي نشان آهي](https://tillopro.com/help/img/sd/man-new-fcea1dfd.webp)
 3. رقم ڏيڻ وقت يا خريداري وجهڻ وقت سيلز مين چونڊيو. سندس ۽ سپلائر جو، ٻئي کاتا ٺيڪ ٿي وڃن ٿا.
    ![Tillo جي اسڪرين: «سيلز مين» (مٿي) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-paid-man-37919641.webp)
 4. سپلائر جي صفحي تي سيلز مين جو نالو دٻايو، سندس پنهنجو کاتو کلي ويندو.
-   ![Tillo جي اسڪرين: «سيلز مين» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-men-660c7e87.webp)
-   ![Tillo جي اسڪرين: سپلائر جا سيلز مين](https://tillopro.com/help/img/sd/man-khata-7081df3b.webp)
+   ![Tillo جي اسڪرين: «سيلز مين» (وچ ۾) تي نشان آهي](https://tillopro.com/help/img/sd/supplier-men-7bf87427.webp)
+   ![Tillo جي اسڪرين: سپلائر جا سيلز مين](https://tillopro.com/help/img/sd/man-khata-5b2ee5c8.webp)
 
 ## ياد رکو
 
